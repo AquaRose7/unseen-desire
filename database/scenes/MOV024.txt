@@ -1,0 +1,19 @@
+# MOV024 - the Diet Building becomes a ship (61 s; November 24). Written 2026-10-21 night from the movie's own frames
+# (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the
+# shot changes. [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock
+# (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py).
+0:00.8 Under a red sky, Ann, Makoto and Haru run along a stone wall, Morgana behind them.
+0:03.2 They press against the wall at the foot of wide stone steps and peek out at a grand building with guards at its door.
+0:06.5 Futaba sneaks to a panel on a pillar; she jumps back, startled, a hand to her mouth, then sits down against it, knees up, looking at something in her lap.
+0:11.7 Behind another wall, [{player}|the boy], Ryuji and Yusuke wait, watching.
+0:17.7 Yusuke and [{player}|the boy] dash out, Ryuji behind them.
+0:18.3 At sunset, Futaba stands before the National Diet Building, hands clasped.
+0:22.3 The team gathers round her, Morgana at their feet.
+0:25.2 The city lies under water, the sea glittering between the towers.
+0:28.2 From above: the team stands on a vast red deck, a railing at its bow.
+0:30.2 The Diet Building rides on the deck of a huge ship, cutting through the flooded city.
+0:33.9 It sails between the skyscrapers, its wake crashing against their glass.
+0:41.7 High on the ship's rail, the team looks out.
+0:44.6 Close on them: Yusuke with his arms crossed, Ryuji with a hand at his chin, Haru with her hands clasped.
+0:54.6 The great ship sails on through the sunset city, the Diet Building on its deck.

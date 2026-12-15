@@ -1,0 +1,8 @@
+# E740_021 - a day off at the Ikebukuro Planetarium with Makoto: a letter to the student council reports a suspicious person; they
+# run into Mishima, chasing the same rumor from the Phan-Site - a loner who talks to himself about the beauty of the universe; the
+# "weirdo" turns out to be Yusuke, who promises to keep an eye out for him; they watch the show together (in-engine, ~31 s of its
+# own time; 60 lines and choices; a friends' day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not
+# described. "^fragment => text" = said BEFORE that line.
+^According to the letter, someone suspicious => The Ikebukuro Planetarium before the show: rows of blue seats under the dark dome; Makoto and [{player}|the boy] walk down the aisle toward a lone boy scanning the seats.
+^Ah, what a coincidence => Yusuke walks up to them; Mishima stands beside them, watching warily.
+^At any rate, the screening is starting soon => They take their seats; stars and a purple galaxy fill the dome.

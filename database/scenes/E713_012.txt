@@ -1,0 +1,6 @@
+# E713_012 - Takemi's clinic: she hands him her medicine and he drinks it at once; he slumps off the stool (in-engine, ~11 s of
+# its own time; 11 lines and a choice; CORP013, a shorter version of the drink in E713_011, before E713_013). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Here you go => The exam room: [{player}|the boy] sits on a stool by the desk under lit X-rays; Takemi, in her white coat, stands over him holding out a small cup.
+@Ah. => He clutches his stomach, doubles over and slides to the floor as the room goes dark.
+0:03.6 He lifts the small cup and drinks it down.

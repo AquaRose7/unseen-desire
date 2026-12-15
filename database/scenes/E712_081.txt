@@ -1,0 +1,4 @@
+# E712_081 - Untouchable's back room after Tsuda's change of heart: Tsuda called off his threats; Iwai asks him to keep working
+# at the shop and, for once, calls him by name (in-engine, ~10 s of its own time; 29 lines and choices; CORP012, Hanged Man
+# rank 8, after E712_080). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hey, you're exactly the person I was hopin' => The cramped back room, shelves of boxes, yellow-and-black tape on the wall: Iwai, in his cap, stands facing [{player}|the boy], a bag on his shoulder.

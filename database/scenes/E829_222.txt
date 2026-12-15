@@ -1,0 +1,5 @@
+# E829_222 - Shinagawa Aquarium with Kasumi, a later visit: an idea for her routine (in-engine, ~5 s of its own time; 3 lines; a
+@All right, see you later! => A gray picture of a crowded train car.
+# Confidant hangout spot, CORP022, after E829_221). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by
+# visit, so the cue is timed (the scene's own clock).
+0:00.6 Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside, visitors along the glass; Kasumi and [{player}|the boy] stand at the tank.

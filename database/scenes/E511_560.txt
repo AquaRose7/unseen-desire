@@ -1,0 +1,6 @@
+# E511_560 - February 2, Leblanc: Sojiro closes early - he ran out of ingredients; the group chat: the route to the Treasure is
+# secured, tomorrow's the day; then Dr. Maruki calls - he's close by and wants to talk; he knows they'll send a calling card;
+# Morgana: keep your guard up (in-engine, ~14 s of its own time; 27 lines and choices). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@don't forget to lock up => The attic: [{player}|the boy] sits on the old sofa, his phone in hand, Morgana curled up beside him.
+0:00.6 Leblanc, dim and empty: Sojiro behind the counter.

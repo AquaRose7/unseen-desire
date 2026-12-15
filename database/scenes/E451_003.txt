@@ -1,0 +1,11 @@
+# E451_003 - the Velvet Room after the fight with the twins: they refuse to execute him; a voice in their minds; they remember they were
+# once one, and ask him to fuse them (in-engine, ~43 s of its own time; 36 lines and choices; December 24; after its battle). Recorded
+# 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after
+# it. The voice keeps the game's label.
+0:01.6 The round prison room: Joker kneels on the floor, worn out; the twins stand over him, their batons lowered.
+^Please... help => From above: the great emblem on the floor, Joker kneeling, a twin standing near him.
+@We will not forsake humanity => A white flash.
+^Your right eye, and my left => The twins kneel on the floor, each holding a hand over an eye.
+^Ah, now is the time => White light fills the room.
+@Ah, now is the time => The twins kneel face to face, one eye covered each, as if mirrored.
+@Let us reclaim our true form => Joker gets to his feet before the twins.

@@ -1,0 +1,4 @@
+# E748_011 - the school festival's after-party with Haru, part 2 of 2: "more like an interview party"; he saved her - mysterious but reliable, they'll get along in the future; her first after-party, and her last; Sakura Amezaiku candy for him (in-engine, ~16 s of its own time; 20 lines and choices; after
+# E748_010). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^The post-festival party is finally over => The school rooftop at dusk, the garden beds beside them: Haru and [{player}|the boy] stand alone.
+@Now then, let's go home. => A gray picture of a crowded train car.

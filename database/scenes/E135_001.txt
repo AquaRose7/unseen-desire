@@ -1,0 +1,6 @@
+# E135_001 - back in the real world: Ryuji's plan, then Sae in the interrogation room (in-engine, 53 s of its own time; 41
+# lines). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The Confidant card after "I am thou" is
+# read by the mod's own Confidant reader; the choices are the game's.
+^Welcome back => They are back in a narrow alley beside a wall of air-conditioner units; Ryuji leans on one, worn out.
+0:24.3 The interrogation room: [{player}|the boy] sits at the metal table, head in his hand; Sae watches him from across it.
+@hear about your past => Ryuji heads off down the alley, and [{player}|the boy] follows.

@@ -1,0 +1,4 @@
+# E764_101 - the cinema: a children's cartoon (in-engine, ~5 s of its own time; an overheard line from the film; a calendar
+# "if": a film chosen at the Shibuya cinema). Recorded 2026-10-22 night (frida\scene_capture.py; played out of order its film
+# line came in Japanese). Cue times: the scene's own clock.
+0:00.5 In a dark cinema, [{player}|the boy] watches a film; then he stands in the blue hallway by screen 9 as people walk out.

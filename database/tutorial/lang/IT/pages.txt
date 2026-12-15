@@ -1,0 +1,174 @@
+# Italian (IT) - the tutorial pages, translated from game_pages.txt and the mod's four tutorials (2026-12-10). Rules: ..\README.md.
+TITLE 15 Navigazione
+TITLE 16 Stanze
+TITLE 17 Cursore della mappa
+TITLE 18 Suoni e camminata automatica
+
+MOD 15
+- Per camminare, premi <W>, <A>, <S> e <D>, e tieni premuto Shift mentre cammini per correre. <I>, <J>, <K> e <L> ruotano la visuale.
+  pad: Per camminare, usa la levetta sinistra, e tieni premuto RT mentre cammini per correre. La levetta destra ruota la visuale.
+- Shift e <I> girano la visuale verso nord; Shift e <J> o Shift e <L> la girano di 90 gradi verso la direzione successiva.
+  pad: LT e la levetta destra in alto girano la visuale verso nord; LT e la levetta destra a sinistra o a destra la girano di 90 gradi verso la direzione successiva.
+- Premi due volte Shift e <I> per bloccare la visuale verso nord: resta così mentre cammini. Shift e <K> la sbloccano.
+  pad: Spingi due volte LT e la levetta destra in alto per bloccare la visuale verso nord: resta così mentre cammini. LT e la levetta destra in basso la sbloccano.
+- In alcuni luoghi è il gioco a impostare la visuale, e non puoi ruotarla né bloccarla. Sentirai quando è fissa, e verso dove guarda a ogni cambio.
+- Hai anche i suoni dei muri (Shift e <period> li attivano e disattivano), e altri suoni che ti aiutano mentre giochi.
+  pad: Hai anche i suoni dei muri (RT e B li attivano e disattivano), e altri suoni che ti aiutano mentre giochi.
+- Ora devi saltare e arrampicarti. Ogni azione raggiungibile emette il suono dell'azione dal suo punto: cammina verso di essa.
+- Hai anche lo scanner: <minus> e <equals> cambiano categoria, <brackets> la scorrono. <P> su un'azione fa suonare un segnale che ti guida lì.
+  pad: Hai anche lo scanner: tieni premuto LT, poi la croce direzionale a sinistra e a destra cambia categoria, in alto e in basso la scorre. LT e Y su un'azione fanno suonare un segnale che ti guida lì.
+- Quando la raggiungi, sentirai il suo nome, come «Salta»; premi {Confirm} per eseguirla.
+
+MOD 16
+- Mentre cammini, senti i luoghi in cui entri. Premi <slash> per sentire la descrizione del luogo, con le sue uscite e le sue azioni.
+  pad: Mentre cammini, senti i luoghi in cui entri. Tieni premuto LT e premi B per sentire la descrizione del luogo, con le sue uscite e le sue azioni.
+
+MOD 17
+- <G> apre il cursore della mappa, con il nord in alto. Joker resta fermo, e <I>, <J>, <K> e <L> spostano il cursore di un metro a nord, ovest, sud o est.
+  pad: Tieni premuto RT e premi a fondo la levetta destra per aprire il cursore della mappa, con il nord in alto. Joker resta fermo, e la levetta destra sposta il cursore di un metro a nord, ovest, sud o est.
+- Senti tutto dal punto del cursore, come se fossi lì. Muri e porte chiuse lo fermano, e sentirai cosa raggiunge.
+- Lo scanner funziona anche qui. Home riporta il cursore da te, e <G> lo chiude.
+  pad: Lo scanner funziona anche qui, con LT e la croce direzionale. LT e A riportano il cursore da te, e B lo chiude.
+
+MOD 18
+- Mentre cammini, senti i suoni delle cose intorno a te, come le porte e ciò che puoi esaminare. Seguili per trovare la strada.
+- Premi F1 in qualsiasi momento per aprire il menu della mod, con tutte le sue impostazioni e la sua guida.
+  pad: Tieni premuti LT e RT e premi Start in qualsiasi momento per aprire il menu della mod, con tutte le sue impostazioni e la sua guida.
+- Backspace ti fa camminare da solo fino alla voce scelta, per un massimo di 20 metri; il menu della mod può togliere il limite, sotto «Generale».
+  pad: Tieni premuto LT e premi a fondo la levetta sinistra per camminare da solo fino alla voce scelta, per un massimo di 20 metri; il menu della mod può togliere il limite, sotto «Generale».
+
+DUNGEON 2
+- Ogni azione raggiungibile, come arrampicarti o saltare, emette il suono dell'azione dal suo punto: cammina verso di essa. Arrivato lì, sentirai il suo nome, come «Salta».
+
+DUNGEON 8
+- <O> seleziona l'Ombra più vicina, due volte la prende di mira: sentirai quando si gira, quando ti scopre, e «Alle sue spalle» quando un attacco sarebbe un'imboscata.
+  pad: LT e RB selezionano l'Ombra più vicina, due volte la prendono di mira: sentirai quando si gira, quando ti scopre, e «Alle sue spalle» quando un attacco sarebbe un'imboscata.
+- Quando il gioco offre un'imboscata, suona il segnale dell'imboscata: premi subito {Confirm}.
+
+DUNGEON 10
+- Tenere premuto il Terzo occhio ti fa sentire di più mentre cammini: le Ombre e i tesori vicini, dal punto in cui sono, e la strada fino alla prossima svolta.
+
+DUNGEON 11
+- Al riparo, sentirai dove puoi saltare, come «Salto: nascondiglio, sud-ovest, 6 metri». Sinistra e Destra ne scelgono un altro; {Confirm} salta.
+
+DUNGEON 12
+- Mentre tieni premuto il Terzo occhio, lo scanner dice per primo il colore di ogni Ombra.
+
+DUNGEON 25
+- Mentre prendi di mira un'Ombra, sentirai «Non correre» quando scattare ti tradirebbe.
+
+DUNGEON 14
+- Nella mappa un cursore parte da te: <I>, <J>, <K> e <L> lo spostano di una casella, e senti cosa c'è in ognuna. Shift e un tasto attraversano la porta più vicina da quel lato.
+  pad: Nella mappa un cursore parte da te: la levetta destra lo sposta di una casella, e senti cosa c'è in ognuna. LT e la levetta destra attraversano la porta più vicina da quel lato.
+- Tab ingrandisce a passi di un metro. Backspace lascia il tuo segnalibro dove si trova il cursore.
+  pad: Y ingrandisce a passi di un metro. LT e la pressione della levetta sinistra lasciano il tuo segnalibro dove si trova il cursore.
+
+DUNGEON 7
+- Quando la mappa mostra una Safe Room, lo scanner la elenca sotto «Uscite».
+
+DUNGEON 16
+- I laser sono nella lista «Pericoli» dello scanner, così sai dove sono prima di raggiungerli.
+
+DUNGEON 28
+- Quando puoi usare il rampino, sentirai il suo tasto e dove si trova il bersaglio, come «Rampino: V. Nord-est, 14 metri, 13 metri più in alto».
+- Il bersaglio deve essere sullo schermo: gira la visuale verso di esso, poi premi il tasto.
+
+DUNGEON 17
+- Un Demone del Tesoro ha un suono tutto suo, così lo distingui dalle altre Ombre.
+
+DUNGEON 34
+- I Semi della bramosia ancora da prendere sono nella lista «Tesori» dello scanner, con i forzieri.
+
+DUNGEON 26
+- I Memento sono un percorso a tratti. Su ogni tratto senti la sua forma e cosa c'è, come «Curva: nord, est. Fiore, Ombra». <Slash> lo ripete.
+  pad: I Memento sono un percorso a tratti. Su ogni tratto senti la sua forma e cosa c'è, come «Curva: nord, est. Fiore, Ombra». Tieni premuto LT e premi B per risentirlo.
+- Lo scanner elenca gli oggetti, i forzieri, le Ombre e la discesa. Nella mappa, il cursore avanza di una casella di percorso alla volta.
+- Mentre guidi, blocca la visuale a nord: Shift e <I> due volte. Il nord resta davanti, e le direzioni non cambiano quando l'auto gira.
+  pad: Mentre guidi, blocca la visuale a nord: tieni premuto LT e spingi due volte la levetta destra in alto. Il nord resta davanti, e le direzioni non cambiano quando l'auto gira.
+- <U> ti dice dove andare: una parte non esplorata o la discesa, con un segnale che ti ci porta. Premilo ancora per la successiva.
+  pad: Tieni premuto LT e premi a fondo la levetta destra per sapere dove andare: una parte non esplorata o la discesa, con un segnale che ti ci porta. Ancora per la successiva.
+
+DUNGEON 22
+- Quando la mappa segna un obiettivo, lo scanner lo elenca sotto «Segnalibri».
+
+DUNGEON 23
+- Il Mietitore ci mette il doppio ad arrivare, per darti il tempo di trovare la strada.
+
+BATTLE 2
+- Mentre punti un bersaglio, <I> e <K> cambiano riga: nome, HP e il segno del gioco; poi «a terra» e le alterazioni; poi i potenziamenti. <J> e <L> leggono una riga voce per voce.
+  pad: Mentre punti un bersaglio, la levetta destra in alto e in basso cambia riga: nome, HP e il segno del gioco; poi «a terra» e le alterazioni; poi i potenziamenti. Sinistra e destra leggono una riga voce per voce.
+- Premi F2 per sentire i tasti della battaglia, e <O> per sapere di chi è il turno.
+  pad: Premi a fondo entrambe le levette per sentire i tasti della battaglia, e la levetta destra per sapere di chi è il turno.
+- Da 1 a 4 parlano di ogni membro del gruppo. <Semicolon> e <apostrophe> scelgono cosa: tutto, HP, SP, o potenziamenti e penalità.
+  pad: Tieni premuto LT e premi la croce direzionale, destra, giù, sinistra o su, per sentire ogni membro del gruppo. LT e X o B scelgono cosa: tutto, HP, SP, o potenziamenti e penalità.
+
+BATTLE 3
+- Quando prepari l'arma, senti quante munizioni restano, come «Punta arma, 8 munizioni», e dopo ogni colpo quante ne restano.
+
+BATTLE 45
+- Qui un bersaglio ha una quarta riga: il punteggio, il prossimo premio e le azioni rimaste per il bonus. Ogni azione che segna dice i suoi punti, come «Più 156 punti».
+
+SYSTEM 2
+- Quando si apre una schermata, senti i suoi tasti, come il gioco li mostra in basso. Premi F2 per risentirli.
+  pad: Quando si apre una schermata, senti i suoi tasti, come il gioco li mostra in basso. Tieni premuto RT e premi a fondo la levetta sinistra per risentirli.
+- In una schermata lunga, <I> e <K> cambiano riga, e <J> e <L> leggono una riga voce per voce: le statistiche di un membro, i dettagli di un oggetto, la pagina di una Persona.
+  pad: In una schermata lunga, la levetta destra in alto e in basso cambia riga, e sinistra e destra leggono una riga voce per voce.
+
+SYSTEM 3
+- In una chat, <I> torna indietro tra i messaggi uno alla volta, e <K> torna avanti. <J> e <L> leggono il mittente, poi il messaggio.
+  pad: In una chat, la levetta destra in alto torna indietro tra i messaggi uno alla volta, e in basso torna avanti. Sinistra e destra leggono il mittente, poi il messaggio.
+
+SYSTEM 10
+- Tieni premuto il Terzo occhio mentre cammini, e sentirai vari suggerimenti.
+
+DAILY 64
+- Senti ogni categoria con la sua percentuale. <I> e <K> scorrono le categorie, <J> e <L> le attività di una categoria.
+  pad: Senti ogni categoria con la sua percentuale. La levetta destra in alto e in basso scorre le categorie, sinistra e destra le attività di una categoria.
+
+DAILY 100
+- Mentre giri, ogni direzione che passi viene detta, come «Nord-nord-est». Shift e <I> girano la visuale a nord; Shift e <J> o <L> verso la direzione successiva.
+  pad: Mentre giri, ogni direzione che passi viene detta, come «Nord-nord-est». LT e la levetta destra in alto girano la visuale a nord; LT e sinistra o destra verso la direzione successiva.
+
+DAILY 79
+- Le persone vicine emettono un breve suono dal punto in cui si trovano, e la lista «Personaggi» dello scanner le contiene.
+
+DAILY 6
+- Accanto alla lista dei luoghi, un cursore parte da te sul disegno del posto: <I>, <J>, <K> e <L> lo spostano, e nomina le porte e le uscite.
+  pad: Accanto alla lista dei luoghi, un cursore parte da te sul disegno del posto: la levetta destra lo sposta, e nomina le porte e le uscite.
+- Sulla mappa delle stazioni, <minus> e <equals> scelgono «Luoghi della città» o «Luoghi di ritrovo», <brackets> una stazione e la strada, come «2 su, 1 a destra». <P> avvia il percorso.
+  pad: Sulla mappa delle stazioni, LT e la croce direzionale scelgono «Luoghi della città» o «Luoghi di ritrovo» e una stazione: senti la strada, come «2 su, 1 a destra». LT e Y avviano un percorso.
+
+DAILY 25
+- <I> e <K> scorrono le righe di uno strumento: quanti ne hai, i materiali con quanto serve e quanto hai, e le creazioni rimaste.
+  pad: La levetta destra in alto e in basso scorre le righe di uno strumento: quanti ne hai, i materiali con quanto serve e quanto hai, e le creazioni rimaste.
+
+DAILY 32
+- Ad ogni lancio senti dove arriva la palla: «Palla bassa, mazza giù»; «Palla alta, mazza su»; o «Al centro». Muovi la mazza finché il suo tono non è stabile.
+- Al momento di colpire, senti un tic: batti con quello.
+
+DAILY 34
+- Quando la freccia punta un pesce, lo senti, come «Pesce piccolo, 4 metri». <I> e <K> scorrono tutti i pesci visibili.
+  pad: Quando la freccia punta un pesce, lo senti, come «Pesce piccolo, 4 metri». La levetta destra in alto e in basso scorre tutti i pesci visibili.
+- Sull'indicatore di potenza senti un tic: premi con quello, e l'esca cade vicino a quel pesce.
+
+DAILY 81
+- Quando un pesce abbocca, senti un tic: premi subito. Mentre riavvolgi, un tono segue il galleggiante: basso e stabile nella zona rossa, più acuto verso i bordi.
+
+DAILY 42
+- Senti la domanda e il numero di lettere. <I> e <K> scorrono le parole del cruciverba con indizi e lettere, poi le lettere rimaste.
+  pad: Senti la domanda e il numero di lettere. La levetta destra in alto e in basso scorre le parole del cruciverba con indizi e lettere, poi le lettere rimaste.
+
+DAILY 94
+- Scegli il bersaglio: <minus> e <equals> cambiano l'anello, <brackets> il numero. Senti dov'è rispetto all'ovale: muovi l'ovale finché senti «sul bersaglio».
+  pad: Scegli il bersaglio: tieni premuto LT, poi la croce direzionale a sinistra e a destra cambia l'anello, in alto e in basso il numero. Senti dov'è rispetto all'ovale: muovi l'ovale finché senti «sul bersaglio».
+- Tieni premuto {Dash} per mirare: il punto scorre nell'ovale. Quando è sul bersaglio, senti un tic: lancia con quello.
+
+DAILY 40
+- Senti ogni sfida: il tasto da premere a raffica e quante volte, o i tasti da premere in ordine. Al momento giusto senti un tic, e un errore fa un suono.
+
+MYPALACE 4
+- Senti le mosse degli altri mentre avvengono, come «Ann gioca una coppia di 4» o «Morgana passa», poi «Tocca a te», con la carta su cui sei.
+
+COMBINE 1
+- <I> e <K> leggono la Persona selezionata riga per riga, e <J> e <L> voce per voce. La pagina di una Persona finisce con il suo aspetto.
+  pad: La levetta destra in alto e in basso legge la Persona selezionata riga per riga, e sinistra e destra voce per voce. La pagina di una Persona finisce con il suo aspetto.

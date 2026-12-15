@@ -1,0 +1,6 @@
+# E703_010 - Shujin's rooftop garden: Haru tells him about her father's company and asks him to take her vegetables to Sojiro,
+# the start of her Confidant (in-engine, ~32 s of its own time; 50 lines and choices; FSCR4300 SUB_DaytimeInfo_CallField /
+# SUB_HARU_PRE_COOP_EVT, before E703_011). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 The school rooftop: Haru crouches by the planters of vegetables; [{player}|the boy] walks over.
+@Would you mind waiting here a moment => Haru heads off toward the stairs.
+^I grew these right here => Haru is back, a small bag in her hand.

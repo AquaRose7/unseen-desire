@@ -1,0 +1,399 @@
+{
+  "help": [
+    {
+      "name": "Navigation",
+      "items": [
+        { "name": "<Minus> and <equals>, or Home and End", "text": "The previous or next category of the scanner." },
+        { "name": "<Lrbracket>, or Page Up and Page Down", "text": "The previous or next entry of the category, nearest first." },
+        { "name": "Shift and the <lorrbracket>", "text": "The first or the last entry." },
+        { "name": "1 to 9 and 0, above the letters", "text": "Jump to a category of the scanner, said with its nearest entry; the same number again goes to the next entry. In a Palace: 1 Shadows, 2 Doors, 3 Treasures, 4 Hiding spots, 5 Actions, 6 Unexplored, 7 Interactables, 8 This room, 9 Exits, 0 Bookmarks. In Mementos the same, but 2 is Items and 8 Doors. In the real world: 1 Places, 2 N P Cs, 3 Interactables, 9 Exits, 0 Bookmarks." },
+        { "name": "<Backslash>", "text": "The selected entry again, with its way there leg by leg and how far." },
+        { "name": "<P>", "text": "The guide beacon to the selected entry; again to stop it. On a Shadow, <P> twice quickly targets it." },
+        { "name": "<O>", "text": "The nearest Shadow: selects it and starts its beacon, as <P> on it. Twice quickly, targets it. While targeting, <O> turns it off. In a battle <O> says whose turn it is." },
+        { "name": "Backspace", "text": "Auto walk to the selected entry; again to stop." },
+        { "name": "<U>", "text": "Where next: picks the next place to explore, says it and starts the beacon." },
+        { "name": "Ctrl, the Third Eye", "text": "While you hold it, the way to the next turn of the route is spoken." }
+      ]
+    },
+    {
+      "name": "Where and when",
+      "items": [
+        { "name": "<Comma>", "text": "Where you are." },
+        { "name": "<Slash>", "text": "The room or corridor you are in, or the street you are on." },
+        { "name": "<Period>", "text": "Today: the date, the time of day, the weather and the mission." },
+        { "name": "<Y>", "text": "Describe what is in front of you. The person talking comes first, as their picture shows them; in the Metaverse, with the outfit you gave them. With nobody talking, the Shadow or the person selected in the scanner (a person you know: their face). With neither, the thing whose prompt is up, or the thing selected in the scanner. Otherwise, the place. In a battle, the party member whose turn it is, in their outfit." },
+        { "name": "Ctrl and <Y>", "text": "What the place you are in looks like, as it looks now: in the evening, at night, in the rain or the snow, and in the season." },
+        { "name": "Shift and <comma>", "text": "The Phan-Site poll and its comment, while it is on screen." }
+      ]
+    },
+    {
+      "name": "Speech",
+      "items": [
+        { "name": "Shift and <slash>", "text": "The dialogue reader on or off: off is voice mode." },
+        { "name": "Ctrl and <P>", "text": "The last line again." },
+        { "name": "Ctrl and the <lorrbracket>", "text": "Older or newer lines in the speech history." },
+        { "name": "<I> and <K> in a dialogue", "text": "<I> says who is speaking, <K> the line on screen, in voice mode too. In a battle as well." }
+      ]
+    },
+    {
+      "name": "Sounds and the camera",
+      "items": [
+        { "name": "Shift and <period>", "text": "The wall sounds on or off." },
+        { "name": "Shift and <I>", "text": "The camera to north; twice quickly locks it there." },
+        { "name": "Shift and <J>, Shift and <L>", "text": "The camera left or right, to the next main direction." },
+        { "name": "Shift and <K>", "text": "The camera free again." }
+      ]
+    },
+    {
+      "name": "The map cursor",
+      "items": [
+        { "name": "<G>", "text": "Open or close the map cursor, on you, north up." },
+        { "name": "<I>, <J>, <K> and <L>", "text": "Move it one meter north, west, south or east: a map with north up, whatever the camera does. Hold two together to go between them, like <I> and <L> for north east; hold to keep going." },
+        { "name": "Shift and <I>, <J>, <K> or <L>", "text": "Move it by room that way: through the way out on that side, or on along a corridor. Two together go between them." },
+        { "name": "<Comma>", "text": "Where the cursor is from you." },
+        { "name": "<Slash>", "text": "The cursor's room in full." },
+        { "name": "<Backslash>", "text": "Where the cursor is, and everything near it, again." },
+        { "name": "Home", "text": "The cursor back to you." },
+        { "name": "<Minus>, <equals>, <lrbrackets>, and the numbers", "text": "The scanner inside the cursor: <minus> and <equals> change the category, <brackets> the entry, Shift and <abracket> the first or last, a number its category as outside the cursor. Each entry is said and heard from where the cursor is. The first category, Player, is you." },
+        { "name": "<M>", "text": "Leave the bookmark where the cursor is, one at a time as on the map screen; <M> on it takes it away." },
+        { "name": "<P>", "text": "The beacon on the scanner's entry, its route from the cursor: move the cursor along it with <I>, <J>, <K> and <L>. <P> twice quickly: the cursor goes there." },
+        { "name": "Shift and <P>", "text": "Guide you to the cursor with the beacon; on something listed, to it as the scanner's <P> does. It closes the cursor." },
+        { "name": "Backspace", "text": "Walk you to the cursor; on something listed, a door, a table, a person, a hiding spot, to its prompt as the scanner's Backspace does. It closes the cursor." },
+        { "name": "Escape", "text": "Close it." }
+      ]
+    },
+    {
+      "name": "The station map",
+      "items": [
+        { "name": "<Minus> and <equals>, or Home and End", "text": "On the station map: City spots or Hangout spots; on a friend's hangout map, Available spots or Unavailable spots." },
+        { "name": "<Lrbracket>, or Page Up and Page Down", "text": "The previous or next station, the fewest presses first: its name, its kind and the way there, like 2 up, 1 right. Shift and <abracket>, the first or the last." },
+        { "name": "<Backslash>", "text": "The selected station again." },
+        { "name": "<P>", "text": "The route to the selected station: each move then says the station and what is left. Again to stop it." }
+      ]
+    },
+    {
+      "name": "The game's map screen",
+      "items": [
+        { "name": "<M>, in a Palace, on a Mementos floor or in the real world", "text": "The game's map; a cursor starts on you by itself." },
+        { "name": "<I>, <J>, <K> and <L>", "text": "Move it one square north, west, south or east, as the map is drawn; the squares are sized to the map. Each square says what is in it." },
+        { "name": "Shift and <I>, <J>, <K> or <L>", "text": "Through the nearest door that way, into the next room." },
+        { "name": "Tab", "text": "Zoom in to one meter steps that walk the floor, or back out to squares; the game zooms its picture too." },
+        { "name": "<Comma>", "text": "Where the cursor is from you." },
+        { "name": "<Backslash>", "text": "The square the cursor is on again, with its whole room." },
+        { "name": "Home", "text": "The cursor back to you." },
+        { "name": "Backspace", "text": "The bookmark where the cursor is, one at a time: a new one replaces it; on it, take it away. It is gone when you leave the area." },
+        { "name": "In Mementos", "text": "<I>, <J>, <K> and <L> move a square of 8 meters, four to a piece of track; Shift and <I>, <J>, <K> or <L> move a whole piece." },
+        { "name": "<Q> and <E>", "text": "The game's own: the map's other pages and floors; the cursor follows." }
+      ]
+    },
+    {
+      "name": "In a menu",
+      "items": [
+        { "name": "F2", "text": "The keys of the screen you are on, as the game's own bar at the bottom shows them, with your own keys: in the field, the camp menu and its screens, the Velvet Room and more. In a dialogue, the game's Auto and Log. A screen the mod does not know yet says Confirm and Back. In the map cursor, its keys. In a battle F2 says the battle keys." },
+        { "name": "<I> and <K>", "text": "Move between the rows of a long screen, or a phone chat's messages." },
+        { "name": "<J> and <L>", "text": "Read the current row one item at a time." }
+      ]
+    },
+    {
+      "name": "In a battle",
+      "items": [
+        { "name": "F2", "text": "The keys of the battle screen you are on, with your own keys: the commands, a skill list, Guard, Order, enemy info and the others." },
+        { "name": "<I> and <K>", "text": "Move between the rows of what you aim at, or of the panel you open." },
+        { "name": "<J> and <L>", "text": "Read the current row one item at a time." },
+        { "name": "<O>", "text": "The nearest Shadow: selects it and starts its beacon, as <P> on it. Twice quickly, targets it. While targeting, <O> turns it off. In a battle <O> says whose turn it is." },
+        { "name": "1 to 4", "text": "Each party member, in the party panel's order, with what you chose." },
+        { "name": "<Semicolon> and <apostrophe>", "text": "Choose what 1 to 4 tell you: everything, HP only, SP only, or buffs and debuffs with the ailments. The choice stays until you change it." },
+        { "name": "<Period>", "text": "The goals of the battle." }
+      ]
+    },
+    {
+      "name": "Darts",
+      "items": [
+        { "name": "<Minus> and <equals>", "text": "The target's ring, inward or outward: inner bull, bull, inner single, triple, outer single, double." },
+        { "name": "<Lrbrackets>", "text": "The target's number, round the board in its own order." },
+        { "name": "<Comma>", "text": "Where the oval is, and which way your target lies from it." },
+        { "name": "<I> and <K>", "text": "The rows of what the darts screen shows: the points left, with the game's checkout when it shows one; the round and the darts left; this round's darts; your target and its way from the oval. <J> and <L> stay the game's: they turn the oval." }
+      ]
+    },
+    {
+      "name": "This menu",
+      "items": [
+        { "name": "F1", "text": "Open or close the mod menu." },
+        { "name": "Up and down arrows", "text": "Move through the sections and the rows." },
+        { "name": "Left and right arrows", "text": "Change a row's value; for a sound, its volume." },
+        { "name": "Enter", "text": "Open a section, or turn a checkbox or a sound on or off." },
+        { "name": "Escape", "text": "Go back, or close the menu from the top." }
+      ]
+    }
+  ],
+  "controller": [
+    {
+      "name": "Navigation",
+      "items": [
+        { "name": "Hold LT", "text": "Hold LT to use these keys. Both triggers held work the same. A stays the game's, so you can act while the Third Eye is on." },
+        { "name": "D-pad up and down", "text": "The previous and next entry of the scanner, nearest first. The list does not wrap." },
+        { "name": "D-pad left and right", "text": "The previous and next category: Places, N P Cs, Interactables, Exits and the rest. A category with nothing in it is skipped." },
+        { "name": "Y", "text": "The guide beacon to the selected entry; again to stop it. On a Shadow, Y twice quickly targets it." },
+        { "name": "X", "text": "The selected entry again: where it is, its way leg by leg and how far." },
+        { "name": "B", "text": "This room, or the street you are on." },
+        { "name": "Left stick click", "text": "Auto walk to the selected entry." },
+        { "name": "Right stick", "text": "The camera: right or left turns it 90 degrees, up faces north (twice locks it there), down frees it." },
+        { "name": "LT and R3", "text": "Where next: picks the next place to explore, says it and starts the beacon." },
+        { "name": "LT and RB", "text": "The nearest Shadow, as O: once selects it with its beacon, twice targets it, and while targeting turns it off." }
+      ]
+    },
+    {
+      "name": "The station map",
+      "items": [
+        { "name": "LT and the d-pad", "text": "On the station map: left and right, the categories; up and down, the stations, the fewest presses first, with the way there." },
+        { "name": "LT and X", "text": "The selected station again." },
+        { "name": "LT and Y", "text": "The route to the selected station: each move then says the station and what is left. Again to stop it." }
+      ]
+    },
+    {
+      "name": "Speech",
+      "items": [
+        { "name": "Hold RT", "text": "Hold RT to use these keys." },
+        { "name": "A", "text": "Where you are. While the Phan-Site poll is on screen, the poll and its comment." },
+        { "name": "Y", "text": "The date, the time of day and the weather. To open the game's menu while running, let go of RT first." },
+        { "name": "LB", "text": "Describe, as Y: the person talking, else the selected Shadow or person, else the place; in a battle, the member whose turn it is." },
+        { "name": "RB", "text": "What the place you are in looks like. To open the game's map, let go of RT first." },
+        { "name": "Right stick click", "text": "Open or close the map cursor." },
+        { "name": "D-pad down", "text": "The dialogue reader on or off: voice mode." },
+        { "name": "D-pad up", "text": "The last line again." },
+        { "name": "D-pad left and right", "text": "Older and newer lines in the speech history." },
+        { "name": "In a battle", "text": "RT and the d-pad, and RT and X, work anywhere in a battle too." },
+        { "name": "B", "text": "The wall sounds on or off." },
+        { "name": "X", "text": "Stop the screen reader talking, for a long text you do not want to hear out." }
+      ]
+    },
+    {
+      "name": "The map cursor",
+      "items": [
+        { "name": "Right stick", "text": "Move the cursor north, south, west or east, or between them, north up." },
+        { "name": "LT and the right stick", "text": "Move it by room." },
+        { "name": "LT and X, Y, B, left stick click", "text": "As in the field: the spot, the guide there, the room, auto walk there." },
+        { "name": "RT and A", "text": "Where the cursor is." },
+        { "name": "LT and A", "text": "Bring the cursor back to you." },
+        { "name": "B, or RT and the right stick click", "text": "Close it." }
+      ]
+    },
+    {
+      "name": "The map screen",
+      "items": [
+        { "name": "Right stick", "text": "Move the cursor one square north, south, west or east, as the map is drawn." },
+        { "name": "LT and the right stick", "text": "Through the nearest door that way into the next room; in Mementos a whole piece." },
+        { "name": "Y", "text": "Zoom in to one meter steps, or back out to squares; the game zooms its picture too." },
+        { "name": "LT and A", "text": "Bring the cursor back to you." },
+        { "name": "RT and A", "text": "Where the cursor is from you." },
+        { "name": "LT and X", "text": "The square the cursor is on again, with its room." },
+        { "name": "LT and left stick click", "text": "Your bookmark here, or take it away." },
+        { "name": "B", "text": "Close the map, as the game does." }
+      ]
+    },
+    {
+      "name": "In a menu",
+      "items": [
+        { "name": "RT and the left stick click", "text": "The keys of the screen you are on, as F2 on the keyboard; in a dialogue, the game's Auto and Log." },
+        { "name": "Right stick", "text": "Moves through the mod's rows on a long screen, as I, J, K and L do: up and down the rows, left and right the items of a row." },
+        { "name": "Right stick in a dialogue", "text": "Up says who is speaking, down the line on screen, as I and K do." },
+        { "name": "Your name", "text": "On the name screen, A opens the letters: up and down choose one, left the small letters, right the capitals, A enters it, B deletes, Start finishes the name, and Start again confirms it. After each letter you hear the name so far." }
+      ]
+    },
+    {
+      "name": "In a battle",
+      "items": [
+        { "name": "The game's buttons", "text": "Start and View are the game's in a battle: Rush and Showtime. A tap of LT is the game's Order and a tap of RT its Baton Pass; holding LT gives the mod's buttons below, and holding RT the speech buttons." },
+        { "name": "LT and the d-pad", "text": "Each party member, with what you chose: right the first, down the second, left the third, up the fourth." },
+        { "name": "LT and X or B", "text": "Choose what the party buttons tell you: everything, HP only, SP only, or buffs and debuffs with the ailments." },
+        { "name": "RT and LB", "text": "Describe the member whose turn it is, in the outfit you gave them, or the person talking, as Y on the keyboard." },
+        { "name": "Right stick", "text": "Moves through the rows of what you aim at or open, as I, J, K and L." },
+        { "name": "Right stick click", "text": "Whose turn, with everything about them." },
+        { "name": "Left stick click", "text": "The battle's goals." },
+        { "name": "Both stick clicks together", "text": "The keys of the battle screen you are on." }
+      ]
+    },
+    {
+      "name": "Darts",
+      "items": [
+        { "name": "Hold LT, d-pad left and right", "text": "The target's ring, inward or outward." },
+        { "name": "Hold LT, d-pad up and down", "text": "The target's number, round the board." },
+        { "name": "RT", "text": "The game's aim: in darts the mod's RT keys stand aside, so you can throw while you hold it." },
+        { "name": "Right stick up and down", "text": "The darts rows: the points left and the checkout, the round and the darts left, this round's darts, your target. Left and right stay the game's: they turn the oval." }
+      ]
+    },
+    {
+      "name": "This menu",
+      "items": [
+        { "name": "LT, RT and Start", "text": "Open or close the mod menu." },
+        { "name": "Inside it", "text": "The d-pad moves, A chooses, B goes back or closes it." },
+        { "name": "Which pads", "text": "An Xbox pad works as it is. A PlayStation or Switch Pro pad works too, with no Steam Input and no DS4Windows: plug it in before you start the game. A PlayStation pad hears its own button names." }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "name": "The scanner",
+      "items": [
+        { "name": "Categories", "text": "A category with nothing in it right now is skipped, and the categories wrap around. A category lands on its first entry, the nearest, and says it with the category's name. The entries do not wrap: each says its name, its compass direction, how many meters away, and its number in the list." },
+        { "name": "Bookmarks", "text": "Bookmarks holds what the game marks for you on its map: the red objective in a Palace and of a main quest in the real world, and a request's target in Mementos. It is skipped when the game marks nothing here; <P> guides you there." },
+        { "name": "Only what is there now", "text": "The lists hold only what is in the area right now. People can appear a few seconds after an area loads; the list is read fresh on every key press." },
+        { "name": "In menus", "text": "The scanner keys answer only while you can move: they are silent in menus, talks and scenes." },
+        { "name": "While running", "text": "While you hold Shift to run, Page Up and Page Down still move one entry at a time." },
+        { "name": "Numbers", "text": "When a list has several things of one name, each gets a number, like Door 1, Door 2, Listen 3. The numbers go from north to south, then west to east, and stay with their thing as you walk and as the map is uncovered. A conversation you have already overheard says heard after its name." }
+      ]
+    },
+    {
+      "name": "In a Palace",
+      "items": [
+        { "name": "The lists", "text": "The categories are Actions, Hazards, Stairs, Hiding spots, Shadows, Treasures, N P Cs, Doors, Interactables, Exits, Unexplored and Bookmarks. Like the game's map, they hold only what the map has revealed, and more appears as you explore. The lists hold only what you can walk to. A safe room is under Exits once the game's map shows it, in the area you are in." },
+        { "name": "Stairs", "text": "Stairs lists the stairs of the room or corridor you are in: the foot of each flight going up, as Stairs up, and the top of each going down, as Stairs down; <P> and Backspace take you there." },
+        { "name": "Hiding spots", "text": "Hiding spots lists the covers you can walk to, where you stand to hide; press Confirm when the game says Hide. While you hide, the mod says where the game would jump you, like Jump: cover, south west, 6 meters, or Jump: ambush the Shadow, north, 3 meters, each time it changes, with a beacon from there; Left and Right pick another target when there are several, and Confirm jumps. The mod menu's Say cover jumps turns this off. While hidden, Joker walks nowhere: the stick looks around or moves along the cover, and Cancel leaves it." },
+        { "name": "Treasures", "text": "Treasures lists what you can still steal, like vases and barrels, that you can walk to; each plays its own sound within 20 meters when selected, and drops off the list once you steal it. Treasures also lists the treasure chests still closed, a Locked Chest needing a lockpick, and the Will Seeds; these have no mod sound, the game has its own." },
+        { "name": "The game's map", "text": "Interactables also holds the marks the game's own minimap shows right now, like a locked door, a sealed door or stairs; the objective is under Bookmarks; their places are approximate, within a few meters. Unexplored lists the areas of the map the game has not revealed yet that you can walk to; walking into one says Unexplored area. Going up or down a floor says the floor's name from the map." },
+        { "name": "Objects", "text": "Walking up to an object says its name, like Sofa, Pillar or Stairs, once; the mod menu's Say objects nearby turns this off." },
+        { "name": "Junctions and stairs", "text": "Walking into a junction says its ways out by compass, like Junction: north, east, stairs up west; where a flight of stairs leads on it says where its foot is, like Stairs up, east, 2 meters; and a corridor that goes nowhere says Dead end, unless the wall sounds are on, since they already tell it. Each is said again once you have been 4 meters away from it. These stay quiet while a <P> route or auto-walk runs; the mod menu's Say junctions and stairs turns them off." },
+        { "name": "Rooms and corridors", "text": "Walking into a room says its shape, its size and its ways out by compass, like Round room, 15 meters across, on two levels. Stairs up on the east side. 2 ways out: south, on the upper level; south, door to West Building 1F. A room can also be L-shaped, T-shaped, U-shaped, H-shaped or cross-shaped. A room also says how many things are in it, like In it: 2 treasures, 1 Shadow, 3 hiding spots, and a way out to a part of the map you have not explored says unexplored; <slash> says each thing with its direction and what lies beyond each way, like north, door, to a corridor, and the mod menu's Room details can say that on entry too. Back in a room whose contents did not change, it says only the shape, like L-shaped room again. Walking into a corridor says the way it runs, like Corridor, north to south, 18 meters, or Corridor, north and east where it turns. Inside a room the junction lines stay quiet. Each is said again once you have been 4 meters away; the mod menu's Describe rooms and corridors turns this off, and <slash> says the room or corridor you are in either way." },
+        { "name": "Shadows", "text": "Shadows lists the Shadows within 35 meters, nearest by walking first, and says if each one is facing you, facing sideways or facing away, and suspicious when it is unsure of you or chasing when it has found you; the selection stays on that Shadow as it walks. Selecting one within 20 meters also plays its sound from where it is, quiet when far and louder when close; a Treasure Demon has its own sound. The mod menu's Shadow sounds says when the Shadows within 20 meters sound by themselves: only while you hold the Third Eye, or always. Below it, Shadows facing or chasing you, on unless you turn it off, lets a Shadow that faces you or chases you sound even without the Third Eye, and higher. Guiding to a Shadow with <P> follows it as it walks, and says Shadow gone if it disappears. A Savage Shadow, the strong kind with a red aura, says so after its name, like Shadow 2, Savage. While you hold the Third Eye, each Shadow says its colour first, as the game shows it: red is above Joker's level, yellow about the same, blue weaker, and green one you can defeat at once." },
+        { "name": "Where next", "text": "<U> answers what to do next, from what the game's own map shows. First the Objective mark, when this map has one you can reach; then the nearest ground the map has not revealed; then a door with something new behind it; a treasure still there; something to examine or a lever; a known area with ground still unrevealed; and a climb or a jump, where only those lead on. The row is selected and guided as if you had found it in its list and pressed <P>. Press <U> again whenever you want the next one: what you have reached is not offered again. When nothing is left it says Nothing new here." },
+        { "name": "This room", "text": "The first category in a Palace: the ways out of the room or corridor you are in, and the treasures, actions, people and things to examine in it, nearest first. Each way out plays a soft double knock from where it is, higher when it leads to the unexplored. <P>, Backspace and <backslash> work on its rows as on any other." },
+        { "name": "Standing still", "text": "While you stand still, a Shadow that has not spotted you cannot see you, and one that is only suspicious loses you, so you can stop to check the scanner. The moment you move, they can see you again, and a Shadow that has already spotted you or is chasing you still sees you. The mod menu's row turns it off." }
+      ]
+    },
+    {
+      "name": "Getting there",
+      "items": [
+        { "name": "The beacon", "text": "A beacon plays from the next turn of the route to the selected entry, and you walk; past a turn it moves on to the next one. It keeps one steady pace and gets louder as you get close, quieter far away. The arrival sound plays when you reach it. In a Palace the route can go through climbs and jumps. When there is no way to walk there, it says where the target is, like below, 3 meters down, south west, 11 meters, and the beacon points straight at it until a walking route appears. <P> again stops it and says Beacon off. With a beacon on, select another entry and press <P>: the route moves there." },
+        { "name": "Targeting a Shadow", "text": "On a Shadow in the Shadows list, press <P> twice quickly (Y on a controller), within 20 meters of it (30 in Mementos): Targeting. <O> (LT and RB on a controller) does it for the nearest Shadow: once selects it with its beacon, twice targets it, and <O> while targeting turns it off. The beacon leads you to the spot behind it, and the camera turns along the route, so holding forward walks you there. You hear Faces you, Faces sideways or Faces away as it turns; Suspicious when it is unsure of you; Spotted when it finds you; Behind it when a strike from where you stand would be an ambush; Don't dash when dashing would give you away; and Another Shadow suspicious or spotted you for any other Shadow near. With the ability to ambush with the grappling hook, Hook reach says it is in reach. Targeting ends when it spots you, when a battle starts, when you press <P> again or turn the camera yourself, or past 30 meters; the camera goes back to how you had it. A Shadow farther than 20 meters says it is too far at once." },
+        { "name": "The Third Eye", "text": "While you hold the Third Eye, the beacon goes quiet and the Third Eye tone plays from the next turn, and the way to that turn is spoken, like 5 meters right, as seen from the camera. At each turn a switch sound plays, the tone moves on, and the next leg is spoken. With no route running, holding it starts one to the selected entry, which ends when you let go; after you turn the beacon off with <P>, it stays off for that entry until you select another or press <P> again. In a Palace, every Shadow and every treasure within 20 meters also sounds from where it is while you hold it, louder the closer it is; the treasures take turns. The people sounds are quiet while you hold it." },
+        { "name": "Auto walk", "text": "Joker walks to the selected entry by himself: the game moves him, as if you held the stick, so he takes the stairs and goes round things as you would, and runs while you hold your run key. With the mod menu's Limit auto walk to 20 meters checked, the default, something farther away is not walked to: the mod says how far it is, and <P> guides you there. It stops where Joker's body fits, up to 3 meters short of the thing, and says where the thing is when it stops short. Your other keys wait while he walks; a movement key or the stick ends the walk, and he is yours at once. While you are hidden it does not start: leave cover first." }
+      ]
+    },
+    {
+      "name": "In a battle",
+      "items": [
+        { "name": "The battle keys", "text": "Your first battle says the battle keys by itself, after the first turn: Attack, Persona, Gun, Item, Guard and Rush, and how to choose a target, confirm and go back, with your own keys. F2 says them again." },
+        { "name": "The target rows", "text": "While you point at a target, on the command screen, in a skill's or item's target step, with the gun or in Battle Intel: <I> and <K> move between three rows. The first is the name, the HP and the game's mark for what you aim at it, weak or technical; the second is down and the ailments, like dizzy or asleep; the third is guarding and every buff and debuff with its turns, like attack up, 3 turns, and charged, focused, Tetrakarn, walls and breaks. An enemy also has a Description row, what it looks like, before the goals. A new target starts at the first row. In the enemy panel and the Persona panel they move between that panel's rows." },
+        { "name": "Goals", "text": "In a fight with goals, the last row of the target and of the enemy panel is the goals; <J> and <L> read them one by one. A new goal is said when it appears." },
+        { "name": "Gun", "text": "Opening the gun's aim says how much ammo is left, like Gun, 8 ammo, and every shot says what is left after it. You can shoot again while the aim stays open; going back ends the turn." },
+        { "name": "The party", "text": "<Semicolon> and <apostrophe> go round the party, with the same line as <O>. In the Metaverse while you walk, they say each member's HP, SP and any ailment." },
+        { "name": "Tutorial battles", "text": "When a tutorial battle waits for you to press one thing, like your gun or Showtime, you hear what to press as it starts waiting, and again every 3 seconds of quiet until you do it." }
+      ]
+    },
+    {
+      "name": "Long screens",
+      "items": [
+        { "name": "What has rows", "text": "In the camp: a party member in Stats and Equip (who, EXP, their Persona, every piece of equipment with its numbers), the social stats, an item in the Equip list (numbers against what you wear, effect, description), an item in the Item list (how many you have and its place, then its description), a Confidant's details and abilities, and the Persona status page anywhere. In the Velvet Room: the twins' Challenge Battles (the mode, level and high score, the rewards with the ones done, the bonuses, the rounds). In every shop: the item under the cursor (its name, price, how many you have and its place, its numbers, effect and description; what is worn when you compare), the member and their gear on Who's it for, and your money last; at the shop in Mementos, a trade or a Cognition row with your flowers or stamp points last. At the work desk, a tool: how many you have, its materials with what each needs and what you have, what is missing, its description, and the crafts left last. A new item starts at the first row." },
+        { "name": "Persona descriptions", "text": "A Persona's page, in the camp, the Velvet Room and a battle, ends with a description of what that Persona looks like, and its last row is Description, where <J> and <L> read it a sentence at a time. The camp's Persona list says it last for each Persona you move to. In a battle the enemy panel ends with what the enemy looks like, and an enemy's target rows have a Description row before the goals. Persona descriptions in this menu turns them off." },
+        { "name": "Phone chats", "text": "In a chat on the phone, <I> goes back through the messages said so far, one at a time, and <K> comes forward again, stopping at the newest. Every new message puts you on it. <J> and <L> read the sender, then the message. Your own replies are there too, under your name." },
+        { "name": "Everyone's Activity Log", "text": "Alt in the hideout, or <G> in the Assist menu, while you are connected to the network: what other players did on this date. The mod reads each category with its percentage and its activities, then everyone's average level. <I> and <K> go through the categories, <J> and <L> through a category's activities." },
+        { "name": "The results", "text": "After a won battle, <I> and <K> move between three rows: the money, what you got and what you have now, the EXP, and the items; <J> and <L> read the items one by one." },
+        { "name": "Challenge Battles", "text": "In a Challenge Battle the target rows have a fourth row: the score, the next reward, the actions left for the bonus, the score bonuses and the round. Every action that scores says how many points it added, like Plus 156 points. The result page is read when it opens, with a new high score and a reward won; <I> and <K> read its rows." }
+      ]
+    },
+    {
+      "name": "Sounds and the camera",
+      "items": [
+        { "name": "3D sound", "text": "For headphones. With the mod menu's 3D sound (HRTF) on, every sound that comes from a place, like the route beacon, the Third Eye, Shadows, treasures, people, walls, doors and stairs, is heard from its real direction through a measured head: in front, to the side, behind, and above or below. Sounds behind you are a little duller. Turn it off for left and right panning as before." },
+        { "name": "People", "text": "While you walk, the people within 20 meters make a short sound from where they are, one after another, louder the closer they are. The NPC sound in this menu's Sounds turns it off." },
+        { "name": "Actions", "text": "In a Palace, every climb, jump or other action you can walk to within 20 meters makes the action sound from where it is, one after another with the other sounds, louder the closer it is, while you walk and while you hold the Third Eye. Walk toward it, or select it in the Actions list and press <P>. The Action sound in this menu's Sounds turns it off." },
+        { "name": "Wall sounds", "text": "Four wall sounds, ahead, behind, left and right, each growing louder as a wall straight out on that side gets close, and silent where the way is free, and a door sound from the direction of a way through. In a Palace the foot of a flight of stairs going up, and the top of one going down, play the door sound too. The mod menu can turn them on every time the game starts." },
+        { "name": "Openings", "text": "When a wall you were walking along ends in a way through, a wind plays once from where the way is: a whoosh for a way to your left or right, a whistle for a way ahead, the same whistle lower for a way behind. A way into another room, corridor, passage or street is told as soon as a short stretch of wall ends, however close to the last wind; a niche or a gap back into the same room is told only after a few meters of wall, and that side then waits a few meters, so pillars and clutter stay quiet. The way must be wide and deep enough to walk into. After a climb, a jump or a load it starts over. The row Where the opening sound plays chooses the Metaverse only, the Palaces and Mementos, or everywhere you walk; the Opening sound row in Sounds turns it off or changes its volume." },
+        { "name": "Shadows in line", "text": "Ticks from a Shadow while it stands straight north, east, south or west of you, with no wall between you: the closer it is, the faster they come. In a Palace up to 15 meters, on your floor. When several are in line, the nearest one ticks. Its own row in Sounds." },
+        { "name": "Ambush", "text": "When the game offers an ambush on a Shadow, a sound plays as Ambush is said: press now to strike first. Its own row in Sounds." },
+        { "name": "Bump", "text": "Walking into a wall, or anything that stops you, plays the bump sound from the way you pushed, and again while you keep pushing. The Bump sound in this menu's Sounds turns it off." },
+        { "name": "Facing north", "text": "Shift and <I> pressed twice quickly locks the camera north, so it stays north while you walk; the mod menu can lock it north every time the game starts. While Shift is held, the game does not see <I>, <J>, <K> and <L>, so it does not turn the camera too." },
+        { "name": "Turning the camera yourself", "text": "The game's camera keys, <I>, <J>, <K> and <L> by default, or the right stick. As you turn, each direction you pass is said, like North north east; when you stop, the camera stays where you left it, held there if the hold is on. Tilting it says Camera up, Camera down or Camera level. With 3D sound on, every sound turns with the camera, like turning your head." },
+        { "name": "Fixed cameras", "text": "Some places use a camera the game sets itself, and it cannot be turned. There the mod says which way the camera faces whenever it changes." },
+        { "name": "Stairs", "text": "Three wooden steps, rising for stairs up and falling for stairs down: from a flight near you on your floor, on a Stairs row of the scanner, and once as you start up or down. The wall sounds then keep the door sound for doors. The mod menu's Stairs sound row sets them." }
+      ]
+    },
+    {
+      "name": "Where and when",
+      "items": [
+        { "name": "Where am I", "text": "<Comma> says the area, the street, in a Palace the room or corridor you are in, which way you and the camera face, what is near, and the nearest exit." },
+        { "name": "Voice mode", "text": "With the dialogue reader off, in voice mode, the lines with voice acting are not read, so you hear the voice; lines with no voice, messages like saving and loading, choices, tutorials and the mod's own lines are still read. It works anywhere, in battle too, and is remembered. The same as Read dialogue in this menu's General section." },
+        { "name": "Today", "text": "<Period> says the date, the time of day and the weather, then the mission: the days left, the goal, and what to do next." },
+        { "name": "The Phan-Site poll", "text": "While the Phan-Site poll is on screen, in the hideout, the camp's Request or the day change, Shift and <comma> says its Yes figure, and where the bar came from when it moves, then the comment showing under it, like Phan-Site poll: Yes, 6.3 percent. Anon: laaame roflmao. When the poll moves at a day change, the mod says it after the date, like Phan-Site poll up, from 5.1 to 6.3 percent." }
+      ]
+    },
+    {
+      "name": "The map cursor",
+      "items": [
+        { "name": "Opening it", "text": "<G> opens the map cursor on you, north up. It works wherever you walk; in Mementos it goes along the track, as the In Mementos section says. While it is open Joker holds still and the game does not hear your keys, but the game is not paused: in a Palace, open it where no Shadow can reach you, like a hiding spot. From a safe room it cannot go out, the room is closed off. A battle, a scene or another area closes it." },
+        { "name": "Moving it", "text": "The map cursor is a map you walk by ear, north up: <I> moves it one meter north, <L> east, <K> south and <J> west, whatever the camera does, and two keys held together go between them, like <I> and <L> for north east. You are the cursor: you hear everything from where it is, as if you stood there. Its step is under you, higher when it is higher up; the wall sounds and the door sound play around it, always, even with the wall sounds turned off for walking, and the opening wind where a wall ends; the things within 10 meters of it take turns from where they are: treasures, people, Shadows, climbs and jumps, stairs and hazards. Two knocks on wood come from where you really stand, and a Shadow that sees you is heard wherever the cursor is. The beacon waits while it is open. The cursor follows the floor: it slides along slanted walls, keeps to the middle of a narrow way and follows its bends while you hold the key, says when the way turns off the way you pressed, and stops where a way forks. Walls and closed doors stop it, with the bump sound, and a closed door says so; it goes across a climb, a jump, and a hazard you can get past. When it reaches something it says it: a room or corridor, a junction, a treasure, a Shadow, a door, stairs, a hazard, a hiding spot and the way to face, furniture, and You when it reaches you. A part you have not explored says only Unexplored." },
+        { "name": "By room", "text": "Shift and <I>, <J>, <K> or <L>: in a room, through the way out on that side into the next room or corridor; in a corridor, on along it to the next room, junction, dead end or something there." },
+        { "name": "The scanner and the bookmark", "text": "While the cursor is open the scanner works in it: <minus> and <equals> change the category, <brackets> the entry, and each entry is said and heard from where the cursor is, its way and distance from the cursor. <P> puts the beacon on it with the route from the cursor, as the scanner's beacon leads you when you walk: move the cursor along it with <I>, <J>, <K> and <L>, and the arrival sound plays when the cursor gets there; <P> on it again turns it off, and the beacon ends when the cursor closes. <P> twice quickly takes the cursor straight there. The first category is Player: its one row is you, by the name the game gives you there, your knocks from where you stand; <P> twice on it brings the cursor back to you. Shift and <P> guides you yourself to the cursor. <M> leaves the bookmark where the cursor is, named by what is near; there is only one, a new one replaces it, <M> on it takes it away, and it is forgotten when you leave the area; the scanner's Bookmarks list it. On something listed, Shift and <P> and Backspace lead you to it as the scanner does: to the door's or the person's prompt, facing the way it wants." }
+      ]
+    },
+    {
+      "name": "The game's map screen",
+      "items": [
+        { "name": "Opening it", "text": "<M> opens the game's map in a Palace. The cursor starts on you by itself and says the map's name; the game keeps its own keys: <Q> and <E> turn the pages, Tab zooms, <C> closes it, and beside a safe room its list of places to travel to. When you turn to another page the cursor goes there too: on you on your own floor, else at that page's safe room." },
+        { "name": "Moving it", "text": "The map is cut into squares sized to it, about 20 across, from 1 meter on a small map to 10 meters on the biggest. <I>, <J>, <K> and <L> move one square as the map is drawn: <I> up, which is north, <K> down, south, <J> left, west, <L> right, east. Every press is the same size, so counting presses tells you how far you went, and sweeping a row back and forth draws the shape. The squares are the map's own: the same place reads the same every time you open it. The cursor goes over walls too and says them; it stops where the map is still unexplored and at the map's edge. Each square says everything in it, every time: its floor by where it leads, like Floor, Floor, wall north, Corridor, north to south, Corridor from the east, dead end, Floor west and east, a wall between, where a wall runs through it, or Floor along the east edge where the rest of it is wall; the room it enters, once, like Room, about 12 meters east to west and 8 north to south, or Corridor, about 19 meters east to west; then what the map shows there: you, doors and what you learned of them (a wide door is said in the square holding its middle), locked and sealed doors, chests, Will Seeds, safe rooms, stairs, the objective, and your bookmark. A tick plays for a square with floor, a duller knock for a square that is all wall." },
+        { "name": "Zoom", "text": "Tab zooms in: the cursor then moves one meter at a time from the square's floor, follows the floor, slides along slanted walls, crosses doors, stairs, climbs and jumps, and names things as it reaches them; Shift and <I>, <J>, <K> or <L> go on until something is said. Tab again zooms back out to the squares, and says the square the cursor is on." },
+        { "name": "Rooms", "text": "Shift and <I>, <J>, <K> or <L> go through the nearest door on that side and say the room you reach: its size, its doors by compass, and what is in it. <Backslash> says the room you are in again." },
+        { "name": "Bookmarks", "text": "Backspace leaves your bookmark where the cursor is, named by what is near it, like Bookmark, by Chest; there is one at a time, so a new one replaces it, on any map the cursor reads: a Palace, a Mementos floor or the real world. It is listed in the scanner's Bookmarks with the game's own marks; <P> guides you there and Backspace walks you there like any entry. Backspace on it in the map takes it away. It is gone when you leave the area, at the next loading screen, and it goes on the map of the area you are in." },
+        { "name": "In Mementos", "text": "On a Mementos floor the map is cut into squares of 8 meters, four to a piece of track, north up as it is drawn: the cursor starts on your square, and <I>, <J>, <K> and <L> move it one square north, west, south or east, saying it as a Palace's square: its floor by where it leads, and what lies on it, like Item, Chained door, Shadow, Escalator down, the car and you. Shift and <I>, <J>, <K> or <L> move a whole piece that way and say the piece as the <G> cursor does: its shape, an escalator, what lies on it, and the chained doors on its sides. Tab zooms in to one meter steps along the track, and out again. It stops before a piece you have not been on, saying Unexplored, and at the floor's edge. <Comma> says how many squares away the cursor is, <Backslash> says its square and its piece, Home brings it back to you. Backspace leaves your bookmark on the square's track." },
+        { "name": "In the real world", "text": "In the real world <M> opens the game's list of places to travel to beside a drawing of the street or building you are in; the cursor starts on you over that drawing, as in a Palace, with no unexplored parts. It names the doors and exits there, like Library or Student Council Room, and the objective mark. A building's floors each have their own drawing: the one you are on. A few small places have a drawing whose place the game does not keep, like Shujin's rooftop: there the cursor starts in the middle and says Your place on this map is not known; it still reads the drawing, but cannot name you, the doors, or how far it is. Where the game draws no map at all, it says No map here." }
+      ]
+    },
+    {
+      "name": "The station map",
+      "items": [
+        { "name": "The lists", "text": "<M> twice in the city opens the station map, and the scanner lists every station the cursor can reach. City spots are the stations you can travel to now; Hangout spots are the others, dimmed, the ones the game draws grey and won't take you to alone. On a friend's hangout map the lists are Available spots and Unavailable spots. A row says the station, its kind, dimmed if you can't go there now, and the presses that reach it: Ueno, hangout spot, dimmed, 3 right, 1 up." },
+        { "name": "A route", "text": "<P> on a station starts a route and says the presses, like 2 up, 1 right. Move with the game's keys; each move then says only the station and what is left, and the whole line when you arrive. Step off the route and it counts again from where you are. A station you can't go to ends its line with Dimmed." }
+      ]
+    },
+    {
+      "name": "In Mementos",
+      "items": [
+        { "name": "The scanner", "text": "The categories are Items, Treasures, Unexplored, Shadows, Doors, Actions, Interactables, Exits and Bookmarks. Items lists the items and flowers on the road; Treasures lists the chests, which you open from the car at a dead end, and the stamp podiums. Both are listed once you have been on that piece of track or are near enough to hear them. Bookmarks holds the target of a request, where the game puts its red mark on the map; <P> guides you there." },
+        { "name": "<Slash>", "text": "The piece of track you are on, like Bend: north, east. Flower, Shadow. Each piece you drive or walk onto says this by itself." },
+        { "name": "Shadows in line", "text": "Where the tracks run north, east, south or west, a Shadow ahead, behind, left or right of you on the track ticks, up to 40 meters away; the closer it is, the faster." },
+        { "name": "Weak walls", "text": "A dead end can be closed by a weak wall: Interactables lists it as Weak wall, and the piece line says it with its side, like Weak wall west. Drive up to it and the game says Break Wall; confirm to break it, and there is usually a chest behind. The walls you can drive through are not listed." },
+        { "name": "The map cursor", "text": "<G> opens it here too. <I>, <J>, <K> and <L> go along the track, up to 5 meters a press, and say each new piece as they enter it: its shape and what lies on it, then what lies within 6 meters, with its way and distance; a part you have not been to says only Unexplored. Shift and <I>, <J>, <K> or <L> jumps a whole piece along the track." }
+      ]
+    },
+    {
+      "name": "Speech history",
+      "items": [
+        { "name": "What it keeps", "text": "The history keeps the last 100 lines: everything the mod said, and, with the dialogue reader off, the game's lines it did not read. At the oldest it says Start of history, at the newest Newest." },
+        { "name": "Anywhere", "text": "These keys work in the field, in a battle and with the map cursor open. Ctrl is also the Third Eye, so in the field it opens for that moment." },
+        { "name": "Dialogue rows", "text": "While a dialogue is on screen, in a talk, a scene or a battle, <I> says the speaker's name and <K> the line, as often as you like; in voice mode this is how you read a line that was not spoken. A menu's own rows come first when it has them, and in a battle the enemy or ally you are pointing at." },
+        { "name": "Braille", "text": "Everything the mod says also goes to a braille display, through your screen reader; in voice mode the lines that are not spoken still go to the display. NVDA shows each one as a message for a few seconds: to keep it until the next one, set Show messages to Show indefinitely in NVDA's braille settings." }
+      ]
+    },
+    {
+      "name": "Darts",
+      "items": [
+        { "name": "Your target", "text": "Choose a target with the ring and number keys: it is said with its points and which way it lies from the oval. Move the oval yourself; when it settles on a spot, the spot is said with your target's way, or \"on target\"." },
+        { "name": "The throw", "text": "Move the oval onto your target first, until its spot says \"on target\", then hold the aim: the dot sweeps through the oval's middle about once a second, and the tone goes steady while it is over your target. A double or a triple is a thin ring: turn the oval until it lies along the ring, and the dot stays on it longer. With no target chosen, the tone follows the spot the oval was on when you took the aim." },
+        { "name": "The guides", "text": "LB's Challenge Guide reads each challenge as you move through it; holding X reads the score guide." },
+        { "name": "The rows", "text": "Through the whole round, <I> and <K> (the right stick up and down) read the points left with the game's checkout, the round and the darts left, this round's darts, and your target. Each round starts at the top." }
+      ]
+    },
+    {
+      "name": "This menu",
+      "items": [
+        { "name": "While it is open", "text": "The game hears no keys and no controller, and the mod's other keys wait. Every change is saved at once." },
+        { "name": "Its sections", "text": "General, what the mod reads aloud, what is said as you walk around, the camera and walking; Sound settings, how the sounds behave; Sounds, each sound's volume and on or off; Help, with the keys, these tips and the guides; About, the mod's version and its website, which Enter copies; Check for updates, which asks the site for a newer version - it also asks once by itself at the title each time you start the game, and a chime plays when one is out; Run the setup again; and Restore defaults." }
+      ]
+    },
+    {
+      "name": "The controller",
+      "items": [
+        { "name": "Both triggers", "text": "Holding both triggers works like LT. LT is also the game's Third Eye and RT its dash, and both still work, so you can run with the Third Eye open and use the navigation keys." },
+        { "name": "Buttons stop speech", "text": "With the mod menu's Controller buttons stop speech on, any button you press stops what is being read; what the button itself brings up is still read. The triggers do not stop it. It is off at first." }
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "name": "Guides",
+      "items": [
+        { "name": "The true ending", "text": "To reach Royal's true ending, max the Councillor, Justice and Faith arcanas. Councillor needs rank 9 and Justice rank 8, both by November 17, and Faith rank 5 before December 15." }
+      ]
+    }
+  ]
+}

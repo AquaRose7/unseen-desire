@@ -1,0 +1,10 @@
+# E705_060 - Leblanc: the regular teases Sojiro about staying single; then the old man is back, threatening a custody fight over
+# Futaba, and Futaba walks in and freezes at the sight of him; later Sojiro tells him the man is her uncle (in-engine, ~37 s of
+# its own time; 70 lines and choices; CORP005, Hierophant rank 6). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Don't you ever get lonely, So-chan => Leblanc: the woman in the pink suit sits at the counter; behind it stand Sojiro and [{player}|the boy], in aprons.
+^You just don't know when to give up => The old man in the dark jacket stands by the counter, arms crossed, facing Sojiro.
+^Sojirooo, I hunger => The door opens: Futaba, in her headphones, comes in and stops dead.
+^Futaba! => Futaba shrinks against the wall by the door; Sojiro goes to her.
+@Bye now! => The man walks out past them.
+0:25.3 [{player}|The boy] sits alone at the counter; Sojiro walks in.

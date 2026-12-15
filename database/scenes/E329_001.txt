@@ -1,0 +1,13 @@
+# E329_001 - Okumura's Palace: a masked girl appears with Mona and calls herself the Beauty Thief; she opens the sealed door, and
+# Shadows rush them (in-engine, ~53 s of its own time; 61 lines; FHIT_156_002, finding Mona again). Recorded 2026-10-22 night
+# (frida\scene_capture.py). She stays unnamed (the game's labels: "Mysterious Masked Girl", then "Beauty Thief"). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^The hell's up with this => In a gray steel storeroom of shelves and a big sealed door, the thieves stand stuck.
+^Who's that => On a high shelf stands a girl in a wide-brimmed purple hat with a feather, a black mask and a pale ruffled blouse.
+^Long time no see, Panther => Mona stands up on the high shelf beside the masked girl.
+^You are not qualified to be phantom thieves => The masked girl and Mona have come down and stand facing the thieves.
+@she ain't dangerous at all => The masked girl steps forward, Mona hopping beside her.
+@Don't underestimate us => Exclamation marks flash over the thieves.
+^Here they come => Inside, Shadows in red rise to meet them.
+0:42.5 The masked girl and Mona go to the sealed door.
+0:46.6 The door slides open.

@@ -1,0 +1,6 @@
+# B02DE - a Mementos target (encounter 734): event script 0x2DE. Its cutscene numbers are set at run time: played from its cutscene folder
+# (folder_list.py) in the real battle (battle_live\02DE_<n>) and matched to its line through the script (scene_map.py: 100 at the start).
+# Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02DE_BTLSTART
+^I'll do anything to make my dream become reality => In a pale corridor papered with flyers, a tall winged figure in white robes looms over the party, black ink dripping from its feet.

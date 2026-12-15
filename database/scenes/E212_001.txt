@@ -1,0 +1,6 @@
+# E212_001 - the exhibit: the calling card reaches Madarame (in-engine, 31 s of its own time; 36 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The staff member is labelled "Exhibit Staff"; the choice is the game's.
+^Pardon me, sir => In the crowded exhibit hall, Madarame in his kimono jacket stands among visitors; a man in a suit hurries up to him.
+^A letter => The man hands him a card.
+@Of course not => The hall flashes white, and for a moment only Yusuke and Madarame stand in the dark, Madarame in his golden robe.
+^Will that do => In another gallery, [{player}|the boy], Ann, Yusuke and Ryuji stand before a bright portrait of Madarame.

@@ -1,0 +1,5 @@
+# E193_001 - a walkway outside the exhibit: the anonymous post about Madarame (in-engine, 21 s of its own time; 44 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^That old lady totally elbowed me => A gray picture of people walking. Then on a sunlit walkway above the street, Ryuji sits slumped against the railing; [{player}|the boy] stands over him.
+^Why'd you leave without me => Ann marches up, scowling.
+^He treats them inhumanely => Ryuji holds up his phone: a post on a red message board.

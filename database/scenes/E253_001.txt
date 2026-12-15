@@ -1,0 +1,10 @@
+# E253_001 - a nightclub's VIP room: Kaneshiro, the photo, three million yen in three weeks (in-engine, ~27 s of its own time; ~40
+# lines with choices; June 20). Recorded 2026-10-20 night (frida\scene_capture.py). Kaneshiro is named by the game's own speaker
+# plate; his LOOK here, his first appearance. "^fragment => text" = said BEFORE that line.
+^What in the world => On the floor by the sofas, Makoto lies limp; his men stand over her.
+^Who the fuck are you => Ryuji, Yusuke, [{player}|the boy] and Ann burst into the room, Morgana at their feet.
+^That bag you saw the other day => Kaneshiro leans over the low table; the woman beside him smiles.
+@What is that supposed to mean => Exclamation marks flash over the friends.
+^I think I'll call it... "Debauchery => Kaneshiro holds up his phone, grinning.
+@Makoto's safety is more important => One of the men gets up from beside Makoto, who still lies on the floor; the room fades to black.
+0:00.6 A purple-lit VIP room of plum-colored sofas. A stocky man with slicked-back brown hair, in a dark blazer, sprawls beside a woman in black, a phone held up.

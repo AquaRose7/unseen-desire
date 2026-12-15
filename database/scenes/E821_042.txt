@@ -1,0 +1,4 @@
+# E821_042 - Ueno Museum with Yusuke, a later visit: they look over the galleries (in-engine, ~5 s of its own time; 1 thought; a
+# Confidant hangout spot, CORP004, after E821_041). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by
+# visit, so the cue is timed (the scene's own clock).
+0:00.5 Ueno Museum: an upper gallery's railing above a warm-lit hall hung with gold-framed paintings, visitors on the walkways; Yusuke and [{player}|the boy] stand at the railing.

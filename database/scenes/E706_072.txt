@@ -1,0 +1,4 @@
+# E706_072 - back in Shibuya's underground mall: Ann decides to become a real model (in-engine, ~14 s of its own time; 37 lines
+# and choices; CORP006, Lovers rank 7, after E706_071). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line.
+^We've arrived back in Shibuya => In the busy underground mall before a pink boutique sign, "Problem child", Ann stands facing [{player}|the boy] among the shoppers.

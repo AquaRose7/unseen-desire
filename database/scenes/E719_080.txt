@@ -1,0 +1,6 @@
+# E719_080 - a graffiti-covered Shibuya back street: Matsushita reveals that Kuramoto was the true culprit of the funds scandal
+# Yoshida was blamed for, and asks him again to drop out and join him; Yoshida refuses, and wonders aloud whether the boy is no
+# ordinary student (in-engine, ~27 s of its own time; 77 lines and choices; CORP019, Sun rank 8). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What did you ask me here to discuss => A narrow back street, its walls covered in colorful graffiti: Yoshida and Matsushita stand facing each other; [{player}|the boy] stands by the wall.
+@Very well, then. => Matsushita leaves.

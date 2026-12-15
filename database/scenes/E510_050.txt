@@ -1,0 +1,5 @@
+# E510_050 - the attic, New Year's: the friends' group chat wishes a happy new year; Morgana, alone with the boy, admits being
+# apart from them was really scary - he's glad he came back; lights out (in-engine, ~12 s of its own time; 23 lines and a
+# choice; January 1). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 The attic: [{player}|the boy] sits on the edge of his bed, Morgana beside him.
+@I know I've said this before => Lights out: [{player}|the boy] lies asleep under his blanket, Morgana curled up on his chest.

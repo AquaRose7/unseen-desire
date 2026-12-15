@@ -1,0 +1,27 @@
+# E762_001 - the convenience store job in Shibuya: the first shift (later shifts play other lines), and his senpai Nanami Shibuya (in-engine, ~39 s of its own
+# time; 29 lines, choices, a tutorial and a social-stat banner; FINI_003_010 SUB_CONVINI_SYS). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock. A later shift opens with a friend's visit (frames 0 - 290, which
+# the first shift jumps over): recorded 2026-12-03 with Ann (E762_001_s2) and Ryuji (_s6) - the same staging, a different
+# customer each time, so its lines name neither; the gray crowd at 9.8 is the first shift's (the friend's path jumps 292 -> 1109).
+# A later shift with no friend (every visit flag on, F9): its script's JOB_DETAILS sets flag 3837 (frames 509 - 593, Nanami and
+# customers; E762_001_n1 - n3, her line at 519 a random one) or, with story flag 5190, 3839 (509 - 591, then the rush 809 - 1109:
+# Nanami on break, the barcode game, her return; E762_001_busy). The EVT's jump conditions: + 32 in each 48-byte command - type 4
+# a count, type 3 a flag (0x1000000 + n = the script's flag 3072 + n). Not recorded: 3834's return to 479 (a Mementos request's
+# state) and the barcode game's other result (888 -> 999).
+0:00.6 The convenience store: behind the counter, by a steamer of buns, [{player}|the boy] in a pink uniform; a friend stands at the counter.
+0:05.0 Later, a customer pays at the register while the friend waits behind.
+0:06.9 The customer leaves; the friend steps up to the register.
+0:08.3 The friend walks away from the counter.
+0:09.8 A gray picture of a crowd of people in profile.
+^You applied for the job => The manager, a man in a pink uniform, talks with him; a woman coworker stands at the register.
+^Wow, she's good => At the register, his coworker serves a customer while he watches.
+@Sorry to keep you! I know you're tired. Have => A gray picture of a crowded train car.
+0:10.2 Behind the convenience store's counter, by a steamer of buns: [{player}|the boy], in a pink uniform.
+0:17.0 Behind the counter, [{player}|the boy] and Nanami in pink uniforms; customers wait at the register.
+0:17.8 A customer reaches across the counter to pay.
+0:18.8 The customers walk away from the counter.
+0:19.5 The picture goes black.
+^There's a sudden rush of customers => Nanami is gone: [{player}|the boy] stands alone behind the counter, a line of customers at the register.
+0:29.4 The first customer in line steps away from the register.
+0:34.8 Nanami walks back up to the counter.
+0:36.9 He stands behind the counter.

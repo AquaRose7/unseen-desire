@@ -1,0 +1,5 @@
+# E729_011 - the Velvet Room: the twin wardens summon him themselves and set "special assignments" — he is to escort them to
+# places in his world they name, and they will wait by the door when one is ready (in-engine, ~10 s of its own time; 18 lines
+# and choices; CORP011, the twins' requests begin). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line.
+^This time, we are the ones who have summoned you => The Velvet Room's blue prison: [{player}|the boy], in striped prison clothes, sits on the floor of his cell; beyond the bars stand the twin wardens, Caroline and Justine, in their blue uniforms and caps.

@@ -1,0 +1,5 @@
+# E814_091 - the electronics store with Futaba, the first visit: her paradise, crowds and all; the hyped thin laptop disappoints,
+# so she hunts for hidden treasure from the basement up, and gives him a Hero Figure she already owns three of (in-engine, ~10 s
+# of its own time; 18 lines and a choice; a Confidant hangout spot, CORP009). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^I'm in paradise => A huge electronics store: an aisle lined floor to ceiling with air conditioners and washing machines under bright price signs, a sign pointing to the cashier; Futaba and [{player}|the boy] stand among the shoppers.

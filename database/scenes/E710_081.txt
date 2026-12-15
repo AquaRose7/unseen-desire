@@ -1,0 +1,5 @@
+# E710_081 - Chihaya's table after Fukurai's change of heart: the chairman has confessed and the ADP is finished; Chihaya feels
+# her own curse lifting, and shyly asks if he likes older women (in-engine, ~14 s of its own time; 43 lines and choices; CORP010,
+# Fortune rank 8, after E710_080). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line.
+^I've been looking forward to seeing you => The dim back street: Chihaya, in her black headband, sits at her purple-draped table; [{player}|the boy] sits on the stool across from her.

@@ -1,0 +1,4 @@
+# E259_311 - Kaneshiro's Palace, an office strewn with banknotes: Kaneshiro fled during the fight but dropped his journal - "R=C=0,
+# I=1, H=2", the pages after torn out; the elevator should lead to the bank's innermost, most secure part (in-engine, ~13 s of its
+# own time; 9 lines). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Where is Kaneshiro => A room of the bank, banknotes scattered across the floor: the thieves stand catching their breath, an elevator's doors at the back.

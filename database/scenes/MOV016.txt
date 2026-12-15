@@ -1,0 +1,20 @@
+# MOV016 - the escape from the collapsing pyramid (50 s; August, after Futaba's Palace; played by the Palace's own script).
+# Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS
+# section 77). No subtitle stream: short lines at the shot changes. Cue times: the movie's frame clock (frame / 29.97).
+0:02 Dust billows over the side of a vast stone pyramid; the Phantom Thieves run down its giant steps.
+0:04.6 Joker, teeth gritted, and Panther, her mouth open, scramble as the stones shake.
+0:06.9 They leap from block to block down the crumbling slope, Fox, Skull and Mona at their heels.
+0:09.5 Dust swallows them; the steps behind them break apart.
+0:10.6 Skull and Panther sprint flat out, Mona bounding beside them.
+0:16.3 Mona leaps, and Panther snatches him out of the air.
+0:18.9 She flings him high into the sky.
+0:20.9 Against the sun, a little shape tumbles through the air and changes, trailing blue smoke.
+0:23.7 At the foot of the pyramid a black van with a yellow stripe skids to a stop: Mona, transformed.
+0:27.1 Skull, Fox, Panther, Queen and Joker run for it as stones rain down around them.
+0:29.1 Panther dives forward; the van's roof is open.
+0:31 One after another they drop through the roof onto its red seat.
+0:33.8 The van tears off across the sand as a great block crashes down behind it.
+0:36.9 Inside, Queen grips the wheel, her friends piled up behind her.
+0:39.3 Huge stone blocks slam into the sand on every side; the van swerves between them.
+0:45.3 It bursts out of the dust and roars away across the desert.
+0:48 Behind it, a long trail of dust and the falling pyramid.

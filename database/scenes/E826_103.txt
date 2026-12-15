@@ -1,0 +1,5 @@
+# E826_103 - the Ferris wheel in Odaiba with Chihaya: the night view's lights like beads scattered across the sky; having had
+# nowhere to belong was painful, but as long as she has him she'll be fine; she asks if she can be a little clingy, and says she
+# loves him (in-engine, ~7 s of its own time; 13 lines and a choice; a Confidant hangout spot, CORP010). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^the view at night is so pretty => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Chihaya sits beside [{player}|the boy].

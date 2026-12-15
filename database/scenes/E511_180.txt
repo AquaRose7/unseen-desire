@@ -1,0 +1,5 @@
+# E511_180 - Maruki's Palace: a stadium emcee hails "today's winners", rewarded after an awful reality; their glorious leader will
+# join the parade; Akechi spots the ride they're meant to take (in-engine, ~8 s of its own time; 11 lines). Recorded 2026-10-24
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line.
+0:01.0 A dark hall in the Palace: Joker, Kasumi and Akechi walk along a red-carpeted floor.
+^I believe we're supposed to get on that => Ahead, beyond the red carpet, a fan of pink lights glows over a stage.

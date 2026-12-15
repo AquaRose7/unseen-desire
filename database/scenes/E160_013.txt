@@ -1,0 +1,6 @@
+# E160_013 - the Velvet Room after the first fusion: Igor's gift, Third Eye (in-engine, 15 s of its own time; 23 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The Confidant card and the tutorial are read by the mod's own
+# readers; the choice is the game's.
+0:00.6 Across the round blue carpet from Igor's desk, [{player}|the boy] stands in his cell, the twin wardens on either side.
+^Cry your tears of joy => [{player}|The boy] stands at the bars of his cell, listening.
+@if you have any requests => The room dims around the cell.

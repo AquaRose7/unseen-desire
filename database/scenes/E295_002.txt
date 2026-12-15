@@ -1,0 +1,8 @@
+# E295_002 - Futaba's room: the red glow, a vision of a woman, "Mom..." (in-engine, ~12 s of its own time; 4 lines; July, summer
+# break). Recorded 2026-10-20 night (frida\scene_capture.py). Futaba is named by the game's speaker plate here; her look was given
+# in E271_101. The woman in the vision stays unnamed. "^fragment => text" = said BEFORE that line.
+^Not again => In her dark room among the screens, Futaba starts up in her chair at the desk.
+0:04 The room flushes red; red, oily smoke seeps up from the floor around her chair.
+0:05.6 From below: a woman with long black hair and glasses, a lanyard round her neck, stands in the dark, looking down.
+^Rgh... => Behind Futaba's chair the woman stands silent; Futaba curls up in the chair, clutching her head, as red smoke rises around her.
+@Agh... Ngh... => The woman dissolves into red and black specks; Futaba stays curled up in the chair.

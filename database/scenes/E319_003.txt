@@ -1,0 +1,4 @@
+# E319_003 - the hotel room at night: Mishima on the Phan-Site's polls and Akechi's fall (in-engine, ~7 s of its own time;
+# 15 lines with choices; September 8). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A hotel room with red-and-gold patterned walls and two beds: [{player}|the boy] and Mishima, in casual clothes, sit on the edges of the beds facing each other.
+@Let's go to bed. Good night => Mishima gets up, and the room goes dark.

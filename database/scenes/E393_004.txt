@@ -1,0 +1,4 @@
+# E393_004 - the recollection: the interrogation room's door, then the team inside the empty room in a gray memory (in-engine, ~10 s of
+# its own time; 3 lines; November 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 A plain blue door with a keypad in a gray wall: the interrogation room.
+0:05.5 A gray memory: inside the empty room, Yusuke and Makoto stand by the walls while Futaba crouches in a corner over a laptop.

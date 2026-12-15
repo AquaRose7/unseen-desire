@@ -1,0 +1,6 @@
+# E718_020 - Mishima's Confidant, rank 2: the Phan-Site (in-engine, 21.5 s of its own time; 41 lines with a choice; May 8,
+# after school). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; the choices'
+# replies differ, so only lines every branch shows are anchors.
+^How have things been => In a dim diner of dark wooden booths, Mishima sits across a small table from [{player}|the boy], drinks between them.
+^Really!? Just hearing you say that => Mishima leans forward over the table, beaming.
+^I'll give it my all => He grins, eyes squeezed shut.

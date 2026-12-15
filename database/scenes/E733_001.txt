@@ -1,0 +1,6 @@
+# E733_001 - class with Mr. Ushimaru: he catches the boy nodding off and hurls his famous chalk - a timed choice, "Dodge on
+# instinct"; recorded, the chalk hit him in the forehead (in-engine, ~7 s of its own time; 11 lines and a timed choice; its script
+# sets bits 58-60 by the outcome). Recorded 2026-10-24 (frida\scene_capture.py). Cues only before the throw: the lines after it
+# depend on the dodge. "^fragment => text" = said BEFORE that line.
+^I'm so bored => Class at Shujin, seen from behind the boy's desk by the window: Ann sits in front of [{player}|the boy], Mr. Ushimaru lectures at the blackboard.
+^Ushimaru's chalk throw => Ushimaru winds up at the front of the room and hurls a piece of chalk straight at him.

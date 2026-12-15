@@ -1,0 +1,16 @@
+# E722_092 - Leblanc, Sumire's visit: over his coffee she says she finally understands Kasumi wanted her to watch, resolves to
+# live for both of them, then confesses she loves him. "Let's stay friends, okay?" = she accepts it gracefully and leaves for
+# practice; "I love you too." = she becomes his girlfriend (in-engine, ~34 s of its own time; 68 lines and choices; CORP022,
+# Faith rank 9). Both answers recorded 2026-10-23 night (frida\scene_capture.py; the love answer with --choice); the anchors
+# after the answer exist only in the confession. "^fragment => text" = said BEFORE that line, "@" after it.
+^Sorry for dropping in on you like this => Leblanc, empty and lit low: Sumire, in her school uniform and glasses, sits at the counter; [{player}|the boy], in a light sweater and apron, stands behind it.
+^Wow, it smells great => She lifts the cup of coffee he has poured her.
+^Mm... It's really good => She sips, smiling, her eyes closed.
+^Oh! I-I'm sorry! I'm getting to it => Her cheeks flush and she raises a hand, flustered.
+^I... I'm in love with you => She looks up at him, her lips parted, her cheeks pink.
+^...Thank you so much, Senpai. I'm glad you could be honest => She smiles softly.
+^Right! I'll beat all your expectations => She beams, her eyes closed.
+^Eep! => He leans in over the counter, his face close to hers.
+^I, um... All I know is that my heart is racing => Her face burns red, her mouth open; she raises a hand to her face.
+^I'll always want your eyes on me => She smiles, her eyes closed.
+^...But we could always take them off => The two lean toward each other across the counter.

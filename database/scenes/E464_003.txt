@@ -1,0 +1,15 @@
+# E464_003 - the last visit to the Velvet Room: the World arcana; Igor and the room fade away; a butterfly leads the boy into light
+# (in-engine, ~69 s of its own time; 11 lines; January 31). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 Before blue curtains, [{player}|the boy] in a dark T-shirt opens his eyes.
+0:06.3 The round blue room: Igor at his desk, Lavenza standing beside it; [{player}|the boy] walks in.
+^The last arcana you have taken hold of => In his cell, he holds out his hand: a glowing blue card floats above it.
+^My own duties end here => The card bursts into light; he clenches his fist; then he stands before the desk again.
+@You were truly a remarkable guest => Igor sits back at his desk, blue light rising around him, and fades into the light.
+0:14.2 He raises a hand.
+0:15.2 Light gathers in his palm.
+0:31.5 Lavenza stands alone by the empty desk; sparks of light drift down over the room.
+0:39.6 Blue light rises around [{player}|the boy]; the cells and the desk fade into white.
+0:48.2 He stands alone in a dark, starry void.
+0:53.4 A glowing butterfly flutters to him and circles him; he turns and follows it.
+1:02.8 The butterfly flares, and everything turns white.

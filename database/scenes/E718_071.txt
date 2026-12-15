@@ -1,0 +1,6 @@
+# E718_071 - Mementos: Mishima's Shadow, and Joker lets him change himself (in-engine, ~32 s of its own time; 32 lines and
+# choices; AZITO_EXIT_SYS, the Moon request after E718_070). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:01.0 The depths of a Mementos path, a red web of lines across the dark floor. Joker and his teammates come upon Mishima's Shadow: Mishima, pale, with golden eyes.
+@talk to your leader... alone => The others step away; Joker and the Shadow stand facing each other on the red-lit floor.
+0:26.8 Joker walks away; the Shadow is left standing alone.

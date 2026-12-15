@@ -1,0 +1,7 @@
+# E747_000 - Hawaii with Makoto: busy with chaperone meetings, she finally has a free moment; garlic shrimp from a beach stand -
+# the owner knows the Phantom Thieves from the news and wants them to make everyone love shrimp; at sunset she admits she wasn't
+# eager for this trip but would come again, and gives him a Tiki Keychain (in-engine, ~37 s of its own time; 45 lines and choices;
+# a free afternoon of the Hawaii school trip, chosen on the phone (E747_101)). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Sorry to ask you out here so suddenly => A Hawaiian beach under palm trees, the sea bright beyond: Makoto, in a swimsuit, sits on a bench as [{player}|the boy], in swim trunks, walks up.
+^Oh, a food stand => Walking along the sand, they come to a red food truck selling garlic shrimp.
+^We gazed out over the ocean => Sunset: they sit side by side on a bench, the sun sinking into the sea.

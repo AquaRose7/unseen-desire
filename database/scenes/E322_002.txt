@@ -1,0 +1,5 @@
+# E322_002 - the interrogation room: Sae on the copied laptop and the principal's case; Judgement rank 4 (in-engine, ~16 s of its own
+# time; 23 lines with choices; November, the story told back; on the calendar after September 13). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock. The Confidant card is read by the mod's own reader.
+@I need you to tell me everything => The room fades to black.
+0:01.1 A white flash, and the interrogation room: [{player}|the boy], bruised, sits bowed at the table, a hand clutching his head; Sae sits across from him under the strip lights.

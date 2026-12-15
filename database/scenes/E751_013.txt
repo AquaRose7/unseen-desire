@@ -1,0 +1,9 @@
+# E751_013 - Christmas Eve on the third-semester path with Haru, part 2 of 3: every restaurant is full - she should have reserved;
+# at a sold-out cake stand a clerk offers the one cake whose order was canceled: "a Christmas miracle" (in-engine, ~16 s of its own
+# time; 20 lines and two choices; after E751_010). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^I never imagined every restaurant would be so full => A busy shopping street at night: Haru and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@Let's go look => They head off together through the crowd.
+^This... could be a longshot => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Haru and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@I can't wait to share it with you! => A gray picture of a crowded train car.

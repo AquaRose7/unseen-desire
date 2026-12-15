@@ -1,0 +1,7 @@
+# E714_012 - Leblanc's attic: Kawakami arrives as the maid he called, and they strike a deal; her Temperance Confidant begins
+# (in-engine, ~30 s of its own time; 34 lines and choices; FSCR3120 SUB_PHONE_MAID, after E714_011). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. Cue times: the scene's own clock.
+0:01.0 Leblanc's attic: Kawakami, in a black-and-white maid outfit and white stockings, stands by the table; [{player}|the boy] sits on the old sofa.
+^To think you pulled off => Across the table from him sits Sae, in a dark suit.
+^What am I doing here with one of my students => Back in the attic: Kawakami stands by the table, [{player}|the boy] on the sofa.
+0:09.3 A white flash: the interrogation room, [{player}|the boy] at the table, a hand to his head.

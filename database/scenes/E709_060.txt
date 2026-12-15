@@ -1,0 +1,6 @@
+# E709_060 - Futaba's room: she shows an old promise list from her mother and confesses the one promise she lied about, "get
+# along with Kana-chan" — the friend she ran from after reading her diary of abuse — and resolves to find her (in-engine,
+# ~20 s of its own time; 60 lines and choices; CORP009, Hermit rank 6). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^This is one of the promise lists I made with my mom => Futaba's room, its walls papered with printouts and lined with monitors: Futaba sits curled in her orange desk chair, an old sheet of paper in her hands; [{player}|the boy] sits on the floor against the wardrobe.
+@I wish I could apologize to Kana-chan somehow => Futaba gets up from her chair.

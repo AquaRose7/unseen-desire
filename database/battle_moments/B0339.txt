@@ -1,0 +1,6 @@
+# B0339 - Akechi and Kasumi against the dancers, in Maruki's Palace (encounter 825): event script 0x339. Written 2026-11-30 from its
+# cutscenes played by a test script in the real battle (battle_live\0339_<n>). Named as the battle's own lines name them.
+
+== BTL_0339_BTLSTART
+^Ha! It's been quite a while... Nothing gets me quite as excited => Akechi, in a white suit and a red bird-like mask, raises a hand to his mask, his glowing blade at his side.
+^Now, time to obliterate them => Two dancers in purple, their heads crowned with red roses, twirl across the pale floor.

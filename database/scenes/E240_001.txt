@@ -1,0 +1,6 @@
+# E240_001 - the walkway in Shibuya: Makoto confronts the thieves and offers her deal (in-engine, ~26 s of its own time; 31
+# lines; FHIT_002_002_02 SUB_GotoStudentsRoom, after E239_001; E241_001 follows). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 The sunlit walkway by the station, their usual spot: Yusuke stands by a pillar, Ryuji squats at the railing, and Ann leans on it, eating a crepe.
+^Is that girl a friend => [{player}|the boy] walks up, and Makoto is right behind him.
+@Assuming you accept my offer => Makoto turns and walks away down the walkway.

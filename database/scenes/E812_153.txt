@@ -1,0 +1,6 @@
+# E812_153 - Tsukishima Monja with Ohya: beer and monja, where she used to come with Kayo; they work through the strangest menu
+# items, mackerel monja included, and she asks for new info (in-engine, ~11 s of its own time; 11 lines and a choice; a
+# Confidant hangout spot, CORP015). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not
+# described. "^fragment => text" = said BEFORE that line.
+^monja goes great with beer => Tsukishima: a small monja restaurant, its wooden walls covered with handwritten menu slips; Ohya sits across a griddle table from [{player}|the boy], other diners at the next table.
+^we even tried the mackerel monja => Plates of monja eaten, they sit at the table.

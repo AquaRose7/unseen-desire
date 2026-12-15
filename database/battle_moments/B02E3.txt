@@ -1,0 +1,6 @@
+# B02E3 - a Mementos target and its crowd (encounter 739, four of one kind): event script 0x2E3. Its cutscene numbers are set at run time:
+# played from its cutscene folder (folder_list.py) in the real battle (battle_live\02E3_<n>) and matched to its line through the script
+# (scene_map.py: 100 at the start). Its line has no speaker name: the Shadows are not named here (the battle's own banner names them).
+
+== BTL_02E3_BTLSTART
+^I won't let myself die! Even though you were totally right => In a red-lit tunnel, a crowd of hunched red shapes, each a cluster of glaring faces, crowds toward the party.

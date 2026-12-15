@@ -1,0 +1,6 @@
+# E453_103 - the prison of the depths: Joker finds Yusuke in a cell; he will not let his justice be shaken, and his thief outfit
+# returns (in-engine, ~26 s of its own time; 32 lines and a choice; FHIT_160_010, freeing the team). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.3 Through the bars of a blue-lit cell, Yusuke stands with his head bowed, in a gray striped jacket; Joker stands outside.
+0:17 A blaze of white light; he stands in his thief outfit and fox mask.
+0:18.4 The bars fade; Fox steps out to face Joker.

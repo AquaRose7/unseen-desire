@@ -1,0 +1,4 @@
+# E760_001 - Leblanc: reading a book at the counter (in-engine, ~4 s of its own time; the book's own lines; FHIT_003_002
+# MAIN_CAFE_Counter; the base message file is still Japanese, the book's words come from the book). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.1 Leblanc, quiet: [{player}|the boy] sits on a stool at the counter, reading an open book.

@@ -1,0 +1,7 @@
+# E749_101 - Christmas Eve, on the way with Sae: a message - Sojiro's, or with a girlfriend her invite to spend the evening
+# together (then the phone's "Who should I spend time with?"); Sae gives him until tomorrow morning (in-engine, ~13 s of its own
+# time; 12-20 lines and a choice; December 24 evening, a calendar "if": after E467_002, when he asks for more time). Recorded
+# 2026-10-22 night with no lover and 2026-10-24 with Makoto's lover bit (F9) (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^I have a message => He stops and takes out his phone.
+@You can turn yourself in tomorrow morning => Sae walks off; he stays among the passing crowd, looking at his phone. A gray picture of a crowded train car.
+0:00.6 On a Shibuya sidewalk at night, by a bus shelter, Sae and [{player}|the boy] walk side by side.

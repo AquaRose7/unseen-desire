@@ -1,0 +1,6 @@
+# E298_101 - Futaba's room: her Shadow appears to her through the Nav's eye (in-engine, ~19 s of its own time; 20 lines;
+# FINI_001_006 GOTO_CALENDAR, after her calling card). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:00.5 Futaba's dark room, glow-in-the-dark stars on the walls: she sits at her desk before glowing monitors, her back to us.
+^Wh-Whoaaa => The room flashes red. Red flame bursts up from the floor beside her, and in it stands a glowing figure: Futaba's Shadow. Futaba turns to face it.
+^I... What should I do => The flames and the Shadow are gone; Futaba stands alone among her monitors.

@@ -1,0 +1,7 @@
+# E719_020 - Shibuya, by the old green train car: Yoshida's street speech, then his advice on speeches and his motto, never give
+# up until your voice is heard; a passer-by jeers "No-Good Tora!" and he deflates (in-engine, ~16 s of its own time; 35 lines and
+# choices; CORP019, Sun rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^Passing on the societal ills => Shibuya Station Square, by the old green train car. Yoshida, in a dark suit with a green sash, stands on a small crate making his speech; [{player}|the boy] holds his sign beside him as passers-by walk on.
+@It will take time to solve this problem => The speech over, Yoshida, down from the crate, stands with [{player}|the boy] by the train car.
+^Get the hell outta here, No-Good Tora => A young man in a brown jacket shouts as he walks past them.

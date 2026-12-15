@@ -1,0 +1,4 @@
+# E726_086 - Mementos: Akechi, after a duel he won, taunts him (in-engine, ~3 s of its own time; 3 lines; CORP008, the losing
+# side of the duel before E726_083 / 084). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+0:00.6 In Mementos' red-veined darkness, Akechi, in his white princely suit and red beaked mask, stands facing Joker, who is bent over in the foreground, worn out.

@@ -1,0 +1,5 @@
+# E221_001 - the principal's office: Makoto pushes back (in-engine, 15 s of its own time; 21 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+^How are things going => In the principal's office, Makoto stands by his desk; the principal sits slumped behind it, scowling.
+@You knew, didn't you => Makoto turns to face the window, her back to him.
+@task at hand => Makoto turns and walks out of the office.

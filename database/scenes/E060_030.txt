@@ -1,0 +1,4 @@
+# E060_030 - the Challenge Battle stage: Lavenza and the high-score tutorial (in-engine, ~3 s of its own time; the tutorial
+# "Challenge Battle High Scores", read by the mod; FHIT_010_003 CHK_FOOD_DESK, Lavenza's version; E060_040 is the twins').
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The Challenge Battle stage: a round floor swirled in purple and orange under a dark sky, blue sparks drifting down. Joker faces Lavenza, a book under her arm.

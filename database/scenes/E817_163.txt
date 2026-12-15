@@ -1,0 +1,6 @@
+# E817_163 - Nakamise Street in Asakusa with Shinya: it's like a festival; he thought they'd see the temple, but he hasn't been
+# eating lunch at school lately and is grateful - ningyo-yaki or dango first, and an eating contest (in-engine, ~5 s of its own
+# time; 12 lines and a choice; a Confidant hangout spot, CORP016). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change
+# with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^So many people! There's tons of foreigners => Asakusa's Nakamise Street: a lane of souvenir stalls under red lanterns and bright signs, a temple gate at its far end; Shinya and [{player}|the boy] stand at the edge of a thick crowd.
+@Thanks for today. See ya! => A gray picture of a crowded train car.

@@ -1,0 +1,5 @@
+# E244_002 - the Niijimas' apartment at night: Sae warns Makoto about Shibuya (in-engine, ~17 s of its own time; ~15 lines; June
+# 17, night). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I received a call from your school => In the dim apartment, Sae works at a laptop on the dining table; Makoto stands across the room by the TV.
+@No... It's nothing. I'm sorry to worry you => Sae rubs her forehead, then shuts the laptop.
+@Just concentrate on your stud => Sae walks out of the room, leaving Makoto standing alone by the TV.

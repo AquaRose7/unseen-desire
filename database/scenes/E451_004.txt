@@ -1,0 +1,17 @@
+# E451_004 - the Velvet Room: the twins become Lavenza; the false Igor is the god of control, offers a deal and is refused; the real Igor
+# returns (in-engine, ~67 s of its own time; 69 lines and choices; December 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. The god keeps the game's labels; the Confidant
+# card is read by the mod. The memories are gray flashbacks.
+0:01.5 The round prison room: a girl in a blue dress, her long pale hair to her knees, faces Joker; the old man stands by the bars.
+^If we lose you, the path => A gray memory: [{player}|the boy] at a desk, a hand to his head, a glowing butterfly fluttering by his face.
+@Please save us => The round room again: Lavenza stands before Joker.
+^The game isn't over yet => The old man in the dark suit floats in the air, his eyes glowing, black and red streaks swirling around him.
+^I hoped seeing a righteous thief => From above: the figure twists in the air, red streaks trailing him; Lavenza and Joker stand below.
+^Our contract has been sealed => A startle mark flashes over Lavenza.
+@You truly are a child of man => The picture goes black.
+^Such irredeemable foolishness => Joker stands firm, Lavenza beside him; the figure floats before them.
+@I have no need for you => The figure scatters in black flakes; blue light crackles through the room.
+^Oh my... It's been quite a while => From above: the old man sits up at the desk; Lavenza and Joker stand on the great emblem.
+0:40.9 A glowing sphere appears between Lavenza and Joker.
+0:44.2 It bursts in a blaze of white light.
+0:48.2 An old man sits slumped at the desk between them.

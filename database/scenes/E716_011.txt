@@ -1,0 +1,10 @@
+# E716_011 - the Shibuya arcade: Shinya, the gun-game king, shows him a Phantom Thieves card, and they strike a deal (shooting
+# lessons for his help); the Tower Confidant begins, then the interrogation (in-engine, ~42 s of its own time; 57 lines and choices;
+# CORP016). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment =>
+# text" = said BEFORE that line. Cue times: the scene's own clock.
+^Any progress with the Phantom Thieves => In the arcade, by a gun-game cabinet glowing blue, Shinya, a boy in a red cap and blue varsity jacket, stands with [{player}|the boy].
+^There's something written on it => On Shinya's phone: the Phantom Thieves' red calling card.
+^Once you stop them from moving => [{player}|The boy] stands at the cabinet with a plastic gun, Shinya coaching beside him as a crowd gathers to watch.
+0:23 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^According to the reports => Sae, in a black suit, sits across the table from him.
+0:37.4 Back at the arcade, Shinya stands by the cabinet with [{player}|the boy].

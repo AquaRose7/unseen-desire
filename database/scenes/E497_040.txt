@@ -1,0 +1,13 @@
+# E497_040 - Maruki's Palace, a memory: a hospital room, where the young Maruki sits by Rumi, who is lost in her trauma; his power
+# rewrites her memory, and she no longer knows him (in-engine, ~48 s of its own time; 111 lines; FHIT_162_012, the third semester).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Rumi is named by the game's label. "^fragment => text" = said BEFORE that line,
+# "@" after it. Cue times: the scene's own clock.
+0:01 A hospital room in warm light: a young woman with short dark hair sits blank-eyed in a bed; a younger Maruki, in a white shirt and glasses, sits on a chair beside her.
+^Rumi! It's me. Are you all right => He leans over the bed as she stirs and reaches toward him.
+0:14.3 The picture tears into ghostly rainbow streaks.
+^I believe it was most likely => A doctor in a white coat stands by the bed, Maruki beside him.
+0:20.8 The room tears into rainbow streaks again.
+^I don't care who you may be => Maruki sits hunched on his chair, head bowed.
+0:28.2 A flash of cold blue: Maruki face to face with Rumi.
+0:32.4 From above: Rumi lies in the hospital bed, Maruki seated beside her.
+0:42.4 Maruki stands up from his chair beside her bed.

@@ -1,0 +1,4 @@
+# E470_101 - the boy turns himself in: an investigator questions him and sends him to juvenile hall (in-engine, ~8 s of its own time; 11
+# lines and one choice; December 25). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment
+# => text" = said BEFORE that line, "@" after it. The investigator keeps the game's label.
+^We will now begin the interrogation => A bare gray room: [{player}|the boy] sits at a white table across from an investigator in glasses and a dark suit; a uniformed officer stands behind him.

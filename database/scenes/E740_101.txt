@@ -1,0 +1,7 @@
+# E740_101 - a day off at a family restaurant with Ann, Ryuji and Morgana: the triple chocolate parfait is gone; Ryuji loves deciding
+# right as the server comes and keeps changing his order; Morgana blurts "Tuna!?" in front of her and the boy covers for him; Ann
+# orders him tuna, and rock-paper-scissors decides who pays (in-engine, ~16 s of its own time; 38 lines and choices; a friends'
+# day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE
+# that line.
+^I didn't realize the limited-time triple chocolate parfait => A booth in a warmly lit family restaurant: Ann, Ryuji and [{player}|the boy] sit around the table, menus open, Morgana hidden in the bag.
+^Are you ready to place your order => A server in a brown uniform stands at the end of the table.

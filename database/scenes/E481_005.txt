@@ -1,0 +1,8 @@
+# E481_005 - Untouchable, the airsoft shop: the manager buys his gold medal for 30,000 yen, no questions; a Will Seed is too gross
+# for him - someone in Kichijoji likes those; he hands over a package "for next time" - don't open it; then detectives arrive for
+# Munehisa Iwai: "Go, kid"; they try to search the boy's bag, Iwai backs him - just a customer (in-engine, ~25 s of its own time;
+# 44 lines and choices). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I'm just... not gonna ask where you got this => Untouchable's cluttered counter, glass cases of model guns: the manager, Iwai, in his cap, stands behind it, [{player}|the boy] before it.
+^...They're here => Two men in suits walk in through the door.
+@...Go, kid. => [{player}|The boy] walks out past the two men in suits.
+@Safe trip home, kid. => A gray picture of people walking.

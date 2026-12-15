@@ -1,0 +1,4 @@
+# E807_022 - Suidobashi Dome Town with Makoto, a later visit: they ride a roller coaster together (in-engine, ~6 s of its own
+# time; 3 lines; a Confidant hangout spot, CORP002, after E807_021). Recorded 2026-10-24 (frida\scene_capture.py). Its thought
+# lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 Suidobashi Dome Town: a roller coaster loops through the hub of a giant Ferris wheel above a busy plaza; Makoto and [{player}|the boy] stand among the crowd.

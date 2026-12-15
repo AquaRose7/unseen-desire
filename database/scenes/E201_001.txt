@@ -1,0 +1,4 @@
+# E201_001 - outside the shack: Morgana's plan, Ann as the decoy (in-engine, 34 s of its own time; 67 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^How're we supposed to get past that door => Back on the street at sunset, the three stand outside Madarame's shack; Morgana peeks out of [{player}|the boy]'s bag.
+^Um, b-but => Ann stands frozen, a bead of sweat on her brow, as Ryuji grins.

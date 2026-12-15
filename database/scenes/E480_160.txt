@@ -1,0 +1,4 @@
+# E480_160 - in the guidance office: Kawakami's questions about Kamoshida and Yoshizawa (in-engine, 4.3 s of its own time; 15
+# lines with choices; April 18 — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line.
+^I'm going to get straight to the point => The guidance office: shelves of binders, a long wooden table; [{player}|the boy] sits at one end, Kawakami at the other.

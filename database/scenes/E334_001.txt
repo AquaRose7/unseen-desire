@@ -1,0 +1,7 @@
+# E334_001 - Mementos: the stakeout; Morgana and Haru turn up, the apology goes wrong, the race (in-engine, ~30 s of its own time;
+# 39 lines with a choice; September 17). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 A dim, blood-red platform in Mementos, black roots spreading across the floor: the team waits in their thief outfits, some sitting, Joker standing.
+@Hold that thought => Down the platform, Morgana stands with a girl in a wide-brimmed purple hat with a feather, a black mask and a pale ruffled blouse: Haru, as the Beauty Thief.
+^Try and catch me then => In a puff of pink smoke, Morgana turns into the van.
+@If you can't do this => The van speeds off down the tunnel, leaving the team behind.

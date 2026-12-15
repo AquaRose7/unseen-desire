@@ -1,0 +1,11 @@
+# E249_001 - the station walkway: Makoto overhears the team and makes up her mind (in-engine, ~20 s of its own time; ~35 lines
+# with choices; June 20). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" =
+# after it.
+^We ain't got nothin' => On the walkway by the station, Yusuke, Ann, [{player}|the boy] and Ryuji stand at the railing, out of ideas.
+^What do you want => Makoto has walked up behind them.
+^Right now, you're useless to me => A gray memory: Makoto and her sister at their dinner table.
+@All you do is eat away at my life => A flash, and back on the walkway.
+^So you're just the good-girl type of pushover => A gray memory flashes past: Akechi in the exam hall, and her sister at the dinner table.
+@Right now, you're useless to me => A white flash, and back on the walkway.
+@Fine. I'll help you meet Kaneshiro => Makoto turns and walks off without a word.
+@Hrrgh! What is up with her!? => A gray picture of people walking.

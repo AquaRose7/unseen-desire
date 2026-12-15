@@ -1,0 +1,5 @@
+# E726_084 - back from Mementos, on a subway platform: Akechi admits he hates him and throws down his glove; Justice rank 8
+# (in-engine, ~18 s of its own time; 26 lines and choices; CORP008, after E726_083). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+^Once again, I've learned something new => A dim subway platform by a parked train: Akechi stands facing [{player}|the boy].
+@Let this be my proof => Akechi pulls off one of his black gloves and holds it out.

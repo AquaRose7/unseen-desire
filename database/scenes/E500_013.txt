@@ -1,0 +1,4 @@
+# E500_013 - the Velvet Room after the twin wardens' battle, when they win: Justine's verdict on him and a reward (in-engine, ~8 s of
+# its own time; 20 lines; FNPC190_001, the version for a battle over 25 turns; E500_023 - 063 are the same scene for fewer turns,
+# each with its own verdict). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.1 On the Velvet Room's blue carpet, Joker kneels, worn out; the twin wardens stand before him, catching their breath.

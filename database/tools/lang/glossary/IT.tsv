@@ -1,0 +1,1819 @@
+# The game's own names in IT: the English speaker name, the IT game's, the messages that agree (desc_glossary.py)
+Morgana	Morgana	23312
+Ryuji	Ryuji	12941
+Ann	Ann	9035
+Makoto	Makoto	8561
+Futaba	Futaba	7145
+Yusuke	Yusuke	6960
+Haru	Haru	5539
+Akechi	Akechi	5443
+Sojiro	Sojiro	3004
+Sumire	Sumire	1823
+Kawakami	Kawakami	1633
+Maruki	Maruki	1563
+Kasumi	Kasumi	1508
+Takemi	Takemi	1481
+Jose	Jose	1337
+Chihaya	Chihaya	1326
+Ohya	Ohya	1263
+Mishima	Mishima	1255
+Hifumi	Hifumi	1172
+Caroline	Caroline	1102
+Sae	Sae	965
+Justine	Justine	955
+坂本 竜司	坂本 竜司	950
+Woman with Camera	Donna con fotocamera	932
+Iwai	Iwai	886
+モルガナ	モルガナ	831
+Man with Clear Eyes	Uomo dagli occhi chiari	776
+Shinya	Shinya	763
+Newscaster	Giornalista	582
+Shiho	Shiho	580
+Lavenza	Lavenza	573
+Yoshida	Yoshida	546
+Old Man	Vecchietto	540
+Newspaper Club Member	Redattrice del giornale	414
+Dream-Chasing Girl	Ragazza sognatrice	407
+Igor	Igor	387
+Lazy Male Student	Studente pigro	374
+Flashy Student	Studentessa vistosa	356
+ダミー	ダミー	329
+Ruthless Student	Studente senza pietà	309
+Sharp Student	Studentessa in gamba	304
+Energetic First-Year	Matricola vivace	298
+Metaverse Navigator	Navigatore del Metaverso	293
+高巻 ¸	高巻 ¸	282
+Star Lilina	Star Lilina	282
+Mr. Inui	Prof. Inui	234
+喜多川 祐介	喜多川 祐介	225
+Gossipy Female Student	Studentessa pettegola	219
+[XLOC_NOTUSED]	[XLOC_NOTUSED]	203
+Dummy	Dummy	190
+Alibaba	Alibaba	188
+Shadow Shido	Ombra di Shido	176
+Lala Escargot	Lala Escargot	176
+Ms. Kawakami	Prof. Kawakami	176
+新島 真	新島 真	170
+People in Hospital Gowns	Persona con camice d'ospedale	170
+Diligent-Looking Student	Studentessa dall'aria diligente	169
+Ms. Chouno	Prof. Chouno	161
+Sakamoto	Sakamoto	156
+Shadow Kamoshida	Ombra di Kamoshida	153
+Small-Time Indie Idol	Idol indipendente di scarsa fama	148
+Homeless Man	Senzatetto	147
+Shadow Sae	Ombra di Sae	146
+Mr. Ushimaru	Prof. Ushimaru	146
+Ms. Usami	Prof. Usami	146
+Shadow Kaneshiro	Ombra di Kaneshiro	140
+佐倉 惣治郎	佐倉 惣治郎	139
+Kamoshida	Kamoshida	128
+Mr. Hiruta	Prof. Hiruta	125
+レイジ	レイジ	123
+Pompous Customer	Cliente borioso	111
+芳♀ かすみ	芳♀ かすみ	104
+明智 吾郎	明智 吾郎	103
+Female Employee	Dipendente	103
+Shadow Okumura	Ombra di Okumura	102
+Shadow Madarame	Ombra di Madarame	99
+Trader Sakai	Sakai il mercante	96
+Male Passenger	Passeggero	96
+Female Passenger	Passeggera	96
+Mysterious Voice	Voce misteriosa	94
+アン	アン	93
+Young Rocker	Giovane rocker	91
+Post-Festival MC	Presentatore dello spettacolo	85
+Shido	Shido	84
+Cognitive Wakaba Isshiki	Wakaba Isshiki cognitiva	83
+鴨志田 勝	鴨志田 勝	83
+Becky	Becky	80
+Clara	Clara	79
+Aggressive Reporter	Reporter aggressivo	79
+佐倉 双葉	佐倉 双葉	78
+Insatiable Child	Bambino insaziabile	78
+SIU Director	Direttore dell'UIS	77
+Customer	Cliente	77
+King Yama	Re Yama	75
+Personal Trainer	Personal Trainer	75
+Drunken Souse	Ubriacone	73
+Shadow Futaba	Ombra di Futaba	72
+郡司 朱実	郡司 朱実	72
+Starry-Eyed Student	Studente sognatore	72
+Principal	Preside	69
+Vulgar Boy	Ragazzo volgare	68
+Mechanical Voice	Voce meccanica	66
+Doting Father	Padre affettuoso	66
+Dietman Matsushita	Membro della Dieta Matsushita	64
+Shadow Dealer	Cassiere Ombra	64
+Nanami	Nanami	63
+Tired Office Worker	Impiegato stanco	62
+Student Called Yoshizawa	Studentessa di nome Yoshizawa	61
+スーツの男A	スーツの男A	61
+Madarame	Madarame	60
+Callous Detective	Detective insensibile	59
+Fishy Hawker	Venditore ambulante sospetto	59
+Dealer	Commerciante	58
+Hanasaki	Hanasaki	54
+Orpheus Picaro	Orfeo Picaro	54
+Weather Forecaster	Meteorologo	54
+Motivated First-Year	Matricola motivata	53
+Captain Kidd	Capitan Kidd	52
+Security Guard	Guardia della security	52
+Skinny Man	Uomo smilzo	52
+Coach Hiraguchi	Coach Higurachi	51
+Surly Manager	Manager scontroso	50
+Kaoru	Kaoru	50
+Menacing Man	Uomo minaccioso	49
+Young-Looking Woman	Donna dall'aspetto giovane	49
+Easygoing Basketball Player	Cestista alla mano	49
+Girl's Voice	Voce di ragazza	48
+RESERVE	RISERVA	48
+Kawanabe	Kawanabe	48
+坂本?	坂本?	48
+Demon	Demone	48
+Foreign Barker	Imbonitore straniero	48
+Veteran Station Attendant	Addetto della stazione veterano	48
+Yaldabaoth	Yaldabaoth	47
+Man in a Suit	Uomo in giacca e cravatta	47
+主人公	主人公	47
+鴨志田?	鴨志田?	47
+Thin-Browed Woman in a Swimsuit	Donna sofisticata in costume	47
+Eiko	Eiko	47
+眉の細い水着女性	眉の細い水着女性	47
+Novice Pick-Up Artist	Donnaiolo in erba	47
+カロリーヌ	カロリーヌ	46
+Male Host	Presentatore	46
+(SE)秀尽学園生徒	(SE)秀尽学園生徒	46
+Energetic Student	Studentessa vivace	46
+Rookie Station Attendant	Addetto della stazione in erba	46
+Dog-Loving Girl	Ragazzina amante dei cani	46
+Done-Up Woman in a Swimsuit	Donna truccata in costume	45
+Okumura	Okumura	45
+Tired-Looking Student	Studente dall'aria stanca	45
+化粧が濃い水着女性	化粧が濃い水着女性	45
+Gentle-Looking Mother	Madre dall'aspetto gentile	45
+Rebellious Grade Schooler	Scolaretto ribelle	45
+Julian	Julian	44
+Protesting Man	Contestatore	44
+奥村 春	奥村 春	43
+三島	三島	43
+Shibusawa	Shibusawa	42
+Stylish Male Student	Studente elegante	42
+Innocent Grade Schooler	Scolaretto ingenuo	42
+Angel	Angel	41
+Earnest Office Worker	Impiegato onesto	41
+武見 妙	武見 妙	41
+Kind Faculty Member	Docente gentile	41
+Plump Man	Uomo paffuto	41
+Middle-Aged Lady	Signora di mezza età	40
+新島 冴	新島 冴	40
+Sullen Office Worker	Impiegato accigliato	40
+Fishing Pond Attendant	Addetto del laghetto di pesca	39
+Arrogant Housewife	Casalinga arrogante	39
+Adorable Woman	Donna deliziosa	39
+Intense Soccer Player	Calciatore brusco	39
+Kamoshida...?	Kamoshida...?	38
+ジュスティーヌ	ジュスティーヌ	38
+Glamorous Girl in a Swimsuit	Ragazza affascinante in costume	38
+Mika	Mika	38
+グラマラスな水着女性	グラマラスな水着女性	38
+Elderly Office Worker	Impiegato anziano	38
+Partying College Student	Studente universitario festaiolo	38
+Patient	Paziente	38
+Holy Grail	Santo Graal	37
+内気そうな水着女性	内気そうな水着女性	37
+Brown-Haired Student	Studentessa dai capelli castani	36
+Man's Voice	Voce maschile	36
+Takakura	Takakura	36
+Beautiful Maid	Maid splendida	36
+Sad Old Man	Vecchietto triste	36
+(SE)モルガナ	(SE)モルガナ	35
+Timid Woman in a Swimsuit	Donna timida in costume	35
+斑目 市太郎	斑目 市太郎	35
+Imp	Folletto	35
+Refined Male Student	Studente raffinato	35
+Deep-Voiced Woman	Donna dalla voce profonda	35
+Guidance Voice	Voce guida	35
+(SE)坂本 竜司	(SE)坂本 竜司	34
+(SE)高巻 ¸	(SE)高巻 ¸	34
+Nakaoka	Nakaoka	34
+Calm Student	Studentessa tranquilla	34
+Osagiri	Osagiri	34
+Easygoing Shujin Girl	Ragazza della Shujin alla mano	34
+Sake Reporter	Sommelier del sake	34
+Aproned Man	Uomo col grembiule	34
+ディーラー	ディーラー	34
+鴨志田 卓	鴨志田 卓	33
+Interviewer	Intervistatrice	33
+Pundit	Opinionista	33
+Sexy Woman in a Swimsuit	Donna sexy in costume	33
+Foreign Girl in a Swimsuit	Ragazza straniera in costume	33
+通信の声	通信の声	33
+水着の外国人ギャル	水着の外国人ギャル	33
+Suspicious Man	Uomo sospetto	33
+Serious-Looking Lawyer	Avvocato serioso	33
+Masked Guest	Ospite mascherato	33
+Elderly Male Customer	Cliente anziano	32
+校長	校長	32
+Stocky Man	Uomo tarchiato	32
+Announcement	Avviso	32
+Rural Young Man	Ragazzo di campagna	32
+Kichijoji-Native Boy	Ragazzo di Kichijoji	32
+Kichijoji-Native Girl	Ragazza di Kichijoji	32
+Sharp Lawyer	Avvocato in gamba	32
+DJ	DJ	32
+Manager	Manager	31
+Iida	Iida	31
+Takeishi	Takeishi	31
+Inquisitive Girl	Ragazza curiosa	31
+色気ある水着女性	色気ある水着女性	31
+Pretty Man	Uomo di bell'aspetto	31
+Woman in Wheelchair	Donna sulla sedia a rotelle	31
+Bartender	Barista	31
+Tall Man	Uomo alto	30
+Female Host	Presentatrice	30
+Akiyama	Akiyama	30
+Middle-Aged Receptionist	Receptionist di mezza età	30
+Veteran Pick-Up Artist	Donnaiolo esperto	30
+Gentle Male Student	Studente garbato	30
+Thin-Voiced Woman	Donna dalla voce acuta	30
+Voice	Voce	30
+Cheerful Host	Presentatore brillante	29
+Siegfried	Siegfried	28
+Elderly Female Customer	Cliente anziana	28
+Kaneshiro	Kaneshiro	28
+(SE)佐倉 双葉	(SE)佐倉 双葉	28
+Lottery Attendant	Commessa della lotteria	28
+Young Cameraman	Giovane cameraman	28
+Reserved College Student	Studente universitario riservato	28
+Innocent-Looking Woman	Donna dall'aria innocente	28
+Tanaka	Tanaka	28
+Shadow Mariko	Ombra di Mariko	27
+Black-Haired Student	Studentessa dai capelli neri	27
+(SE)喜多川 祐介	(SE)喜多川 祐介	27
+Kind Old Woman	Vecchietta gentile	27
+Female Student	Studentessa	27
+Mishima's Voice	Voce di Mishima	27
+Female Volleyball Player	Pallavolista	27
+Taxi Driver	Tassista	27
+Stylish Part-Timer	Dipendente alla moda	27
+Drunk Man	Uomo ubriaco	26
+Student Librarian	Studentessa bibliotecaria	26
+Scared Volleyball Player	Pallavolista spaventato	26
+シャドウディーラー	シャドウディーラー	26
+Guard Captain	Capitano della guardia	25
+Shadow Saeki	Ombra di Saeki	25
+Atavaka	Atavaka	25
+Agent	Agente	25
+Female Student in a Jersey	Studentessa in divisa sportiva	25
+Bothered Student	Studente infastidito	25
+Charismatic Manager	Proprietario del negozio di kimono	25
+Loud Housewife	Casalinga chiassosa	25
+Busy-Looking Young Man	Ragazzo indaffarato	25
+Shadow Fuwa	Ombra di Fuwa	24
+Shadow Chiyo	Ombra di Chiyo	24
+(SE)主人公	(SE)主人公	24
+川上先生	川上先生	24
+Shadow IT President	Ombra Presidente IT	24
+Vulgar Detective	Detective volgare	24
+Bespectacled Office Worker	Impiegato occhialuto	24
+Girl's Father	Padre della bambina	24
+Announcer	Presentatore	24
+Commentator	Commentatore	24
+Modest Housewife	Casalinga modesta	24
+Young Businessman	Giovane uomo d'affari	24
+Burly Officer	Agente robusto	24
+Shadow Amai	Ombra di Amai	23
+Wakaba	Wakaba	23
+Train Monitor	Monitor del treno	23
+Shadow Former Noble	Ombra Ex nobile	23
+奥村 邦和	奥村 邦和	23
+Rumi	Rumi	23
+Middle-Aged Office Worker	Impiegato di mezza età	23
+Male Student	Studente	23
+Troubled Woman	Donna inquieta	23
+Tsuda	Tsuda	23
+Chief	Capo	23
+Benzo	Benzo	23
+Cheerful Female Employee	Dipendente allegra	23
+Game Show Host	Presentatore del game show	23
+Arsène	Arsène	22
+Shadow Aino	Ombra di Aino	22
+Shadow Saburi	Ombra di Saburi	22
+Pazuzu	Pazuzu	22
+Police Detective	Detective della polizia	22
+Listless-Looking Student	Studente dall'aria svogliata	22
+Tsukasa	Tsukasa	22
+Masa	Masa	22
+Languid Doctor	Dottoressa flemmatica	22
+Shadow in a Lab Coat	Ombra con camice	22
+Unfriendly Officer	Agente scortese	22
+Assertive Volleyball Player	Pallavolista risoluto	22
+Timid-Looking Female Student	Studentessa dall'aria timida	22
+Trendsetting Mom	Madre minimalista	22
+Well-Behaved Student	Studente educato	21
+(SE)新島 真	(SE)新島 真	21
+TV Reporter	Reporter	21
+First-Year Volleyball Player	Pallavolista del primo anno	21
+Shinichi Yoshizawa	Shinichi Yoshizawa	21
+Ikeda-senpai	Ikeda-senpai	21
+丸喜 拓人	丸喜 拓人	21
+Debug	Debug	21
+Haru's Fiancé	Fidanzato di Haru	20
+Older Detective	Detective anziano	20
+イゴール	イゴール	20
+Vice Principal	Vicepreside	20
+Cheerful Elderly Man	Anziano allegro	20
+The King	Il Re	20
+ガラの—い少年	ガラの—い少年	20
+for debug	for debug	20
+酔っ払った男	酔っ払った男	20
+Street Orator	Oratore di strada	20
+Injured Female Student	Studentessa infortunata	20
+Covetous Man	Uomo avido	20
+Shadow Attendant	Custode Ombra	20
+Shadow Oi	Ombra di Oi	19
+謎の声	謎の声	19
+Shinya's Mother	Madre di Shinya	19
+Reporter	Reporter	19
+Mild-Mannered Dad	Padre gentile	19
+Show-Biz Veteran	Veterano dello show-business	19
+Young Woman	Giovane donna	18
+Host	Presentatore	18
+(SE)明智 吾郎	(SE)明智 吾郎	18
+Shadow TV President	Ombra del Presidente della TV	18
+Calm Priest	Prete tranquillo	18
+Shrimp Stand Owner	Venditore di gamberi	18
+Woman Pushing Promotion	Promoter insistente	18
+Fast-Talking Man	Uomo dalla parlantina sciolta	18
+Armored Soldier	Soldato in armatura	17
+川上 貞代	川上 貞代	17
+ラヴェンツァ	ラヴェンツァ	17
+Flustered Gamer	Gamer agitato	17
+Thin-Browed Student	Studentessa dall'aspetto curato	17
+Diligent Office Worker	Impiegato diligente	17
+Bobbed-Hair Girl	Bambina con i capelli corti	17
+Gentle Old Man	Anziano gentile	17
+Casual Young Man	Ragazzo disinvolto	17
+Play-by-play Announce	Telecronaca	17
+Security Shadow	Ombra Agente della security	16
+Lavenza's Voice	Voce di Lavenza	16
+Shadow Nakanohara	Ombra di Nakanohara	16
+Shadow Politician	Ombra di politico	16
+Shadow Cleaner	Ombra dello Spazzino	16
+Cognitive Akechi	Akechi cognitivo	16
+Student with Ribbon in Hair	Studentessa con un fiocco tra i capelli	16
+Timid Man	Uomo timido	16
+Takekuma	Takekuma	16
+Shadow	Ombra	16
+Duck-Faced Student	Studentessa smorfiosa	16
+ATM Human	ATM umano	16
+Bespectacled Taxi Driver	Tassista occhialuto	16
+Foodie Girl	Ragazza dal palato fine	16
+Young Male Customer	Giovane cliente	16
+Young Man in Suit	Ragazzo in giacca e cravatta	16
+Tired Housewife	Casalinga stanca	16
+Gentle-Faced Monk	Monaco dall'aspetto gentile	16
+Male Reporter	Reporter	16
+Shadow Fukurai	Ombra di Fukurai	15
+カメラをさげた女性	カメラをさげた女性	15
+♀麗な女性(女検事)	♀麗な女性(女検事)	15
+Male Pedestrian	Pedone	15
+Patrolling Officer	Agente di pattuglia	15
+Beauty Thief	Splendida Ladra	15
+(SE)奥村 春	(SE)奥村 春	15
+Young Man	Ragazzo	15
+Yokoda	Yokoda	15
+Chairman Fukurai	Presidente Fukurai	15
+Carefree Female Student	Studentessa spensierata	15
+Daisuke Takanashi	Daisuke Takanashi	15
+Lazy Dog	Cane pigro	15
+Sharp Detective	Detective perspicace	15
+(SE)シャドウ獅童	(SE)シャドウ獅童	14
+Cendrillon	Cenerentola	14
+Beguiling Girl	Ragazza seducente	14
+ヒゲの濃い女性?	ヒゲの濃い女性?	14
+Strange Creature	Strana creatura	14
+(SE)新島 冴	(SE)新島 冴	14
+Makoto's Voice	Voce di Makoto	14
+Nice Detective	Detective gentile	14
+高蔵副社長	高蔵副社長	14
+Man Wearing Hat	Uomo con il cappello	14
+渋沢	渋沢	14
+Server	Cameriere	14
+Casually Dressed Man	Uomo in abiti casual	14
+Information Desk Lady	Signora del banco informazioni	14
+Glaring Third-Year	Studente del terzo anno adirato	14
+Agent Suit	Agente in completo	14
+Transient Man	Passante	14
+Young Female Customer	Giovane cliente	14
+Composed Man	Uomo pacato	14
+Extremely Vulgar Man	Uomo molto volgare	14
+Waiter	Cameriere	14
+How to Play Darts	Come giocare a freccette	14
+Shadow Nejima	Ombra di Nejima	13
+Corporobo	Servobot	13
+Haughty Regular	Habitué arrogante	13
+Nakanohara	Nakanohara	13
+Female Pedestrian	Pedone	13
+Pierced Man	Uomo con piercing	13
+(SE)佐倉 惣治郎	(SE)佐倉 惣治郎	13
+Old Gentleman	Gentiluomo anziano	13
+Cameraman	Fotografo	13
+Defiant Boy	Ragazzo sprezzante	13
+Taihei	Taihei	13
+Matoba	Matoba	13
+謎の生き物	謎の生き物	13
+デバッグ	デバッグ	13
+Miserable Businessman	Uomo d'affari infelice	13
+Angry Gamer	Gamer arrabbiato	13
+Ring Announcer	Presentatore	13
+Reserved Man	Uomo riservato	13
+Fanatical Man	Uomo ossessionato	13
+Hitoe Takeishi	Hitoe Takeishi	13
+Keisuke	Keisuke	13
+Handsome Student	Studente affascinante	13
+Gossip-Loving Woman	Amante del pettegolezzo	13
+Narrator	Commentatore	13
+Play-by-play Announcer	Telecronista	13
+Rental Shop Worker	Negoziante del videonoleggio	13
+Guard Shadow	Guardia Ombra	12
+Shadow Ono	Ombra di Ono	12
+Shadow Minamoto	Ombra di Minamoto	12
+Mysterious Girl	Ragazza misteriosa	12
+芳♀ すみれ	芳♀ すみれ	12
+Cute Announcer	Presentatrice carina	12
+(SE)女の声2	(SE)女の声2	12
+Woman's Voice	Voce femminile	12
+Young Man's Voice	Voce di ragazzo	12
+三島 由輝	三島 由輝	12
+企業のマネージャー	企業のマネージャー	12
+Energetic Guy	Ragazzo energico	12
+History	Storia	12
+運命 テラー	運命 テラー	12
+Alya	Alya	12
+Secondhand Clothes Employee	Commesso del negozio di vestiti usati	12
+Secondhand Shop Owner	Gestore del negozio dell'usato	12
+Male Student in a Jersey	Studente in divisa sportiva	12
+Not-So-Modest Housewife	Casalinga non così modesta	12
+Drab Man	Uomo scialbo	12
+Radio Announcer	Speaker radiofonico	12
+Military Buff	Patito di articoli militari	12
+Pro Shogi Player	Giocatore di shogi professionista	12
+Lawyer	Avvocato	12
+Shadow Makigami	Ombra di Makigami	11
+Shadow Mr. Takase	Ombra del signor Takase	11
+Shadow Kagami	Ombra di Kagami	11
+Mission Occurrence!	Missione disponibile!	11
+Rumor-Loving Student	Studente pettegolo	11
+(SE)獅童 正義	(SE)獅童 正義	11
+Well-Behaved Girl	Ragazza educata	11
+Interrogation Room Guard	Guardia della sala interrogatori	11
+Psychiatrist	Psichiatra	11
+Young Woman's Voice	Voce di giovane donna	11
+(SE)Ü同	(SE)Ü同	11
+調子のいいMC	調子のいいMC	11
+Professor	Professore	11
+Studly Guy	Tipo muscoloso	11
+Oyamada	Oyamada	11
+Takase's Male Relative	Parente di Takase	11
+Priest	Prete	11
+Math	Matematica	11
+Drunk Regular	Cliente abituale ubriaco	11
+Talkative MC	Presentatore loquace	11
+Waitress	Cameriera	11
+Female Guest	Donna	11
+Game Shop Employee	Commesso del negozio di videogiochi	11
+Nishiyama	Nishiyama	11
+Anji Fuwa	Yasushi Fuwa	11
+Talkative Old Man	Vecchietto loquace	11
+Sporty Man	Uomo sportivo	11
+Adam Kadmon	Adam Kadmon	10
+Familiar Voice	Voce familiare	10
+鴨志田	鴨志田	10
+Exhibit Staff	Personale della mostra	10
+Struggling Woman	Donna in difficoltà	10
+Suspiciously Sleazy Guy	Tipo squallido	10
+(SE)女の声1	(SE)女の声1	10
+Shadow Sae's Voice	Voce dell'Ombra di Sae	10
+Proxy SIU Director	Direttore dell'UIS delegato	10
+Boy in White	Bambino vestito di bianco	10
+Excited Girl	Ragazza entusiasta	10
+Thuggish Man	Uomo losco	10
+Arrogant Officer	Agente arrogante	10
+Sick Girl	Bambina malata	10
+Arcade Spectator	Spettatore	10
+Quiet Boy	Ragazzino tranquillo	10
+Shadow Mishima	Ombra di Mishima	10
+Yoshida Detractor	Detrattore di Yoshida	10
+English	Inglese	10
+Social Studies	Scienze sociali	10
+国語の川上	国語の川上	10
+太陽 総理	太陽 総理	10
+Woman Wearing a Suit	Donna in abito elegante	10
+Students	Studenti	10
+Dispassionate Student	Studente razionale	10
+嫌がっている女性	嫌がっている女性	10
+Cat	Gatto	10
+Showai Shigeta	Showai Shigeta	10
+Brown-Haired Male Student	Studente dai capelli castani	10
+Refreshing Man	Uomo interessante	10
+Yasuo Jochi	Yasuo Jochi	10
+Saving	Salvare	10
+Color Commentator	Aiuto cronista	10
+Shadow Shimizu	Ombra di Shimizu	10
+Shadow Asakura	Ombra di Asakura	10
+Shadow Odo	Ombra di Odo	10
+Shadow Kishi	Ombra di Kishi	10
+Chief Clerk Robot	Robot capufficio	9
+Shadow Arihara	Ombra di Arihara	9
+Summary	Riassunto	9
+宅配業者	宅配業者	9
+Innocent Girl	Bambina ingenua	9
+おどおどした秀尽生徒	おどおどした秀尽生徒	9
+Kaneshiro's Voice	Voce di Kaneshiro	9
+(SE)生徒たちの声	(SE)生徒たちの声	9
+God of Control	Dio del Controllo	9
+Middle-Aged Teacher	Insegnante di mezza età	9
+School PA	Altoparlanti della scuola	9
+川鍋	川鍋	9
+女	女	9
+Futaba's Uncle	Zio di Futaba	9
+Fellow Teacher	Collega insegnante	9
+Yamauchi	Yamauchi	9
+Office Lady	Impiegata	9
+Old Lady	Signora anziana	9
+統制の神	統制の神	9
+男子生徒	男子生徒	9
+謎の声(アルセーヌ)	謎の声(アルセーヌ)	9
+カモシダシャドウ	カモシダシャドウ	9
+合体ボーナス	合体ボーナス	9
+新藤 Ü二三	新藤 Ü二三	9
+Man Wearing a Suit	Uomo in abito elegante	9
+Octavius	Octavius	9
+Phoneternum	Telefocronico	9
+Male Guest	Uomo	9
+Timid Shujin Student	Studente della Shujin timido	9
+Tomoko Kamata	Tomoko Kamata	9
+Commercial	Pubblicità	9
+Shadow Takanashi	Ombra di Takanashi	9
+Shadow Mogami	Ombra di Mogami	9
+Shadow Sakoda	Ombra di Sakoda	9
+Shadow Kiritani	Ombra di Kiritani	9
+Shadow Akitsu	Ombra di Akitsu	9
+Shadow Wakasa	Ombra di Wakasa	9
+The First Heist: Kamoshida	Il primo colpo: Kamoshida	9
+The Final Heist	L'ultimo colpo	9
+Return from Ruin, Part 2	La risalita, parte 2	9
+Taking Back Reality	Riprendersi la realtà	9
+Shadow Mr. Magario	Ombra del signor Magario	8
+Shadow Mrs. Magario	Ombra della signora Magario	8
+Shadow Iwai	Ombra di Iwai	8
+小西 沙紀	小西 沙紀	8
+Unknown Voice	Voce sconosciuta	8
+(SE)男の声2	(SE)男の声2	8
+Businessman	Uomo d'affari	8
+Sae's Voice	Voce di Sae	8
+Milady	Milady	8
+Student Maid	Maid studentessa	8
+Chief Detective	Detective capo	8
+Timid Female Student	Studentessa timida	8
+Slimy Middle-Aged Man	Uomo di mezza età viscido	8
+Middle-Aged Man	Signore di mezza età	8
+Takase's Female Relative	Parente di Takase	8
+Kawakami's Voice	Voce di Kawakami	8
+Loud Spectator	Spettatore chiassoso	8
+大宅 Ü子	大宅 Ü子	8
+Narration	Narratore	8
+Scrapeternum	Ferrocronico	8
+Red Eagle	Red Eagle	8
+Florist	Fiorista	8
+Parcel Deliveryman	Uomo delle consegne	8
+Shadow Bunny	Coniglietta Ombra	8
+Shadow Receptionist	Receptionist Ombra	8
+How to Save	Come salvare	8
+Punk-Rock Woman	Donna punk-rock	8
+TV	TV	8
+Bookstore Owner	Libraio	8
+Hard-Faced Man	Uomo impassibile	8
+Sakoda	Sakoda	8
+Arrogant Volleyball Player	Pallavolista arrogante	8
+Kuroko Hara	Kuroko Hara	8
+Apathetic Student	Studente apatico	8
+Student Athlete in a Jersey	Studente atleta in divisa sportiva	8
+Exhausted Boyfriend	Fidanzato esausto	8
+Enthralled Woman	Donna ammaliata	8
+Yusei Arita	Yusei Arita	8
+Fearful Old Man	Vecchietto timoroso	8
+Security Guard Shadow	Ombra Guardia della security	8
+Shadow Naguri	Ombra di Naguri	8
+Shadow Honjo	Ombra di Honjo	8
+Assist Commands	Comandi assistenza	8
+The Second Heist: Madarame	Il secondo colpo: Madarame	8
+The Fourth Heist: Futaba	Il quarto colpo: Futaba	8
+The Fifth Heist: Okumura	Il quinto colpo: Okumura	8
+A World in Peril	Un mondo in pericolo	8
+The End of the Phantom Thieves...?	La fine dei Ladri Fantasma...?	8
+Cognitive Haru Okumura	Haru Okumura cognitiva	7
+いかつい警察官	いかつい警察官	7
+Counselor	Supervisore	7
+Ryuji's Voice	Voce di Ryuji	7
+(SE)男の声1	(SE)男の声1	7
+Well-Dressed Man	Uomo ben vestito	7
+Akechi's Voice	Voce di Akechi	7
+Agent Leader	Agente capo	7
+Researcher	Ricercatore	7
+Investigator	Detective	7
+Knowledgeable Employee	Impiegato informato	7
+Serious-Looking Student	Studente serioso	7
+Patrolman in Lab Coat	Guardia con camice	7
+Girl with Hair in Bun	Ragazza con i capelli raccolti	7
+??? Yoshizawa	??? Yoshizawa	7
+Young Office Worker	Giovane impiegato	7
+Rumor-Loving Girl	Ragazza pettegola	7
+Policeman	Poliziotto	7
+Grim-Faced Man	Uomo dall'espressione cupa	7
+Short-Haired High Schooler	Studente dai capelli corti	7
+Yuuta	Yuuta	7
+ペルソナ進化(仮)	ペルソナ進化(仮)	7
+Protagonist	Protagonista	7
+桜庭 志乃	桜庭 志乃	7
+Supermarket Employee	Commesso del supermercato	7
+Trailing Guard Shadow	Guardia Ombra all'inseguimento	7
+Leading Guard Shadow	Guardia Ombra al comando	7
+Cautious Shadow	Ombra prudente	7
+Sadao Hashisato	Sadao Hashisato	7
+Young Homeless Man	Giovane senzatetto	7
+Muneo Horiguchi	Muneo Horiguchi	7
+Troubled Housewife	Casalinga preoccupata	7
+Megumi Hoshii	Megumi Hoshii	7
+Vulgar Young Man	Ragazzo volgare	7
+Charismatic Pick-up Artist	Donnaiolo carismatico	7
+Chubby Male Student	Studente paffuto	7
+Younger Female Teacher	Insegnante giovane	7
+Ryota Tennou	Ryota Tennou	7
+Passionate Gamer	Gamer appassionato	7
+Tidy Old Man	Vecchietto dall'aspetto curato	7
+Tabby Cat	Gatto tigrato	7
+Dedicated Woman	Donna riservata	7
+Factory Announcement	Avviso della fabbrica	7
+カジノ客(女)	カジノ客(女)	7
+Shadow Tsuboi	Ombra di Tsuboi	7
+Baton Pass	Staffetta	7
+The Third Heist: Kaneshiro	Il terzo colpo: Kaneshiro	7
+ナビ(通信)	ナビ(通信)	6
+Shadow Amasaki	Ombra di Amasaki	6
+Shadow Mrs. Takase	Ombra della signora Takase	6
+Boyish Voice	Voce da ragazzo	6
+Businesswoman	Donna d'affari	6
+PE Teacher	Insegnante di Educazione Fisica	6
+(SE)女子生徒C	(SE)女子生徒C	6
+Excited Male Student	Studente entusiasta	6
+(SE)痩せた女子生徒	(SE)痩せた女子生徒	6
+Distinguished Man	Uomo raffinato	6
+Unforeseen Boy	Ragazzo inatteso	6
+Thin Policeman	Poliziotto magro	6
+調子に乗った秀尽生徒	調子に乗った秀尽生徒	6
+Employee	Dipendente	6
+Shadow's Voice	Voce dell'Ombra	6
+Excited Student	Studente entusiasta	6
+Young Officer	Giovane agente	6
+Police Director	Capo della polizia	6
+TV Interviewer	Intervistatore televisivo	6
+Young Shido Lackey	Giovane lacchè di Shido	6
+Shido-Leaning Legislator	Legislatore dalla parte di Shido	6
+Guard	Guardia	6
+Igor?	Igor?	6
+Rumor-Loving Employee	Impiegato pettegolo	6
+Sleepy Student	Studente assonnato	6
+Mature Third-Year	Studentessa del terzo anno matura	6
+(SE)芳♀ かすみ	(SE)芳♀ かすみ	6
+元気な局アナ	元気な局アナ	6
+師匠を名乗る男	師匠を名乗る男	6
+Laid-Back College Student	Studente universitario rilassato	6
+Glasses-Wearing Worker	Impiegato con occhiali	6
+Fad-Following Girl	Ragazza modaiola	6
+Mild-Mannered Investigator	Investigatore mite	6
+Agency Employee	Impiegato dell'agenzia	6
+(Phone) Kawakami	Kawakami (al telefono)	6
+Reserved Boy	Ragazzo riservato	6
+Thin-Browed High Schooler	Studente dall'aspetto curato	6
+Man Called Shibusawa	Uomo di nome Shibusawa	6
+Man in Relationship	Uomo con una relazione	6
+Japanese	Giapponese	6
+Intimidating Male Voice	Voce maschile minacciosa	6
+御船 千早	御船 千早	6
+Bright Announcer	Annunciatrice brillante	6
+石田 ルウ	石田 ルウ	6
+Man in a White Coat	Uomo con cappotto bianco	6
+Hard-Boiled Officer	Agente dalla scorza dura	6
+Alligater	Alligater	6
+Artie Lury	Artie Lury	6
+Aberrant	Aberrante	6
+Energetic Businessman	Uomo d'affari vivace	6
+Bookstore Employee	Commesso della libreria	6
+Lady at School Store	Signora del negozio scolastico	6
+Fried Food Shop Staff	Personale della friggitoria	6
+Madarame's Voice	Voce di Madarame	6
+Transmission Voice	Messaggio vocale	6
+Polite Announcement	Annuncio educato	6
+Friendly Voice	Voce amichevole	6
+Electronic Interface	Interfaccia elettronica	6
+茶髪の男子生徒	茶髪の男子生徒	6
+Station Attendant	Addetto della stazione	6
+Late Middle-Aged Man	Uomo di mezza età	6
+Kindly Officer	Agente cordiale	6
+Male Volleyball Player	Pallavolista	6
+Carefree Kosei Student	Studente della Kosei spensierato	6
+Cocky Shujin Student	Studente della Shujin impertinente	6
+日に焼けた男性	日に焼けた男性	6
+サングラスの女性	サングラスの女性	6
+Friendly Promoter	Promoter cordiale	6
+Irritated Promoter	Promoter irritato	6
+Out-of-Breath Boy	Ragazzo con il fiatone	6
+Nene Otsubo	Nene Otsubo	6
+Sachiko Kuwai	Sachiko Kuwai	6
+Daichi Nakamura	Daichi Nakamura	6
+Female Office Worker	Impiegata	6
+Street Vendor	Venditore ambulante	6
+Scared Woman	Donna spaventata	6
+Keiko Shiratori	Keiko Shiratori	6
+Shinsuke Kishi	Shinsuke Kishi	6
+Yoshimori Sakoda	Yoshimori Sakoda	6
+Creepy Female Student	Studentessa inquietante	6
+Blond-Haired Male Student	Studente dai capelli biondi	6
+Listless Office Worker	Impiegato svogliato	6
+Man in Sunglasses	Uomo con gli occhiali da sole	6
+Brave Child	Bambino coraggioso	6
+Strong-Willed Man	Uomo determinato	6
+Panelist	Partecipante	6
+Note from Sojiro	Nota di Sojiro	6
+Shadow Jochi	Ombra di Jochi	6
+Shadow Tsuda	Ombra di Tsuda	6
+Shadow Oyamada	Ombra di Oyamada	6
+Phone	Telefono	6
+Ailments	Alterazioni	6
+Special Orders	Ordini speciali	6
+Return from Ruin, Part 1	La risalita, parte 1	6
+The Seventh Heist: Shido	Il settimo colpo: Shido	6
+Back to Normal...?	Ritorno alla normalità?	6
+詩	詩	5
+(通信)ナビ	(通信)ナビ	5
+(SE)川上 貞代	(SE)川上 貞代	5
+(SE)ロングの女子生徒	(SE)ロングの女子生徒	5
+(SE)チャラい男子生徒	(SE)チャラい男子生徒	5
+Tall Student	Studentessa alta	5
+Dignified Student	Studentessa dall'aria solenne	5
+Male Council Member	Membro del consiglio	5
+Female Council Member	Membro del consiglio	5
+PR Woman	PR donna	5
+Bossy AD	Assistente alla regia prepotente	5
+Veteran AD	Assistente alla regia esperto	5
+巡回中の警察官	巡回中の警察官	5
+Calm Journalist	Giornalista mite	5
+Frightened Student	Studente spaventato	5
+Caroline & Justine	Caroline e Justine	5
+Gaudy Young Man	Giovane rozzo	5
+Secretary	Segretario	5
+Brown-Haired Man	Uomo dai capelli castani	5
+Male Teacher with Glasses	Insegnante con gli occhiali	5
+(SE)丸喜 拓人	(SE)丸喜 拓人	5
+Voice from Intercom	Voce sull'interfono	5
+(SE)女性たち	(SE)女性たち	5
+Shallow College Student	Studente universitario superficiale	5
+Uneasy Girl	Ragazza a disagio	5
+Gaudy Customer	Cliente rozza	5
+Uptight Investigator	Investigatrice intransigente	5
+Doctor's Voice	Voce della dottoressa	5
+Kind Mother	Madre affettuosa	5
+Persistent Male Fan	Fan insistente	5
+(SE)話を聞く生徒たち	(SE)話を聞く生徒たち	5
+Fad-Following Woman	Donna modaiola	5
+Woman in Relationship	Donna con una relazione	5
+Science	Scienze	5
+Friendly Shopkeeper	Negoziante cordiale	5
+謎の声(ラヴェンツァ)	謎の声(ラヴェンツァ)	5
+Phantom Thief Alibaba	Ladro Fantasma Alibaba	5
+ミーハーな女子	ミーハーな女子	5
+スーツ姿の男性	スーツ姿の男性	5
+Female Shop Worker	Negoziante	5
+Nurse	Infermiera	5
+Aggressive Shadow	Ombra aggressiva	5
+ERROR	ERROR	5
+Convenience Store Clerk	Commessa del convenience store	5
+Muhen	Muhen	5
+Fortune Teller	Veggente	5
+Late Middle-Aged Teacher	Insegnante di mezza età	5
+Irritated Female Student	Studentessa irritata	5
+Enthusiastic Female Student	Studentessa entusiasta	5
+Scared Female Student	Studentessa spaventata	5
+Apathetic Man	Uomo apatico	5
+Female Kosei Student	Studentessa della Kosei	5
+Light-Hearted Promoter	Promoter spensierato	5
+Timid New-Hire	Neoassunto timido	5
+Irritated Mother	Madre irritata	5
+Seiji Kanemoto	Seiji Kanemoto	5
+Elderly Ex-Station Attendant	Ex impiegato della stazione anziano	5
+Lively Shop Worker	Negoziante vivace	5
+Reserved Husband	Marito riservato	5
+Distressed Female Student	Studentessa stressata	5
+Glib Male Student	Studente superficiale	5
+Friendly Female Student	Studentessa socievole	5
+Soft-Spoken Male Student	Studente dal tono pacato	5
+Energetic Housewife	Casalinga energica	5
+Shiro Asakura	Shiro Asakura	5
+Passing Office Worker	Impiegato di passaggio	5
+Yoshihito Wakasa	Yoshihito Wakasa	5
+Kazuo Tsuboi	Kazuo Tsuboi	5
+Confident-Looking Woman	Donna dall'aria sicura	5
+Bright Woman	Donna brillante	5
+Happy-Looking Woman	Donna dall'aria felice	5
+Play-By-Play Announcer	Telecronista	5
+シャドウバニー	シャドウバニー	5
+Shadow Togo	Ombra di Togo	5
+Shadow Isshiki	Ombra di Isshiki	5
+Shadow Yatagai	Ombra di Yatagai	5
+Hisashi Ushiwata	Hisashi Ushiwata	5
+Shadow Tamako	Ombra di Tamako	5
+Drink Vendor	Commessa del chiosco delle bevande	5
+Disaster Shadows	Ombre sciagura	5
+Baton Pass Rank	Rango Staffetta	5
+Challenge Battle	Battaglie sfida	5
+Quick Travel	Viaggio veloce	5
+Cocktails at the Jazz Club	Cocktail al Jazz Club	5
+Waiting Rooms	Sale d'attesa	5
+Cognition Changes in Mementos	Cambi di cognizione nei Memento	5
+Chaînés Hook	Gancio a catena	5
+Dark Clouds Gather	Cieli neri	5
+Cognitive Yuuki Mishima	Yuuki Mishima cognitivo	4
+Cognitive Shiho Suzui	Shiho Suzui cognitiva	4
+Beast That Rules the Palace	La bestia del palazzo	4
+(SE)仲間たちの悲鳴	(SE)仲間たちの悲鳴	4
+Request Received!	Richiesta ricevuta!	4
+Mean-Looking Girl	Ragazza dall'aria perfida	4
+Peculiar Old Man	Anziano bizzarro	4
+Navigation Voice	Voce del Navigatore	4
+Aggressive Officer	Agente prepotente	4
+初老の男性教師	初老の男性教師	4
+(SE)女子生徒D	(SE)女子生徒D	4
+Bored Male Student	Studente annoiato	4
+(SE)男子生徒B	(SE)男子生徒B	4
+Teacher in a Suit	Insegnante con completo	4
+Long-Haired Student	Studentessa dai capelli lunghi	4
+Pleasant Boy	Ragazzo affabile	4
+Loud Student	Studentessa chiassosa	4
+Ann's Voice	Voce di Ann	4
+Lighthearted Scout	Talent scout spensierato	4
+Girl	Ragazza	4
+Deli Worker	Dipendente del negozio di alimentari	4
+Sojiro's Voice	Voce di Sojiro	4
+Cognitive Wakaba	Wakaba cognitiva	4
+Woman in a Swimsuit	Donna in costume da bagno	4
+Deep Voice	Voce profonda	4
+Wealthy-Looking Man	Uomo altezzoso	4
+Tired Investigator	Investigatore stanco	4
+Overbearing Detective	Detective prepotente	4
+(SE)講演会に来た人々	(SE)講演会に来た人々	4
+Bodyguard	Guardia del corpo	4
+Middle-Aged Man in a Suit	Uomo di mezza età con completo	4
+Election Strategist	Stratega elettorale	4
+(SE)聖杯	(SE)聖杯	4
+Bizarre Old Man	Anziano strampalato	4
+Apocalyptic Guide	Condottiero dell'Apocalisse	4
+Brown-Haired Young Man	Ragazzo dai capelli castani	4
+Stern Man	Uomo severo	4
+Stern Detective	Detective severo	4
+男	男	4
+Woman with Glasses	Donna con occhiali	4
+Boy's Voice	Voce di ragazzo	4
+Pale Young Man	Ragazzo pallido	4
+News	Notiziario	4
+Dull Student	Studente apatico	4
+Athletic Student	Studente atletico	4
+Optimistic Third-Year	Studente del terzo anno ottimista	4
+Hungry Student	Studentessa affamata	4
+Anxious Student	Studente ansioso	4
+Sleepy-Looking Guy	Ragazzo assonnato	4
+Languid Girl	Ragazza languida	4
+Bored-Looking Student	Studente dall'aria annoiata	4
+Phanboy	Phanboy	4
+Procrastinating Girl	Ragazza che tergiversa	4
+Photoshoot Assistant	Assistente fotografo	4
+Victoria Employee	Dipendente dell'impresa Victoria	4
+Black-Haired Female Student	Studentessa dai capelli neri	4
+Excited Woman	Donna entusiasta	4
+Hifumi's Mother	Madre di Hifumi	4
+Vicious-Looking Young Man	Ragazzo dall'aria malvagia	4
+Tohru	Tohru	4
+Man in a Flashy Outfit	Uomo in abiti sgargianti	4
+Director	Regista	4
+Black-Haired Male Student	Studente dai capelli neri	4
+Kind Woman	Donna gentile	4
+Cheerful Female Staff	Membro dello staff allegro	4
+Elite Office Worker	Impiegato di alto livello	4
+Aging Businesswoman	Donna d'affari veterana	4
+Soft-Spoken Student	Studente dal tono pacato	4
+Exhausted Professor	Professore esausto	4
+Female Doctor's Voice	Voce della dottoressa	4
+Know-It-All Young Man	Ragazzo saputello	4
+イゴール?	イゴール?	4
+真面目な男子	真面目な男子	4
+楽観的な3年生	楽観的な3年生	4
+退屈そうな学生	退屈そうな学生	4
+けだるげな学生	けだるげな学生	4
+女子生徒	女子生徒	4
+強気な巡査	強気な巡査	4
+寅之助の耐性術	寅之助の耐性術	4
+Biology	Biologia	4
+Sexy Woman	Donna sexy	4
+Doctor Mouse	Doctor Mouse	4
+Overbearing Editor	Editore prepotente	4
+Mosquiternum	Zanzacronica	4
+Convenience Store Manager	Direttore del convenience store	4
+Velvet Resident	Residente della Stanza di Velluto	4
+Bakery Employee	Commessa della panetteria	4
+PA System	Altoparlante	4
+Listless Employee	Dipendente svogliato	4
+Speakers	Altoparlanti	4
+アニメ(仮)	アニメ(仮)	4
+Smirking Woman	Donna sorridente	4
+Sincere-Looking Man	Uomo dall'aria sincera	4
+Before Infiltrating a Palace	Prima di infiltrarsi in un Palazzo	4
+TV Station President	Presidente della rete televisiva	4
+IT Company President	Presidente d'azienda IT	4
+Bar Promoter	Promoter del bar	4
+Scared Male Student	Studente spaventato	4
+Talkative Male Student	Studente loquace	4
+Loud Female Student	Studentessa chiassosa	4
+Boorish Student	Studente volgare	4
+Worried Kosei Student	Studente della Kosei preoccupato	4
+Shopper	Acquirente	4
+Fumio Akitsu	Fumio Akitsu	4
+Mission Update!	Aggiornamento missione!	4
+Man about to Cry and Sue	Uomo in procinto di fare causa	4
+Serious Station Attendant	Addetto della stazione serioso	4
+Fed-Up Shop Manager	Gestore scocciato	4
+Bored Young Man	Ragazzo annoiato	4
+Shocked Student	Studente scioccato	4
+Yumeko Mogami	Yumeko Mogami	4
+Bespectacled Council Member	Membro del consiglio occhialuto	4
+Perplexed Volleyball Player	Pallavolista perplessa	4
+Takuro	Takuro	4
+Book-Loving Male Student	Studente amante della lettura	4
+Combative Volleyball Player	Pallavolista agguerrito	4
+Plump Student	Studente paffuto	4
+Patrolling Police Officer	Agente di pattuglia	4
+Worried Office Worker	Impiegato preoccupato	4
+Miki-chan	Miki-chan	4
+Rumor-Loving Child	Bambino curioso	4
+Happy-Looking Girl	Ragazza dall'aria felice	4
+Sweet Potato Vendor	Venditore di patate dolci	4
+Soldier's Voice	Voce di soldato	4
+敵兵士	敵兵士	4
+Shadow Futaba's Voice	Voce dell'Ombra di Futaba	4
+警備ç	警備ç	4
+Warden	Custode	4
+Shadow Oda	Ombra di Oda	4
+Burger Shop Employee	Dipendente del burger shop	4
+Changing Personas	Cambiare Persona	4
+Party Tactics	Tattiche di squadra	4
+Shadow Personalities	Personalità delle Ombre	4
+Technical Attacks	Attacchi tecnici	4
+Types of Equipment	Tipi di equipaggiamento	4
+Attribute Affinities	Affinità	4
+Fusion Alarm	Allarme delle fusioni	4
+Confidant Invitations	Inviti da parte dei Confidenti	4
+Sending Out the Calling Card	Inviare una lettera di sfida	4
+Fishing Controls Part 1	Comandi per pescare (parte 1)	4
+Duplication	Duplicazione	4
+Fishing Controls Part 2	Comandi per pescare (parte 2)	4
+Playing Darts	Giocare a freccette	4
+The Rules of Darts	Regole per giocare a freccette	4
+Rules of Darts	Regole per giocare a freccette	4
+Safe Rooms	Safe Room	4
+Hiding Behind Cover	Nascondersi dietro un riparo	4
+Hiding	Nascondersi	4
+Thieves Den	Covo dei Ladri	4
+The Beginning of It All	L'inizio di ogni cosa	4
+Henchman Shadow	Seguace Ombra	3
+(SE)群衆の声C	(SE)群衆の声C	3
+(SE)囚人シャドウの男声A	(SE)囚人シャドウの男声A	3
+(SE)囚人シャドウの女声A	(SE)囚人シャドウの女声A	3
+Warped Abyss	Abisso contorto	3
+Sraosha	Sraosha	3
+Throne	Trono	3
+Athena Picaro	Atena Picaro	3
+公®の尋問官	公®の尋問官	3
+Skull	Skull	3
+(通信)スカル	(通信)スカル	3
+SIU Director's Voice	Voce del Direttore dell'UIS	3
+Guard's Voice	Voce della guardia	3
+番兵長	番兵長	3
+Timid Officer	Agente esitante	3
+(SE)女子生徒A	(SE)女子生徒A	3
+(SE)女子生徒B	(SE)女子生徒B	3
+Panicking Teacher	Insegnante in preda al panico	3
+女子生徒A	女子生徒A	3
+Mysterious Man	Uomo misterioso	3
+(SE)清楚な女子生徒	(SE)清楚な女子生徒	3
+(SE)地味な男子生徒	(SE)地味な男子生徒	3
+(SE)背の低い女子生徒	(SE)背の低い女子生徒	3
+Concerned Student	Studente preoccupato	3
+Casually-Dressed Student	Studente in abiti casual	3
+Female Student's Voice	Voce di una studentessa	3
+仮	仮	3
+Short-Haired Student	Studentessa dai capelli corti	3
+Urine-Filled Student	Studente dalla vescica piena	3
+Ever-Late Student	Studente in perenne ritardo	3
+(SE)シャドウ斑目	(SE)シャドウ斑目	3
+(SE)特捜部長	(SE)特捜部長	3
+Officer with Sunglasses	Agente con occhiali da sole	3
+Burly Policeman	Poliziotto robusto	3
+Male Player	Giocatore	3
+Alert Officer	Agente attento	3
+Haughty Man	Uomo altezzoso	3
+謎の声(ネクロノミコン)	謎の声(ネクロノミコン)	3
+Man in a Swimsuit	Uomo in costume da bagno	3
+Pretentious Man	Uomo presuntuoso	3
+(SE)黒い物体	(SE)黒い物体	3
+Prime Minister	Primo ministro	3
+Shrewd Girl	Ragazza perspicace	3
+Bespectacled Student	Studentessa occhialuta	3
+Robotic Voice	Voce robotica	3
+(SE)自動音声(♀)	(SE)自動音声(♀)	3
+(SE)イゴール	(SE)イゴール	3
+Journalist B	Giornalista B	3
+Gossiping Female Student	Studentessa pettegola	3
+Bandwagoning Student	Studentessa conformista	3
+Irritated Student	Studente irritato	3
+Pompous Male Customer	Cliente borioso	3
+Flippant Student	Studente superficiale	3
+Wise Guy Student	Studente saputello	3
+Younger Employee	Giovane impiegato	3
+Older Employee	Impiegato veterano	3
+Alibaba's Voice	Voce di Alibaba	3
+(SE)群衆	(SE)群衆	3
+Chairman-esque Voice	Voce dal tono presidenziale	3
+Politician Ooe	Deputato Ooe	3
+Former Noble's Voice	Voce dell'ex nobile	3
+(SE)TV局社長	(SE)TV局社長	3
+(SE)野次馬の声	(SE)野次馬の声	3
+Senior Shido Lackey	Lacchè di Shido esperto	3
+Private Doctor	Medico privato	3
+(SE)街頭ビジョン見物人	(SE)街頭ビジョン見物人	3
+Old Shadow Prisoner	Prigioniero Ombra anziano	3
+Godlike Voice	Voce divina	3
+Flashy Woman	Donna appariscente	3
+Easygoing Man	Uomo alla mano	3
+(SE)カロリーヌ	(SE)カロリーヌ	3
+(SE)ジュスティーヌ	(SE)ジュスティーヌ	3
+(SE)大衆	(SE)大衆	3
+(SE)大衆の声	(SE)大衆の声	3
+Young Man in a Suit	Ragazzo in giacca e cravatta	3
+Middle-Aged Businessman	Uomo d'affari di mezza età	3
+Declarer of Anguish	Messaggero del Tormento	3
+Jacket-Wearing Young Man	Ragazzo con la giacca	3
+(SE)全ç	(SE)全ç	3
+Old Woman	Anziana	3
+Third-Year Group Leader	Leader del gruppo del terzo anno	3
+Pampered Woman	Donna viziata	3
+Girl in Leotard	Ragazza con il body	3
+School Announcement	Avviso scolastico	3
+シャドウ鴨志田	シャドウ鴨志田	3
+シャドウ斑目	シャドウ斑目	3
+(SE)芳♀ 伸Ü	(SE)芳♀ 伸Ü	3
+Stadium Emcee	Presentatore dello stadio	3
+Maruki's Voice	Voce di Maruki	3
+Lighthearted Student	Studente spensierato	3
+Talkative Woman	Donna loquace	3
+Slouching Office Worker	Impiegato ingobbito	3
+Exhausted Office Worker	Impiegato esausto	3
+背広の壮年男性	背広の壮年男性	3
+Rain-Loving Student	Studente che ama la pioggia	3
+Third-Year Girl	Ragazza del terzo anno	3
+Third-Year Guy	Ragazzo del terzo anno	3
+Worried-Looking Guy	Ragazzo preoccupato	3
+Calm Girl	Ragazza tranquilla	3
+Noncommittal Guy	Ragazzo evasivo	3
+Loud Girl	Ragazza chiassosa	3
+Long-Haired Woman	Donna dai capelli lunghi	3
+Yamauchi's Voice	Voce di Yamauchi	3
+Brooding Woman	Donna pensierosa	3
+Thuggish Masa	Masa il criminale	3
+Rude Man	Uomo sgarbato	3
+Shogi Magazine Journalist	Giornalista della rivista di shogi	3
+Shogi Magazine Editor	Editore della rivista di shogi	3
+Forgetful Woman	Donna smemorata	3
+Slim Lady	Signora snella	3
+東郷 Ü二三	東郷 Ü二三	3
+Thrill Ride Passengers	Passeggeri montagne russe	3
+奇怪な顔の老人	奇怪な顔の老人	3
+公民の牛丸	公民の牛丸	3
+噂好きの女子	噂好きの女子	3
+おっとりした女子	おっとりした女子	3
+茶髪の男子	茶髪の男子	3
+黒髪の男子	黒髪の男子	3
+不®そうな男子	不®そうな男子	3
+弱気な巡査	弱気な巡査	3
+補導çA	補導çA	3
+補導çB	補導çB	3
+占い屋	占い屋	3
+Man In Gaudy Outfit	Uomo dai vestiti sgargianti	3
+Woman in Plain Outfit	Donna dall'abbigliamento sobrio	3
+Casually-Dressed Man	Uomo dall'abbigliamento informale	3
+Calm Teacher	Insegnante calmo	3
+カモシダ薬漬け作戦成功!	カモシダ薬漬け作戦成功!	3
+朱実コーポレイト	朱実コーポレイト	3
+Kiosk Attendant	Commessa del chiosco	3
+Drugstore Clerk	Farmacista	3
+Sports Store Employee	Commesso del negozio sportivo	3
+Jewelry Store Employee	Commessa della gioielleria	3
+Accessory Shop Employee	Commesso del negozio di accessori	3
+Sundries Shop Employee	Commessa del negozio di articoli vari	3
+Cosmetics Shop Clerk	Commessa del negozio di cosmetici	3
+Server Lady	Cameriera	3
+Crystal Healing Employee	Cristalloterapeuta	3
+Incense Shop Staff	Personale del negozio di incensi	3
+Grocery Clerk	Commesso del supermercato	3
+Stationery Store Employee	Dipendente della cartoleria	3
+Chinese Bun Shop Employee	Dipendente del negozio di baozi	3
+General Store Employee	Commesso dell'emporio	3
+Electronics Store Clerk	Commesso del negozio di elettronica	3
+Otaku Shop Employee	Commessa del negozio Otaku	3
+Machine Parts Store Clerk	Commesso del negozio di componenti	3
+Greeter	Usciere	3
+Arrogant Wealthy Woman	Donna ricca arrogante	3
+Haughty Wealthy Woman	Donna ricca altezzosa	3
+Fancy Girl	Ragazza elegante	3
+Haughty Subordinate	Subordinato arrogante	3
+怒り声の男性	怒り声の男性	3
+Suspicious Salesman	Venditore sospetto	3
+Man Heading to Work	Uomo che va al lavoro	3
+Insensitive Student	Studente indelicato	3
+Hushed Student	Studente cauto	3
+Sluggish Female Student	Studentessa apatica	3
+Excited Female Student	Studentessa entusiasta	3
+Apathetic Male Student	Studente apatico	3
+Agitated Volleyball Player	Pallavolista turbato	3
+Harsh Female Student	Studentessa pungente	3
+Shujin Student Heading Home	Studente della Shujin che va a casa	3
+Carefree Shujin Student	Studente della Shujin spensierato	3
+Worried Female Student	Studentessa preoccupata	3
+Talkative Female Student	Studentessa loquace	3
+Accosting Office Worker	Impiegato molesto	3
+Bewildered Station Attendant	Impiegato della stazione sbigottito	3
+Tired-Looking Office Worker	Impiegato dall'aria stanca	3
+Office Worker Heading Home	Impiegato di ritorno verso casa	3
+Patrolling Policeman	Poliziotto di pattuglia	3
+Gossiping Kosei Student	Studente della Kosei pettegolo	3
+Questioning Officer	Poliziotto che indaga	3
+Noncommittal Man	Uomo evasivo	3
+Stylish Kosei Girl	Ragazza della Kosei elegante	3
+Unfriendly Promoter	Promoter scortese	3
+Girl from Theater Group	Ragazza del gruppo teatrale	3
+Tsubakiyama	Tsubakiyama	3
+Female Student Who Likes Sweets	Studentessa amante dei dolci	3
+The Reaper	Il Mietitore	3
+An item was added to the contents below.	È stato aggiunto un oggetto ai contenuti qui sotto.	3
+Shogi-Playing Student	Studentessa giocatrice di shogi	3
+Fed-Up Housewife	Casalinga scocciata	3
+Frowning Housewife	Casalinga imbronciata	3
+Sad Daughter	Figlia triste	3
+Timid Daughter	Figlia timida	3
+Mitsumi Kure	Mitsumi Kure	3
+Muneo's Grandson	Nipote di Muneo	3
+ターゲット44	ターゲット44	3
+ターゲット46	ターゲット46	3
+Impressed Shop Manager	Gestore impressionato	3
+Sober Regular	Cliente abituale sobrio	3
+Modestly Dressed Woman	Donna dall'abbigliamento sobrio	3
+Shigeru Ooe	Shigeru Ooe	3
+Gyaru Part-Timer	Lavoratrice part time dal trucco pesante	3
+Angry Young Man	Ragazzo infuriato	3
+ターゲット37	ターゲット37	3
+Serious-Faced Woman	Donna seriosa	3
+Depressed Office Worker	Impiegato depresso	3
+ターゲット30	ターゲット30	3
+Perky Office Worker	Impiegato spensierato	3
+ターゲット43	ターゲット43	3
+Uneasy Female Student	Studentessa inquieta	3
+ターゲット20	ターゲット20	3
+Blond Student Athlete	Studente atleta biondo	3
+ターゲット34	ターゲット34	3
+Older Female Teacher	Insegnante veterana	3
+Sayuri Yoshioka	Sayuri Yoshioka	3
+Nervous Student	Studente nervoso	3
+Thin Student	Studente magro	3
+Frustrated Office Worker	Impiegato frustrato	3
+ターゲット45	ターゲット45	3
+Gorgeous Young Man	Ragazzo di bell'aspetto	3
+Foreign Tourist	Turista straniero	3
+ターゲット41	ターゲット41	3
+Dumb-Looking Punk	Teppista dallo sguardo ebete	3
+Radio Host	Presentatore radiofonico	3
+Cautious College Student	Studente universitario prudente	3
+ミッション発生!	ミッション発生!	3
+Suspect	Sospetto	3
+Lighthearted Host	Presentatore spensierato	3
+Treasure Demons	Demoni del Tesoro	3
+Terminal	Terminale	3
+ユウスケ	ユウスケ	3
+カジノ客(男)	カジノ客(男)	3
+Shadow Uchimura	Ombra di Uchimura	3
+Weaknesses and 1 More	Debolezze e 1 More	3
+Shadow Negotiation	Negoziazione con le Ombre	3
+Guarding	Guardia	3
+Using Skills	Usare le abilità	3
+Mid-Battle Party Change	Cambio dei compagni in battaglia	3
+The Thieves Guild	La Gilda dei Ladri	3
+Timing of Showtime and Combinations	Attacchi Speciali e combinazioni	3
+Traits	Tratti	3
+How to Use Showtime	Come usare lo Speciale	3
+Shadow Factorization	Fattorizzazione Ombra	3
+How to Fight in Challenge Battles	Come combattere nelle Battaglie sfida	3
+Battling Savage Enemies	Affrontare nemici feroci	3
+テクニカルランク	テクニカルランク	3
+Challenge Battle Rewards and Bonuses	Bonus e ricompense delle Battaglie sfida	3
+Challenge Battle Screen	Schermata delle Battaglie sfida	3
+Additional Technical Types	Tipi aggiuntivi di Attacco tecnico	3
+Making Use of Hangout Spots	Usare i luoghi di incontro	3
+Information from Mishima	Informazioni da Mishima	3
+Confirming Mementos Requests	Confermare le richieste dei Memento	3
+Making Infiltration Tools	Fabbricare strumenti d'infiltrazione	3
+Using the Batting Cages	Usare le gabbie di battuta	3
+Batting Cage Controls	Comandi per le gabbie di battuta	3
+Using the Fishing Pond	Usare il laghetto di pesca	3
+The Big Bang Challenge	La Big Bang Challenge	3
+What to Do Between Targets	Cosa fare tra una missione e l'altra	3
+Activity Log	Il registro delle attività	3
+Selecting a Hangout Spot	Scegliere un luogo di incontro	3
+Forming a Contract with Confidants	Siglare un contratto con i Confidenti	3
+Confidants	Confidenti	3
+Confidant Abilities	Abilità dei Confidenti	3
+What to Do Next	Cosa fare	3
+Technical Ranks	Ranghi tecnici	3
+Rotating the Camera	Ruotare la visuale	3
+Spending Time at Leblanc	Passare il tempo al Leblanc	3
+Bad Weather	Cattivo tempo	3
+Thief Assist	Complice	3
+Using the Grappling Hook	Usare il rampino	3
+Dungeon Battle Commands	Comandi di battaglia del dungeon	3
+Deviations in Mementos	Deviazioni nei Memento	3
+Will Seeds	Semi della bramosia	3
+Safe Room Healing Items	Oggetti curativi della Safe Room	3
+Palace Maker	Personalizza Covo	3
+Tycoon	Magnate	3
+The Sixth Heist: Sae	Il sesto colpo: Sae	3
+リザーブ	リザーブ	3
+Bonus Content	Contenuti aggiuntivi	3
+ノルン	ノルン	2
+Shadow Ushiwata	Ombra di Ushiwata	2
+社畜秘書ロボ	社畜秘書ロボ	2
+(SE)群衆の声B	(SE)群衆の声B	2
+(SE)大衆の声G	(SE)大衆の声G	2
+Pixie	Pixie	2
+(SE)ラヴェンツァ	(SE)ラヴェンツァ	2
+詩(ラヴェンツァ)	詩(ラヴェンツァ)	2
+Orpheus	Orfeo	2
+Futsunushi	Futsunushi	2
+Ishtar	Ishtar	2
+Surt	Surt	2
+Horus	Horus	2
+Sati	Sati	2
+Cait Sith	Cait Sith	2
+Loa	Loa	2
+Chimera	Chimera	2
+Izanagi-no-Okami	Izanagi-no-Okami	2
+Raoul	Raoul	2
+Izanagi-no-Okami Pic.	Izanagi-no-Okami Pic.	2
+Fox	Fox	2
+Oracle	Oracle	2
+Queen	Queen	2
+警備çリーダー	警備çリーダー	2
+(通信)パンサー	(通信)パンサー	2
+(通信)ノワール	(通信)ノワール	2
+(通信)クイーン	(通信)クイーン	2
+(通信)クロウ	(通信)クロウ	2
+(通信)モナ	(通信)モナ	2
+モナ(通信)	モナ(通信)	2
+(通信)少女の声(佐倉 双葉)	(通信)少女の声(佐倉 双葉)	2
+ひねくれた小学生	ひねくれた小学生	2
+カリカリした女性	カリカリした女性	2
+Quiet Girl	Ragazza tranquilla	2
+(SE)奴隷B	(SE)奴隷B	2
+おどおどした女子生徒	おどおどした女子生徒	2
+後輩女子バレー部ç	後輩女子バレー部ç	2
+先輩男子バレー部ç	先輩男子バレー部ç	2
+メガネの男性教師	メガネの男性教師	2
+怖がりな男子生徒	怖がりな男子生徒	2
+Gaudy Male Student	Studente rozzo	2
+Prim Female Student	Studentessa bigotta	2
+学生風の女	学生風の女	2
+Disciplinary Committee Teacher	Insegnante della commissione	2
+(SE)男子生徒C	(SE)男子生徒C	2
+(SE)男子生徒D	(SE)男子生徒D	2
+Paramedic	Paramedico	2
+Hesitant Teacher	Insegnante titubante	2
+女子生徒B	女子生徒B	2
+男子生徒A	男子生徒A	2
+(SE)シャドウ鴨志田	(SE)シャドウ鴨志田	2
+Princess Ann	Principessa Ann	2
+(SE)アルセーヌ	(SE)アルセーヌ	2
+Castle Soldier	Soldato del castello	2
+Shy Female Student	Studentessa timida	2
+Rumor-Loving Female Student	Studentessa pettegola	2
+(SE)警備係	(SE)警備係	2
+Male Student's Voice	Voce di uno studente	2
+Elegant Woman	Donna elegante	2
+上品そうな女性	上品そうな女性	2
+裕福そうな男性	裕福そうな男性	2
+Stern Officer	Agente austero	2
+Ruling Party Member	Membro del partito al governo	2
+Suave Male Student	Studente gentile	2
+Hesitant Female Student	Studentessa titubante	2
+Surprised Female Student	Studentessa sorpresa	2
+(SE)女子高生の声A	(SE)女子高生の声A	2
+(SE)女子高生の声B	(SE)女子高生の声B	2
+警備中の警察官	警備中の警察官	2
+ギャル風の女性	ギャル風の女性	2
+♀星の男子生徒	♀星の男子生徒	2
+厚化粧の中年女性	厚化粧の中年女性	2
+神経質そうな中年女性	神経質そうな中年女性	2
+待ち合わせの会社ç	待ち合わせの会社ç	2
+帰りがけの会社ç	帰りがけの会社ç	2
+目の笑ってない男	目の笑ってない男	2
+職質中の警察官	職質中の警察官	2
+Black-Haired Kosei Student	Studente della Kosei dai capelli neri	2
+(SE)隣の部屋の声	(SE)隣の部屋の声	2
+Crossdressing Man B	Crossdresser B	2
+Crossdressing Man A	Crossdresser A	2
+Gaudy Woman	Donna rozza	2
+(SE)少女	(SE)少女	2
+Lady in a Pink Yukata	Donna con yukata rosa	2
+Lady in a Black Yukata	Donna con yukata nero	2
+Housewife	Casalinga	2
+(壁画の声)大人の男	(壁画の声)大人の男	2
+(壁画の声)若い女性	(壁画の声)若い女性	2
+(壁画の声)少女	(壁画の声)少女	2
+Adult Man	Uomo adulto	2
+スフィンクス	スフィンクス	2
+Businessman's Boss	Capo dell'uomo d'affari	2
+Female Assistant	Assistente	2
+Other Shadow's Voice	Voce di un'altra Ombra	2
+Mysterious Masked Girl	Misteriosa ragazza mascherata	2
+Fiancé	Fidanzato	2
+フィアンセ(ロボ)	フィアンセ(ロボ)	2
+(SE)シャドウ奥村	(SE)シャドウ奥村	2
+Large Male Student	Studente robusto	2
+Thieves-Loving Student	Studentessa fan dei Ladri	2
+Obsessive Female Student	Studentessa ossessiva	2
+Chatty Female Student	Studentessa loquace	2
+Shadow in Black	Ombra in nero	2
+Officer with Good Posture	Agente dalla postura corretta	2
+Child	Bambino	2
+Older Man in a Suit	Anziano con completo	2
+Chief Secretary	Capo Segretario	2
+Middle-Aged Legislator	Legislatore di mezza età	2
+Detective	Detective	2
+Junior Detective	Detective in erba	2
+Newspaper Journalist	Giornalista	2
+Plump Housewife	Casalinga in carne	2
+Excited Schoolgirl	Studentessa entusiasta	2
+Schoolgirl's Friend	Amica della studentessa	2
+Fussy Man	Uomo esigente	2
+Airheaded Girlfriend	Fidanzata frivola	2
+(SE)認知明智	(SE)認知明智	2
+(SE)選挙関係者	(SE)選挙関係者	2
+Satisfied Man	Uomo soddisfatto	2
+Panicking Man	Uomo in preda al panico	2
+Male Shadow Prisoner	Prigioniero Ombra	2
+(SE)統制の神	(SE)統制の神	2
+Coat-Wearing Woman	Donna con il cappotto	2
+Herald of Death	Araldo di Morte	2
+(SE)大衆の声B	(SE)大衆の声B	2
+(SE)大衆の声C	(SE)大衆の声C	2
+Dressed-Up Woman	Donna ben vestita	2
+Poor-Looking Young Man	Ragazzo squattrinato	2
+Veteran Officer	Agente veterano	2
+Shocked Man	Uomo sconvolto	2
+Miwa-chan's Physician	Medico di Miwa-chan	2
+謎の声(丸木戸)	謎の声(丸木戸)	2
+Ponytail Student	Studentessa con coda di cavallo	2
+Girl Wearing Shujin Uniform	Ragazza con uniforme della Shujin	2
+(SE)女子生徒の声	(SE)女子生徒の声	2
+Fawning Female Student	Studentessa adulatrice	2
+Thin Female Student	Studentessa magra	2
+Second-Year Group Member	Membro del gruppo del secondo anno	2
+First-Year Group Member	Membro del gruppo del primo anno	2
+Testy First-Year	Matricola irascibile	2
+Uncouth Third-Year	Studente del terzo anno rozzo	2
+Intrigued Female First-year	Studentessa del primo anno interessata	2
+Languid Female Student	Studentessa svogliata	2
+Laid-Back Man	Uomo rilassato	2
+Monstrous Entity	Entità mostruosa	2
+(SE)女の声その2	(SE)女の声その2	2
+Dance Club Member	Membro del club di danza	2
+シャドウ奥村	シャドウ奥村	2
+(SE)中高年の男性の声	(SE)中高年の男性の声	2
+TV Commercial	Pubblicità	2
+(SE)スタジアムの歓声	(SE)スタジアムの歓声	2
+Mellow Student	Studente pacato	2
+Broke-Ass College Student	Studente universitario squattrinato	2
+Energetic College Student	Studente universitario vivace	2
+Lazy Woman	Donna pigra	2
+Shopping Enthusiast	Amante dello shopping	2
+Dolled-Up Office Worker	Impiegato in ghingheri	2
+Caring Young Friend	Amico affettuoso	2
+Excited Young Person	Giovane entusiasta	2
+Cynical Young Person	Giovane cinico	2
+Heavily Made-Up Woman	Donna con trucco pesante	2
+Fortune Telling Aficionado	Appassionato di chiaroveggenza	2
+Skeptical Woman	Donna scettica	2
+Impressionable Kid	Ragazzino impressionabile	2
+Laid-Back Woman	Donna rilassata	2
+Serious Man	Uomo serio	2
+Observant Woman	Donna attenta	2
+Gossipy Woman	Donna pettegola	2
+Surprised Office Worker	Impiegato sorpreso	2
+Angry Businessman	Uomo d'affari infuriato	2
+Disaffected Youth	Giovane ribelle	2
+Brown-Haired Youth	Giovane dai capelli castani	2
+Hungry Young Man	Ragazzo affamato	2
+Gossipy Shujin Student	Studente della Shujin pettegolo	2
+Timid Student	Studente timido	2
+Meat-Loving Male Student	Studente che ama le bistecche	2
+Gaudy Office Worker	Impiegato sgargiante	2
+Excited College Student	Studente universitario entusiasta	2
+背広の中年男性	背広の中年男性	2
+Concerned Girl	Ragazza preoccupata	2
+Hipster Student	Studente hipster	2
+Serious Student	Studente serioso	2
+Food-Loving Student	Studente amante del buon cibo	2
+Rowdy Student	Studente chiassoso	2
+Bag-Eyed Student	Studente esausto	2
+Skeptical Girl	Ragazza scettica	2
+Discerning Student	Studentessa perspicace	2
+Crude Girl	Ragazza rude	2
+Curious Girl	Ragazza curiosa	2
+オシャレに目覚めた男子	オシャレに目覚めた男子	2
+Brutish Boy	Ragazzo rude	2
+Dissatisfied First-Year	Matricola insoddisfatta	2
+Fashion-Loving Girl	Ragazza amante della moda	2
+Mature-Looking Girl	Ragazza dall'aria matura	2
+Serious Guy	Ragazzo serio	2
+Anxious Volleyball Player	Pallavolista ansiosa	2
+Worried Volleyball Player	Pallavolista preoccupata	2
+Gaudy Girl	Ragazza rozza	2
+Trendy Guy	Ragazzo alla moda	2
+Lv2 Fashionable Student	Studente alla moda di liv 2	2
+Energetic-Looking Guy	Ragazzo energico	2
+Pallid Fella	Tizio pallido	2
+Gentle Girl	Ragazza gentile	2
+Sweaty Guy	Ragazzo sudato	2
+Worry-Prone Girl	Ragazza ansiosa	2
+Sleepy-Looking Student	Studente assonnato	2
+Black-Haired Guy	Ragazzo dai capelli neri	2
+Phantom Thieves Supporter	Supporter dei Ladri Fantasma	2
+Athletic Guy	Ragazzo atletico	2
+Slightly-Appalled Guy	Ragazzo leggermente stupito	2
+Disheartened Dude	Tipo scoraggiato	2
+Short-Haired Girl	Ragazza dai capelli corti	2
+Very Excited Guy	Ragazzo esaltato	2
+Curious Guy	Ragazzo curioso	2
+Skeptical Guy	Ragazzo scettico	2
+Game-Loving Student	Studente patito di giochi	2
+Imaginative Girl	Ragazza fantasiosa	2
+Talkative First-Year	Matricola chiacchierona	2
+Spirited Girl	Ragazza vivace	2
+Laid-Back Girl	Ragazza rilassata	2
+Sports Boy	Ragazzo sportivo	2
+Apathetic First-Year	Matricola indifferente	2
+Melancholy Student	Studente malinconico	2
+Male Passerby	Passante	2
+Office Worker	Impiegato	2
+Man Called Takakura	Uomo di nome Takakura	2
+Pretty Girl	Ragazza di bell'aspetto	2
+Magazine Staff	Personale della redazione	2
+College Girl	Studentessa universitaria	2
+Brown-Haired Track Member	Atleta dai capelli castani	2
+Cheerful Fortune Teller	Veggente cordiale	2
+Intimidating Voice	Voce minacciosa	2
+Woman in Maid Outfit	Donna vestita da maid	2
+Calm Employee	Impiegato tranquillo	2
+Crying Grade Schooler	Bambino in lacrime	2
+Familiar Young Man	Ragazzo dall'aria familiare	2
+Almond-Eyed Girl	Ragazza dagli occhi a mandorla	2
+Weary-Looking Woman	Donna dall'aria esausta	2
+Bored-Looking Man	Uomo dall'aria annoiata	2
+Man in High-quality Suit	Uomo in abito firmato	2
+Apparel Shop Staff	Personale del negozio di abiti	2
+Sad Female Student	Studentessa triste	2
+Jazz Club Manager	Gestore del jazz club	2
+Gym Trainer	Allenatore	2
+Happy Woman	Donna allegra	2
+Jewelry Shopkeeper	Negoziante della gioielleria	2
+Young Teacher	Giovane insegnante	2
+Fryer Shop Employee	Dipendente della friggitoria	2
+Voluptuous Lady	Signora formosa	2
+Ms. Tsubakiyama	Prof. Tsubakiyama	2
+Talkative Employee	Dipendente loquace	2
+Uninformed Girlfriend	Fidanzata non informata	2
+Stylish College Student	Studente universitario elegante	2
+New Recruit	Nuovo assunto	2
+Bright Student	Studente brillante	2
+Handsome Professor	Professore affascinante	2
+具合を心配する女子	具合を心配する女子	2
+冴えない男子	冴えない男子	2
+スポーツ系男子	スポーツ系男子	2
+不満げな1年生	不満げな1年生	2
+オシャレ好き女子	オシャレ好き女子	2
+大人っぽい女子	大人っぽい女子	2
+眠そうな男子	眠そうな男子	2
+1年生バレー部ç	1年生バレー部ç	2
+興奮気味の女子	興奮気味の女子	2
+派手な女子	派手な女子	2
+知りたがり女子	知りたがり女子	2
+オシャレLv2	オシャレLv2	2
+元気そうな男子	元気そうな男子	2
+汗だくの男子	汗だくの男子	2
+心配性な女子	心配性な女子	2
+眠そうな学生	眠そうな学生	2
+3年生の女子	3年生の女子	2
+怪盗を信じる男子	怪盗を信じる男子	2
+体Ù会系の男子	体Ù会系の男子	2
+怪盗ファンの男子	怪盗ファンの男子	2
+興奮気味の男子	興奮気味の男子	2
+短髪の女子	短髪の女子	2
+大興奮の男子	大興奮の男子	2
+気になる男子	気になる男子	2
+ニュースキャスター	ニュースキャスター	2
+奴隷A	奴隷A	2
+愚者 世直し怪盗団	愚者 世直し怪盗団	2
+本日の占い	本日の占い	2
+占い強化	占い強化	2
+Jamaican Blue Mountain	Giamaica Blue Mountain	2
+Guatemalan SHB	Guatemala SHB	2
+Colombian Nariño	Colombia Nariño	2
+Cuban Crystal Mountain	Cuba Crystal Mountain	2
+American Hawaiian Kona	Hawaii Kona	2
+Ethiopian Mocha Harrar	Etiopia Moka Harrar	2
+Mocha Matari	Moka Matari	2
+Mexican Altura	Mexico Altura	2
+Brazilian No. 2/18	Brasile N° 2/18	2
+Colombian Bucaramanga Supremo	Colombia Bucaramanga Supremo	2
+Costa Rican SHB	Costa Rica SHB	2
+Kenya AA	Kenya AA	2
+Brazilian Bourbon	Brasile Bourbon	2
+Colombian 100% Typica	Colombia 100% Typica	2
+Honduran SHG	Honduras SHG	2
+Guatemalan Antigua	Guatemala Antigua	2
+Salvadoran Pacamara	Salvador Pacamara	2
+Panama Esmeralda Geisha	Panama Esmeralda Geisha	2
+Indonesian Kopi Luwak	Indonesia Kopi Luwak	2
+Chubby Woman	Donna in carne	2
+Man in Prison Uniform	Uomo con uniforme da carcerato	2
+Tattooed Man	Uomo tatuato	2
+Injured Man	Uomo ferito	2
+Director Mouse	Direttore Mouse	2
+Starving Writer	Scrittore affamato	2
+Rebellious Student	Studente ribelle	2
+Shady Commodities Tanaka	Affari loschi di Tanaka	2
+Osagiri?	Osagiri?	2
+師範ニンジャ	師範ニンジャ	2
+デビッド少佐	デビッド少佐	2
+トラ軍曹	トラ軍曹	2
+Counter debug	Counter debug	2
+Debug 2	Debug 2	2
+Red-Faced Businessman	Uomo d'affari paonazzo	2
+Woman in Evening Dress	Donna in abito da sera	2
+Downcast Woman	Donna avvilita	2
+Short-Haired Office Worker	Impiegata con i capelli corti	2
+Scary-Looking Man	Uomo spaventoso	2
+Foodie Customer	Cliente buongustaio	2
+Mellow Customer	Cliente pacato	2
+アケミ	アケミ	2
+薬漬け作戦 効果UP!	薬漬け作戦 効果UP!	2
+Aloof Officer	Agente distaccato	2
+Female Guest with Hat	Donna col cappello	2
+Goemon	Goemon	2
+Necronomicon	Necronomicon	2
+Robin Hood	Robin Hood	2
+Loki	Loki	2
+Beaten Volleyball Player	Pallavolista malconcio	2
+Despondent Volleyball Player	Pallavolista avvilito	2
+Humble Employee	Dipendente umile	2
+Sleepy Employee	Dipendente assonnato	2
+Reception	Reception	2
+Exhausted Young Man	Ragazzo esausto	2
+Listless Youth	Giovane indolente	2
+Patrolman	Agente	2
+Researcher Shadow	Ricercatore Ombra	2
+Helpful Electronic Interface	Interfaccia elettronica di aiuto	2
+Sentry	Sentinella	2
+カミオカ先生	カミオカ先生	2
+教頭	教頭	2
+Attacking	Attaccare	2
+Giving Orders to Teammates	Dare ordini ai compagni di squadra	2
+Insolent Subordinate	Subordinato insolente	2
+Reliable Woman	Donna affidabile	2
+酔っ払った男性	酔っ払った男性	2
+Exhausted Station Attendant	Impiegato della stazione esausto	2
+Unreliable Station Attendant	Impiegato della stazione inaffidabile	2
+Troubled Student	Studentessa preoccupata	2
+Bespectacled Male Teacher	Insegnante occhialuto	2
+Skittish Male Student	Studente lunatico	2
+Proper First-Year	Matricola diligente	2
+Gentle Teacher	Insegnante gentile	2
+Foulmouthed Male Student	Studente sboccato	2
+Melancholic Female Student	Studentessa malinconica	2
+Upstanding Male Student	Studente onesto	2
+Trembling First-Year	Matricola spaurita	2
+Bored Female Student	Studentessa annoiata	2
+Resting Female Student	Studentessa in pausa	2
+Concerned Female Student	Studentessa preoccupata	2
+School Broadcast	Comunicazione scolastica	2
+Cheerful Female Student	Studentessa allegra	2
+Upset Volleyball Player	Pallavolista arrabbiato	2
+痩せたバレー部ç	痩せたバレー部ç	2
+Superficial Female Student	Studentessa superficiale	2
+Female Student Heading Home	Studentessa di ritorno verso casa	2
+Rude Female Student	Studentessa sgarbata	2
+Flashy Guy	Ragazzo appariscente	2
+Brown-Haired Woman	Donna dai capelli castani	2
+Cool-Headed Woman	Donna distaccata	2
+Gawking Male Student	Studente dallo sguardo inebetito	2
+Male Student Feigning Morality	Studente perbenista	2
+Impatient Teacher	Insegnante spazientito	2
+Tough Man	Uomo bruto	2
+Intrepid Reporter	Reporter intrepido	2
+Heavily Perfumed Woman	Donna dal profumo eccessivo	2
+Hesitant Woman	Donna esitante	2
+Messy-Haired Man	Uomo spettinato	2
+Worrying Kosei Girl	Ragazza della Kosei problematica	2
+Student in a Sailor Uniform	Studentessa in divisa da marinaio	2
+Woman on the Phone	Donna al telefono	2
+Older Officer	Agente veterano	2
+Curious Child	Bambino curioso	2
+Strict Teacher	Insegnante severo	2
+Plump Male Student	Studente paffuto	2
+Lighthearted Female Student	Studentessa spensierata	2
+Cowardly Student	Studente timoroso	2
+Kind-Looking Young Man	Ragazzo dall'aria gentile	2
+Indecisive Woman	Donna esitante	2
+Late Man	Uomo in ritardo	2
+Sleepy-Looking Male Student	Studente dall'aria assonnata	2
+テストコーポNPC	テストコーポNPC	2
+Talent Scout	Talent scout	2
+Young Thug	Giovane teppista	2
+Hysterical Mother	Madre isterica	2
+Crestfallen Mother	Madre mortificata	2
+Happy Daughter	Figlia contenta	2
+Cold-Gazed Man	Uomo dallo sguardo freddo	2
+Daichi's Mother	Madre di Daichi	2
+Part-Timer's Friend	Amica della lavoratrice part time	2
+Laid-Off Office Worker	Ex impiegato	2
+Independent Elderly Lady	Donna anziana emancipata	2
+Veteran Pick-up Artist?	Donnaiolo esperto?	2
+Intermediate Pick-up Artist	Donnaiolo intermedio	2
+Informed Young Man	Ragazzo informato	2
+Female Shujin Student	Studentessa della Shujin	2
+Teary-Eyed Woman	Donna dagli occhi lucidi	2
+ターゲット38	ターゲット38	2
+Ex-Rookie Station Attendant	Ex addetto della stazione in erba	2
+Smiling Woman	Donna sorridente	2
+Encouraging Office Worker	Impiegato motivato	2
+Cheerful Office Worker	Impiegato allegro	2
+Happy Office Worker	Impiegato felice	2
+Pallid Man	Uomo pallido	2
+Stylish Boyfriend	Fidanzato modaiolo	2
+Flippant Female Student	Studentessa irriverente	2
+Surprised Volleyball Player	Pallavolista sorpreso	2
+Third-Year Volleyball Player	Pallavolista del terzo anno	2
+Senior Volleyball Player	Pallavolista esperto	2
+Dispirited Teacher	Insegnante depresso	2
+Middle-Aged Officer	Agente di mezza età	2
+Sluggish Teacher	Insegnante apatico	2
+Female Student with Glasses	Studentessa con gli occhiali	2
+Timid Cultural Club Member	Membro del club culturale esitante	2
+Loud-Voiced Female Student	Studentessa chiassosa	2
+Gossipy Volleyball Player	Pallavolista pettegolo	2
+Female Volleyball Senpai	Senpai pallavolista	2
+Rude Volleyball Player	Pallavolista sgarbato	2
+Bright-Looking Student	Studente dall'aria brillante	2
+Homely Woman	Donna sgraziata	2
+Shabby Middle-Aged Man	Uomo di mezza età trasandato	2
+Frowning Officer	Agente accigliato	2
+Agitated Mother	Madre turbata	2
+Man Called Fuwa	Uomo di nome Fuwa	2
+Haughty Otaku	Otaku altezzoso	2
+Knowledgeable Otaku	Otaku saputello	2
+Friendly Woman	Donna amichevole	2
+Sullen-Faced Office Worker	Impiegato imbronciato	2
+カモシダ	カモシダ	2
+ミッション受注不可	ミッション受注不可	2
+Boy	Ragazzino	2
+MC	Presentatore	2
+Haughty Woman	Donna altezzosa	2
+Speaker	Altoparlanti	2
+Mysterious Transmission	Trasmissione misteriosa	2
+リュウジ	リュウジ	2
+Adult Man's Voice	Voce di uomo adulto	2
+System Voice	Voce del sistema	2
+Shadow Security Guard	Ombra Guardia della security	2
+Casino Customer	Cliente del casinò	2
+Match Recorder	Commissario di gara	2
+Tsumano	Tsumano	2
+Takeo Saburi	Takeo Saburi	2
+Tamako	Tamako	2
+NONE	NESSUNO	2
+Gun Attacks	Attacchi con armi da fuoco	2
+Gun Properties and Ammo Restoration	Proprietà armi da fuoco e ripristino munizioni	2
+Hold Up	Rapina	2
+Rush	Sprint	2
+Skill Selection Assistance	Selezione assistita abilità	2
+All-Out Attacks	Assalti	2
+Surrounded by Enemies	Circondati dai nemici	2
+Cracks in the Enemy's Defense	Crepe nella difesa nemica	2
+Melee Attacks	Attacchi in mischia	2
+Skill Cards	Carte abilità	2
+Variations of Technicals	Variazioni degli attacchi tecnici	2
+Begging for Life	Richiesta di grazia	2
+Preventing Enemy Escape	Prevenire la fuga del nemico	2
+Rescuing Hostages	Salvare gli ostaggi	2
+Heat Wave	Ondata di caldo	2
+Flu Season	Stagione influenzale	2
+Accessories with Skills	Accessori con abilità	2
+Strengthening a Trait	Potenziare un Tratto	2
+Sleuthing Instinct	Istinto di caccia	2
+Shadow Calculus	Calcolo Ombra	2
+Challenge Battle High Scores	Record nelle Battaglie sfida	2
+Persona Fusion	Fusione delle Personae	2
+Confidants and Fusion	Confidenti e fusioni	2
+Skill Inheritance	Abilità ereditate	2
+Occurrences of a Fusion Alarm	Possibilità di Allarme delle fusioni	2
+Christmas Presents	Regali di Natale	2
+Spending Time with Confidants	Passare del tempo con i Confidenti	2
+Advancing Mishima's Confidant	Far progredire il rapporto con Mishima	2
+Customizing Weapons	Personalizzare le armi	2
+Assist Touch	Assistenza	2
+How to Advance Time	Come far avanzare il tempo	2
+Praying at the Shrine	Pregare al santuario	2
+Part-Time Jobs	Lavori part-time	2
+Using the Bathhouse	Usare il bagno pubblico	2
+Visiting the Diner	Andare al diner	2
+Going to the Movie Theater	Andare al cinema	2
+Going to the Gym	Andare in palestra	2
+Training in Your Room	Allenarsi in stanza	2
+Using the Library	Usare la biblioteca	2
+Studying	Studiare	2
+Reading	Leggere	2
+Watching DVDs	Guardare i DVD	2
+Playing Video Games	Giocare ai videogiochi	2
+Using Shady Commodities	Usare Affari loschi	2
+Using the Home Shopping Program	Fare acquisti tramite le televendite	2
+Teammates' Finishing Throw	Lancio decisivo dei compagni di squadra	2
+Using the Laundromat	Usare la lavanderia automatica	2
+Working at the Beef Bowl Shop	Lavorare nel Beef Bowl Shop	2
+Working at the Flower Shop	Lavorare nel negozio di fiori	2
+Working at the Bar	Lavorare al bar	2
+Kawakami's Special Massage	Il massaggio speciale di Kawakami	2
+Slacking Off in Kawakami's Class	Distrarsi durante le lezioni di Kawakami	2
+Free Time in Other Classes	Tempo libero durante le altre lezioni	2
+Visiting the Maid Café	Andare al Maid Café	2
+Building Trust with Your Confidants	Guadagnarsi la fiducia dei Confidenti	2
+Making Plans for Tomorrow	Pianificare la giornata successiva	2
+Palace Infiltration Deadline	Scadenza per l'infiltrazione nel Palazzo	2
+Room Decoration	Decorare la stanza	2
+The ABCs of Brewing Coffee	Come fare un buon caffè	2
+Basics of Leblanc Curry	Come preparare il curry del Leblanc	2
+Growing Vegetables with Haru	Coltivare con Haru	2
+Using the Train	Usare il treno	2
+Confidant Locations	Posizione dei Confidenti	2
+Special Obstacles in Palaces	Ostacoli speciali nei Palazzi	2
+Confidant Relationships	Legami con i Confidenti	2
+Infiltrating Mementos	Infiltrarsi nei Memento	2
+Raising Social Stats	Migliorare le doti sociali	2
+Studying in the Library	Studiare in biblioteca	2
+Kawakami at Leblanc	Kawakami al Leblanc	2
+Going to the Jazz Club	Andare al Jazz Club	2
+Playing Billiards	Giocare a biliardo	2
+Using the Temple	Usare il tempio	2
+Going to the Secondhand Shop	Andare al negozio dell'usato	2
+Trading Items	Oggetti collezionabili	2
+Outings with the Twins	Passare del tempo con le gemelle	2
+Special Bond Reading	Lettura speciale del legame	2
+Attacking Enemies	Attaccare i nemici	2
+Third Eye	Terzo occhio	2
+Enemy Strength	Potenza dei nemici	2
+Security Level	Livello di allerta	2
+Infrared Lasers	Laser a infrarossi	2
+Stamps in Mementos	Timbri nei Memento	2
+Dashing	Scattare	2
+Mementos Navigation	Navigazione dei Memento	2
+Consult with Your Team	Consultare la tua squadra	2
+Tumbling	Acrobazie	2
+Transformation Tile	Tessera trasformazione	2
+Rules of Tycoon	Regole di Magnate	2
+Pass	Passare	2
+Checking Messages	Leggere i messaggi	2
+Popularity Meter	Barra della popolarità	2
+α3用説明 ペントハウスに行く	α3用説明 ペントハウスに行く	2

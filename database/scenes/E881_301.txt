@@ -1,0 +1,4 @@
+# E881_301 - the attic at night: thinking about Akechi after the engine room (in-engine, ~3 s of its own time; 7 thoughts and a
+# choice; a calendar "if": sdl_shido_after_akechi, December, Akechi's Confidant promise). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Night in the attic: [{player}|the boy] lies in bed, hands behind his head, staring up.

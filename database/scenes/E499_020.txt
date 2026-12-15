@@ -1,0 +1,8 @@
+# E499_020 - Mementos: the thieves meet Jose, a small boy in white with a toy-like car, who turns flowers into drinks (in-engine,
+# ~24 s of its own time; 65 lines and choices; FHIT_191_011, his first appearance at a Mementos station). Recorded 2026-10-22 night
+# (frida\scene_capture.py). He is named by his own line. "^fragment => text" = said BEFORE that line, "@" after it.
+^Hey, look => On a dim, reddened station concourse by the ticket gates, a little teal car piled high with luggage is parked. Beside it stands a small white-haired boy in a white coat, golden bubbles swirling from his hand. Joker, Panther, Mona and Skull have come in through the gates.
+@Hmm... => A large golden bubble with flowers inside bursts into light beside him; a glass of yellow drink appears in his hand.
+^Tasty! => He takes a sip from the glass.
+^Hey, what's he drinkin' => The boy stands holding a glass, the thieves around him.
+^stop by and say hi if you see me => The boy is back in his car among the luggage; the thieves watch him.

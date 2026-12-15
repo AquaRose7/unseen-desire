@@ -1,0 +1,10 @@
+# E481_110 - the park cleanup gathers: the friends, Mishima, Maruki and his fan club, Makoto's announcement (in-engine, 25 s of
+# its own time; ~37 lines with a choice; May 30 — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line; "@" = after it.
+^Yo, what took ya so long => [{player}|The boy] walks up in his red tracksuit, bag on his shoulder.
+^It's such a nice day out => Mishima has joined them in his tracksuit.
+^Hey. => Maruki walks up in his white coat.
+^There you are, Dr. Maruki => Two girls in tracksuits hurry up to Maruki.
+@See you all later => Maruki walks off with the girls.
+^Good morning, Shujin Academy students => On the paved path, Makoto addresses the crowd of students in red tracksuits through a megaphone.
+0:00.6 Inokashira Park, among tall trees by the pond. Ann, still in her uniform, and Ryuji, in a white tank top and red gym shorts, wait by a big trunk.

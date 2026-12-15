@@ -1,0 +1,8 @@
+# E706_100 - the waterfront under a great bridge, Ann's shoot with Mika: Mika confesses she faked the agency's emails; Ann
+# promises to beat her fair and square; on the break she calls him her light (in-engine, ~25 s of its own time; 63 lines and
+# choices; CORP006, Lovers rank 10, before E706_102 / E706_103). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^And don't pull a stunt like that => A waterfront promenade under a huge highway bridge, a suspension bridge and the city's towers beyond: Ann and [{player}|the boy] come up behind Mika, in a light blue dress, and a man from the agency.
+^The photoshoot started => By the railing, Ann and Mika pose for the crouching cameraman; a crowd of passers-by gathers to watch.
+@All right, let's take five => Ann, in her shoot outfit, a pale dress under a black jacket, joins [{player}|the boy] by the railing while the crew waits.
+@hang out a little more once the shoot ends => A gray picture of a crowded train car.

@@ -1,0 +1,8 @@
+# E134_001 - hiding from the pursuers: Morgana's bargain refused (in-engine, 20 s of its own time; 47 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choices ("It looks good on you." / "You look like a
+# thug.", "Let me think about it.") are the game's.
+^Anyways => They have slipped into a dim stone room lit by red-glowing windows, barrels stacked along the wall.
+^Did you find them => They freeze as voices pass outside.
+^a skull => Ryuji runs his fingers over the skull mask on his face.
+@See you around => Ryuji crouches to pat Morgana on the head, then he and [{player}|the boy] run off.
+^hunky-dory => Morgana is left alone in the empty room, stamping his feet.

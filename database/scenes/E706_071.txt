@@ -1,0 +1,7 @@
+# E706_071 - Ann's shoot with Mika at a skyscraper's observation deck: Mika needles her before the camera (in-engine, ~17 s of its
+# own time; 44 lines; CORP006, Lovers rank 7). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^All right, we made it => A high observation deck, the city spread below its tall windows: Ann and [{player}|the boy] arrive among the photo crew.
+^Oh, so you came for my special => Mika, long brown hair, sunglasses pushed up on her head, in a short purple dress, walks up to them.
+^This way, Mika-chan. Yeah, that's perfect => Before the windows the cameraman crouches and shoots as Mika poses, Ann posing stiffly beside her.
+@I'm heading home... => A gray picture of a crowded train car.

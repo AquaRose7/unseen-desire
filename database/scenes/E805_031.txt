@@ -1,0 +1,5 @@
+# E805_031 - Harajuku's Takenoko Street with Haru, the first visit: they try crêpes, pancakes and parfaits; the other customers'
+# smiles teach her why people work and why they pay (in-engine, ~7 s of its own time; 14 lines and a choice; a Confidant
+# hangout spot, CORP003). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so they are not
+# described. "^fragment => text" = said BEFORE that line.
+^Things are very lively here => Harajuku: the flower-topped arch of Takenoko Street, its colorful shop signs, shoppers streaming beneath; Haru stands with [{player}|the boy] at the entrance.

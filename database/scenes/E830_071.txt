@@ -1,0 +1,6 @@
+# E830_071 - Nakano Broadway with Ryuji, the first visit: too many stores to choose from; a crowd gathers - a popular actress is
+# there, and he's sure she looked at him; back to shopping, he gives him Feathermen Dolls he won in a raffle (in-engine, ~10 s of
+# its own time; 19 lines and three choices; a Confidant hangout spot, CORP007). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^there's so many stores here => Nakano Broadway, a corridor of shops. Ryuji and [{player}|the boy] stand before a store front crammed with glass cases of figures, shirts on racks and a big red robot statue.
+^I got something from a raffle earlier => Before the store front.

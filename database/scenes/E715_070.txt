@@ -1,0 +1,9 @@
+# E715_070 - Crossroads: Ohya warms to the Phantom Thieves; a journalist friend calls to say he found Kayo, then won't say where;
+# her chief walks in, admits he silenced the contact, doubles her quota again and insults Kayo, and Ohya and Lala Escargot face
+# him down (in-engine, ~27 s of its own time; 75 lines and choices; CORP015, Devil rank 7). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Ugh... I'm so exhausted => The pink-lit bar Crossroads: Ohya sits at the counter beside [{player}|the boy]; behind the bar stands Lala Escargot.
+^Yes, this is Ohya => Ohya answers her phone.
+^Stop right there => Ohya's chief, in glasses and a teal jacket, has walked into the bar; Ohya stands up to face him.
+^...Don't you dare => Ohya plants her hands on her hips and glares up at him.
+@You understand!? => The chief leaves.

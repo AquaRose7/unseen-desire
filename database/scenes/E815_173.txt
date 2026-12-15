@@ -1,0 +1,5 @@
+# E815_173 - Inokashira Park with Hifumi: the scenery, sounds and smells sharpen her shogi senses; he is a piece of endless moves,
+# and after the fresh air they play a game, fair and square (in-engine, ~7 s of its own time; 11 lines and a choice; a Confidant
+# hangout spot, CORP017). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not
+# described. "^fragment => text" = said BEFORE that line.
+^I feel like I can play shogi at a different pace here => Inokashira Park: a path among tall trees beside the pond, a low log fence along the water; Hifumi and [{player}|the boy] stand by the fence.

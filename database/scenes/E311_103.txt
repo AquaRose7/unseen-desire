@@ -1,0 +1,4 @@
+# E311_103 - Mementos: a new area opens in the depths, and Futaba explains why it grows (in-engine, ~17 s of its own time;
+# 20 lines; FINI_190_001 D190_01_MEME_OPEN_EV, count 160 = 4000). Recorded 2026-10-22 night (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:00.6 Mementos' entrance: a red-lit station concourse. The thieves stand in a line among the dark ticket gates.

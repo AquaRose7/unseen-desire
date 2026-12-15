@@ -1,0 +1,7 @@
+# E328_002 - Okumura's space-station Palace: from a walkway, the thieves watch worker robots with burger logos on their backs; one
+# collapses and is hauled away (in-engine, ~19 s of its own time; 20 lines; FHIT_156_002, while searching for Mona after he left).
+# Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What is that => Below the walkway, among shelves and carts in a gray steel hall, squat robot workers with round heads trudge back and forth; a figure in red stands watch.
+^Oh! => One robot topples over and lies still on the floor.
+^They said... it's being disposed of => Back on the walkway, Queen, Panther, Oracle, Fox, Joker and Skull look down in silence.
+@Let's search further in => The others hurry off; Skull stays a moment at the railing.

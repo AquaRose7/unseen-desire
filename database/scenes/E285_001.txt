@@ -1,0 +1,9 @@
+# E285_001 - inside the dark Sakura house: a scream (in-engine, ~25 s of its own time; ~35 lines; July). Recorded 2026-10-20 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hello, sir => In the dark entrance of the Sakura house, the five peer in from the doorway.
+@Please excuse us => They creep inside along the dark hallway, past a framed picture on the wall.
+^Did you hear that => In a pitch-dark hallway lit by a single blue lamp, they huddle close; Ann clings to Yusuke's arm.
+@Can I hold your hand => Makoto clings to [{player}|the boy]'s arm.
+@I can't take this anymore! I'm leaving => Makoto twists around, still gripping his arm.
+^Who the hell are you!? Don't move => Down the hall, Sojiro stands in the dark.
+@You hear me!? => A white flash.

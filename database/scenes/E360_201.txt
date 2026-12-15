@@ -1,0 +1,5 @@
+# E360_201 - the classroom after school: "one of our students is a phantom thief"; Futaba's chat (in-engine, ~10 s of its own time;
+# 6 lines and a phone chat; October 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.4 The classroom: [{player}|the boy] sits at his desk by the window; a few students talk at the front.
+@Apparently Public Security => The students have gone; [{player}|the boy] sits alone and takes out his phone.

@@ -1,0 +1,7 @@
+# E447_001 - the depths of Mementos: a vast round hall walled with glowing red cells, a huge dark sphere hanging in its middle; the
+# thieves resolve to destroy it (in-engine, ~23 s of its own time; 30 lines and one choice; December 24; it leads into the battle).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.5 The thieves run into a vast round hall, tier on tier of glowing red cells lining its walls. In the middle hangs a huge dark sphere wrapped in thick black roots, beams of red light behind it.
+^There are no other passages => The thieves stand in a line on the dark floor, the red cells behind them.
+^What was that => Red light flares across the hall behind the sphere.

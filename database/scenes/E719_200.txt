@@ -1,0 +1,4 @@
+# E719_200 - Shibuya, by the old green train car, a quiz: Yoshida asks the fourth principle of elections; a wrong answer and he
+# sends him home, putting the Sun Confidant in Doubt (in-engine, ~5 s of its own time; 12 lines and a choice; CORP019, a visit
+# that tests his trust). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^...Not many young people are interested => By the old green train car in Shibuya: Yoshida, in his suit, stands facing [{player}|the boy].

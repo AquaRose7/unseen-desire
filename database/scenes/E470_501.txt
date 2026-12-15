@@ -1,0 +1,4 @@
+# E470_501 - while he is held: Ohya looks for witnesses on the street of the night of the assault (in-engine, ~7 s of its own time; 5
+# lines; January 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.4 A quiet residential street at night under a streetlight: Ohya, goggles on her head, talks to a woman in a dark coat.

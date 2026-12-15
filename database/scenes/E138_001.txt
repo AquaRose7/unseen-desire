@@ -1,0 +1,7 @@
+# E138_001 - in gym clothes by the vending machines: Ann's warning, then a name for Ryuji (in-engine, 27 s of its own time; 31
+# lines). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choices (the third lists three names)
+# are the game's own.
+^talk to you for a sec => By the courtyard's vending machines, Ann in a red gym tracksuit walks up to [{player}|the boy], in one too.
+^Whaddya want with him => Ryuji, in a white tank top and red gym shorts, strides over to them.
+@just in case => Ann turns on her heel and walks off.
+@before he leaves then => Ryuji turns and heads off.

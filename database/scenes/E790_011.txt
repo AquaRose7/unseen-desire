@@ -1,0 +1,4 @@
+# E790_011 - Leblanc after closing: cleaning the café (in-engine, ~7 s of its own time; 6 lines and a social-stat banner;
+# FHIT_003_002 CHECK_Toilet). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 Leblanc after closing: [{player}|the boy] cleans the café, Morgana with him.
+@All right, all clean => The cleaning is done; he stands by the counter, broom in hand.

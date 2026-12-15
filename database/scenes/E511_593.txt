@@ -1,0 +1,8 @@
+# E511_593 - Maruki's Palace after the fall: the thieves survived; is Maruki even alive? - he won't admit defeat; chosen by the
+# world itself, granting this wish is his responsibility; he takes the Treasure (in-engine, ~24 s of its own time; 10 lines and a
+# choice; a boss battle follows). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line.
+0:02.3 Under the vast machine of glowing blue lenses, the thieves pick themselves up from the fall.
+^Sorry, but I won't admit defeat => Maruki stands before them in a golden suit and mask and a long white cape, a star-topped staff in his hand.
+@Granting this wish is my responsibility => Maruki sweeps his white cape wide.
+0:16.8 The view cuts to Joker, one arm raised, flames flaring beside it.

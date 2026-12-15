@@ -1,0 +1,6 @@
+# E093_151 - the gallows, an unexpected result ("the Sacrifice's potential took an unexpected form") (in-engine, ~22 s of its own time; Lavenza's red-lit version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.8 The Velvet Room's prison, lit red: Lavenza stands by the gallows.
+0:08.1 A hooded figure, the Persona to be sacrificed, hangs from the gallows in chains.
+0:13.5 Its power erupts in white and pink, wilder than usual, and pours into a glowing mask.

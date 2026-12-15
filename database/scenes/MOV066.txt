@@ -1,0 +1,61 @@
+# MOV066 - Royal's ending: leaving Tokyo, the friends' new roads, the credits (13 min 25 s; the last day; where it plays is not
+# pinned: no script calls it by its number). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py
+# --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the shot changes. The taxi
+# driver is Maruki - the game's own line names him ("Dr. Maruki!?", 1:01.5); the two men in the black car stay unnamed. The credits (from 6:15) are summed up. Cue times: the movie's frame
+# clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 1 s (the credits every 4 s), beside its spoken lines (tools\movie_subs.py).
+0:02 A busy street on a bright spring day: a truck, a black van, people waiting at the crossing.
+0:03.5 Under an overpass, {player} walks through the crowd, a bag on his shoulder.
+0:06.6 He stops and looks up, the sun on his face.
+0:14.6 Blue sky and white clouds over the city.
+0:20.6 A busy intersection; a pale blue van pulls up.
+0:22 Ryuji, in a purple hoodie, leans out of the van's side door waving; Ann waves from the front window.
+0:25.5 In the crowd, {player} smiles.
+0:28.5 Ryuji leans on the van with his arms crossed; {player} walks over to them.
+0:32.5 Inside, Haru and Yusuke on the red seats; Makoto at the wheel, Futaba behind her.
+0:42.2 Ann checks herself in the rearview mirror; then Yusuke's and Haru's faces in it.
+0:49.5 {player} looks back over his shoulder from beside the van.
+0:52 In a black car behind them, two men in suits; one in glasses talks into his phone.
+0:54.4 {player} steps up to the van's door, Ryuji inside.
+1:00 A taxi driver in a white cap and glasses tips his cap, smiling.
+1:03 The dark blue taxi's door swings open.
+1:05.9 {player} looks at the friends in the van.
+1:08.4 Maruki waits, smiling.
+1:10.4 Ryuji, beside Futaba, gives him a thumbs-up.
+1:15.4 {player} smiles.
+1:17.9 The men in the black car watch.
+1:19.9 Maruki watches the black car pull away, then turns a smile on {player}.
+1:25.9 {player} sits in the back of the taxi.
+1:29.4 The taxi pulls away down the city street.
+1:32.9 It pulls up in front of a grand red-brick station.
+1:39.3 Maruki turns and talks to {player} in the back seat.
+1:53.6 He holds out his fist.
+2:00 {player} smiles faintly.
+2:05 The pale blue van comes speeding up the road to the station.
+2:09.7 Maruki looks back.
+2:12.8 {player} gets out by the station.
+2:16 The pale blue van pulls up behind him.
+2:19.2 Ryuji leans out of the van, grinning, Futaba behind him.
+2:25.8 Haru and Yusuke inside; Yusuke waves.
+2:30.3 Ann, and Makoto at the wheel.
+2:36.2 {player} stands in front of the station, his bag in hand.
+2:42.2 Ryuji and Futaba wave out of the van as the black car speeds past.
+2:51 The van drives off, and the black cars follow it.
+2:54.2 {player} looks back over his shoulder with a small smile, then walks into the station.
+3:04.7 On the bullet train platform, he looks around.
+3:10 Sumire, in a black and gold tracksuit, a red bow in her hair, walks up behind him.
+3:18.6 Morgana pops his head out of {player}'s bag.
+3:25 Sumire looks at {player}, then smiles warmly.
+3:31.5 They stand together by a kiosk on the platform.
+3:35 {player} smiles at Morgana.
+3:41.5 {player} stands alone on the platform as Sumire walks away.
+3:55.4 On the train, he sits back in a blue seat, Morgana in the bag at his feet.
+3:59.4 He rests his chin on his hand and smiles.
+4:10 Pictures of the friends' futures: the 12,600 yen sneakers in a shop window; Ryuji, in his purple hoodie, a hand behind his head, grinning, a woman beside him.
+4:25 Ann, at a study-abroad seminar, holds a guidebook.
+4:45 Makoto and Sae look at apartment listings in an estate agent's window.
+5:04 Haru, in her coat, sets out plates and cups at a "New Life Support Fair."
+5:22 A hand writes on a career form; Futaba, in headphones, at her desk, Sojiro behind her; she throws up her arms as he smiles.
+5:39 A school under cherry blossoms; Yusuke, in a white shirt, at an easel by the window; on the table beside his paints, his phone shows the Phantom Thieves' logo.
+6:15 The credits: each of the friends in turn, drawn in black and gold: Ryuji, Ann, Makoto, Haru, Futaba, Yusuke, Morgana, and last {player}.
+13:11 Black.

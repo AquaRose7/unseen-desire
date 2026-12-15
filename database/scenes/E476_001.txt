@@ -1,0 +1,4 @@
+# E476_001 - Leblanc: on TV, hospital directors admit to trafficking children's organs - a calling card was sent, the Phantom
+# Thieves again; arson and burglary on the rise; "You better stay out of trouble" (in-engine, ~4 s of its own time; 8 lines).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^We have breaking news on the hospital => Leblanc: Sojiro behind the counter, [{player}|the boy] on a stool, the TV on the wall showing the news.

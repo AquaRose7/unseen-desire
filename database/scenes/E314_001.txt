@@ -1,0 +1,6 @@
+# E314_001 - the classroom, first day of term: homeroom about the school trip, two girls ask Ann for English help (in-engine,
+# ~20 s of its own time; ~20 lines with a choice and a phone chat; September 1). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 In the classroom by the windows, [{player}|the boy] sits at his desk; Ann sits at the desk in front of his, turned toward him.
+@Then again, I guess we had some fun things => Kawakami stands at the front of the class, the students at their desks.
+@That concludes homeroom => Two girls walk up to Ann's desk.

@@ -1,0 +1,8 @@
+# E511_030 - Meiji Shrine on New Year's Day: the friends all turn up at the same spot at once; Yusuke admires the kimonos; everyone
+# else has family plans (Futaba with her mom, Haru with her father, Ann with Shiho) - nothing makes sense; Kasumi and the boy
+# alone - her wish; her dad texts: relatives came, he is coming to the station for her (in-engine, ~27 s of its own time; 36
+# lines and 3 choices). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^How many coincidences => Meiji Shrine under a gray sky: the friends have all turned up at once before the shrine hall, the girls in bright kimonos.
+^What're you doing, Kitagawa => Yusuke frames the girls in their kimonos between his fingers, like a painter.
+^Looks like it's just us now => The others have gone: [{player}|the boy] and Kasumi, in her cream kimono, stand alone before the shrine hall.
+@Oh, I'm sorry. => Kasumi holds up her phone and looks at it.

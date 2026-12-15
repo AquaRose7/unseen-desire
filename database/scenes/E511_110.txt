@@ -1,0 +1,8 @@
+# E511_110 - Maruki's Palace: a patrolman in a lab coat - they aren't among those who desire salvation; don't disturb "our lord's
+# research"; Akechi: a cult; why reach for your own pain?; Kasumi steadies herself; Akechi will support - "time for a bloodbath"
+# (in-engine, ~11 s of its own time; 14 lines; a battle follows). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line.
+@......! => The patrolman bursts into red and black ooze; a shape springs out of it at them.
+0:00.6 A white laboratory hall in the Palace: Joker, Kasumi and Akechi run in.
+0:01.3 A burst of red and black: a patrolman in a lab coat appears before them.
+^Look at this scum pile up => More guards in lab coats close in around them.

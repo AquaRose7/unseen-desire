@@ -1,0 +1,5 @@
+# MOV090 - Showtime: Mona and Panther (15 s; the battle animation as a movie; MOV090_J = the Japanese voices). The Thieves Den
+# theater's copy (its list: "Showtime: ..."); in battle the Showtime is said by Components\Battle\Showtimes.cs, the same
+# words (no movie plays there). Written 2026-10-22 night. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the key moves at 4 frames a second, larger).
+0:00.5 Showtime: Mona and Panther. A paw-shaped wipe opens on a storybook field of flowers. Mona offers Panther a bouquet of red roses with a wink; she reaches into it and draws two submachine guns; for a moment both are drawn like a sparkling girls' comic. Back to back they spin up through the petals, Panther firing down as Mona drops a huge cartoon bomb with a lit fuse, and the field erupts in an explosion behind them as they pose, Mona grinning.

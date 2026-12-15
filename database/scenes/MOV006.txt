@@ -1,0 +1,33 @@
+# MOV006 - the first morning in Tokyo: the train, a memory of the night of the arrest, Shibuya, the vision at the station
+# and the strange app (146 s; April). Written 2026-10-19 from the movie's own frames (the USM decrypted offline:
+# RE_FINDINGS section 77), every second checked. Nobody is named: the man in the memory stays "a man in a suit".
+# [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock (frame / 29.97).
+# 2026-10-20 (Haru: "the time stopped at that point I think? so add that"): 1:55-1:57 the crowd stands frozen mid-step.
+# Rechecked 2026-12-05 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py): no change.
+0:02 Morning on a crowded commuter train: [{player}|the boy], in black-rimmed glasses, among the passengers.
+0:08 He stands in his school blazer beside a young man in glasses who scrolls on his phone.
+0:12 A hanging train ad crammed with tabloid headlines. [{player}|The boy] glances up at it, then lowers his eyes.
+0:21 A white flash: a memory. At night, a big black car's blazing headlight.
+0:24 A man in a dark suit grips a woman's arm; she twists away, eyes shut, then cries out in fear.
+0:29 Close on the man's clenched fist. A hand grabs his shoulder from behind; he staggers, his shoe skidding on the pavement.
+0:37 In a T-shirt, [{player}|the boy] stares, stunned; behind him the woman covers her mouth.
+0:43 Close on the man's eye, cold and furious.
+0:46 Two police officers seize [{player}|the boy] by the arms by a flashing patrol car.
+0:49 Back on the train, close on [{player}|the boy]'s face: behind his glasses his eyes are lowered, his mouth a flat line.
+0:53.5 Two schoolgirls by the train door whisper over a pink phone.
+0:58 Close on the pink phone as a girl scrolls through it; a man in glasses looks on.
+1:04 A railway crossing between city towers: the barrier down, lights flashing, as a silver train rushes past.
+1:10 Outside a station, people stream past a parked delivery truck.
+1:14 In a busy street, [{player}|the boy] looks down at his phone.
+1:18 Shibuya: giant video screens above a vast crowd swarming across the scramble crossing.
+1:24 [{player}|The boy] studies his phone as people brush past him.
+1:30 On his phone's map a strange icon has appeared, a red eye in a black starburst. He stares at it, startled.
+1:36 He looks up; a man talking on his phone stands at his shoulder.
+1:42 Two schoolgirls chat in the crowd as a blond man walks by.
+1:48 He walks on through the crowd outside the station, his bag on his shoulder.
+1:54 He stops dead, wide-eyed. Time stands still: the whole crowd freezes mid-step, and in its middle a blue fire flickers.
+1:58 At the station's arched glass entrance, blue flames burst up and swirl into a dark shape.
+2:03 The blue fire spreads into great dark wings, reflected in his glasses.
+2:07 In a storm of blue fire a burning red grin flashes, and for an instant his own face grins back, eyes glowing yellow.
+2:11 A white flash, and he is back in the crossing; the crowd flows past.
+2:19 Close on his phone: the red eye on the map. His thumb drags it to the trash can, and it is gone.

@@ -1,0 +1,12 @@
+# E702_100 - Makoto, Priestess at MAX rank, at the diner: Eiko has made up with her and quit her job; Makoto's dream is to become
+# police commissioner and carry on her father's justice; her Persona changes (in-engine, ~50 s of its own time; 51 lines and
+# choices; CORP002, the last rank). Recorded 2026-10-23 night (frida\scene_capture.py). The Confidant card is read by the mod's
+# own reader; the new Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that line, "@" after
+# it. Cue times: the scene's own clock.
+^So, I finally made up with Eiko => The diner of orange booths and red pillars: Makoto sits on the bench and [{player}|the boy] on a chair across the table from her, notebooks and open textbooks spread between them.
+0:17.7 Makoto sits with her eyes closed as blue sparks swirl up around her.
+0:21.1 In blue space: Johanna, her motorcycle Persona, in a storm of blue light.
+0:24.2 A burst of white light.
+0:27.4 A new figure rises: a silver armored warrior with long curved horns, clawed hands and a red face, in a swirl of blue.
+@You had best be ready => A startle mark flashes over [{player}|the boy]; the picture fades to black.
+0:35.7 A white flash; back at the table, Makoto sits across from [{player}|the boy].

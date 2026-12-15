@@ -1,0 +1,6 @@
+# E828_171 - the attic, Hifumi as his girlfriend: her first visit (in-engine, ~6 s of its own time; 13 lines and a choice; CORP017,
+# after the romance): without shogi she doesn't know what to do and panics at his "off-the-board strategies"; then she asks him,
+# please don't laugh, to be together forever. Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^What should we do...? => In the attic, Hifumi and [{player}|the boy] sit side by side on the old sofa, a blue bucket beside it.
+^I love being by your side => The screen has gone black.

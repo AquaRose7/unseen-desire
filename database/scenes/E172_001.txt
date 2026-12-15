@@ -1,0 +1,5 @@
+# E172_001 - the treasure room: the crown appears (in-engine, 14 s of its own time; 34 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py). The choice and the Confidant card are read by the game's / the mod's readers.
+^The Treasure has appeared => Above the heaped gold floats a giant jeweled crown, glowing red and gold.
+^Meeeeeooooow => Morgana leaps up onto the crown, clinging to it and rubbing against it.
+@Good. Now's our chance => They lift the huge crown together and carry it across the gold.

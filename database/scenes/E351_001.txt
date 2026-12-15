@@ -1,0 +1,5 @@
+# E351_001 - the Niijimas' apartment at night: Sae brings news of the principal's death (in-engine, ~17 s of its own time; 28 lines;
+# September 12). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:00.7 The Niijimas' dim apartment: Makoto studies at the dining table; Sae, in her dark suit, comes in behind her.
+@Just don't get dragged into trouble => Sae walks off; Makoto stays at the table.

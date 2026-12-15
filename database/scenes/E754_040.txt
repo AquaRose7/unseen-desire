@@ -1,0 +1,5 @@
+# E754_040 - White Day (March 14, the third-semester path) with Chihaya, part 1 of 2 (then E754_043): her hometown's fish were nowhere near this elegant; Feng Shui says water means fortune - or at least she's lucky to be with him; she saw his White Day return in their fates; he made reservations (in-engine, ~9 s of its own
+# time; 17 lines and choices; with Chihaya as his lover and her own Valentine value in count 352 - another value plays the two-timing
+# variant; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 40"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Chihaya at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Chihaya and [{player}|the boy] stand at the glass, other visitors along it.

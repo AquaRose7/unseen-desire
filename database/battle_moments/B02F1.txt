@@ -1,0 +1,6 @@
+# B02F1 - Shadow Akitsu in Mementos (encounter 753): event script 0x2F1. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02F1_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02F1_BTLSTART
+^I live true to my desires => In a purple-lit tunnel, a bloated pink mass of many snarling faces floats on short legs, its arms reaching out.

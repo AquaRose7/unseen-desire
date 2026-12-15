@@ -1,0 +1,6 @@
+# E199_002 - the station gates: Nakanohara asks for Madarame's change of heart (in-engine, 25 s of its own time; 56 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). He is "Man in a Suit" until he names himself; the choice is the
+# game's.
+^Yo. => By the ticket gates of a checker-floored station, Ryuji and Ann wait beside a pillar as [{player}|the boy] walks up.
+^Excuse me => A thin man in a black suit and glasses comes over to them: the man whose Shadow they met in Mementos.
+@how about we continue this at our new hideout => The three set off from the pillar.

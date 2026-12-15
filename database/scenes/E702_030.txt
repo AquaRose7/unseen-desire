@@ -1,0 +1,6 @@
+# E702_030 - the student council room: Makoto questions her former classmate Eiko Takao about the After School Salon; Eiko
+# says it's just a café, teases them as a couple, spots Makoto's old Buchimaru-kun pencil case and swaps numbers with her
+# (in-engine, ~31 s of its own time; 68 lines and choices; CORP002, Priestess rank 3). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^You've been spending time in the red-light district => The student council room, long tables and a window. Makoto, in her uniform, sits across a table from Eiko, a girl with black hair in a pink-ribboned ponytail; [{player}|the boy] sits at the table's end.
+@Bye byeee => Eiko gets up and walks out.

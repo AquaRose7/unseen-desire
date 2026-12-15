@@ -1,0 +1,3 @@
+# E284_101 - outside the Sakura house: no answer at the door (in-engine, ~12 s of its own time; ~15 lines; July). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Nobody is answering => On a narrow backstreet at night, the five stand at a gate in a stone wall beside a parked white van; Makoto has rung the bell.

@@ -1,0 +1,11 @@
+# E705_080 - Leblanc: talk of new menu items with Futaba, until her uncle barges in for money; Sojiro calls her his daughter and
+# stands up to him; the uncle lunges at Futaba, ends up on the floor and threatens to sue (in-engine, ~30 s of its own time; 48
+# lines and choices; CORP005, Hierophant rank 8, before E705_081). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Hey, Futaba... If I was gonna add something => Leblanc: Futaba, in her headphones, sits in a booth; Sojiro and [{player}|the boy], in aprons, stand behind the counter.
+^Why haven't you answered my calls => Futaba's uncle, in his dark jacket and cap, has come in and stands by the counter.
+^Stop it! Sojiro didn't do anything wrong => Futaba jumps up from the booth; Sojiro steps out beside her, [{player}|the boy] between them and the uncle.
+^Futaba! => The uncle lunges at Futaba; [{player}|the boy] blocks him.
+^Hrgh... Urgh => The uncle lies sprawled on the floor by the booths.
+@I won't let you get away with this => The uncle gets up and walks out, clutching his arm.
+^I'll message you later => Sojiro and Futaba go to the door; she looks back at him.

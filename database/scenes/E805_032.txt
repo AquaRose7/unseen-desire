@@ -1,0 +1,4 @@
+# E805_032 - Harajuku's Takenoko Street with Haru, a later visit: they stroll the street and she visits a favorite shop
+# (in-engine, ~6 s of its own time; 3 lines; a Confidant hangout spot, CORP003, after E805_031). Recorded 2026-10-23
+# (frida\scene_capture.py). Its thought lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 Harajuku: the flower-topped arch of Takenoko Street, its colorful shop signs; Haru and [{player}|the boy] stand at the entrance among the shoppers.

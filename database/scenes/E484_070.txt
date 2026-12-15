@@ -1,0 +1,4 @@
+# E484_070 - the construction site turns into a Palace: Joker and Morgana in their thief forms (in-engine, ~9 s of its own time;
+# 8 lines with a choice; October, Kasumi's story, a calendar "if"). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:01.6 By the same tall fences, now in a dim blue light, Joker stands in his long black coat, adjusting his glove; Morgana, in his thief form, looks around.

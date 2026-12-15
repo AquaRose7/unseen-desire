@@ -1,0 +1,4 @@
+# E740_041 - a study session led by Makoto: Ann's and Ryuji's grades are worse than she feared; why study? "For the future" - and
+# no one goes home tonight until the assignments are done (in-engine, ~6 s of its own time; 13 lines and a choice; a friends'
+# outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^I had an inkling about your grades => A booth in a warmly lit restaurant, books and worksheets spread across the table: Makoto sits facing Ann, Ryuji and [{player}|the boy].

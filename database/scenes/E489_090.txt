@@ -1,0 +1,5 @@
+# E489_090 - the beach: a day of fun in pictures (in-engine, ~10 s of its own time; no lines; August 29). Recorded 2026-10-21
+# night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 In the shallows, Ann and Makoto splash each other, laughing; behind them someone drifts on a pink float.
+0:04.9 On the sand, Yusuke, Ryuji and [{player}|the boy] kneel, shaping a sand sculpture.
+0:07.2 Beach volleyball, Morgana perched on the umpire's chair: Makoto leaps and spikes, and the ball slams into the sand between Ryuji and [{player}|the boy].

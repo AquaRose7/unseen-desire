@@ -1,0 +1,4 @@
+# E121_002 - the hallway to class, the whispers (in-engine, 8 s of its own time; 4 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py).
+0:00.2 Shadowy students whisper in a dark blur.
+@Do NOT say anything unnecessary => Kawakami walks on down a hallway of red lockers; [{player}|the boy] follows, two girls in uniform walking ahead of him.

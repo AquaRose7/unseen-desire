@@ -1,0 +1,8 @@
+# E421_101 - around Tokyo that evening: the calling card on everyone's lips; Kawakami, Chihaya, Takemi and Shinya each react (in-engine,
+# ~25 s of its own time; 9 lines; the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.3 Night at Shibuya's crossing, a crowd of gray figures beneath the glowing screens.
+0:03.7 A dim street by the school: two girls in uniform chat; Kawakami, in her yellow sweater, walks past.
+0:08.7 A Shibuya side street: Chihaya sits alone at her fortune-telling table under a "for rent" sign.
+0:15.1 A narrow alley lit orange: a couple walks past Takemi, in her white coat, by a doorway.
+0:20.7 Outside the Gigolo game arcade, Shinya, in his red cap and blue jacket, stands looking at his phone.

@@ -1,0 +1,17 @@
+# E480_040 - the masked girl's rescue in the casino's staff area (prologue, in-engine, ~64 s).
+# Times count from the event's start (the game's own subtitles run on their own: 0:10, 0:16, 0:50, 0:53, 0:61), so the lines sit
+# between them. Written 2026-10-18 night from burst frames. [named|unnamed]: the game calls her "Mysterious Girl" here; the
+# named version (once the protagonist has a name) calls her Kasumi.
+0:00.5 Guards in black suits close in on [{player}|Joker] in a dim storeroom, their eyes glowing yellow.
+0:05 Close on his masked face, calm. Down the hall, black high-heeled boots step into the light.
+0:11.5 A gloved hand grips the hilt of a rapier with a red rose. [Kasumi|A girl with long red hair] in a black mask raises the blade.
+0:18.5 [Kasumi|The masked girl] points her rapier and charges down the hall toward the guards.
+0:21.5 Her blade flashes past, an inch from Joker's face. He turns his head, startled.
+0:25 She darts past him into the guards, kicking and spinning, cartwheeling over their grabbing hands.
+0:32 Close-ups: black thigh-high boots, a red glove, a rose at her hip, a high gold-buttoned collar.
+0:35.5 Her eyes behind the black mask, fierce. She lifts her rapier high and the rose glints.
+0:39.5 A flash of golden light; she whirls through the guards, flipping upside down, slashing as she goes.
+0:44.5 She lands and the guards burst into black mist. Joker watches, tense.
+0:47.5 She stands alone in the middle of the hall, the last guards around her.
+0:54 The guards split open in a splash of red and black, turning into monsters. Joker looks on.
+0:57.5 She glances back at him, then raises her rapier beside his knife, ready to fight.

@@ -1,0 +1,6 @@
+# B029B - the guard lesson in Kamoshida's castle (encounter 667): event script 0x29B (its procedures named BTL_028B_). Its cutscene numbers
+# are set at run time: played from its cutscene folder (folder_list.py) in the real battle (battle_live\029B_<n>) and matched to their
+# lines through the script (scene_map.py: 200 with Morgana's warning).
+
+== BTL_028B_EVENT_0
+^Look! He's trying to do something => At the end of the hall stands a tall armored warrior with great red wings, a spear in its hand.

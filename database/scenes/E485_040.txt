@@ -1,0 +1,13 @@
+# E485_040 - a Hawaii souvenir shop: gifts for Futaba and Morgana; Kasumi turns up with a good-luck charm (in-engine, ~39 s of its
+# own time; ~67 lines with choices; September 11). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 A crowded souvenir shop under an "Aloha" sign, shelves of snacks and racks of Hawaiian shirts: [{player}|the boy], Yusuke, Ryuji, Ann and Makoto gather by a round table.
+^Look, they have coffee with butter => Ann and Makoto browse the shelves of coffee and snacks.
+^Uhh... Wh-Why => Yusuke holds up a small hourglass by the table; Ryuji stares.
+^Something Morgana would like => Alone now, [{player}|the boy] stands by the table, looking over the souvenirs.
+^Hellooooo => Kasumi, in a black and gold tracksuit, creeps up behind him on tiptoe.
+^So I didn't scare you, huh => She leans in close, peering up at his face.
+@So I didn't scare you, huh => The others come back from the shelves to find her beside him.
+@Yes, it was nice meeting you all => After a fade, only Kasumi is left with him by the table.
+^Considering the rank I got => She holds up a little red charm bag from a shrine.
+@I'll see you later, all right => The picture turns to a map of the Hawaiian islands, swallowed by white clouds.

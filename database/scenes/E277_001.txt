@@ -1,0 +1,5 @@
+# E277_001 - Leblanc in the evening: Makoto meets Sojiro; Medjed declares victory (in-engine, ~39 s of its own time; ~55 lines with
+# choices; July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^...... => Behind Leblanc's counter, Sojiro reads a newspaper; [{player}|the boy] comes in with Ann, Ryuji, Yusuke and Makoto behind him. Sojiro looks up over his glasses.
+@All right, the store's all yours => Sojiro takes off his apron and leaves; the friends settle round the booth table, spread with snacks and drinks, the TV on above the counter.
+@It's rare for you to get something like this => [{player}|The boy] opens the letter and draws out a card.

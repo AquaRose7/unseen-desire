@@ -1,0 +1,4 @@
+# E328_001 - Okumura's Palace: a space station (in-engine, ~9 s of its own time; 6 lines; September 15). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.1 The red ripples clear: in their thief outfits, the team stands in a vast dark hangar of steel and glowing teal lights, the words "Big Bang Burger" circling a tower above them.
+0:04.7 Beyond a geodesic glass dome, stars, and a great blue planet hanging in black space.

@@ -1,0 +1,12 @@
+# E303_001 - Futaba's Palace after the battle: Futaba in her new outfit - "totally skin-tight!"; her mother appears, thanks her for
+# remembering the real her, and sends her back - "I love you, Mom" / "I love you too, Futaba" - then fades into light; Futaba heads
+# home to deal with Medjed; the Treasure's case is empty - Futaba herself was the Treasure - and with her awakened here, the Palace
+# is collapsing: they run (in-engine, ~38 s of its own time; 40 lines; then E304_001). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Damn, you're freakin' incredible => The top of the pyramid: the thieves gather around Futaba, now in a black bodysuit striped in green.
+@Damn, you're freakin' incredible => Futaba, on her hands and knees, gets to her feet.
+^Another thing showed up => A faint woman's figure appears on the stone: Futaba's mother, Wakaba, in a brown cardigan.
+@Now, you should get going => Wakaba fades into a burst of white light; Futaba watches it go.
+^Wait, what about her Treasure => The thieves stand together on the pyramid in the orange haze.
+@Oh yeah! We almost forgot => The thieves gather round a dark stone coffin, its huge golden lid pushed aside; Makoto kneels to look in.
+^That would be wise => Sparks fly as the pyramid shakes; they turn and run.

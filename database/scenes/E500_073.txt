@@ -1,0 +1,4 @@
+# E500_073 - the Velvet Room after the twin wardens' battle: no verdict, they say he did not fight in earnest (in-engine, ~3 s of its own time; 7 lines;
+# FNPC190_001, the version when bit 185 is set (a rematch held back)). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:00.5 On the Velvet Room's blue carpet, Joker crouches; the twin wardens stand before him.

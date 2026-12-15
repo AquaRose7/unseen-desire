@@ -1,0 +1,10 @@
+# E409_001 - Shido's Palace, the pool deck at sunset: the girls in swimsuits approach a "former noble"; Ann Windsor (in-engine, ~40 s of
+# its own time; 59 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.4 A pool deck on the ship under a blazing sunset; Skull, Fox and Joker stand by the rail, Mona at their feet.
+@he's gonna go off somewhere => Further along the deck, a stout, balding man in swim trunks lounges on a deck chair, a waiter beside him; the girls walk up.
+^Oh? Then consider it my way of => The man gets up from his deck chair and steps close to Ann.
+^Don't touch me, you perv => Ann lashes out at him; he staggers back.
+@What the => A white flash: the girls stand in their thief outfits, and the boys have come up beside them.
+@We're doing this => The man bursts apart into a Shadow in a swirl of red.
+0:03.9 The girls stand in swimsuits: Ann in a red bikini, Makoto in a white top and a blue skirted bottom, Haru in a teal polka-dot swim dress and a wide white sun hat, Futaba in lilac.

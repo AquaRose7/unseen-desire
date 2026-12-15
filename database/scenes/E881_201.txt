@@ -1,0 +1,3 @@
+# E881_201 - a lesson in the classroom, the frame for a group chat during class (sdl_chat_in_lesson; a calendar "if"). Played
+# out of order it shows the class and waits for the chat (the recorder stalled at 2.7 s, 2026-10-22 night); the chat itself is
+# read by the mod. Nothing to show: no description. This file only marks it as checked.

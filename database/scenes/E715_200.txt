@@ -1,0 +1,5 @@
+# E715_200 - Crossroads, a test: Ohya quizzes him on Madarame's calling card; a wrong answer and she calls him a fake fan,
+# putting the Devil Confidant in Doubt (in-engine, ~6 s of its own time; 12 lines and a choice; CORP015, a visit that tests her
+# trust; the game marks the recorded answer wrong even as she names it). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^You're kinda socially awkward, huh => The pink-lit bar Crossroads: Ohya sits at the counter; [{player}|the boy] stands behind her; Lala Escargot tends the bar.

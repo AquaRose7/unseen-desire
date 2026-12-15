@@ -1,0 +1,9 @@
+# E713_070 - Takemi's clinic: Chief Oyamada visits to threaten her into closing, and tells her Miwa has died; she sinks to the
+# floor in despair (in-engine, ~36 s of its own time; 61 lines and choices; CORP013, Death rank 7). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^...All right, that's it for today => The exam room: [{player}|the boy] sits on the exam bed; Takemi, in her white coat, stands by the desk with a clipboard.
+^...Chief Oyamada. => A heavyset man in a brown pinstripe suit, a briefcase in hand, has come in by the desk.
+@...What did you say => [{player}|the boy] has stood up from the bed beside Takemi.
+@...You don't want to make me angry => Oyamada leaves.
+^No, no, no... But she's all => Takemi sinks to her knees on the floor.
+0:26.8 Takemi gets up from the floor.

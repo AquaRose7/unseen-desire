@@ -1,0 +1,9 @@
+# E376_002 - the interrogation room: Sae hears of Akechi's plan and begins to see she was a puppet; a flash of the arrest; Judgement
+# rank 6 (in-engine, ~30 s of its own time; 46 lines with choices; November, the story told back; on the calendar after October 28).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it. The Confidant card is read by the mod's own reader.
+0:01.1 The interrogation room: [{player}|the boy], bruised, sits at the table, a hand clutching his head; then Sae across from him under the strip lights.
+@Perhaps I'm overthinking things => A gray flash: [{player}|the boy] lies pinned on the pavement under a riot officer's hand, his mask knocked askew.
+@You need to keep your focus => Sae leans across the table toward him.
+@Tell me everything => The room fades to black.
+0:17.6 Back in the interrogation room: Sae across the table from him.

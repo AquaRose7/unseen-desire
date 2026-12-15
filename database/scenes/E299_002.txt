@@ -1,0 +1,15 @@
+# E299_002 - Futaba's Palace: the monster of her cognition appears, before the boss battle (in-engine, voiced lines that run by
+# themselves, ~56 s of its own time; 12 lines; after E299_001). Written 2026-10-24 from the scene's own frames
+# (frida\scene_capture.py; times = the scene's clock). The game calls it "Sphinx" in its nameplate; the cues describe it. Cues sit
+# in the gaps between the voices.
+0:01 In the chamber, a blinding light breaks through the wall; the thieves shield their eyes.
+0:06 Through the gap, a huge shape looms outside in the haze.
+0:10.8 A huge eye peers in through the gap at the thieves.
+0:22.5 The pyramid's stones crack and fall away; sand pours past.
+0:27 The thieves leap and run as the pyramid shakes.
+0:33 A giant lion's body with spread white wings rises over them: its face is a woman's, black-haired, in glasses.
+0:44.3 It swoops down; Makoto throws an arm up against the gale.
+0:47.3 Sand bursts up; Ryuji dives aside.
+0:49.5 [{player}|The boy] leaps in and catches Makoto; they dip down low together, close to the floor.
+0:51.9 He leans over her, holding her in his arms; they look into each other's eyes.
+0:55 The winged monster lands before them.

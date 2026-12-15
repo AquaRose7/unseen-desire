@@ -1,0 +1,4 @@
+# E511_557 - after the fight, Violet's first battle as herself: she's fine now; Morgana: impressive as always; still a lot to
+# learn; press onward (in-engine, ~5 s of its own time; 8 lines; its script reads Confidant ranks - the same lines). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Sorry for troubling you => On a white plaza in the Palace, the team stands with Sumire in her new thief outfit.

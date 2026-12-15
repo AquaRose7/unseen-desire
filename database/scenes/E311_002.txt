@@ -1,0 +1,9 @@
+# E311_002 - Morgana's nightmare in the attic; Magician rank 7 (in-engine, ~35 s of its own time; ~36 lines; August 29, night).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line. The Confidant card is read by the mod's own reader.
+0:00.8 Darkness. A shapeless black mass, streaked with red, writhes and swells.
+0:05.2 It bursts apart in a splash of red, and a small figure stands where it was.
+0:10.7 Close on Morgana, his eyes glowing yellow against the red dark.
+^That black thing was... me => The attic at night: [{player}|the boy] asleep under his sheet, and Morgana awake at the foot of the bed.
+@Night. => Morgana lies down close beside him, and the attic goes still.
+@It'll be fine, right => The attic goes dark.

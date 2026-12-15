@@ -1,0 +1,7 @@
+# E706_040 - the pond park again: Ann tells how Shiho became her friend, then announces her new goal, starring in action
+# movies (in-engine, ~22 s of its own time; 48 lines and choices; CORP006, Lovers rank 4). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Oh, look at those ducks => The wooded park by the pond, a log fence along the water: Ann points out over the water; [{player}|the boy] sits on the fence.
+@It's not even that far from Shibuya => Ann sits down on the fence beside him.
+@So I've decided => Ann hops off the fence and stands before him.
+@jog to the station => A gray picture of a crowded train car.

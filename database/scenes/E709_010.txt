@@ -1,0 +1,13 @@
+# E709_010 - Akihabara: Futaba frozen in the electronics store, the policeman, "be my key item"; Hermit rank 1 (in-engine, ~45 s
+# of its own time; ~52 lines with choices; August 31). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it. The Confidant card is read by the mod's own reader.
+0:00.6 A crowded train carriage flashes past; then a bright electronics store, its aisles lined with washing machines and air conditioners under hanging price signs; [{player}|the boy] walks in, Morgana in his bag.
+^Are you all by yourself => Down the aisle, a policeman stands over Futaba, who huddles by the washing machines.
+@Can you come down to the station => [{player}|The boy] walks up to them.
+^You're not lying, are you => [{player}|The boy] stands between the policeman and Futaba.
+@...Very well => The policeman walks off; Futaba stays close beside [{player}|the boy].
+@We also know that this would've been impossible => Close on Sae, her eyes narrowed at him.
+0:26.7 The store fades to black, then the interrogation room: [{player}|the boy] sits at the table, holding his head in his hand.
+0:31.4 Seen from above: Sae across the table from him under the cold light.
+^All right! Now that that's over => The store again: Futaba, at [{player}|the boy]'s side, perks up.
+@C'mon, let's roll! => A gray picture of a crowded train car.

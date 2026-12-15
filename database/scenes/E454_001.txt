@@ -1,0 +1,8 @@
+# E454_001 - out of the prison, back in a Shibuya swallowed by red: the thieves glow, and a few people in the crowd remember them
+# (in-engine, ~27 s of its own time; 31 lines; FHIT_160_010, after freeing the team, December 24). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^We're back in Shibuya again => Shibuya under a blood-red sky, tangled with red veins and chains: the thieves stand together in their thief outfits.
+^this is that Quarantine Cell => Behind them stands a great red door in a black arch, set into the city's heart.
+^You're shining => A soft glow rises around the thieves.
+^Do you see something... shining => The gray crowd around them begins to stir and murmur.
+^Where must we go => The thieves gather, looking out over the crimson city.

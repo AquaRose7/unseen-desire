@@ -1,0 +1,4 @@
+# E423_031 - Shido's Palace, the main assembly hall: empty rows of seats, and a gigantic daruma face filling the far wall (in-engine,
+# ~11 s of its own time; 10 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 A vast assembly hall: curving rows of empty seats under a glowing pink-paneled ceiling; across the far wall looms an enormous daruma doll's face, its round eyes blank and staring.
+0:06.2 The team walks out onto the speaker's floor and stares up at it.

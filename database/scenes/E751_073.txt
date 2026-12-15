@@ -1,0 +1,9 @@
+# E751_073 - Christmas Eve on the third-semester path with Ohya, part 2 of 3: not a single open table - screw dinner, a cake and
+# home; at a store she's ready to accept defeat, but the clerk has one cake, canceled at the last minute: "Just the two of us -
+# right?" (in-engine, ~15 s of its own time; 18 lines and two choices; after E751_070). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Not a single open table anywhere => A busy shopping street at night: Ohya and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@Looks like there's a store over there => They head off together through the crowd.
+^Man, I don't know => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Ohya and [{player}|the boy] before it.
+@Just wait one moment => The clerk hurries off to fetch the cake.
+@Just the two of us—right? => A gray picture of a crowded train car.

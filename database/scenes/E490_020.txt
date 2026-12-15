@@ -1,0 +1,7 @@
+# E490_020 - Kamoshida's castle, a memory door: a hotel room in gray, the young Kamoshida in tears before a manager and a woman
+# (in-engine, ~8 s of its own time; 20 lines; FDOOR151_006, the castle's second memory). Recorded 2026-10-22 night
+# (frida\scene_capture.py; played out of order its lines came in Japanese, so its cues are timed). Cue times: the scene's own
+# clock.
+0:00.5 A hotel room in shades of gray: the young Kamoshida sits hunched on the edge of a bed, head in his hands.
+0:02.0 A flash; he is on his knees, bowed to the floor beside the bed; a woman stands over him.
+0:05.6 Another flash; he sits on the bed again, curled over.

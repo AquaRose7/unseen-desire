@@ -1,0 +1,18 @@
+# B0306 - Futaba's Palace, the second fight with the Sphinx (after Futaba awakens): event script 0x306, played by Royal's encounter 843
+# (0x34B) and the old 774. Written 2026-11-29 from Royal's fight recorded from slot 9 with the story's flags 11830 / 11277 set first
+# (battle_live\034B_record). The fight's end is not recorded yet (the recorder's party ran out of bullets).
+
+== BTL_0306_HACK
+@We're counting on you => Futaba floats in a whirl of glowing green code and floating screens, her hands spread wide over them.
+@Diiiieeee => The sphinx plunges at the party, but a dome of green light flares up around them and throws it back.
+
+== BTL_0306_BALLISTA
+@I'm summoning our ultimate weapon => A green, saucer-shaped craft appears over the summit and beams a giant wooden ballista down onto the stone floor.
+# the member sent to the ballista says their own line (BATTLE\MESSAGE\0306\DATCHARAORDER.BMD), then runs to it; the navigator's
+# "Run toward the ballista!" / "Aim the tip at her!" / "All right, fire!" are not in any file the check can read: not anchors
+@Mind if I do it!? => Ryuji runs across the floor to the giant ballista.
+@You want me to fire it? => Morgana runs across the floor to the giant ballista.
+@I can shoot it down. => Ann runs across the floor to the giant ballista.
+@I'll shoot it! => Yusuke runs across the floor to the giant ballista.
+@You want me to fire it, right => Makoto runs across the floor to the giant ballista.
+^Nnnngh...! How dare you => The ballista's giant bolt has brought the sphinx crashing down; it lies sprawled on the stone floor.

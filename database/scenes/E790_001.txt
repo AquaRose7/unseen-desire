@@ -1,0 +1,8 @@
+# E790_001 - cleaning the attic on his first evening at Leblanc ("Start cleaning"; in-engine montage, 18.3 s of its own
+# time, no lines; called by the attic's hit script, FHIT_003_002_01). Recorded 2026-10-20 (frida\scene_capture.py, played on
+# April 9 by the scene player — his clothes there need not be the story's: not described). Timed by the scene's own clock.
+0:00.5 In the dusty attic, [{player}|the boy] wipes the grimy window, beside furniture draped in plastic sheets.
+0:04.2 He sweeps the cluttered floorboards between bulging garbage bags.
+0:08 He looks over the cardboard boxes stacked by the old sofa.
+0:10.1 Kneeling, he slides a box onto a metal shelf piled with coffee sacks.
+0:13.7 He spreads a clean white sheet over the old bed, beside towers of books.

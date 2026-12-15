@@ -1,0 +1,7 @@
+# E718_090 - the dim diner again: the old classmates mock Mishima once more, but Akiyama tells them to shut up, almost thanks
+# him and says he has changed; Mishima starts a documentary of the Phantom Thieves (in-engine, ~31 s of its own time; 68 lines
+# and choices; CORP018, Moon rank 9). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^So you remember those guys who beat => The diner of dark wood beams and orange booths, the chained motorcycle on display: Mishima sits across a booth table from [{player}|the boy].
+^H-Hi there => Akiyama and his two friends, in black gakuran uniforms, have come up to the booth.
+@Anyways, see ya later => Akiyama walks off; his friends hurry after him.

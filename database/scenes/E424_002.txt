@@ -1,0 +1,12 @@
+# E424_002 - Shido's Palace, the assembly hall: Shadow Shido's members applaud, the hall becomes a giant daruma, and he shows his true
+# form (in-engine, ~88 s of its own time; voiced subtitles, plays by itself; December, in the Palace; it leads into the boss battle).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock, in the gaps between the voiced lines.
+0:05.4 At the podium high above, Shadow Shido, bald, in amber glasses, looks down at them.
+0:22.3 He raises a fist; row on row of identical men in black suits rise and applaud.
+0:26.2 Behind the thieves, the rows of men in black suits fill the hall.
+0:32.9 He spreads his arms; the podium rushes away, and a giant painted eye fills the view: a huge red daruma doll's face rising under a glass dome.
+0:45.1 The floor tilts; the rows of seats slide away and the team tumbles down a steep slope.
+0:55.9 They land on a sloping red surface painted with huge black characters, high under the glass.
+1:09.7 Shido stands on a heap of golden statues of people.
+1:18.8 Red cloth swirls away: Shadow Shido in a medaled black military uniform and a spiked white helmet, a lion of golden human bodies beside him.
+1:24.1 Skull points up at him, Joker at his side.

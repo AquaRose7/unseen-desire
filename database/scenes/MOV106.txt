@@ -1,0 +1,6 @@
+# MOV106 - a memory: Okumura's press conference on the stream (6 s; in-engine). No script plays it: most likely the
+# Thieves Den theater's copy of a memory flash in the final battle with the god.
+# Written 2026-10-22 night from the movie's own frames
+# (tools\movie_sheets.py --shots; RE_FINDINGS section 77). No subtitle stream. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (0.25 s for MOV100).
+0:00 A flash of memory: at the press conference, Okumura's face streams black as a man in a suit steps in front of the camera, an arm out to block it; the stream cuts to a "Please stand by" card with a cartoon dog, comments scrolling over it: "creepy", "scary".

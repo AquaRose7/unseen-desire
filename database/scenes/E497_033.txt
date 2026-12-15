@@ -1,0 +1,5 @@
+# E497_033 - Maruki's Palace: another memory to watch - a man's voice that isn't Maruki's; Crow might have heard it before; then the
+# voice remembers "Maruki-kun" - they'd better watch after all (in-engine, ~13 s of its own time; 17 lines; the memory's voice lines
+# are Japanese placeholders). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Looks like we got another scene to watch => A green, leafy slope in the Palace: the thieves gather at its edge.
+@Looks like we should watch this after all => A blinding white flash.

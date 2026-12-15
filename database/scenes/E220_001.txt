@@ -1,0 +1,10 @@
+# E220_001 - the Shibuya walkway: the news, attendance officers, Makoto watching (in-engine, 39 s of its own time; 50 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The officers are labelled "Officer with Sunglasses" and "Stern
+# Officer"; the choices are the game's.
+^You guys see the news about Madarame => On the sunlit walkway, Ann, Ryuji and Yusuke gather at the railing with [{player}|the boy].
+^We may want to quiet down => A uniformed officer and a man in a suit stand nearby, watching them.
+^May I speak with you => The two men walk over to the group by the glass wall.
+@We'll be careful! => The two men walk off along the walkway.
+@more prep 'til then => The group breaks up along the railing.
+0:30.2 From down the walkway, Makoto, in a teal jacket, a brown bag on her shoulder, watches them go.
+0:37 The crowds stream past along the empty walkway as the days roll by.

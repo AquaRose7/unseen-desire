@@ -1,0 +1,6 @@
+# E357_301 - the SIU Director's office: he presses Sae, "failure isn't an option"; then a call at the window (in-engine, ~21 s of its own
+# time; 25 lines; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:01.0 In the wood-paneled office, Sae stands before the broad desk where the SIU Director sits, his hands folded.
+^...Yes. Everything is proceeding => Sae has gone; the SIU Director stands at the tall window with a phone to his ear, the city below.
+0:14.0 Sae turns and walks off to the right.

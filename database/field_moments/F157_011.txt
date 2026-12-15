@@ -1,0 +1,6 @@
+# F157_011 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Sae's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== BALANCER_BRIDGE_ACTIVE
+^we're almost there => A giant golden scale hangs over the drop; its pan fills with a heap of blue coins and tips a walkway into place, leading to a stair under a sign reading Casino Victor.

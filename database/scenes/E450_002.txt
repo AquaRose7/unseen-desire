@@ -1,0 +1,23 @@
+# E450_002 - Shibuya, Mementos fused with reality: the friends crumble away one by one, Morgana last, then the boy; the crowd walks on
+# (in-engine, ~146 s of its own time; voiced subtitles, one choice; December 24). Recorded 2026-10-21 night (frida\scene_capture.py).
+# Cue times: the scene's own clock, in the gaps between the voiced lines; "^fragment => text" = said BEFORE that line, "@" after it.
+# The voice keeps the game's label.
+^That... son of a bitch => In the red street, among the legs of passers-by, Ryuji kneels, pounding the ground with his fist.
+0:10.8 Ryuji stares at his hand, horror-struck.
+0:20.2 Ann, fallen across Ryuji, sees black flakes peeling off him.
+^This can't be real => Makoto stares at her hand: it is crumbling.
+^What is happening to us => Yusuke and Haru sit on the ground, their hands breaking into flakes.
+^Don't tell me => Morgana, in his cat form, crouches low on the street.
+0:46.5 People walk past the friends lying on the ground.
+^Mementos and reality have become one => Overhead, the giant screens on the buildings show only static.
+^Disappear my ass => Ryuji lies face down; shoes step past his head.
+^AAAA— => Ryuji's face crumbles into black flakes.
+@Ah... Aah => Haru's face breaks apart; one by one, they are all gone.
+^Is this all my fault => Morgana lies before [{player}|the boy], who is sprawled on the street, flakes drifting from them both.
+1:47.5 Morgana crumbles away.
+1:51.0 [{player}|the boy] lies alone and reaches a hand toward the red sky.
+1:58.0 Close on his face, his open hand stretched out before it.
+2:02.0 His hand darkens and breaks apart into flakes.
+2:09.0 Passers-by walk on along the red street.
+2:15.2 From above, the crowd fills the street.
+2:20.0 Tokyo under a red sky, huge ridged growths coiling over the city.

@@ -1,0 +1,8 @@
+# E389_001 - Sae's Palace after the boss: Shadow Sae beaten; Queen pleads with her; the Treasure; Shadows gather, and Joker stays behind
+# as the decoy (in-engine, ~59 s of its own time; 56 lines with choices; the heist). Recorded 2026-10-21 night (frida\scene_capture.py).
+# Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 On the roulette stage, Shadow Sae sits slumped on the floor; the team stands around her in their thief outfits.
+^Makoto? => Queen kneels on the floor beside her sister.
+^We found it => Fox and Skull have found the Treasure: a silver briefcase.
+@I am. Let's go. => Queen stands up from beside her sister, who stays slumped on the floor.
+^Look at those numbers => Oracle's projection glows over the stage, the team gathered round it; Skull holds a briefcase.

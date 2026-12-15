@@ -1,0 +1,10 @@
+# E481_030 - the school assembly: the new counselor (in-engine, 22.3 s of its own time; 14 lines; May 13, after school — a
+# Royal scene). Recorded 2026-10-20 night (frida\scene_capture.py). NAMES as the game gives them: "Male Teacher with Glasses"
+# until "My name is Takuto Maruki." (0:12.8) — his LOOK at his first appearance, unnamed. "^fragment => text" = said BEFORE that
+# line; "@" = after it, when the scene moves on.
+^Ever since that specific incident => The gym, before a deep red stage curtain: the round, bald principal speaks from the stage to the rows of students; [{player}|the boy] stands among them.
+@The floor is yours, Doctor => A man in a long white coat walks out onto the stage to the microphone.
+^It's nice to meet you all => At the microphone: a young man with wavy brown hair and black-rimmed glasses, a white lab coat over a blue shirt and loose blue tie, a red cord around his neck.
+0:08.6 He fumbles with the microphone stand, bending it to his height.
+0:14 He bows and knocks his head on the microphone with a thump, then straightens up, rubbing it.
+0:20.2 The principal steps up beside him at the microphone, unamused.

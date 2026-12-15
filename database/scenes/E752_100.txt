@@ -1,0 +1,13 @@
+# E752_100 - Valentine's punishment on the third-semester path, the visitor version: a girl he stood up on the 14th comes to
+# Leblanc (in-engine, ~45 s of its own time; 28 lines and a choice; February 15, a calendar "if": more than one lover and an invite
+# unanswered; its script turns on the bits 3825-3834 for the girls present; the old path's version is E750_010). Recorded
+# 2026-10-24 with two lovers set by F9 (Makoto, Ann: Ann came, chocolate in hand, and called him the scum of the earth). The cues
+# name no girl: who comes depends on whom he stood up. "^fragment => text" = said BEFORE that line, "@" after it.
+^Outside the store, is that => Sojiro, in a dark jacket, stands by the door, staring out.
+@Whoa! => Startle marks flash over [{player}|the boy] and Sojiro; then the girl he stood up comes in, a box of chocolate in her hands.
+^Hey kid, say something => [{player}|The boy] stands facing her; Sojiro hovers by the booths.
+0:00.6 In Leblanc, [{player}|the boy] sits on a stool at the counter, Morgana on the next stool.
+0:22.8 Startle marks flash over the girl beside the booth table.
+0:25.1 [{player}|The boy] lies face down on Leblanc's floor, his phone beside his hand.
+0:35.3 Sojiro walks in and stands over him.
+0:40.6 Sojiro leans over and sets something on the table.

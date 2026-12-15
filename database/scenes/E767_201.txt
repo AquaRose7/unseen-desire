@@ -1,0 +1,13 @@
+# E767_201 - the jazz club in Kichijoji with the friend he invited (in-engine, ~35 s of its own time; the friend's lines and
+# their Persona's level-up; FINI_005_003 MAIN_Jazzclub_play: one scene for every guest, count 320 picks who; this recording had
+# Ryuji, so the cues name nobody). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+# On a night with a singer (story flag 5161 -> 3824: the clock jumps 2 -> 476, and 408 -> 943 is not taken) the scene plays
+# frames 476 - 943 instead: recorded 2026-12-03 with Ryuji (E767_201_f1, F9 "bit 5161"); its lines name the companion by no name.
+0:01.0 The jazz club, dim and warm: brick walls, a piano in the corner. [{player}|the boy] and his companion sit at a small round table.
+0:04.4 Drinks stand on the table.
+0:16.9 The jazz club, dim and warm: on a small stage by a grand piano, a singer in a black dress, a flower in her hair, stands at the microphone; [{player}|the boy] and his companion sit at a table below the stage.
+0:20.5 Closer: the two at their round table, the piano and the singer behind them.
+0:21.5 Red drinks stand on the table.
+0:23.0 They pick up their glasses and sip.
+^I chatted with => The screen goes dark.
+0:32.3 The two sit at the table again, their glasses empty.

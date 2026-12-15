@@ -1,0 +1,4 @@
+# E717_080 - the Kanda church: Hifumi tells him her mother wants her to throw a match (in-engine, ~9 s of its own time; 31 lines
+# and choices; CORP017, the Star Mementos request). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line.
+^Before we play... I'd like to talk => In a pew by the stained-glass windows, Hifumi sits beside [{player}|the boy], her eyes lowered.

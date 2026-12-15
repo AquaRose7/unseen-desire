@@ -1,0 +1,10 @@
+# E715_090 - Crossroads: Ohya visited Kayo, broken and silent; Kayo's hairclip camera caught the bureaucrat meeting one of
+# Shido's confidants; Ohya ends their deal for his safety, he stays anyway, and they toast. While Lala Escargot is away she asks
+# why he does so much for her. "I took it seriously." and "I love you, Ichiko." = she admits the feelings are mutual and they
+# become a couple; "I'm just kidding." = she is relieved, sobered, and goes home (in-engine, ~33 s of its own time; 91 lines and
+# choices; CORP015, Devil rank 9). Recorded 2026-10-23 night (frida\scene_capture.py) three ways: the script's gate flags
+# (3808 / 3813) changed no line; the joke with --choice; the anchors after the answer exist only in their branch. "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^...I went to see Kayo the other day => The pink-lit bar Crossroads: Ohya sits at the counter beside [{player}|the boy]; behind the bar stands Lala Escargot.
+@I'll go chill a bottle => Lala Escargot leaves them; the two sit alone at the counter's far end, a disco ball glinting overhead.
+^...Huh? => A startle mark flashes over Ohya's head; she stares at him.

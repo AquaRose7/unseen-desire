@@ -1,0 +1,18 @@
+# E174_001 - the king defeated: Ann spares him (in-engine, voiced subtitles that run by themselves, 87 s of its own time; 21
+# lines; after E174_002). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py; times = the scene's clock). Cues
+# sit in the gaps between the voices; the choice ("Figure it out yourself." / "Atone for your sins.") is the game's.
+0:00.6 Fire blazes around Ann; Carmen looms behind her, wreathed in chains.
+0:05.5 Morgana looks up at Ann, waiting.
+0:10.5 The king, the crown clutched to his bare chest, throws up a hand to beg.
+0:16.6 Close on Ann's face, cold and steady; flames burst around Carmen.
+0:19.6 The king turns away to the window, trembling, the crown in his hands.
+0:23.6 He bows his head and holds out the crown.
+0:26.9 [{player}|The boy] takes it from him, Ryuji at his side.
+0:38.5 Ann raises her hand, and Carmen's fire flares at the king.
+^Ann! => The blast hurls him across the floor, his robe smoking.
+0:47.9 Ann lowers her hand; she stands with [{player}|the boy], Ryuji and Morgana.
+0:52.6 The king kneels, his crowned head hanging low.
+^supposed to do now => He lies crumpled on the floor, his head on the checkered tiles.
+1:09.9 His face glows white, and he begins to fade.
+1:14.6 A burst of light, and he is gone; only rose petals drift down.
+1:24.5 Seen from above, the four run off across the shaking throne room.

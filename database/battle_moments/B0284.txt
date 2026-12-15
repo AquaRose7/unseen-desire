@@ -1,0 +1,6 @@
+# B0284 - Morgana's gun lesson in Kamoshida's castle (encounter 644): event script 0x284. Its cutscene numbers are set at run time: played
+# from its cutscene folder (folder_list.py) in the real battle (battle_live\0284_<n>) and matched to their lines through the script
+# (scene_map.py: 300 under Morgana's weapon line; the rest are camera shots of the party).
+
+== BTL_0284_AISTART
+^All right, I'll show you my weapon too => Morgana hefts a big red slingshot, nearly as tall as he is.

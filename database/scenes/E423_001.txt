@@ -1,0 +1,14 @@
+# E423_001 - Shido's Palace, the engine room: Akechi beaten; his cognitive double arrives to kill him; the bulkhead closes between them
+# (in-engine, ~74 s of its own time; 91 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. Akechi here wears a black, striped thief
+# outfit and a black helmet-like mask.
+0:01.5 A huge engine room of steel catwalks and pipes, a red emblem on the floor: Akechi kneels, beaten, in a black striped suit and black mask; the team stands across from him.
+^Akechi? => On the catwalk above stands a second Akechi, in his school blazer and camel coat.
+@Shido's cognitive version of Akechi => The double raises a pistol; startle marks flash over the team.
+^...I'll deal with the rest of you later => The other Akechi has walked down and stands aiming a pistol at the kneeling one.
+^Here, I'll give you one last chance => Red-eyed Shadows in black armor surround the team; the cognitive Akechi keeps his gun raised.
+^You're the one who's going to disappear => The real Akechi swings his gun up at his double.
+0:37.5 A white flash: the cognitive Akechi doubles over, clutching his side.
+@The watertight bulkhead door => The team now faces a closed heavy red door.
+@Please! => Behind the closed bulkhead, Akechi stands with his head bowed against it.
+@Not bad. => Akechi turns to face his double and the Shadows; on the other side, the team stares at the closed door.

@@ -1,0 +1,6 @@
+# E368_002 - Leblanc in the evening: Akechi on the news defends the Phantom Thieves, the team's chat, Sojiro teasing (in-engine, ~12 s of
+# its own time; 32 lines with choices and a phone chat; October 22). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.3 A gray flash of a packed train carriage; then Leblanc in the evening: Sojiro stands at the counter, coffee cup in hand, watching the TV; [{player}|the boy] comes in with his bag.
+^Even though my opinion has been met => On the TV, Akechi speaks to the press.
+^I'm super stuck on my Okumura => The friends' chat pops up on his phone.

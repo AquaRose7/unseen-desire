@@ -1,0 +1,8 @@
+# E511_040 - by the station after the shrine: Kasumi's father, Shinichi Yoshizawa, meets them - so this is the senpai she talks
+# about all the time; he almost calls her by another name ("-re..."); she leaves with him; the boy heads home (in-engine, ~21 s
+# of its own time; 17 lines and a choice; its father's lines have a second voice for a Confidant rank, the same text). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@Dad! => A man in glasses and an orange coat comes up to them: her father.
+@please excuse us => Kasumi and her father walk off, leaving [{player}|the boy] alone by the station.
+@I should head back to my room... => A gray picture of a crowded train car.
+0:00.7 Outside the shrine by the station on a bright day: Kasumi, in her kimono, stands with [{player}|the boy].

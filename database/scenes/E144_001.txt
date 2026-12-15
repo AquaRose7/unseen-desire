@@ -1,0 +1,8 @@
+# E144_001 - the station passage: Ann on the phone, in tears (in-engine, 30 s of its own time; 15 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^Will you please give it a => In a busy passage of the station, Ann stands by a pillar with her phone at her ear; [{player}|the boy] walks past.
+^Ah... => Ann lowers the phone, stunned.
+0:08.1 She crouches down on the floor, hugging her knees, as people stream past.
+0:12.5 [{player}|The boy] walks over to her.
+0:15.5 Ann gets to her feet and turns to him, wiping her eyes.
+@Nothing... => She turns and hurries away into the crowd.

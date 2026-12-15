@@ -1,0 +1,15 @@
+# MOV042 - the interrogation room: Akechi stages it and leaves (34 s; November 20). Written 2026-10-21 night from the movie's
+# own frames (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines
+# at the shot changes. [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock
+# (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s (no spoken lines): no change.
+0:02 [{player}|The boy] lies slumped across the table, blood on his face, eyes open.
+0:04 Akechi looks down at him, smiling.
+0:07 Akechi lowers his gun.
+0:09.9 With his gloved hand he presses the gun into [{player}|the boy]'s limp hand on the table.
+0:11.8 From above: [{player}|the boy] sprawled on the table in a spray of blood, the gun beside his fingers.
+0:16.3 Akechi straightens his gloves, unruffled.
+0:20.3 He turns and walks away.
+0:20.8 [{player}|The boy]'s empty, staring eye.
+0:23.8 Akechi steps out through the door and closes it behind him.
+0:27.8 He walks off alone down a long, bright corridor.

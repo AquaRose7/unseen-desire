@@ -1,0 +1,5 @@
+# E226_001 - Shibuya, by the old train car: Yusuke's luggage, a party at Leblanc (in-engine, 17 s of its own time; 35 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^Comments are coming in => By the old green train car in Shibuya, Ryuji, Ann and [{player}|the boy] gather; Yusuke stands beside a large suitcase.
+@By the way... I prefer sleeping on a futon => Yusuke picks up his suitcase; [{player}|the boy] sweats beside him.
+@It'll be up to you to convince the chief => A gray picture of a crowded train car.

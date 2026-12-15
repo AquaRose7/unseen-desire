@@ -1,0 +1,17 @@
+# E208_002 - Yusuke's awakening: Goemon (in-engine, voiced subtitles that run by themselves, 108 s of its own time; 26 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py; times = the scene's clock). Goemon is named in Yusuke's
+# own line ("Come, Goemon!", 0:44.2). Cues sit in the gaps between the voices; the choice near the end is the game's.
+0:03.4 Close on Yusuke's eyes, glowing gold.
+0:08.1 He clutches his head, staggering, his face twisted in pain.
+0:14.6 He bends double; [{player}|the boy] and Ryuji look on.
+0:19.2 He throws his head back and cries out, then drops to his hands and knees, clawing at the floor.
+0:28.4 His nails grow long and blood-red.
+0:35.4 A white fox mask with red markings has appeared on his face, his eyes glowing yellow behind it.
+0:42.0 His clawed hand reaches up to the mask and grips it; Madarame watches from across the hall.
+0:46.5 A white flash, and out of the blue light rises Goemon: a towering kabuki warrior with a painted white face, a huge blue coat flaring out like a cape, a long pipe in his hand.
+0:54.5 Yusuke stands in a black bodysuit and long coat, a high white collar and blue gloves, a fox tail at his back, Goemon looming behind him.
+1:08.3 Yusuke flourishes his coat, and a sweep of frozen light cuts across the hall.
+1:14.6 Madarame turns, his eyes yellow, his face pale with rage.
+1:25.3 Red ooze swallows the guards, and they rise as masked demons.
+1:31.5 Madarame strokes his chin, grinning down at Yusuke.
+1:45.1 Close on Yusuke, teeth bared.

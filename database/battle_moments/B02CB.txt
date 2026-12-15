@@ -1,0 +1,6 @@
+# B02CB - Shadow Makigami in Mementos (encounter 715): event script 0x2CB. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02CB_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Named as the battle's own lines name it.
+
+== BTL_02CB_BTLSTART
+^Such a condescending gaze => In a dim tunnel, Shadow Makigami sits astride a great black iron ball, a pale figure with a blade raised high.

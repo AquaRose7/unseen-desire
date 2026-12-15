@@ -1,0 +1,8 @@
+# E239_001 - Shujin, the student council room: Makoto plays her recording and corners him (in-engine, ~24 s of its own time;
+# 29 lines and choices; FHIT_002_002_02 SUB_GotoStudentsRoom, then E240_001 and E241_001). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 The student council room: long tables, folding chairs, blue lockers. Makoto waits by a table as [{player}|the boy] comes in, his bag on his shoulder.
+^I'll get straight to the point => [{player}|the boy] sits across the table from her, his bag on the chair beside him.
+^Have a listen => Makoto sets her phone on the table and plays a recording.
+@I guess it can't be helped now... => A gray picture of a crowded train car.
+0:16.1 His phone buzzes.

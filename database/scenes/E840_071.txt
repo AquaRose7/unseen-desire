@@ -1,0 +1,4 @@
+# E840_071 - hanging out with Ryuji: a workout at school (in-engine, ~6 s of its own time; 3 lines; CORP007, a Confidant hangout;
+# its own script picks the thought lines by his rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py).
+0:00.5 A school courtyard beside the building: Ryuji and [{player}|the boy], in gym clothes, stand catching their breath after training.

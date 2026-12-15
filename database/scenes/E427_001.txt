@@ -1,0 +1,6 @@
+# E427_001 - Shido's Palace: the Treasure, a golden ship's wheel, appears; an explosion rocks the hall (in-engine, ~20 s of its own time;
+# 10 lines; the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.5 High above the hall, a blazing golden ship's wheel takes shape in a burst of light: the Treasure.
+0:06.4 The light fades; it hangs glowing by the daruma's face; below, Shadow Shido stands among the team.
+@I-I... => The floor flashes red; smoke billows across the hall.

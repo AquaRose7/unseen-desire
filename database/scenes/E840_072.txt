@@ -1,0 +1,4 @@
+# E840_072 - hanging out with Ryuji: training at a gym (in-engine, ~5 s of its own time; 3 lines; CORP007, a Confidant hangout,
+# another version of E840_071; its own script picks the thought lines by his rank, so the cue is timed by the scene's own clock).
+# Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.6 A small gym: treadmills, racks of dumbbells, mats and a wooden training dummy; Ryuji and [{player}|the boy] stand between the machines.

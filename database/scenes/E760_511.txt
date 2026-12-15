@@ -1,0 +1,4 @@
+# E760_511 - Leblanc's attic: sitting at the worktable to work on something, then deciding to stop (in-engine, ~4 s of its own
+# time; 1 line; FHIT_003_002_01 MAIN_MY_Table, when there is nothing to make). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The attic: [{player}|the boy] sits on a chair by the worktable, lit by the desk lamp.

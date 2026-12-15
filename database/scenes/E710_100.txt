@@ -1,0 +1,6 @@
+# E710_100 - Chihaya, Fortune at MAX rank, the friendship version, at her table: she tells of the friend back home she lost,
+# reads that their fates are linked again, and reveals her cards showed him as the Trickster, a phantom thief (in-engine, ~22 s
+# of its own time; 65 lines and choices; CORP010, the last rank; E710_101 is the lover's version). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^The members seem to be doing well now => The dim back street: Chihaya, in her black headband, sits at her purple-draped table; [{player}|the boy] sits on the stool across from her.
+@...Oh, could this be => Chihaya lays out her cards and reads them.

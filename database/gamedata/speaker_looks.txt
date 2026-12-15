@@ -1,0 +1,302 @@
+# SPEAKER LOOKS: what the person talking looks like in their portrait, for Ctrl + Y and the "Character descriptions" setting
+# (plan database\plans\2026-11-27-describe-keys.md). CCC<TAB>face and hair (said when the outfit is not known);
+# CCC_G_OO<TAB>the look in expression group G (expression / 100) and outfit OO, from that portrait (BASE\BUSTUP\bCCC_G00_OO.bin).
+# The name is the window's own (said before the look); a look never names anyone, never a codename (the spoiler rule).
+# The main cast's lines name the OUTFIT before the clothes (2026-11-27): the game's outfit numbers follow one rule for everyone who
+# changes with the seasons - 01 summer uniform, 02 winter uniform, 03 summer clothes, 04 winter clothes, 05 midwinter uniform,
+# 06 midwinter clothes; group 2 is the school's gym clothes - checked against the wiki's labelled portraits
+# (plans\2026-11-27-looks-wiki-check.md). Confidants keep one outfit under several numbers: no label.
+
+# ---- the main cast (written 2026-11-27 from each look's own portrait, shots\looks\looks_002 - 011) ----
+002	Spiky bleached-blond hair and brown eyes.
+002_0_01	Spiky bleached-blond hair, brown eyes; summer uniform: a dark red T-shirt.
+002_0_02	Spiky bleached-blond hair, brown eyes; winter uniform: a black school blazer worn open over a yellow T-shirt with a pink-and-green print.
+002_0_03	Spiky bleached-blond hair, brown eyes; summer clothes: a yellow tank top and a thin chain necklace.
+002_0_04	Spiky bleached-blond hair, brown eyes; winter clothes: a purple hoodie striped red and white down the sleeves, over a black T-shirt.
+002_0_05	Spiky bleached-blond hair, brown eyes; midwinter uniform: the school blazer over a bright red hoodie, its drawstrings hanging.
+002_0_06	Spiky bleached-blond hair, brown eyes; midwinter clothes: a blue parka with a brown fur-trimmed hood, a green camouflage scarf at his throat.
+002_1_00	Spiky bleached-blond hair; a gray skull-shaped mask over his face, a black leather jacket with a high collar and a red scarf.
+002_2_00	Spiky bleached-blond hair, brown eyes; gym clothes: a white sleeveless top with a red collar.
+002_3_00	Spiky bleached-blond hair, brown eyes; bare-chested.
+002_5_00	Spiky bleached-blond hair, brown eyes; round brown bear ears on a headband, his school blazer over a yellow T-shirt.
+002_6_00	Spiky bleached-blond hair, brown eyes; training clothes: a teal sleeveless top with a gray collar.
+003	A small black cat-like figure with a big round head, a white muzzle and wide blue eyes.
+003_0_00	A small black cat-like figure standing upright: a big round head with a white muzzle and wide blue eyes, white paws, a yellow bandanna knotted at the neck.
+003_1_00	The small cat-like figure as a dark silhouette, only its outline showing.
+003_6_00	A black cat with a white muzzle and white paws, blue eyes, a yellow collar.
+003_8_00	A young man with soft dark blue hair, blue eyes and a gentle smile, in a dark top.
+004	Long wavy blonde hair in two big twin tails, aqua eyes, small stud earrings.
+004_0_01	Long wavy blonde twin tails, aqua eyes, a red clip in her hair; summer uniform: a white shirt open at the collar, a small gold flower pendant.
+004_0_02	Long wavy blonde twin tails, aqua eyes, a gold clip in her hair; winter uniform: a black blazer open over a white shirt.
+004_0_03	Long wavy blonde twin tails, aqua eyes, a gold clip in her hair; summer clothes: a black camisole.
+004_0_04	Long wavy blonde twin tails, aqua eyes, a round red earring; winter clothes: a red-and-white jacket over a pale blue collar.
+004_0_05	Long wavy blonde twin tails, aqua eyes; midwinter uniform: a brown jacket with round badges over a white shirt with a black ribbon at the collar.
+004_0_06	Long wavy blonde twin tails, aqua eyes; midwinter clothes: red fur earmuffs, a thick red knitted scarf, a black coat.
+004_0_08	Long wavy blonde twin tails, aqua eyes; midwinter clothes: a thick red knitted scarf over a black coat.
+004_1_00	Long wavy blonde twin tails; a red cat-like mask with pointed ears over her eyes, a glossy red bodysuit zipped down the front.
+004_2_00	Long wavy blonde twin tails, aqua eyes; gym clothes: a red-and-white striped track jacket over a white T-shirt with a red collar.
+004_3_00	Long wavy blonde twin tails, aqua eyes; a bikini tied at her neck.
+004_4_00	Long wavy blonde twin tails, aqua eyes; a blue yukata patterned in pink and yellow.
+004_5_00	Long wavy blonde twin tails, aqua eyes; a cat-ear headband with a big lime-green polka-dot bow, a black blazer over a white shirt.
+004_6_00	Long wavy blonde twin tails, aqua eyes; modeling outfit: a black blazer over a pale blue shirt.
+004_7_00	Long wavy blonde hair falling loose, aqua eyes; a green knitted collar, a blue patchwork coat over a black top.
+004_8_00	Long wavy blonde twin tails, aqua eyes; a dark red patterned top.
+004_9_00	Long wavy blonde twin tails, aqua eyes; black cat ears with pink insides on a headband set with small pink jewels, a dark top.
+005	Straight dark blue hair falling over one eye, a narrow pale face, gray eyes.
+005_0_01	Straight dark blue hair over one eye, gray eyes; summer uniform: a dark purple shirt open at the collar.
+005_0_02	Straight dark blue hair over one eye, gray eyes; winter uniform: a white school jacket with a high collar.
+005_0_03	Straight dark blue hair over one eye, gray eyes; summer clothes: a loose dark blue top.
+005_0_04	Straight dark blue hair over one eye, gray eyes; winter clothes: a gray striped jacket over a white shirt.
+005_0_05	Straight dark blue hair over one eye, gray eyes; midwinter uniform: a dark green coat with a high collar and gold buttons.
+005_0_06	Straight dark blue hair over one eye, gray eyes; midwinter clothes: a brown coat with a turned-up collar over a striped shirt.
+005_0_07	Straight dark blue hair over one eye, gray eyes; winter uniform: a huge scarf wound around his neck, loud with red, blue, green and yellow patterns.
+005_1_00	Straight dark blue hair; a white fox mask with red markings over his face, a black coat with a tall collar.
+005_2_00	Straight dark blue hair over one eye, gray eyes; gym clothes: a red-and-white striped track jacket.
+005_3_00	Dark blue hair over one eye, gray eyes; a white hoodie with the hood pulled up.
+005_4_00	Straight dark blue hair over one eye, gray eyes; a navy yukata with a small pattern.
+005_7_00	Straight dark blue hair over one eye, gray eyes; bare-chested.
+006	A short dark brown bob with straight bangs and a thin braid across the top like a headband, red eyes.
+006_0_01	A short dark brown bob with a thin braid across the top, red eyes; summer uniform: a white shirt with a small school crest on the collar.
+006_0_02	A short dark brown bob with a thin braid across the top, red eyes; winter uniform: black straps over a white blouse.
+006_0_03	A short dark brown bob with a thin braid across the top, red eyes; summer clothes: a loose white tunic with a wide collar, pleated down the front.
+006_0_04	A short dark brown bob with a thin braid across the top, red eyes; winter clothes: a teal jacket over a black turtleneck.
+006_0_05	A short dark brown bob with a thin braid across the top, red eyes; midwinter uniform: a black hooded jacket over a white top.
+006_0_06	A short dark brown bob with a thin braid across the top, red eyes; midwinter clothes: a cream turtleneck sweater under a navy coat.
+006_1_00	A short dark brown bob; a metal mask over her eyes, a black biker suit with spiked shoulder pads.
+006_2_00	A short dark brown bob with a thin braid across the top, red eyes; gym clothes: a red-and-white striped track jacket.
+006_3_00	A short dark brown bob with a thin braid across the top, red eyes; a white halter-neck swimsuit.
+006_4_00	A short dark brown bob with a thin braid across the top, red eyes; a white yukata patterned with pink flowers.
+007	Short, fluffy curls of reddish-brown hair, brown eyes, a gentle face.
+007_0_01	Short, fluffy reddish-brown curls, brown eyes; summer uniform: a lilac sleeveless top with a high ribbed collar.
+007_0_02	Short, fluffy reddish-brown curls, brown eyes; winter uniform: a soft pink sweater with a wide cowl neck.
+007_0_03	Short, fluffy reddish-brown curls, brown eyes; summer clothes: a pale green collared shirt.
+007_0_04	Short, fluffy reddish-brown curls, brown eyes; winter clothes: a blue-gray coat with a white fur collar over a white shirt with a thin black ribbon.
+007_0_05	Short, fluffy reddish-brown curls, brown eyes; midwinter uniform: white fluffy earmuffs on a pink band, a lilac coat with dark buttons.
+007_0_06	Short, fluffy reddish-brown curls, brown eyes; midwinter clothes: a pink beret, a cream coat with a white fur collar.
+007_0_07	Short, fluffy reddish-brown curls, brown eyes; midwinter uniform: a lilac coat with dark buttons.
+007_1_00	Short, fluffy reddish-brown curls; a wide black hat with a red band and a long dark feather, a black mask over her eyes, a white ruffle at a pink collar.
+007_2_00	Short, fluffy reddish-brown curls, brown eyes; gym clothes: a red-and-white striped track jacket.
+007_3_00	Short reddish-brown curls under a wide white sun hat; a yellow halter tied at her neck over a teal polka-dot swim dress.
+008	Long straight orange hair with blunt bangs and one tuft sticking up, big round black-framed glasses.
+008_0_01	Long orange hair, big round glasses; summer clothes: black-and-red headphones over her ears, a black top with thin straps, bare shoulders.
+008_0_02	Long orange hair, big round glasses; winter clothes: headphones over her ears, a black strappy top, a dark fur-trimmed jacket slipping off her shoulders.
+008_0_03	Long orange hair, big round glasses; summer clothes: headphones over her ears, a black top with thin straps.
+008_0_04	Long orange hair, big round glasses; winter clothes: headphones over her ears, a black strappy top, a dark fur-trimmed jacket slipping off her shoulders.
+008_0_05	Long orange hair, big round glasses; midwinter clothes: a black knitted beanie with a pompom, a green hoodie, headphones around her neck.
+008_0_06	Long orange hair, big round glasses; midwinter clothes: a black knitted beanie with a pompom, a green hoodie, headphones around her neck.
+008_1_00	Long orange hair; a dark visor with two round red lenses over her eyes, a black bodysuit lined with glowing green.
+008_2_00	Long orange hair, big round glasses; a purple bikini tied at the neck.
+008_3_00	Long orange hair, big round glasses; a yellow bikini printed with strawberries, tied at the neck.
+008_4_00	Long orange hair, no glasses; home clothes: a black T-shirt.
+008_5_00	Long orange hair, big round glasses; long brown rabbit ears and a small striped top hat with a red rose on her head, headphones, a fur-trimmed jacket off her shoulders.
+008_6_00	Long orange hair, big round glasses, all of her glowing faintly blue; a dark bodysuit lined with glowing teal.
+008_7_00	Long orange hair, big round glasses; home clothes: headphones over her ears, a black T-shirt.
+008_8_00	A big round paper mask over her face: a painted face with small eyes and red lips, two red buns with white flowers on top.
+008_9_00	Long orange hair, glowing yellow eyes behind round glasses; a gold headdress with a jeweled cobra, white bandages at her throat, a gold-and-turquoise collar.
+009	Neat light brown hair to his chin, reddish-brown eyes.
+009_0_01	Neat light brown hair to his chin, reddish-brown eyes; summer uniform: a white shirt and a striped tie.
+009_0_02	Neat light brown hair to his chin, reddish-brown eyes; winter uniform: a gray-green school blazer over a white shirt and a striped tie.
+009_0_03	Neat light brown hair to his chin, reddish-brown eyes; casual clothes: a blue argyle sweater vest over a white shirt.
+009_0_04	Neat light brown hair to his chin, reddish-brown eyes; casual clothes: a blue argyle sweater vest over a white shirt.
+009_0_05	Neat light brown hair to his chin, reddish-brown eyes; midwinter uniform: a camel coat with the collar up and a red tartan scarf.
+009_0_06	Neat light brown hair to his chin, reddish-brown eyes; midwinter clothes: a brown coat over a white shirt and a dark green sweater.
+009_1_00	Light brown hair; a red mask with a long pointed beak over his eyes, a high red collar and gold epaulettes at his shoulders.
+009_2_00	Neat light brown hair to his chin, reddish-brown eyes; gym clothes: a red-and-white striped track jacket.
+009_3_00	Neat light brown hair to his chin, reddish-brown eyes; bare-chested.
+009_4_00	Light brown hair tousled and messy, round white-rimmed glasses; a blue argyle sweater vest over a white shirt.
+009_8_00	A dark helmet with curved horns and glowing red eyes over his whole head, a black suit.
+010	Long dark red hair tied back with a big red bow, straight bangs, red-brown eyes.
+010_0_01	Long dark red hair tied back with a big red bow, red-brown eyes; summer uniform: a pale yellow knitted cardigan over a white shirt.
+010_0_02	Long dark red hair tied back with a big red bow, red-brown eyes; winter uniform: a black blazer over a white shirt with a black bow at the collar.
+010_0_03	Long dark red hair tied back with a big red bow, red-brown eyes; summer clothes: a turquoise top with black polka dots, off the shoulders.
+010_0_04	Long dark red hair tied back with a big red bow, red-brown eyes; winter clothes: a cream cable-knit turtleneck sweater.
+010_0_05	Long dark red hair tied back with a big red bow, red-brown eyes; midwinter uniform: a thick red knitted scarf, a black coat.
+010_0_06	Long dark red hair tied back with a small green tartan bow, red-brown eyes; midwinter clothes: a red coat with a high collar over a black turtleneck.
+010_1_00	Long dark red hair; a black mask over her eyes with silver swirls and long black ribbons, a black jacket with puffed shoulders, a black choker.
+010_2_00	Long dark red hair tied back with a big red bow, red-brown eyes; gym clothes: a red-and-white striped track jacket.
+010_6_00	Long dark red hair tied back with a big red bow, red-brown eyes; club tracksuit: a black track jacket with gold trim over a black turtleneck.
+010_7_00	Dark red hair in a bun tied with blue, red-brown eyes; a blue leotard with sparkling lace at the neck.
+010_8_00	Long dark red hair tied back with a big red bow, red-brown eyes; training clothes: a red-and-black sports top.
+010_9_00	Long dark red hair falling loose, black rectangular glasses; a navy blazer over a white shirt.
+010_9_02	Long dark red hair falling loose, black rectangular glasses; winter uniform: a black blazer over a white shirt with a black bow at the collar.
+010_9_05	Long dark red hair falling loose, black rectangular glasses; midwinter uniform: a thick red knitted scarf, a black coat.
+010_9_06	Long dark red hair falling loose, black rectangular glasses; midwinter clothes: a red coat with a high collar over a black turtleneck.
+011	Long dark red hair tied back with a big red bow, straight bangs, red-brown eyes.
+011_0_02	Long dark red hair tied back with a big red bow, red-brown eyes; winter uniform: a black blazer over a white shirt with a black bow at the collar.
+011_1_00	Long dark red hair; a black mask over her eyes with silver swirls and long black ribbons, a black jacket with puffed shoulders, a black choker.
+
+# ---- the Velvet Room and the confidants (2026-11-27, shots\looks\looks_100 - 113) ----
+100	Pale blonde hair held back by a dark blue headband with butterfly-shaped clips, golden eyes.
+100_0_00	Pale blonde hair held back by a dark blue headband with butterfly-shaped clips, golden eyes; a blue dress with gold trim.
+101	Pale blonde hair in a braid, golden eyes, a tall blue peaked cap, its black band lettered in gold: O, Y, O.
+101_0_00	Pale blonde hair in a braid, a tall blue peaked cap, its black band lettered in gold: O, Y, O. A black patch with a gold V over her left eye, a golden right eye; a blue uniform with a black tie.
+101_5_00	Pale blonde hair in a braid, a tall blue peaked cap, its black band lettered in gold: O, Y, O. Both golden eyes showing; a blue uniform with a black tie.
+102	Pale blonde hair in buns, golden eyes, a tall blue peaked cap, its black band lettered in gold: M, R, N.
+102_0_00	Pale blonde hair in buns, a tall blue peaked cap, its black band lettered in gold: M, R, N. A black patch with a gold V over her right eye, a golden left eye; a blue uniform with a black tie.
+102_5_00	Pale blonde hair in buns, a tall blue peaked cap, its black band lettered in gold: M, R, N. Both golden eyes showing; a blue uniform with a black tie.
+103	Slicked-back black hair, small round glasses, a short beard.
+103_0_00	Slicked-back black hair, small round glasses, a short beard; a pink shirt under a black pinstriped apron.
+103_5_01	Slicked-back black hair, small round glasses, a short beard; a cream jacket over a pink shirt.
+103_5_02	Slicked-back black hair, small round glasses, a short beard; a cream jacket over a pink shirt.
+103_5_03	Slicked-back black hair, small round glasses, a short beard; a cream jacket over a pink shirt.
+103_5_04	Slicked-back black hair, small round glasses, a short beard; a cream jacket over a pink shirt.
+103_5_05	Slicked-back black hair, small round glasses, a short beard; a black coat over a dark red shirt.
+103_5_06	Slicked-back black hair, small round glasses, a short beard; a black coat over a dark red shirt.
+103_6_00	Small round glasses, a short beard, a white fedora with a red-and-blue striped band; a cream jacket over a pink shirt.
+103_6_01	Small round glasses, a short beard, a black fedora with a dark red band; a black coat over a dark red shirt.
+104	A stubbled jaw, gray eyes, a gray striped cap.
+104_0_00	A gray striped cap with round yellow ear protectors on top, a stubbled jaw, a thin stick in the corner of his mouth; a black hooded jacket.
+105	Long wavy gray hair, red-brown eyes, red lips, long drop earrings.
+105_0_01	Long wavy gray hair, red-brown eyes, red lips, long drop earrings; a black suit over a black turtleneck.
+105_0_02	Long wavy gray hair, red-brown eyes, red lips, long drop earrings; a black suit over a black turtleneck.
+105_0_03	Long wavy gray hair, red-brown eyes, red lips, long drop earrings; a black suit over a black turtleneck.
+105_0_04	Long wavy gray hair, red-brown eyes, red lips, long drop earrings; a black suit over a black turtleneck.
+105_0_05	Long wavy gray hair, red-brown eyes, red lips, long drop earrings; a camel coat over a black turtleneck.
+105_0_06	Long wavy gray hair, red-brown eyes, red lips, long drop earrings; a camel coat over a black turtleneck.
+105_1_00	Long gray hair under a wide black hat decked with yellow roses and playing cards; glowing yellow eyes ringed in black, dark lips; a spiked choker and a black mesh top.
+106	Long straight black hair with blunt bangs, a red braided cord tied in her hair, dark green eyes.
+106_0_01	Long straight black hair, blunt bangs, a red braided cord in her hair; a navy blazer over a pale blue shirt.
+106_0_02	Long straight black hair, blunt bangs, a red braided cord in her hair; a navy blazer over a white shirt.
+106_0_03	Long straight black hair, blunt bangs, a red braided cord in her hair; a cream top patterned with red and navy diamonds.
+106_0_04	Long straight black hair, blunt bangs, a red braided cord in her hair; a cream top patterned with red and navy diamonds.
+106_0_05	Long straight black hair, blunt bangs, a red braided cord in her hair; a blue jacket over a white shirt.
+106_0_06	Long straight black hair, blunt bangs, a red braided cord in her hair; a red hooded jacket.
+106_3_00	Long straight black hair, blunt bangs, a red braided cord in her hair; a swimsuit with navy-and-white straps.
+107	A short black bob with short bangs, orange goggles pushed up on her head, red lips.
+107_0_01	A short black bob, orange goggles pushed up on her head, brown eyes, red lips; a black top.
+107_0_02	A short black bob, orange goggles pushed up on her head, brown eyes, red lips; a black top.
+107_0_03	A short black bob, orange goggles pushed up on her head, brown eyes, red lips; a black top.
+107_0_04	A short black bob, orange goggles pushed up on her head, brown eyes, red lips; a black top.
+107_0_05	A short black bob, orange goggles pushed up on her head, brown eyes, red lips; an orange-red jacket.
+107_0_06	A short black bob, orange goggles pushed up on her head, brown eyes, red lips; an orange-red jacket.
+108	A dark teal-blue bob, red-brown eyes, a studded black choker.
+108_0_00	A dark teal-blue bob, red-brown eyes, a studded black choker and a thin necklace; a white coat.
+108_5_01	A dark teal-blue bob, red-brown eyes, a studded black choker and a thin necklace; a black coat with a high collar.
+108_5_02	A dark teal-blue bob, red-brown eyes, a studded black choker and a thin necklace; a black coat with a high collar.
+108_5_03	A dark teal-blue bob, red-brown eyes, a studded black choker and a thin necklace; a black coat with a high collar.
+108_5_04	A dark teal-blue bob, red-brown eyes, a studded black choker and a thin necklace; a black coat with a high collar.
+108_5_05	A dark teal-blue bob, red-brown eyes, a studded black choker; a coat with a thick brown fur collar.
+108_5_06	A dark teal-blue bob, red-brown eyes, a studded black choker; a coat with a thick brown fur collar.
+109	Wavy black hair to her shoulders, dark eyes.
+109_0_00	Wavy black hair to her shoulders, dark eyes; an orange-striped top.
+109_3_00	Wavy black hair to her shoulders, dark eyes; a pale gray T-shirt, a red cord around her neck.
+109_5_01	Wavy black hair to her shoulders, dark eyes; a khaki jacket.
+109_5_02	Wavy black hair to her shoulders, dark eyes; a khaki jacket.
+109_5_03	Wavy black hair to her shoulders, dark eyes; a khaki jacket.
+109_5_04	Wavy black hair to her shoulders, dark eyes; a khaki jacket.
+109_5_05	Wavy black hair to her shoulders, dark eyes; an orange coat over a brown turtleneck.
+109_5_06	Wavy black hair to her shoulders, dark eyes; an orange coat over a brown turtleneck.
+109_6_00	Black hair in two big tails, a white frilled headband; a maid's dress with a black-and-white striped ribbon at the collar.
+109_7_00	Wavy black hair to her shoulders, dark eyes; a pale gray T-shirt.
+110	Short black hair, dark eyes, a red cap.
+110_0_00	Short black hair, dark eyes; a red cap worn sideways with yellow letters reading "Get smoked", a teal varsity jacket.
+111	Messy dark blue hair, gray eyes.
+111_0_01	Messy dark blue hair, gray eyes; a white shirt open at the collar.
+111_0_02	Messy dark blue hair, gray eyes; a cream turtleneck.
+111_0_03	Messy dark blue hair, gray eyes; a green T-shirt.
+111_0_04	Messy dark blue hair, gray eyes; a green T-shirt.
+111_0_05	Messy dark blue hair, gray eyes; a black hooded jacket with red buttons over a cream top.
+111_0_06	Messy dark blue hair, gray eyes; a green track jacket zipped up.
+111_1_00	Messy dark blue hair, glowing yellow eyes; a cream turtleneck.
+111_2_00	Messy dark blue hair, gray eyes; a red-and-white striped track jacket.
+111_3_00	Messy dark blue hair, gray eyes; bare-chested.
+111_5_00	Messy dark blue hair, gray eyes, a bandage on his cheek and a bruise under one eye; a cream turtleneck.
+111_9_00	Messy dark blue hair, gray eyes, a bandage on his cheek and a bruise under one eye; a cream turtleneck.
+112	Slicked-back black hair, thick eyebrows, a lined older face.
+112_0_00	Slicked-back black hair, thick eyebrows, a lined older face; a dark suit, a red tie with white dots, a green sash with white lettering over one shoulder.
+112_5_00	Slicked-back black hair, thick eyebrows, a lined older face; a dark suit and a red tie with white dots.
+113	Long golden hair under a black headband, violet eyes, a red pendant on a thin chain.
+113_0_01	Long golden hair under a black headband, violet eyes, a red pendant on a thin chain; a black top.
+113_0_02	Long golden hair under a black headband, violet eyes, a red pendant on a thin chain; a black top.
+113_0_03	Long golden hair under a black headband, violet eyes, a red pendant on a thin chain; a black top.
+113_0_04	Long golden hair under a black headband, violet eyes, a red pendant on a thin chain; a black top.
+113_0_05	Long golden hair under a black headband, violet eyes; a lilac patterned scarf over a navy coat.
+113_0_06	Long golden hair under a black headband, violet eyes; a lilac patterned scarf over a navy coat.
+
+# ---- the story's other faces (2026-11-27, shots\looks\rest_0 - 2) ----
+201	A long, thin nose, wide bloodshot eyes, pointed ears, tufts of white hair at the sides of a bald head.
+201_0_00	A long, thin nose, wide bloodshot eyes, pointed ears, tufts of white hair at the sides of a bald head, a wide grin; a black suit and white gloves.
+202	Curly black hair, thick eyebrows, a long jaw.
+202_0_00	Curly black hair, thick eyebrows, a long jaw; a white top, a whistle cord around his neck.
+202_1_00	Curly black hair under a gold crown, glowing yellow eyes; a red cape with a thick white fur collar.
+203	Long gray hair tied back, a short gray beard, deep lines on his face.
+203_0_00	Long gray hair tied back, a short gray beard, deep lines on his face; a dark olive kimono.
+203_1_00	Gray hair pulled up into a tall topknot, heavy eyebrows, glowing yellow eyes; a gold kimono.
+204	A big bald head, a round heavy face, small eyes.
+204_0_00	A big bald head, a round heavy face, small eyes; a mustard-yellow suit and a red bow tie.
+205	Neat black hair, rectangular glasses, a long face.
+205_0_00	Neat black hair, rectangular glasses, a long face; a black suit, a red checkered tie.
+205_1_00	A blue-green face behind rectangular glasses, inside a round glass helmet with two antennae; a bulky black suit of armor with a red collar.
+205_5_00	Neat black hair, rectangular glasses, a long face; a black suit, a navy tie.
+206	A shaved head, tinted orange glasses, a pointed goatee.
+206_0_00	A shaved head, tinted orange glasses, a pointed goatee; a black suit over an open white shirt.
+206_1_00	A white helmet crowned with long silver spikes, a red face guard, yellow eyes; a red uniform with gold epaulets.
+206_5_00	A shaved head, tinted orange glasses, a pointed goatee; a black suit over an open white shirt.
+206_6_00	A shaved head with scrapes on it, tinted orange glasses, a pointed goatee; a black suit over an open white shirt.
+206_7_00	A shaved head, tinted orange glasses, a pointed goatee; a black suit over an open white shirt.
+206_8_00	A shaved head, glowing yellow eyes, mouth open in a roar; huge bare muscles under a torn black vest, a coiled cable across his chest.
+206_9_00	A shaved head, no glasses, a pointed goatee, a sour look; a black suit over an open white shirt.
+207	A heavy face, long brown hair pushed back, a small earring.
+207_0_00	A heavy face, long brown hair pushed back, a small earring; a purple jacket over a black shirt.
+207_1_00	A heavy purple face, long black hair, a thin mustache, yellow eyes; a gray suit and a purple tie.
+208	A straight dark bob with blunt bangs, rectangular glasses, red lips.
+208_0_00	A straight dark bob with blunt bangs, rectangular glasses, red lips; a sleeveless black turtleneck.
+208_5_00	A straight dark bob with blunt bangs, rectangular glasses, red lips; a brown coat over a black turtleneck.
+210	Neat black hair, black sunglasses.
+210_0_00	Neat black hair, black sunglasses; a gray suit, a red striped tie.
+211	Short auburn hair, narrow eyes.
+211_0_00	Short auburn hair, narrow eyes; a gray suit over a purple shirt and tie.
+211_5_00	Short auburn hair, narrow eyes, a sly smile; a gray suit over a purple shirt and tie.
+212	Black hair in a ponytail tied with pink, dark eyes.
+212_0_00	Black hair in a ponytail tied with pink, a small clip at the side, dark eyes; a cream sports top with a small chevron at the collar.
+212_5_00	Black hair in a ponytail tied with pink, dark eyes, a bruise by one eye; a cream sports top with a small chevron at the collar.
+212_6_00	Black hair in a ponytail tied with pink, dark eyes; a thick red knitted scarf, a navy coat.
+212_9_00	Black hair in a ponytail, rabbit ears and a pink jeweled tiara on her head, red lips; a white fur collar, bare shoulders.
+213	A bald head with gray hair at the sides, glasses, a long, tired face.
+213_0_00	A bald head with gray hair at the sides, glasses, a long, tired face; a dark suit.
+213_5_00	A bald head with gray hair at the sides, glasses askew, a pale, sweating face; a dark suit.
+214	A black bowl cut, rectangular glasses.
+214_0_00	A black bowl cut, rectangular glasses; a black suit and a black tie.
+214_5_00	A black bowl cut, glowing yellow eyes behind rectangular glasses; a black suit and a black tie.
+215	Long straight brown hair, brown eyes.
+215_0_00	Long straight brown hair, brown eyes; a sleeveless light blue top, a pearl necklace.
+215_5_00	Long wavy brown hair, sunglasses pushed up on her head, red lips; a purple top, a thin necklace.
+216	Messy dark hair, black rectangular glasses, stubble on his chin.
+216_0_00	Messy dark hair, black rectangular glasses, stubble; a white coat over a light blue shirt and a dark tie.
+216_1_00	A tall gold mask shaped like a narrow crown over his face; a gold high collar, a white coat.
+216_2_00	Messy dark hair, light glinting white on his glasses, stubble; a white coat over a light blue shirt and a dark tie.
+216_3_00	Messy dark hair, black rectangular glasses, stubble; a tan jacket over a light blue shirt and a dark tie.
+216_4_00	Messy dark hair, black rectangular glasses, stubble; a brown leather jacket.
+216_5_00	Dark hair swept back, black rectangular glasses; a white coat with a high collar.
+216_6_00	Dark hair swept back, black rectangular glasses, cuts and scrapes on his face; a torn, dirty white coat.
+216_7_00	Messy dark hair, black rectangular glasses, stubble; a light blue shirt and a dark tie.
+216_9_00	Messy dark hair, black rectangular glasses, stubble; a white shirt with blue trim.
+217	Neat light brown hair to his chin, reddish-brown eyes.
+217_0_00	Neat light brown hair to his chin, reddish-brown eyes; a gray-green school blazer over a white shirt and a striped tie.
+217_1_00	Light brown hair; a red mask with a long pointed beak over his eyes, a high red collar and gold epaulettes at his shoulders.
+217_6_00	A dark helmet with a curved red horn, one red-brown eye showing; a black suit.
+217_9_00	Neat light brown hair to his chin, reddish-brown eyes; a gray school blazer over a white shirt and a striped tie.
+218	A short black bob, small earrings, dark eyes.
+218_0_00	A short black bob, small earrings, dark eyes; a navy coat over a mustard turtleneck.
+218_5_00	A short black bob, small earrings, dark eyes; a teal swimsuit tied at the neck.
+219	Gray hair, red rectangular glasses, a lined face.
+219_0_00	Gray hair, red rectangular glasses, a lined face; a red coat over a yellow turtleneck and a dark scarf.
+220	Dark red hair in a neat bun, brown eyes.
+220_7_00	Dark red hair in a neat bun, brown eyes; a pink leotard with sparkling lace at the neck.
+221	A smooth, pale gray cap of hair, round golden eyes, a small face.
+221_0_00	A smooth, pale gray cap of hair, round golden eyes, a small face; a white hooded jacket with stars, goggles hanging at the neck.
+222	Short black hair, dark eyes.
+222_0_00	Short black hair, dark eyes, stubble; a black jacket and a thin necklace.
+222_5_00	Short black hair, dark eyes, clean-shaven; a black top and a thin necklace.
+223	Short dark red hair, brown eyes.
+223_0_00	Short dark red hair, brown eyes; a plain white top.
+301	Gray-black hair, square glasses, a heavy, stern face.
+301_0_00	Gray-black hair, square glasses, a heavy, stern face; a white shirt, suspenders, a blue tie with white dots.
+302	Neat black hair, a narrow face, a slight smile.
+302_0_00	Neat black hair, a narrow face, a slight smile; a black suit and a red tie.
+303	Black hair parted to one side, a smirk.
+303_0_00	Black hair parted to one side, a smirk; a black jacket with gray stripes, a white cravat held by a brooch.
+304	Curly black hair, heavy-lidded eyes, red lips.
+304_0_00	Curly black hair, heavy-lidded eyes, red lips; a pink top, a necklace of red beads.
+305	Black hair in a braid, round black glasses, a frown.
+305_0_00	Black hair in a braid, round black glasses, a frown; a brown jacket over a black top.

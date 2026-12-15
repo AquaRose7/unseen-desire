@@ -1,0 +1,5 @@
+# E355_201 - the classroom before the midterm: students whisper that the Phantom Thieves are murderers (in-engine, ~7 s of its own
+# time; 6 lines; October, exam days). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.4 The classroom: [{player}|the boy] sits at his desk by the window; a few students stand talking among the desks.
+^Quiet down. I'll now be handing => Mr. Inui has come in and stands at the front of the room.

@@ -1,0 +1,16 @@
+# B0314 - the god of control's battle (encounter 788): event script 0x314. Written 2026-11-30 from its cutscenes played by a test script
+# in the real battle (battle_live\0314_<n>). The arms that grow from it (sword, gun, bell, book: units 240 - 243) from the phase test
+# (phase_test.py, battle_live\0314_phases, 2026-11-30): each comes with one of the first four deadly sins, in this order (its AI
+# wakes one arm at 90, 80, 70 and 60 %).
+
+== BTL_0314_BTLSTART
+^Rebels who dare defy my rule => Above a sea of sunset clouds towers a colossal silver god whose body is one huge diamond shape, a golden sunburst crown above it and vast wings of tangled gold spread to either side.
+
+== BTL_0314_EVENT0
+@My control is the ultimate truth of this world => A flash of red, and the whole view burns white.
+
+== BTL_0314_ACTEND
+@The insanity of mankind shall bring forth => A long, dark jointed arm unfolds from beside the god, a golden gun in its hand.
+@The fraudulence of mankind shall bring forth => A second dark arm reaches out from the god's side, a golden bell swinging from its hand.
+@The selfishness of mankind shall bring forth => A third dark arm unfolds, gripping a long sword.
+@The passion of mankind shall bring forth => A fourth dark arm reaches out, holding a carved golden book.

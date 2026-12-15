@@ -1,0 +1,5 @@
+# E754_020 - White Day (March 14, the third-semester path) with Ann, part 1 of 2 (then E754_023): TV-famous fish she names like a sushi order; her first aquarium date makes her nervous; his return for Valentine's, and a dinner reservation (in-engine, ~9 s of its own
+# time; 17 lines and choices; with Ann as his lover and her own Valentine value in count 352 - another value plays the two-timing
+# variant; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 20"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Ann at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Ann and [{player}|the boy] stand at the glass, other visitors along it.

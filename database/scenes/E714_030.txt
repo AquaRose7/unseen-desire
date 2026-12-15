@@ -1,0 +1,6 @@
+# E714_030 - the attic at night, Becky the maid: cup noodles as "Maid's Cooking"; Kawakami complains of faculty meetings over
+# the Phantom Thieves, takes another call demanding more money, and offers to keep house for him outside the service
+# (in-engine, ~19 s of its own time; 49 lines and choices; CORP014, Temperance rank 3). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Well... did you enjoy the "Maid's Cooking" => Leblanc's attic at night: Kawakami, in her maid outfit, sits across the old table from [{player}|the boy], empty cup-noodle bowls between them.
+^...Hello! => Kawakami has stood up and walked off by the stairs, her phone at her ear.

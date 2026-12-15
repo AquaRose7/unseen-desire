@@ -1,0 +1,7 @@
+# E723_083 - a hotel buffet with Dr. Maruki: his old friend Shibusawa turns up, talk turns to Maruki's paper and to Rumi
+# (in-engine, ~32 s of its own time; 91 lines and choices; CORP023, a Councillor rank). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+^Now, this is all on me today => A grand hotel buffet hall of dark wood and warm lamps: Dr. Maruki sits across a table of loaded plates from [{player}|the boy].
+^Shibusawa => A man in a dark jacket and white shirt walks up to their table.
+@What? Oh... Right. => A fade; startle marks flash over Maruki.
+^So what are you two doing out at a place like this => Shibusawa has sat down with them; the plates are cleared away, coffee cups on the table.

@@ -1,0 +1,9 @@
+# E751_045 - Christmas Eve on the third-semester path with Chihaya, part 3 of 3: "downright delish" big-city cake; her present,
+# Cologne - she has the same, so they'd smell the same; cream on his face; she thanks the Phantom Thieves for her path, and him
+# for seeing her as she is and loving her; snow, a fortune of almost unnatural joy ahead, and she listens to his heartbeat
+# (in-engine, ~25 s of its own time; 47 lines and seven choices; after E751_043). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^So good! These big city cakes => In the attic, Chihaya and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+@Chihaya is staring at me => She reaches over and wipes at his face.
+^It's snowing so much harder now => Kneeling on his bed, they look out the attic window at snow falling in the night.
+^Can we stay like this a while longer => She rests her head on his chest, in his arms.

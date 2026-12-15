@@ -1,0 +1,8 @@
+# E511_170 - Maruki's Palace: the Ruler is Dr. Maruki - he created this reality, the one people wish for; the old one was cruel;
+# Kasumi suffers each time she touches her forgotten past - if they truly want it, he will let them recall, and then they must
+# choose between the two realities (in-engine, ~22 s of its own time; 30 lines and a choice). Recorded 2026-10-24
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 A red-carpeted stage beneath the dome: a man in a white suit stands with his back to the camera; Joker, Kasumi and Akechi stop at the foot of a wide stair.
+@It's been quite a while => The man turns: Dr. Maruki, in a white suit, his hair swept back, smiling at them.
+^You... created it => At the top of the stair, two cognitive men in white suits stand beside Maruki.
+@choose between the two realities => Maruki lifts a hand. The view tilts up to the giant screen: static, then a countdown, three, two, one, before red floods it.

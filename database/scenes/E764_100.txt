@@ -1,0 +1,4 @@
+# E764_100 - meeting a friend at a movie theater on a busy street; they came early, eager for the film (in-engine, ~5 s of its own
+# time; 1-3 lines; its messages vary by who comes - F8 played Makoto's "a famous director was responsible for this movie"; the cue
+# names no one). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 A busy street before a movie theater, posters by its red-carpeted entrance, a delivery truck parked at the curb; [{player}|the boy] walks up to meet his friend.

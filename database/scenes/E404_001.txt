@@ -1,0 +1,7 @@
+# E404_001 - outside the Diet Building: a drunk man's line gives them the keyword, "ship" (in-engine, ~23 s of its own time; 26 lines with
+# choices; November 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.0 Under a gray sky before the National Diet Building's stone tower and its gates, the friends stand in a group, in their winter school clothes, guards watching from the gate.
+^Incompetent fools like you => A gray memory: an old man in a coat staggers toward the counter in Leblanc as [{player}|the boy] turns to look.
+^Steer...? => A white flash; the Diet Building again, its sky turning purple.
+@All right... Do it => The sky darkens to purple, and red ripples spread across the ground.

@@ -1,0 +1,4 @@
+# E400_002 - Shido's office: Shido and Akechi on how it all began (in-engine, ~11 s of its own time; 53 lines; November 21). Recorded
+# 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 Shido's dim office at dusk: Akechi stands before the curved desk where Shido sits, the city's towers outside the window.
+^The time has finally come => Shido has risen and stands by the window; Akechi faces him.

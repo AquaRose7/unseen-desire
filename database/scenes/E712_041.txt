@@ -1,0 +1,5 @@
+# E712_041 - Untouchable: Tsuda places a huge order and threatens to tell Iwai's son; Hanged Man rank 4 (in-engine, ~25 s of its own
+# time; 45 lines and choices; CORP012). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is read by the
+# mod's own reader. "^fragment => text" = said BEFORE that line, "@" after it.
+^Your store is impressive as always => In the airsoft shop, a man in a dark pinstriped suit and tinted glasses stands at the counter with his back to [{player}|the boy], who waits by the door.
+@I look forward to hearing from you again => Tsuda walks out; Iwai stands behind the counter.

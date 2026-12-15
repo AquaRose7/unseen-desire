@@ -1,0 +1,7 @@
+# E459_003 - the final blow: Joker and the giant aim their guns at the god together; "Begone!" - the god: you dare rob the people's
+# wishes? - the shot blows a hole clean through its head (in-engine with pre-rendered shots, ~123 s of its own time, black for its
+# first 80 s under F8; 2 lines, voiced; the Thieves Den's copy is MOV104). Recorded 2026-10-24 (frida\scene_capture.py). Its cues
+# follow its two lines, not its clock (the black lead may not play in battle). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^Begone => A red-gloved hand closes on a pistol; Joker raises it and takes aim, and behind him the giant levels a huge silver gun of its own at Yaldabaoth.
+@You dare rob the people's wishes => A finger tightens on the trigger; the muzzle flares and a blue spiral of light bursts out. A blinding flash, and the sky burns orange. A round hole is blown clean through Yaldabaoth's head, the sunset shining through it, its body hanging limp in the sky.

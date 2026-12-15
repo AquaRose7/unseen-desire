@@ -1,0 +1,8 @@
+# E714_070 - a hospital room: Kawakami collapsed from overwork; Takase's guardians barge in demanding their payment and threaten
+# her career; she thinks of taking work at the maid service's sister company (in-engine, ~21 s of its own time; 67 lines and
+# choices; CORP014, Temperance rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^I'm just a little overworked => A hospital room, flowers in a vase on the bedside cabinet: Kawakami, her hair down, in a white gown, sits up in bed; [{player}|the boy] sits on a stool beside it.
+^Tch, there you are => A gray-haired man in a purple jacket and a woman in a beige coat have come in at the foot of the bed.
+@-kun... => [{player}|the boy] has stood up beside the bed.
+@Well, we're looking forward to receiving => The couple leaves; [{player}|the boy] sits down again by the bed.

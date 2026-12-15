@@ -1,0 +1,10 @@
+# E707_200 - the third semester: in his room, Ryuji chooses the reality they fought for; his Persona changes (in-engine, ~46 s of
+# its own time; 58 lines and choices; CORP007, the third semester's Persona change). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that line.
+# Cue times: the scene's own clock.
+^So, uh... Man, how do I say this => Ryuji's small room, a dartboard on the wall, a TV and snacks on the low table: Ryuji, in a sleeveless top and blue shorts, stands rubbing his neck; [{player}|the boy] sits on a chair facing him.
+0:15.6 Ryuji stands with his eyes closed as a glow gathers at his chest, and light floods the room.
+0:20.2 In blue space: a monkey king with a golden staff riding a cloud; beside him, a pirate captain with a cannon arm.
+0:26.9 They whirl into a blue vortex and white light.
+0:31.4 A new figure rises: a hooded skeleton in headphones, riding a white surfboard-like vessel, a huge cannon on his arm.
+0:38.7 A white flash; back in the room, Ryuji stands, a blue glow at his chest.

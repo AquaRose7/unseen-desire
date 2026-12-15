@@ -1,0 +1,17 @@
+# E703_090 - the sitting room of Haru's home: she serves Takakura coffee from beans she grew herself; he recognizes her
+# grandfather's coffee, tells of his own love for that café and his plans, invites her to the company meeting and promises to
+# cancel the marriage — Sugimura's contract was a lie; then Haru asks why Takakura thought she likes him. "He saw us as good
+# friends." = she agrees, a little hurt, and leaves to study; "I like you too, Haru." = she admits her feelings and they become
+# a couple (in-engine, ~68 s of its own time; 110-119 lines and choices; CORP003, Empress rank 9). Both answers recorded
+# 2026-10-23 night (frida\scene_capture.py; the love answer with --choice); the anchors after the answer exist only in their
+# branch. "^fragment => text" = said BEFORE that line, "@" after it.
+^So, you'd like me to try this => A modern sitting room of black leather sofas and tall windows. Haru and [{player}|the boy] sit on the long sofa; Takakura, in his green plaid suit, sits in an armchair across a table set with coffee cups.
+@This wasn't made with particularly expensive beans => Takakura lifts his cup and sips.
+@That's why I asked you here today => He sips again, then sets the cup down.
+@Do you... really mean that => They stay side by side on the sofa; Haru lowers her head.
+@I'm so full of emotion => The picture fades to black.
+^A-Anyway, um... I should go study => Haru gets up and walks off from the sofa.
+@thank you for today => The room fades to black.
+@I guess I should head home => A gray picture of a crowded train car.
+0:30.9 Haru stands up from the sofa.
+0:45.8 Takakura has gone; Haru sits beside [{player}|the boy] on the sofa.

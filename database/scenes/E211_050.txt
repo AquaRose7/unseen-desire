@@ -1,0 +1,11 @@
+# E211_050 - the museum: the security room plan, Morgana on the hook (in-engine, 32 s of its own time; 20 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The guard is labelled "Security Shadow".
+^There's an enemy inside => Ryuji and Ann crouch by a glass door in a gold-paneled hallway, peering in.
+^I need some helllp => Ryuji stands at the door, waving and shouting into the room.
+^Is this good => Morgana hangs from the hook.
+^Good luck, everyone => Ann, in red, stands by a window.
+@Good luck, everyone => She drops down out of sight.
+@Joker, now => In a dark control room, [{player}|the boy] throws a red switch on the wall.
+^Hyaaaaaaah => Morgana swings down on the hook toward a purple crystal ringed by red lasers.
+^Sorry for the wait => Back in the control room, Ann runs in to join Yusuke and [{player}|the boy].
+0:15.9 High above a dark room, Yusuke stands on a catwalk by a big crane hook on a cable.

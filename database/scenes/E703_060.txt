@@ -1,0 +1,8 @@
+# E703_060 - a used bookstore's open front: over a book on roasting, Haru tells of her grandfather's café, the true origin of
+# Okumura Foods, and resolves to become someone others can rely on; then her fiancé Sugimura appears, holds the contract's
+# reparations over her, announces the wedding hall Takakura booked, and mocks her (in-engine, ~38 s of its own time; 73 lines
+# and choices; CORP003, Empress rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^So there are eight different ways to roast coffee beans => A used bookstore's open front, books piled high on carts and shelves: Haru leafs through a book beside [{player}|the boy].
+^S-Sugimura-san...!? What are you doing here => A young man with neat brown hair, in a white suit and a purple shirt, has walked up behind them.
+@I'm out of here => Sugimura walks off.

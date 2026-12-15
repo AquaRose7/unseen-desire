@@ -1,0 +1,6 @@
+# E417_001 - a dim marble hall: detectives confront Sae about the missing body; she plays dazed, then smiles as they turn away
+# (in-engine, ~12 s of its own time; 30 lines; the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 In a dim hall of dark marble, three detectives in black suits surround Sae.
+^Hey!? => Sae sinks to her knees, a hand to her head; a detective kneels beside her.
+^It's all up to you now => Sae stands; the detective walks away, and she smiles to herself.

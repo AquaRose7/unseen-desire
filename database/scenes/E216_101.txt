@@ -1,0 +1,4 @@
+# E216_101 - back outside the shack: the Palace gone, Yusuke's farewell (in-engine, 8 s of its own time; 5 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py).
+^The destination has been deleted => By the shack's wooden walls, the four stand back in their school clothes; Yusuke holds a large canvas wrapped in paper.
+^Goodbye, Sensei => Yusuke looks back at the house one last time.

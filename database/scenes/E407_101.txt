@@ -1,0 +1,3 @@
+# E407_101 - Shido's Palace, the ship: the golden doors of the Representatives Chamber, a vote heard through them (in-engine, ~16 s of its
+# own time; 33 lines with choices; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 On a red carpet in a gilded hall, the team in thief outfits faces great golden doors beneath a sign reading "Representatives Chamber", screens glowing on either side.

@@ -1,0 +1,11 @@
+# E182_001 - the hotel elevators: a man cuts in line (in-engine, 46 s of its own time; 42 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The man is labelled "Distinguished Man" and stays UNNAMED: his look is here, no name.
+# The choices are the game's (one needs a Guts rank).
+^What floor was that restaurant on => Other guests gather behind them to wait.
+^What the— => A group of men in dark suits push in front of them at the doors.
+^There's still no update on the case => At their center stands a bald man with tinted orange glasses, a goatee and a dark suit over an open-collared shirt.
+@That man's voice => A gray memory: a man's cold eye, close up.
+^It sounded almost like the one => [{player}|The boy] stands with a hand to his head; Ryuji looks over at him.
+0:00.7 In a marble elevator lobby, Ryuji and [{player}|the boy], his bag on his shoulder, walk to the elevator doors.
+0:10.9 Exclamation marks pop up over the waiting guests.
+0:28.2 The men walk past them toward the elevator.

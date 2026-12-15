@@ -1,0 +1,5 @@
+# E322_101 - a quiet street at night: Morgana alone, resolved to take down Okumura himself; a girl notices him (in-engine, ~8 s of its
+# own time; 5 lines; September 13). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line. The girl is labelled "Girl": seen from behind, no name.
+0:00.6 Night: Morgana, a small black cat, walks alone along an empty street beside a hedge, through a streetlight's pool of light.
+@I just need to take down Okumura => He trots off; a girl in a lilac sleeveless top walks up the street behind him.

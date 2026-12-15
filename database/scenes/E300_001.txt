@@ -1,0 +1,13 @@
+# E300_001 - Futaba inside her own heart, in the Palace: her Shadow shows her the murals of her memories - the suicide note the men
+# in black read, her mother in front of the car, her tantrum when her mother was too busy; she remembers the rest - "Once it's
+# finished, we can go wherever you like" - her mother didn't hate her; which is true? Her head hurts, and something calls her
+# (in-engine, ~35 s of its own time; 46 lines; while the thieves fight the monster). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^So this is inside my heart => A chamber deep in the pyramid, walls of falling green code between golden pillars: Futaba walks in alone.
+@I didn't think it'd be like this => Futaba walks alone across the chamber toward its walls.
+^This is the suicide note => On the wall, a mural in the Egyptian style: a girl with long red hair, dark-suited men reading to her.
+^This is... when Mom jumped in front of that car => The next mural: a woman leaping before a black car.
+^It's just like I remember => Her Shadow, in a white gown and golden headdress, stands beside her before the mural of a mother turning from her daughter.
+^Wh-What? She smiled => On the mural, the mother's figure changes: she turns back to her daughter.
+@Your memory is... => Futaba crouches alone before the mural.
+@Huh...? => Another chamber: a wall of green code behind stone stairs.

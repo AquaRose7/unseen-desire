@@ -1,0 +1,11 @@
+# E707_081 - behind the gym: Ryuji plays Takeishi and Nakaoka his recording of Yamauchi; he offers them a free swing and they
+# take it, then make up and go to bring the track team back (in-engine, ~35 s of its own time; 84 lines and choices; CORP007,
+# Chariot rank 8). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So, I called Nakaoka and Takeishi => The yard behind the gym: Ryuji and [{player}|the boy] wait on the grass.
+^What do you want, Sakamoto => Takeishi, in a red tracksuit and a blue headband, walks up to them.
+^...Takeishi? => Nakaoka comes up from the other side, in his tracksuit too.
+^It'll be the rebirth of a team => Black screen: Ryuji's phone plays the recording.
+^Huh!? You're really doin' it => Takeishi drives a punch into Ryuji's stomach; Ryuji doubles over.
+@W-Wait, hold on => The screen goes black as the two lay into him.
+^Owww... Did you really => Ryuji, bent over, holds his gut; Takeishi and Nakaoka stand over him.
+@Hell yeah! => The two run off together.

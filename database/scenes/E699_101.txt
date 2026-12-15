@@ -1,0 +1,4 @@
+# E699_101 - Kamoshida greeting students at the school gate (in-engine, 7.9 s of its own time; 5 lines with a choice; April 18,
+# morning). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Good morning. C'mon, hurry up => At the foot of the school steps, Kamoshida stands in a white T-shirt and track pants, a whistle round his neck, greeting the students; [{player}|the boy] walks up.
+@That admirable behavior won't do you any good => [{player}|The boy] walks on past him up the steps.

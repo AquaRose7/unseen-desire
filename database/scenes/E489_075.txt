@@ -1,0 +1,4 @@
+# E489_075 - Leblanc: Sojiro thanks him for what he did for Futaba, and gives him tickets a newspaper solicitor left - take your
+# friends somewhere this summer vacation; he'll call if Futaba's condition changes (in-engine, ~8 s of its own time; 7 lines and a
+# choice; August). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I really appreciate what you've done for Futaba => Leblanc: Sojiro stands behind the counter, [{player}|the boy], in an apron, at the stove behind him, Morgana on a stool.

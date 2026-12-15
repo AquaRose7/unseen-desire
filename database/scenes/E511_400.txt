@@ -1,0 +1,10 @@
+# E511_400 - Maruki's arena, the fight with the turned Persona: it strikes - and the team bursts in to block it; they came; Ann:
+# Akechi and Dr. Maruki!?; Morgana: why is her Persona doing this?; Ryuji: stop her first - get in formation (in-engine, ~23 s of
+# its own time; 14 lines and a choice; a battle follows). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+@We can't afford to waste time => Red lightning crackles around the Persona as it hovers above them.
+0:00.5 The red-gowned Persona whirls over the arena floor, Joker and Akechi beneath it.
+@Here it comes => The Persona raises its hand to strike.
+@I don't think so => A rush of blue light: a hulking yellow Persona crashes in and blocks the blow.
+^Our apologies for making you wait => The whole team stands behind Joker in their thief outfits: Ryuji, Ann, Morgana, Yusuke, Makoto, Futaba and Haru.
+0:15.0 The thieves rush in across the floor.

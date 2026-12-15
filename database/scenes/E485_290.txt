@@ -1,0 +1,8 @@
+# E485_290 - Christmas Eve in Shibuya (the Royal path): Sae asks him to turn himself in; Akechi appears and offers to testify instead;
+# Sae takes him in (in-engine, ~37 s of its own time; 44 lines and choices; December 24; a calendar "if"). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.5 Shibuya on Christmas Eve: [{player}|the boy] stands alone among the crowd, looking up at the screens that scroll "Merry Christmas".
+^...Can I talk to you for a minute => Sae, in a dark coat, walks up beside him through the crowd.
+@I swear that this will be properly settled => Sae walks off too; [{player}|the boy] stays where he is, under the Christmas screens.
+0:20.6 Akechi stands in the crowd before them in his camel coat.
+0:27.8 Akechi walks off through the crowd, past Sae.

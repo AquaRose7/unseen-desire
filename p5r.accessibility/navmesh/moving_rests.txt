@@ -1,0 +1,10 @@
+# MOVING MODELS THE GAME LEAVES AS LAID OUT until a flag (MovingCollision, RE_FINDINGS 125): field stem, resId, the script's flag (BIT number),
+# the pose once it is set while the game reports no animation. Kaneshiro's vault rings (154_5): the field's start (FINI_154_005 MAPOBJ_SET)
+# plays animation 2 on a ring only once its PIN's flag is set; until then the ring stands as laid out — closed, its gap away from the others.
+# Live: the closed ring reports animation -1 (Haru's game, 2026-11-11); the PIN's script sets the flag, then plays animation 1 (the turn).
+F154_005 3200 7201 1
+F154_005 3201 7202 1
+F154_005 3202 7203 1
+# Okumura's Weapon Production bridge (156_10, m056_105, resId 7): FINI_156_010 MAPOBJ_SET plays animation 1 (lowered across the corridor's
+# 9 m gap) once BIT 6224 is set; until then it stands raised at the gap's east lip (a player's log, 2026-11-21: every room upstairs "no walking route").
+F156_010 7 6224 1

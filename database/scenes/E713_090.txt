@@ -1,0 +1,9 @@
+# E713_090 - a wooded park above a pond: Takemi hands her research over to Miwa's doctor, who has offered her a post; she won't
+# close her clinic after all; then she asks why he kept coming. "I love you." = she turns him down at first, then becomes his
+# girlfriend; "What do you think?" = she laughs it off and sends him home (in-engine, ~29 s of its own time; 65 lines and
+# choices; CORP013, Death rank 9). Both answers recorded 2026-10-23 night (frida\scene_capture.py; the friend answer with
+# --choice); the anchors after the answer exist only in the confession. "^fragment => text" = said BEFORE that line, "@" after it.
+^All the data, specimens, and sample medicine => A wooded park, a rough log fence along a slope above a pond. Takemi hands a case to a middle-aged man in a light coat; [{player}|the boy] stands by.
+@I'll call you later => The man leaves; Takemi and [{player}|the boy] stand alone by the fence.
+^Wait, you're... serious => Takemi faces him, a hand raised to her collar, flustered.
+0:24.3 A startle mark flashes over [{player}|the boy]'s head.

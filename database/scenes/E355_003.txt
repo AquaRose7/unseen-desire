@@ -1,0 +1,6 @@
+# E355_003 - the attic: an election speech outside, the public turns on them; Haru brings news of the principal's calling card
+# (in-engine, ~30 s of its own time; 56 lines; October 13). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.8 The attic: the friends wait round the room, Makoto on the sofa with Futaba beside it, Ann on a chair, Ryuji by the window, [{player}|the boy] on the bed with Morgana, Yusuke standing; a speech blares in from a loudspeaker outside.
+@...... => Haru, in her pink cardigan, comes up the stairs.
+@Gonna go home and look into it => Futaba gets up from the sofa.

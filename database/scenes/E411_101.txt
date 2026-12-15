@@ -1,0 +1,3 @@
+# E411_101 - Shido's Palace, the stateroom after the fight: the fourth letter; the research data he buried (in-engine, ~5 s of its own
+# time; 10 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 In the stateroom, the team in thief outfits gathers round the beaten IT president by the big desk.

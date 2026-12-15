@@ -1,0 +1,6 @@
+# E359_002 - the attic: wanted, with a reward; the trap laid out; they decide to fight back (in-engine, ~24 s of its own time; 66 lines
+# with choices; October 27). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:01.0 The attic: [{player}|the boy] sits on a chair; the friends sit and stand around him, Futaba on the floor, Morgana under the table.
+@This is bullshit! God => Ryuji kicks the table and slumps on the sofa.
+0:16.7 [{player}|The boy] stands up in front of the friends.

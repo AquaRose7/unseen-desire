@@ -1,0 +1,7 @@
+# E438_001 - Mementos' depths, a prison: crowds of people behind bars who want to stay; a guard finds the thieves
+# (in-engine, ~26 s of its own time; 29 lines; December 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it. The prisoners and the guard keep the game's labels.
+0:01.4 A dark, round hall of purple stone, red lines glowing on the floor: the thieves stop and look around.
+^Are those... chains on them => Behind tall bars, rows and rows of people in dark clothes stand motionless.
+^Hm? Why are you out and about => The thieves turn: a guard in black has come up behind them.
+@must be eliminated => Red flames burst over the guard as it changes form.

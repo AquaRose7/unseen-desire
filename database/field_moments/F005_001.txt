@@ -1,0 +1,18 @@
+# F005_001 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+
+== CHK_VELVET_DOOR
+# The Velvet Room ENTRY at this field's door: the warden's line, then ONE fixed shot at the door (the camera file
+# FCMR0100_001_000 against the door object, the Velvet Room's blue filter on), about 2 s, then the fade into the Velvet Room.
+# Drawn 2026-11-28 from the script's own data: database\tools\field_moments\jobs\velvet_entry.job.json.
+# Before Lavenza: Caroline's line, Joker / Caroline / Justine pack 30 (D_VELVET_ROOM_IN_EV). With her: her line, packs 31 / 30.
+@time to be playing around => Caroline leaps at {player} from behind, baton raised, and sends him stumbling forward; Justine watches, clipboard in hand. The view fades.
+@I believe that you can => Lavenza turns and walks forward beside {player}, a book under her arm. The view fades.
+
+# Kichijoji's first visit (FINI_005_001's SUB_Kichijoji_Open_Play, run while COUNT[16] = 650101; it sets 650104 as it ends): the camera
+# sweeps up over the street to the arcade's gateway for ~4 s and holds ~3 s with the game's place-name card, then cuts to street level
+# and Morgana's voiced "Ooh, so this is Kichijoji, huh...". No line comes before the sweep: a START rule (Haru, 2026-12-14, option 2)
+# on script flag 111, which the sweep sets 1 s in as it shows its own place-name card (MAIN_PlaceNameDisp clears it every arrival),
+# guarded by the first visit's COUNT[16] = 650101 - "as the field loads" would be the loading screen. Written from the script's own camera shots (render_moments.py); Morgana's peek out of the bag just
+# before his line (SUB_MoruShowFace, models not drawn) is left unsaid, so nothing runs over his voice.
+== SUB_Kichijoji_Open_Play
+start flag 111 -> 1 if count 16 = 650101 => The view sweeps over a shopping street to the mouth of a covered arcade on green pillars, its gateway arch spelling Sanporoad, shop banners hanging inside. Beside it stand a green-and-yellow striped awning and a planter with a tall cone-shaped trellis of vines.

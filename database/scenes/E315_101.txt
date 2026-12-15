@@ -1,0 +1,4 @@
+# E315_101 - the principal's office: the principal begs on the phone (in-engine, ~10 s of its own time; 7 lines; September 1).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+@Please... Please let me => A "!" appears over the principal as he sits still, the phone at his ear.
+0:00.6 In his wood-paneled office, the principal sits hunched at his desk, a phone pressed to his ear, trophy cabinets and a notice board behind him.

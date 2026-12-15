@@ -1,0 +1,4 @@
+# E434_003 - after the election: Shido's conspirators meet in a conference room (in-engine, ~15 s of its own time; 32 lines; December
+# 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it. The three men keep the game's labels.
+0:01.5 A wood-paneled conference room with a Japanese flag. Three men stand talking: the Psychiatrist in a white coat, the Proxy SIU Director in a brown suit, and the Shido-Leaning Legislator in black, his back to us.

@@ -1,0 +1,5 @@
+# E409_040 - Shido's Palace, a fitting room behind the door: Skull's plan (in-engine, ~11 s of its own time; 9 lines; in the Palace).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@"
+# after it.
+0:01.5 A room of purple curtains under a glowing "Fitting Room" sign: the team stands about in their thief outfits.
+@Wait here and I'll be right back => Skull hurries off; he comes back grinning.

@@ -1,0 +1,8 @@
+# E222_002 - a TV station hallway: Goro Akechi says hello (in-engine, 38 s of its own time; 52 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). He is "Pleasant Boy" until he names himself ("My name is Goro Akechi", 0:17.6); his look
+# was given in E219_001. The tutorials are read by the mod's own reader.
+^Quiet down, will you => Ann walks up to them.
+@see you tomorrow => He nods and walks off down the hallway.
+^let's go to Dome Town => The three set off down the hallway.
+0:00.7 In a plain station hallway, Ryuji walks along the hallway; [{player}|the boy] waits by the wall.
+0:11.8 The young man in the gray blazer from Shibuya walks up, a bag in hand.

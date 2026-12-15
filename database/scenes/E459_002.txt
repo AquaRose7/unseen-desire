@@ -1,0 +1,20 @@
+# E459_002 - the final battle: with the prayers of the masses, Joker's Persona breaks its chains and becomes a giant; the god is
+# stunned (in-engine with pre-rendered shots, ~72 s of its own time; 5 lines, voiced, no Enter; the Thieves Den's copy is MOV297,
+# its shots the same). Recorded 2026-10-24 (frida\scene_capture.py). The giant stays unnamed here: the battle names it. Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line.
+0:01.1 Close on Joker's masked eyes.
+0:02.2 Joker looks up, blue fire and chains swirling around him; a burst of white light.
+0:04.0 Above a sea of clouds, Joker stands before his Persona, its black wings spread, both of them bound in chains.
+0:06.5 A red-gloved hand grips a chain.
+0:08.6 Joker flings out his arm; the chains strain around him and his Persona.
+0:09.4 The chains snap, their links scattering across the sky.
+0:13.0 The Persona's shape tears open in blue light; something huge and dark breaks out of it.
+0:17.9 A great black mask streaked with red glares out of the light.
+0:21.1 A flash; Joker shields his face from the blast.
+0:24.0 Under a burning sky streaked with falling light, Ryuji and Ann look up, stunned.
+^So you have failed to harness => Yaldabaoth looms over the clouds, its halo of wings spread.
+^What the... => Ann, on one knee, stares upward.
+0:51.0 Far across the clouds, out of the mist, a vast winged giant rises, dark feathers falling around it.
+1:00.2 Close on its face: a black helm with red eyes, blue light running down its edges.
+1:04.4 Joker looks up, calm; the thieves stand small before the giant.
+1:09.2 The giant spreads its arms, light flaring at its crown, a red sash across its chest.

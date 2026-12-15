@@ -1,0 +1,7 @@
+# E751_080 - Christmas Eve on the third-semester path with Hifumi, part 1 of 3 (then E751_083, E751_085): unsure of the proper
+# greeting and of what couples do on Christmas - gifts, dinner? - she has one ready for later; it's cold, so perhaps they could
+# hold hands? (in-engine, ~11 s of its own time; 14 lines and two choices; December 24 evening with Hifumi as his girlfriend;
+# RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Apologies for the wait. Um => Christmas Eve night in Shibuya: Hifumi, in a checkered dress, meets [{player}|the boy], in a leather jacket, on the station square.
+^Let's go find a restaurant => The square fills with the Christmas Eve crowd around them.
+@...we could hold hands? => A gray picture of people walking.

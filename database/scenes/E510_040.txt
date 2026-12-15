@@ -1,0 +1,8 @@
+# E510_040 - New Year's Eve at Leblanc: Kasumi joins the friends; Yusuke's new scarf; Sojiro's soba - Kasumi asks for seconds;
+# the news: Shido will be charged; Sae: the woman in the boy's assault case has come forward - his record may be overturned;
+# the year in review; Futaba orders the New Year's dishes (in-engine, ~36 s of its own time; 75 lines and 2 choices; December
+# 31). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Thank you for inviting me => Leblanc on New Year's Eve: the friends crowd the counter and the booths, Sojiro in his apron behind the counter; Yusuke wears a loud scarf in every color.
+^It's chow time => The picture goes dark for a moment; steaming bowls of soba sit on the counter before them.
+^Breaking news on our top story => In the booths, bowls of soba before them, the friends turn to the TV on the wall.
+@Don't worry about the food, you just go have => The café fades to black.

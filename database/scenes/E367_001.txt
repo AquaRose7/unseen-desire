@@ -1,0 +1,5 @@
+# E367_001 - the attic after the questioning: Makoto's plan, the school festival committee (in-engine, ~27 s of its own time; 37 lines
+# with a choice; October 21). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.3 A gray flash of a packed train carriage; then the attic: Haru and Futaba on the sofa, Ann and Makoto on chairs, Ryuji and Yusuke standing at the back, [{player}|the boy] sitting with his back to the stairs, Morgana on the table.
+@anyone in this city could be => Ann slumps forward over the table, her head on her arms.
+@Of course... => The attic fades to black.

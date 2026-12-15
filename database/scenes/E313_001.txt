@@ -1,0 +1,6 @@
+# E313_001 - the interrogation room: Sae on Futaba, Medjed and Wakaba Isshiki's death (in-engine, ~15 s of its own time; ~20
+# lines; told from the interrogation, August). Recorded 2026-10-20 night (frida\scene_capture.py).
+0:01.1 A white flash, and back in the interrogation room: [{player}|the boy] sits hunched at the table, a hand pressed to his head, his face bruised.
+0:05.4 Seen from below: Sae across the table from him in the dark, the strip lights glowing on the wall.
+^Kunikazu Okumura => Seen from above: Sae lays an open file on the table before him, a photo clipped to it: a man with slicked-back black hair, in a dark suit and red tie.
+@What did you do to this Okumura => The room fades to black.

@@ -1,0 +1,5 @@
+# E707_070 - a monja restaurant: Yamauchi, drinking with a fellow teacher, boasts how he set Takeishi against Nakaoka; Ryuji
+# decides the track team must choose for itself (in-engine, ~16 s of its own time; 63 lines and choices; CORP007, Chariot
+# rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Wow, you can really hold your liquor => A monja restaurant, paper menus all over its wooden walls: [{player}|the boy] peeks over a red menu. At the next table two teachers in suits drink; one of them, Yamauchi, sits facing him.
+^That effin' asshole => The teachers have gone: Ryuji, back from the restroom, sits across the griddle table from [{player}|the boy].

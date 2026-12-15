@@ -1,0 +1,11 @@
+# E752_060 - Valentine's Day on the third-semester path with Kawakami, at Leblanc: Sojiro is surprised - a teacher and her student; "Master's home"; she cried like a schoolgirl when he turned himself in; her homemade chocolate; graduation and entrance ceremonies kept her busy; he leaves school next month; something about him has changed; her students matter, but now she has someone she'd do anything for (in-engine, ~49 s of its own time; 42 lines and choices;
+# February 14 evening with Kawakami as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Good evening... => Kawakami comes in through the front door.
+@Ms. Kawakami...? => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^So... you really are back => Kawakami and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@Can I sit next to you => Kawakami sits down beside him on the booth seat.
+0:45.0 She leans her head on his shoulder.

@@ -1,0 +1,6 @@
+# E511_566 - the attic, the night before the deadline (the route to the Treasure NOT secured in time): they couldn't make it -
+# maybe they can't deny Maruki's reality; Sumire: they meet him tomorrow regardless; the boy alone - what will he do?
+# (in-engine, ~9 s of its own time; 18 lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line.
+^Isn't tomorrow... When we meet => The attic: the team sits around the table in silence, Sumire among them.
+^Tomorrow is the deadline Maruki set => Alone now, [{player}|the boy] sits at the table.

@@ -1,0 +1,6 @@
+start (20, 2, 0, 0)
+  89.0s (20, 1, 0, 0) shot=061_ConfigDisp_n1.png  (2562x1453)
+  92.1s (20, 0, 0, 0) shot=062_ConfigDisp_n2.png  (2562x1453)
+  98.4s (20, 1, 0, 0) shot=063_ConfigDisp_n3.png  (2562x1453)
+ 102.7s (20, 2, 0, 0) shot=064_ConfigDisp_n4.png  (2562x1453)
+end

@@ -1,0 +1,8 @@
+# B0369 - Jose's battle in Mementos (encounter 873): event script 0x369. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\0369_<n>). Named as the battle's own lines name him.
+
+== BTL_0369_BTLSTART
+^I'm going to start venting now => Jose faces the party in his little teal car with round yellow headlights, a small pale boy in white at the wheel behind a tower of bags, boxes and gifts piled high on the back.
+
+== BTL_0369_AISTART
+^Why, though? This hurts so much => Jose sits at the wheel, up close: a small boy in white with a round pale head and yellow eyes, sitting in a bright red seat.

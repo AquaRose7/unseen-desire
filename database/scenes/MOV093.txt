@@ -1,0 +1,5 @@
+# MOV093 - Showtime: Fox and Panther (22 s; the battle animation as a movie; MOV093_J = the Japanese voices). The Thieves Den
+# theater's copy (its list: "Showtime: ..."); in battle the Showtime is said by Components\Battle\Showtimes.cs, the same
+# words (no movie plays there). Written 2026-10-22 night. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the key moves at 4 frames a second, larger).
+0:00.5 Showtime: Fox and Panther. A wipe opens on a kabuki stage: gold folding screens painted with pine trees, paper lanterns, tatami mats. Panther dances with a red paper parasol while Fox kneels behind her; she cracks her whip and the tatami fly up around the enemy. In the dark, Fox draws his katana and cuts once. Cherry petals fall. Panther, hands clasped, poses under her parasol; Fox sheathes his blade as she kneels at his feet, and flowers burst around the enemy.

@@ -1,0 +1,12 @@
+# E511_350 - Maruki's arena, Joker and Akechi come for Maruki's answer: Sumire sleeps on a throne - he'll let her live as she
+# wishes; he reminds the boy of his friends' happy new lives this past week; the boy refuses; Sumire wakes and begs him to let
+# her live as Kasumi - it's all Sumire's fault - and turns against them; Akechi: no choice but to fight (in-engine, ~51 s of its
+# own time; 57 lines and 5 choices; a battle follows). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 Joker and Akechi walk across a rainbow-lit floor toward a stage.
+^Thank you for coming => On the stage, Dr. Maruki stands beside a tall blue throne where Sumire sleeps in her red coat; rows of white, faceless spectators fill the stands.
+@Did any of them seem troubled => Gray memories flash by: the friends this past week, each in a happy new life: with family, with old friends, in a gallery.
+^...But, is that really true => The memories end: back in the arena.
+@I can't live that kind of life => Sumire leaps down in her thief outfit and lands facing Joker and Akechi.
+@Just hurry up and end this => Akechi walks off across the arena, leaving Joker facing Sumire.
+0:31.9 The shot cuts to the throne: Sumire sits in her red coat.

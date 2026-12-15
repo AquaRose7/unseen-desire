@@ -1,0 +1,6 @@
+# E453_106 - the prison of the depths: Joker finds Haru in a cell; she won't lose her way again, and her thief outfit returns
+# (in-engine, ~30 s of its own time; 30 lines and a choice; FHIT_160_010, freeing the team). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 Through the bars of a blue-lit cell, Haru stands in a blue-gray duffel coat and pink skirt; Joker stands outside.
+0:17.8 A blaze of white light; she stands in her feathered hat, mask, ruffled blouse and bloomers.
+0:20.9 The bars fade; Noir walks out to face Joker.

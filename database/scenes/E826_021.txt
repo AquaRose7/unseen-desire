@@ -1,0 +1,6 @@
+# E826_021 - the Ferris wheel in Odaiba with Makoto, the first visit: the creaking gondola frightens her and she, his senpai, is
+# flustered; too embarrassed to look at him, she says her love for him makes her foolish - one round is too short (in-engine,
+# ~9 s of its own time; 12 lines and a choice; a Confidant hangout spot, CORP002). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Is this thing really safe => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Makoto sits beside [{player}|the boy].
+@One round is so short... => A gray picture of a crowded train car.

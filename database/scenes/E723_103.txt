@@ -1,0 +1,13 @@
+# E723_103 - the counseling room: a last lunch with Dr. Maruki, who knows they are the Phantom Thieves; Councillor at MAX rank
+# (in-engine, ~45 s of its own time; 82 lines and choices; November 18 lunch, a calendar "if": Councillor rank 9). Recorded
+# 2026-10-22 night (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Thank you for coming here => In the counseling room, among cabinets and a potted palm, [{player}|the boy] and Dr. Maruki sit at a long table with two covered bowls; Maruki's thick paper lies on a small table beside them.
+@Too bad I can't see anything now => The room goes dark for a moment.
+^I'm so glad I splurged => The light is back; the bowls on the table are empty.
+^Mm, thanks => A memory in gray: the back alley behind the school, by the air conditioners; Ann bends over, worn out, beside Ryuji, [{player}|the boy] and Morgana.
+@Mm, thanks => Back in the counseling room, Maruki sits with his hand at his chin.
+^Although it's not like this is the last time => Maruki stands and walks around the table.
+@Still—thank you for everything up to this point => Maruki holds out his hand, and the two shake hands.
+^I'm going to follow the path => They stand face to face by the table.
+@See you around! => The room fades to black.

@@ -1,0 +1,3 @@
+# E511_235 - Maruki's Palace after the fight: Maruki is gone; Akechi - nothing more to learn here (in-engine, ~7 s of its own
+# time; 2 lines). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 In the dark, empty arena, Joker and Akechi stand alone; Maruki and Sumire are gone.

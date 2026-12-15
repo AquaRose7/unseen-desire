@@ -1,0 +1,4 @@
+# E279_001 - Leblanc at night: he asks Sojiro who Futaba Sakura is (in-engine, ~9 s of its own time; 7 lines with a choice; July).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+@I'm going home. Make sure you lock up => Sojiro takes off his apron and walks out; the boy is left alone by the counter.
+0:00.6 Behind Leblanc's counter Sojiro wipes a cup; [{player}|the boy] comes up to the counter with his bag.

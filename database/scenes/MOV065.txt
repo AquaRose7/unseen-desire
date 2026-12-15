@@ -1,0 +1,46 @@
+# MOV065 - Maruki's Palace: the road breaks, Mona the van becomes a helicopter, Joker climbs the rope (2 min 55 s; February,
+# Royal's third semester; where it plays is not pinned: no script calls it by its number). Written 2026-10-21 night from the
+# movie's own frames (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream:
+# short lines at the shot changes. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 1 s, beside its spoken lines (tools\movie_subs.py).
+0:02 Under a glowing night sky, an elevated road cracks; smoke and rubble spill from its underside.
+0:05.9 Far below, the Phantom Thieves stand on the road as chunks of it rain down and blue light bursts up.
+0:11.4 Noir, Queen behind her, looks up, a hand at her chest.
+0:13.9 Violet and Skull, Panther beside them, stare up.
+0:16.4 Among the rubble stands a figure in white with a golden staff, his face behind a golden mask.
+0:19.4 He takes off the mask: Maruki, in glasses, eyes closed, then looking at them.
+0:23.8 He swings his staff, frowning, and a white blast fills the screen.
+0:25.3 Violet and Crow brace, their hair whipping.
+0:28.8 Oracle, Violet, Crow and Queen stand together on the road.
+0:33.3 On the rubble, Fox stands high above.
+0:35.3 Panther shields her eyes as the dust blows past.
+0:37.5 Mona, his blue eyes narrowed.
+0:40 Skull, Violet and Panther run.
+0:43 Mona leaps, and in a swirl of smoke he turns into the black van with the yellow stripe.
+0:49.2 Noir, through the van's window, presses her hand to the glass.
+0:51.5 Packed in the van: Panther, Violet, Queen, Joker and the others.
+0:55.5 Queen at the window, a hand to the glass.
+0:58 The van's headlight glows.
+1:04.5 At the wheel, Violet, with Panther, Queen and Skull beside her, stares ahead, then leans forward, hands on the wheel.
+1:15.5 The road ahead breaks away; the van races along the crumbling edge.
+1:19 Blue light bursts up through the road and throws the van into the air.
+1:24 White.
+1:30 Against the night sky, the van becomes a black helicopter with cat ears and blue eye lights.
+1:40 Fox, his fox mask pushed up, looks out.
+1:42.6 Oracle and Noir, pressed together in the cabin: Oracle wide-eyed and sweating, Noir's purple-gloved fists clenched beside her.
+1:47.6 Crow grits his teeth.
+1:54 Through the helicopter's round glass, the whole team is crammed inside.
+1:58 Skull leans out of the door, his hand on the frame.
+2:01.8 A rope hangs from the helicopter into the dark.
+2:05.8 Joker, masked, clings to the rope, the night city far below.
+2:08.8 Inside, the others look down; Crow's face at the bottom of the glass.
+2:11.3 The helicopter swings over the city lights toward a long bridge across the bay.
+2:18 Joker hangs from the rope as the helicopter climbs.
+2:23.5 Below them, on a glowing road, Maruki in his white cape raises his golden staff.
+2:29.5 In the cabin the team is thrown about; Oracle, eyes squeezed shut, flings out a green-gloved hand.
+2:32.5 The helicopter tilts; Joker hangs below it.
+2:38.4 Joker's masked face, cool.
+2:41.4 His red glove grips the rope, then lets go.
+2:44.4 He looks down, a red hand at his mask, and pulls it.
+2:48.6 He drops through a storm of blue light.
+2:52.5 Black.

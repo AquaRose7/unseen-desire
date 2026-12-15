@@ -1,0 +1,6 @@
+# E489_080 - the Skytree's observation deck with the thieves, on Sojiro's tickets: Ryuji is thrilled, then nervous at the height;
+# Ann can't stop thinking about Medjed's deadline - no move from them yet; Ryuji: enjoy it, Boss gave them these (in-engine, ~11 s
+# of its own time; 11 lines and a choice; August). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^we're so high up! The cars look tiny => The Skytree's observation deck: tall windows over the city at night; Makoto, Ann, Ryuji, Yusuke and [{player}|the boy] stand at the railing.
+@Agreed. => Startle marks flash over the friends; the picture fades to black.

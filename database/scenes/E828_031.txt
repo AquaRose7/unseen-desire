@@ -1,0 +1,5 @@
+# E828_031 - the attic, Haru as his girlfriend: her first visit alone (in-engine, ~6 s of its own time; 16 lines and a choice;
+# CORP003, the first time after the romance). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Being in this cozy attic is quite calming => In the attic, Haru and [{player}|the boy] sit side by side on the old sofa.
+@I feel like my bond with Haru will grow => The room fades to black.

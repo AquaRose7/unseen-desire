@@ -1,0 +1,9 @@
+# E521_012 - Leblanc the next morning, the real reality: Sojiro - the boy has been locked up since last year, in juvenile
+# detention; the friends piece it together - what would have happened without Maruki is happening now; Morgana is back, a cat;
+# Akechi is gone; Sumire: let's get the boy out - find the evidence; the Phantom Thieves, one last time (in-engine, ~28 s of its
+# own time; 62 lines). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Hm? => Leblanc in the early morning: Sojiro sits at the counter with his newspaper.
+^I'm home => The friends file in at the door, Futaba first.
+@Feel free to hang out here while I'm out => The friends sit around the booths.
+@Thank you... => Sojiro walks off past the booths; the picture fades to black.
+^Did someone say my name => The friends start, question marks over their heads: Morgana, a cat, is sitting among them.

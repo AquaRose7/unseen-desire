@@ -1,0 +1,2 @@
+# E940_101 - a test-range scene (a shop's customer complaining that the medicine doesn't work): it stalls at frame 0 under F8
+# and no script calls it. Nothing to record: this file only marks it as checked (2026-10-24).

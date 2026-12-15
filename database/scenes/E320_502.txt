@@ -1,0 +1,6 @@
+# E320_502 - the Hawaii school trip's last day, the hotel lobby: as E320_501, but Ann saw the boys moping alone last night - and
+# she's in the same position, Ryuji crows; "Being alone is okay."; home to get back to work on the case (in-engine, ~22 s of its
+# own time; 24 lines and a choice; the version after no date). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line, "@" after it.
+^The school trip is finally coming to a close => A hotel lobby, suitcases on the carpet, palm trees beyond the windows: Makoto, Ann, Ryuji, Yusuke and [{player}|the boy] stand together in summer clothes, other students milling around.
+@People're totally waitin' for us to take action => A drawing of a plane flying over the clouds and the islands, heading home.

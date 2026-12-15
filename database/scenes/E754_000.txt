@@ -1,0 +1,6 @@
+# E754_000 - White Day (March 14, the third-semester path) with Makoto, part 1 of 2 (then E754_003): the aquarium, more magical
+# than the one her father took her to in grade school while her sister stayed home to study; his return for Valentine's Day, and
+# a dinner reservation (in-engine, ~9 s of its own time; 17 lines and a choice; with Makoto as his lover and her own Valentine
+# value in count 352 - another value plays the two-timing variant; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py; F9 "count 352 0"). Clothes are not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Makoto at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Makoto and [{player}|the boy] stand at the glass, other visitors along it.

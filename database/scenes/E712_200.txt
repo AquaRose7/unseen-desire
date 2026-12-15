@@ -1,0 +1,4 @@
+# E712_200 - Untouchable, a quiz: Iwai asks the maker of a Soviet assault rifle; a wrong answer and he calls him a fake
+# enthusiast, putting the Hanged Man Confidant in Doubt (in-engine, ~5 s of its own time; 12 lines and a choice; CORP012, a
+# visit that tests his trust). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Listen, this assault rifle is a popular piece => The dim airsoft shop: Iwai, in his cap, sits behind the glass counter at his laptop; [{player}|the boy] stands before it.

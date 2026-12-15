@@ -1,0 +1,5 @@
+# E116_201 - after the fight with the fairy: Morgana explains Personas (in-engine, 13 s of its own time; 16 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). Ryuji gives his name here ("My name's Ryuji").
+@By removing that => In a flash of blue light his black coat and mask fade; [{player}|the boy] stands in his school uniform again.
+0:00.6 On a dark stone street, [{player}|the boy], in his black coat and mask, stands with Morgana.
+0:02.2 The blond boy walks up to them.

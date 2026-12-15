@@ -1,0 +1,10 @@
+# E458_001 - the Holy Grail's true form: the god of control, Yaldabaoth, towers over the thieves - mankind has proven foolish and
+# must be purged; the thieves refuse; its punishment rains down; Morgana: the best possible target for the Phantom Thieves - let's
+# win this, and take back the future and this world (in-engine, ~21 s of its own time; 36 lines and a choice; December 24).
+# Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:00.5 Above the clouds under a burning orange sky: a colossal silver figure with a pointed, mask-like face, its huge arms spread wide like golden wings, red cloth hanging at its sides.
+^This is crazy! It's like a building => The thieves stand small at its feet, looking up at it.
+@Those who dare defy this natural order => A shockwave blasts down on them; the thieves stagger and brace themselves.
+@This is the best possible outcome => The thieves stand together in a row, Morgana in front, [{player}|the boy] in the middle.
+^We'll take it all back => The thieves turn to face the god together.

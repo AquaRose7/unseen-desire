@@ -1,0 +1,6 @@
+# E716_010 - the Shibuya arcade: the gun-game "King", a grade schooler, makes him a deal (lessons for the Phantom Thieves'
+# notice) (in-engine, ~21 s of its own time; 46 lines and choices; FINI_010_011 SUB_ODA_PRE_COOP_EVT, before E716_011).
+# Recorded 2026-10-22 night (frida\scene_capture.py). The boy keeps the game's label ("The King") until he gives his name.
+# Cue times: the scene's own clock.
+0:01.0 A crowded arcade: spectators gather around a gun game where a small boy in a red cap and a blue jacket plays two screens at once, a gun in each hand.
+^What do you want => By the game's glowing screen, beside a bright claw machine, the small gamer faces [{player}|the boy].

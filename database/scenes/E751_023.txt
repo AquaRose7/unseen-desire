@@ -1,0 +1,9 @@
+# E751_023 - Christmas Eve on the third-semester path with Ann, part 2 of 3: every place is full - "a war zone" - so they hunt for
+# a cake; at a sold-out stand a clerk offers the one cake whose order was canceled, and Ann short-circuits with joy (in-engine,
+# ~16 s of its own time; 20 lines and two choices; after E751_020). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^This sucks => A busy shopping street at night: Ann and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@So let's go hit the stores => They head off together through the crowd.
+^Something tells me they're sold out too => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Ann and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@But we got cake! Yaaay cake! Let's head home => A gray picture of a crowded train car.

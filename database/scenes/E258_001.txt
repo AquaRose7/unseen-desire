@@ -1,0 +1,7 @@
+# E258_001 - the Shibuya walkway, after Makoto's awakening: "no aikido - hardcore ass whoopin'"; her sister is a district
+# prosecutor investigating the Phantom Thieves, but no normal investigation reaches that world; she knew she and her sister would
+# part ways, and her Persona's voice made her feelings clear; Yusuke proposes her as their advisor, everyone agrees; a message from
+# Kaneshiro about the debt - three weeks left, and his security; they start tomorrow (in-engine, ~25 s of its own time; 37 lines).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Man, talk about wild => On the sunlit walkway in Shibuya, by its railing over the street: Makoto, Ann, Ryuji, Yusuke and [{player}|the boy] stand together, Morgana on the floor.
+@I'll be waiting for the call to meet up => A gray picture of a crowded train car.

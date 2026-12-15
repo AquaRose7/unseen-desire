@@ -1,0 +1,5 @@
+# MOV095 - Showtime: Queen and Noir (23 s; the battle animation as a movie; MOV095_J = the Japanese voices). The Thieves Den
+# theater's copy (its list: "Showtime: ..."); in battle the Showtime is said by Components\Battle\Showtimes.cs, the same
+# words (no movie plays there). Written 2026-10-22 night. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the key moves at 4 frames a second, larger).
+0:00.5 Showtime: Queen and Noir. A wipe to a pro wrestling arena: a roaring crowd, confetti, and banners for Queen and Noir around the ring. Queen vaults over the ropes, Noir climbs in, and they point to the crowd. Noir slams down on the enemy, Queen lifts a folding chair over her head and smashes it down, and the screen cracks like glass; Noir's hands fly to her mouth. Noir climbs the top turnbuckle and leaps high into the lights with Queen after her; they come down on the enemy together in a blinding hit, then pose: Noir makes a heart with her hands, Queen raises a fist.

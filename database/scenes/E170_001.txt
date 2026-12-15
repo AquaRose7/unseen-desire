@@ -1,0 +1,10 @@
+# E170_001 - the bad end: the interrogation room (in-engine, 49 s of its own time; 9 lines; plays after E169_001 when the deadline
+# is missed). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The man is "Mysterious Man" and is never
+# seen: only his gloved hand and a gun.
+0:01.1 In the interrogation room, [{player}|the boy] sits at the metal table, his head in his hand.
+@It's unfortunate => Sae rises from her chair and walks out, leaving him alone at the table.
+0:15.7 The room goes dark.
+0:18.9 Close on his bruised face; at the edge of the picture, a gloved hand holds a gun with a long silencer to his head.
+@This is how such idiocy ends => A shot: a wisp of smoke curls from the gun's muzzle.
+0:30.9 [{player}|The boy] lies on his back on the cold floor, a pool of red under his head, one hand raised.
+0:46.0 The picture fades to black.

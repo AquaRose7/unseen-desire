@@ -1,0 +1,6 @@
+# E723_025 - Ryuji's counseling with Maruki (in-engine, 28.7 s of its own time; ~57 lines; May, after the counseling is made
+# mandatory — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Wassup => Ryuji slouches in at the door, his hands in his pockets.
+@sorry you were forced into this => They sit down in the two leather armchairs across the low table.
+^I lucked into a coupon => Maruki leans forward in his chair, eyes wide with delight.
+0:00.6 In the nurse's office, Maruki sits at his desk by the window, working at his computer.

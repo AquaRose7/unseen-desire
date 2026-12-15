@@ -1,0 +1,4 @@
+# E409_032 - Shido's Palace, the pool deck: the first try at the "former noble" fails (in-engine, ~25 s of its own time; 21 lines; in the
+# Palace; before E409_001 in play). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.5 On the sunset pool deck, the team in thief outfits walks up to a stout, balding man in swim trunks on a deck chair, a waiter beside him.
+^To be fair, you walked up to him => They have walked off to the side of the pool to talk.

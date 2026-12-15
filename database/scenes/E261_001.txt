@@ -1,0 +1,8 @@
+# E261_001 - Kaneshiro's club: his calling card is read to him (in-engine, ~14 s of its own time; 23 lines; a calendar "if":
+# sdl_kaneshiro_chk_goto_dungeon, the day after the card). Recorded 2026-10-22 night (frida\scene_capture.py; played out of
+# order it HANGS after its last line, like the other calling-card scenes: recorded whole). "^fragment => text" = said BEFORE
+# that line, "@" after it. Cue times: the scene's own clock.
+^Excuse me, sir, but => In a purple-lit club booth, Kaneshiro lounges on a long pink sofa beside a woman in a short black dress; a man in a black suit stands before him holding a red card.
+^Sir Junya Kaneshiro, the money-devouring => The card: a red top-hat logo over the name Kaneshiro in cut-out letters.
+@Y-Yes, sir => The man in black hurries out; Kaneshiro stands, scowling.
+0:12.2 A pink glare floods the room; in the dark stands Kaneshiro's Shadow, in a white suit, his yellow eyes glaring.

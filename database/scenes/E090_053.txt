@@ -1,0 +1,7 @@
+# E090_053 - the guillotine: a row of guillotines, a fusion of more Personas (in-engine, ~29 s of its own time; Lavenza's blue version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The Velvet Room's blue prison: a row of tall guillotines stands waiting, Lavenza beside them.
+0:12.0 From above: hooded figures lie in the guillotines' stocks under the raised blades.
+0:18.8 The blades crash down together in a burst of blue light.
+0:23.7 Streams of light gather in the blue flames and form a new mask.

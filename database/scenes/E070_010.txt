@@ -1,0 +1,10 @@
+# E070_010 - the Thieves Den's first visit (from the title menu): a tour of the hall; Jose crashes in by car - he mixed up the
+# pedals; he works out what this place is - memories and feelings given shape - and will stick around to help (in-engine, ~31 s
+# of its own time; 19 lines). Recorded 2026-10-24 (frida\scene_capture.py; its own message file holds only a placeholder - the
+# lines come with the Den). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line.
+0:00.6 The Thieves Den: a round hall of dark walls trimmed in red, its floor of bright panels shaped like stars and diamonds.
+0:04.7 Around the hall: Palace models under a Palace Maker sign, a stage under a Music sign, a theater corner under Movie, a Gallery wall, and a lounge of round tables and red chairs.
+0:13.6 [{player}|The boy] stands in the middle of the hall, looking around.
+0:17.5 With a crash and a puff of smoke, a little teal car bursts in through the wall.
+^First, I need to fix this up => A small boy in white props a wooden board over the hole his car made.
+0:26.0 The hall again: the little teal car and the small boy in white at the left, [{player}|the boy] at the right, neon signs behind.

@@ -1,0 +1,14 @@
+# E473_001 - Leblanc: the welcome-back party after his release; Morgana comes back as a cat (in-engine, ~76 s of its own time;
+# 136 lines and choices; February 13 evening, the calendar's "else": the ending without the third semester; E521_018 is the
+# other version). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Namaste => Leblanc: the friends crowd around [{player}|the boy] at the door in their winter clothes, Sojiro beside them in a white hat and suit.
+@Come sit over here => They settle in around the booths and the counter; Sojiro, in his apron, stands behind it.
+@I'm sure you guys have plenty to talk about => Sojiro walks off to the right, past the counter.
+^Someone call for me => Everyone turns: a black cat with blue eyes and a yellow collar has come in at the door.
+^Oh, can I borrow the shower => Morgana sits on a stool at the counter.
+@You are unforgivable => Futaba and Ryuji crowd in on Morgana at the counter.
+@Right! => Futaba and Ryuji settle back into their seats.
+@you're goin' back home next month => Exclamation marks flash over Makoto, Futaba, Yusuke and Haru.
+^Man, you guys're loud => Sojiro comes back in, a shopping bag in hand.
+@Noisy as always => Sojiro walks over to the counter, past the friends.
+^Sojiro! I want sushi => The café fades to black.

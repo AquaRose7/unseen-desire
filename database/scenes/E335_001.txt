@@ -1,0 +1,13 @@
+# E335_001 - a back alley in Shibuya: Haru's fiancé grabs her, Morgana is kicked aside, the team arrives (in-engine, ~48 s of its own
+# time; 42 lines; September 17). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it. The man is "Well-Dressed Man", then "Fiancé": his look, no name.
+0:00.6 A dim back alley lined with coin lockers and graffiti: Haru, in her lilac sleeveless top, stands by the lockers; Morgana, a cat again, trots along the street.
+@You made me look everywhere => A young man in a white suit and purple shirt, with neat reddish-brown hair, walks up behind her.
+^C'mon, let me have some fun => He grabs Haru's arm and pulls her close.
+@You little— Let go of Haru => Morgana leaps at the man, and the man kicks him away; the cat tumbles across the pavement.
+^Damn that Morgana => On a street nearby, the friends walk along a railing.
+@Okumura-san => The friends come running up the alley; Ann and Futaba kneel by Morgana.
+@I won't forget your faces => The man walks off; the friends gather round Haru as Morgana gets up.
+^...Thanks. => Ryuji crouches down beside Morgana.
+@...Thanks. => A gray picture of a crowded train car.
+0:24.3 The man has Haru by the wrist, Morgana lying still on the ground behind them.

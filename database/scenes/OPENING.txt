@@ -1,0 +1,25 @@
+# OPENING - the game's anime opening (95.1 s, 2,850 frames): after the boot logos when nothing is pressed (Haru, 2026-10-19).
+# Task MOVIE_DRAW, the same movie clock as the story movies (CutsceneDescriptions.BootMovie).
+# Written 2026-10-19 from burst frames timed to that clock (screenshots\burst_opening2 + the movie_watch trace).
+# Names: NOBODY is named - the player meets them later. Cue times: the movie's frame clock. Lines are queued.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (MOV050 and MOV050_THE compared frame by frame: the same footage).
+0:01 Red fills the screen; black-and-white towers rise, their billboards marked with a red calling card.
+0:04.5 Down a graffiti-covered underpass a small red figure leaps; painted blue eyes blink on the billboards.
+0:08 Flashes on red: a red catsuit, a whip tail, a cat's ear, a speeding bullet marked "Punish!", two masked figures posing, two gloved hands slapping a high five.
+0:13.5 A white mask with red eyes; a masked boy in a long coat between speech balloons: You're myself. I'm yourself.
+0:16.5 Black ink spills, a winged demon in a top hat rises, "Take your heart" bursts out in chained letters, the thieves' silhouettes stand under steel girders, and the Persona 5 Royal logo bursts out.
+0:24 The masked thieves in turn pass a silver case along: a cat-like creature, a girl in a red catsuit swinging on a whip, a blond boy in a skull mask.
+0:27.5 A boy in a white fox mask draws a blade, leaps along red girders and slashes the case open.
+0:30.5 A gloved hand reaches for a heart-shaped jewel; a rider bursts out on a motorcycle.
+0:32.5 A curly-haired girl in a pink coat fires a huge gun; a girl in goggles floats cross-legged, and a ship of glowing tentacles snatches the jewel.
+0:36 The masked boy dives through a purple neon city as colored blocks tumble.
+0:40 Teenagers in winter clothes stand on a giant gray city, then swing baseball bats one by one against a red sky.
+0:52.5 Colored shards and bubbles rain down.
+0:55.5 Gray crowds with umbrellas stand under power lines; a red-haired girl in a school uniform dances among them.
+1:03 Seen from above she spins with a plaid umbrella, smiles back over her shoulder, and tosses it high.
+1:09 A jewel glitters in a red disc; the friends laugh and spread their arms as gems rain down.
+1:17.5 A boy in glasses lies grinning on a bed of jewels beside his friends; two girls hold up a cat-faced jewel.
+1:26 The masked boy crouches over a glowing jewel, then stands holding it.
+1:28.5 A red eye behind glasses; a black cat with a yellow collar yawns from a schoolbag.
+1:30.5 From behind, a boy in a black school uniform walks off down a red street, the cat in his bag.
+1:33 From above, a crowded crossing in black and white: Presented by ATLUS.

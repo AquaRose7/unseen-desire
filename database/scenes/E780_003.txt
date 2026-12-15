@@ -1,0 +1,4 @@
+# E780_003 - Leblanc: coffee at the counter, and a message to send later (in-engine, ~7 s of its own time; 4 lines and the
+# phone's IM app; a calendar "if": CoopRankUp_HOLIDAY_INVITE, bit 4627). Recorded 2026-10-22 night (frida\scene_capture.py;
+# played out of order the IM app opens empty and waits: Escape went on). Cue times: the scene's own clock.
+0:00.6 In Leblanc, Sojiro nearby, [{player}|the boy] takes out his phone.

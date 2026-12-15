@@ -1,0 +1,4 @@
+# E130_001 - the training hall of slaves (in-engine, 35 s of its own time; 43 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The game calls the students "Slave in Shorts" / "Slave in Long Pants".
+0:01.5 Through iron bars: in a dark hall, armored knights beat students strung up on a frame.
+^Leave us alone => Behind the bars, students in red-and-white volleyball uniforms, bruised and bandaged, slump against the walls.

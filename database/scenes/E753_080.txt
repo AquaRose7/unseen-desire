@@ -1,0 +1,5 @@
+# E753_080 - February 15 on the third-semester path: Sojiro asks him to watch the store; Kawakami stops by after work with her giri-choco, a welcome back, and a study guide for the classes he missed (in-engine, ~11 s of its own time; 13 lines and a choice; the calendar's
+# February 15 when Kawakami's Confidant is at rank 10; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the
+# scene's own clock (first lines hold the player's name or are too short to anchor). Clothes are not described.
+0:00.5 The attic: [{player}|the boy] sits on the old sofa as Sojiro, in his apron, talks to him.
+0:02.5 Downstairs, [{player}|the boy] stands behind Leblanc's counter, alone in the café.

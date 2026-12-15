@@ -1,0 +1,4 @@
+# E497_045 - Maruki's Palace, after the tape's memory of Rumi: the thieves talk over what they saw (in-engine, ~5 s of its own
+# time; 12 lines; FHIT_162_012, after E497_040). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's
+# own clock.
+0:00.6 Back in the dim storeroom, the thieves stand around the old TV on its desk, quiet after what the tape showed.

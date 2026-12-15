@@ -1,0 +1,3 @@
+# E273_301 - the girl's room: the news of Medjed's statement (in-engine, ~3 s of its own time; 3 lines; July). Recorded 2026-10-20
+# night (frida\scene_capture.py). The girl stays unnamed (her look: E271_101). "^fragment => text" = said BEFORE that line.
+^Regrettably, the cause behind => In her dark room among the screens, the orange-haired girl types at her computer; she looks up at the news.

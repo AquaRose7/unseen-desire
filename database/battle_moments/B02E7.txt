@@ -1,0 +1,5 @@
+# B02E7 - Shadow Kagami in Mementos (encounter 743): event script 0x2E7. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\02E7_<n>). Named as the battle's own lines name it.
+
+== BTL_02E7_BTLSTART
+^If you're not going to leave me alone... I'll start off by eating all of you => Shadow Kagami looms over the tracks: a wild mane of black hair around a fanged face, a body hung with red beads and a long striped serpent's tail, sharp claws reaching out.

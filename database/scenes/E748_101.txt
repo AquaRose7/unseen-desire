@@ -1,0 +1,5 @@
+# E748_101 - a festival classroom being cleared away: the PA announces the after-party, and a girlfriend's chat invites him to go
+# together (recorded: Haru's) (in-engine, ~8 s of its own time; the chat and its reply are read by the mod's own readers;
+# October 26; its script picks the chat by the girl; E748_102 is a variant). Recorded 2026-10-24 (frida\scene_capture.py; F8 played
+# Haru's chat). Cue times: the scene's own clock.
+0:00.5 A classroom strewn with festival decorations, a "3C" poster on the wall, boxes and folding chairs; [{player}|the boy] walks in and takes out his phone.

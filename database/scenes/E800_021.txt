@@ -1,0 +1,8 @@
+# E800_021 - Ogikubo's ramen shop with Makoto, the first visit: a long line outside; inside she loves the ramen, remembers coming
+# with her father, and wants to stop being afraid of going places alone (in-engine, ~9 s of its own time; 14 lines and a
+# choice; a Confidant hangout spot, CORP002). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so
+# they are not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^Look at that line => A narrow street before a ramen shop, a red sign in Chinese characters over its curtained door: Makoto and [{player}|the boy] stand at the end of a line of customers.
+^I've never had ramen this delicious => Inside, at the long red counter, Makoto and [{player}|the boy] sit side by side, bowls before them, other customers slurping down the row.
+^Urk... My stomach feels somewhat heavy => The screen goes black, then a gray, packed rush-hour train.
+@Urk... My stomach feels somewhat heavy... Cou => A gray picture of a crowded train car.

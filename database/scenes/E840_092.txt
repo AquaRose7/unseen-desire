@@ -1,0 +1,4 @@
+# E840_092 - hanging out with Futaba: braving a busy street again, another version of E840_091 (in-engine, ~5 s of its own time;
+# 3 lines; CORP009, a Confidant hangout; its own script picks the thought lines by her rank, so the cue is timed by the scene's own
+# clock). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 A row of glowing vending machines on a shopping street, shop signs lit beyond; Futaba and [{player}|the boy] stand before them.

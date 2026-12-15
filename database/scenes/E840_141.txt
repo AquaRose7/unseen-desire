@@ -1,0 +1,4 @@
+# E840_141 - hanging out with Kawakami: her maid service in the attic (in-engine, ~6 s of its own time; 3 lines; CORP014, a Confidant hangout; its own
+# script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 The attic: Kawakami in her maid uniform stands by the table, [{player}|the boy] sitting on the old sofa.

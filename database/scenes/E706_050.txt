@@ -1,0 +1,5 @@
+# E706_050 - a crêpe stand on a busy street: Ann talks about Shiho's rehab until her agency calls her to fill in for a model
+# who didn't show (in-engine, ~10 s of its own time; 18 lines and a choice; CORP006, before Lovers rank 5). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Hey, I have some big news => A busy shopping street, a crêpe stand under a purple awning, its menu of pictures lit up: Ann stands gazing at it beside [{player}|the boy], people walking past.
+^What? Now!? => Ann has taken out her phone and stares at it.

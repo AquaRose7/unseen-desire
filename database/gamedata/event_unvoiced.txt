@@ -1,0 +1,24 @@
+# Scene lines whose voice cue is in none of the scene's voice banks, or whose clip says only part of the line:
+# voice mode reads them (MessageVoice). "*" = the scene has no voice bank. Written by database\tools\voice_cues.py
+# — do not edit.
+E108_001 *
+E219_001 *
+E244_002 1 2
+E399_001 118 119 255
+E450_101 38 39
+E469_002 18
+E718_071 2 4
+E748_102 1 2 3
+E950_102 *
+E950_103 *
+E950_104 *
+E991_001 *
+E991_002 *
+E991_003 *
+E992_001 *
+E992_002 *
+E993_001 *
+E996_001 *
+E996_002 *
+E997_001 *
+E998_001 *

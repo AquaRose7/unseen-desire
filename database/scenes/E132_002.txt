@@ -1,0 +1,9 @@
+# E132_002 - beaten down in the great hall: Shadow Kamoshida mocks Ryuji's leg (in-engine, 27 s of its own time; 27 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). In the story it comes BEFORE E132_001 (the
+# awakening). Morgana's choice ("Don't let him win!" / "Stand up for yourself!") is read by the game's own menu.
+^You piece of => On the red carpet Morgana lies flattened at the king's feet, his heart-patterned robe over bare legs and red slippers; [{player}|the boy] lies face-down nearby.
+^came here on a whim => Ryuji kneels before the king, ringed by knights with shields; the gold-armored captain stands at the king's side.
+@just didn't like our team => Ryuji sinks onto his hands and knees.
+0:15.3 Under tall glowing windows, a knight pins [{player}|the boy] to the floor.
+^using people => Ryuji is on his feet, glaring at the king.
+^stupid smile on your face => He thrusts a finger at the king's grinning face.

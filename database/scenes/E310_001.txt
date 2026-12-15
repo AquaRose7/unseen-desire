@@ -1,0 +1,9 @@
+# E310_001 - the beach: under the umbrellas, lunchtime (in-engine, ~25 s of its own time; ~35 lines; August 29). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It's so hoooooot => On a crowded beach under red, green and yellow umbrellas, the friends in their swimsuits stand round a blue float; Ann sits on a striped towel, Makoto on a deck chair.
+^There's a lot of people here => Ryuji wears red trunks with a big skull print, Yusuke a white hoodie zipped up over blue star-print trunks, [{player}|the boy] dark blue trunks; Futaba a yellow ruffled swimsuit.
+@Why don't we eat lunch too => Ann has stood up, in a flowered bikini; Makoto's swimsuit is white and ruffled.
+^You're eating that even here => Futaba holds a heaped bowl of food.
+^This should be a familiar flavor => Now they sit eating in the shade: Makoto on a deck chair, Ann and Ryuji on the sand, Futaba crouched by a chair, [{player}|the boy] and Yusuke by a pink beach tent; soda bottles stand in the sand.
+@We'll switch when we're done => Ann, Makoto and Futaba walk off down the beach.
+^Hey what the hell => The boys walk off; Morgana is left behind on the cooler.

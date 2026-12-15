@@ -1,0 +1,3 @@
+# E403_101 - Leblanc in the evening: Shido's speech on the TV; the team's chat about him (in-engine, ~11 s of its own time; 19 lines with
+# a phone chat; November 22). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Leblanc in the evening: Futaba sits on a stool at the counter, Morgana beside her, [{player}|the boy] standing nearby; Sojiro behind the counter; Shido speaks on the TV.

@@ -1,0 +1,7 @@
+# E511_630 - Maruki's Palace, a mainframe room: monitors show the Palace's rooms - data collected and sent somewhere; no way
+# forward but past the cables; the screens show Mementos - the data flows there; Lavenza said he uses Mementos; go check it
+# (in-engine, ~26 s of its own time; 23 lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line.
+^I believe that takes care of that => A room of glowing cyan screens and thick cables: the thieves look around after the fight.
+^Actually, it looks like there's a path beyond => The thieves turn to a wall of thick glowing cables.
+^Oh! What is it now => The screens light up all at once, one flashing red; the thieves start.

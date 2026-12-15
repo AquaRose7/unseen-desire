@@ -1,0 +1,5 @@
+# E255_001 - Makoto's first step into the Palace: the floating bank (in-engine, ~20 s of its own time; ~40 lines; June 20).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^A canine => In the green-lit Palace street, Makoto, still in her school uniform, stares at the thieves around her: Fox, Joker, Mona, Skull and Panther.
+^It's floating in the air => High above the street a huge round building of glowing rings hangs in the sky.
+@Let's go then => A glowing staircase of light unrolls from the floating bank down to the street before them.

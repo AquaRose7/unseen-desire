@@ -1,0 +1,57 @@
+# ATTIC LOOKS: the pieces the story and the seasons put in Joker's attic (field 3_2, division 1), said after the room's own line
+# (place_looks 003_002_1) on arrival and on Y - only those the game has laid out now (Components\Describe\AtticPieces.cs; Haru, 2026-12-01).
+# NNN<TAB>the line: NNN = the piece's model number (BASE\MODEL\FIELD_TEX\OBJECT\M003_NNN.GMD), in the order they are said. A piece with
+# no line is part of the bare room. Written from the game's own renders of each model and the live screenshots (RE_FINDINGS §147).
+# Not lined, on purpose: the window views (102, 104, 105: the outside by time of day), the shelves and desk that only change their
+# clutter (054 / 055, 058 / 059), Morgana's own models (000, 002), a notebook (088) and an untextured slab (001).
+# ---- the first night: the room before it is cleaned ----
+050	Cobwebs hang from the rafters and in every corner.
+051	Dust lies thick on everything.
+052	Stacks of old books and bags of rubbish cover the floor.
+# ---- the bed ----
+210	The bed is made up with a thin light-blue summer futon and pillow.
+220	The bed is made up with a thin light-blue summer futon and pillow.
+211	The bed is made up with a thick brown quilted futon and pillow.
+221	The bed is made up with a thick brown quilted futon and pillow.
+# ---- the TV corner ----
+071	On the table by the sofa, an old gray TV set sits on a small black wire stand, cables trailing behind it.
+074	Beside it lies a beige game console with two wired controllers.
+075	A slim black video player sits with them.
+070	An old silver radio-cassette player with two big round speakers stands nearby.
+# ---- on the walls ----
+139	A poster for a pop idol's single, Sapphire, hangs on the wall: a girl with long brown hair in a flowing blue dress.
+149	A red poster on the wall shows a black top hat over a flame-like mask and the words Take Your Heart.
+132	A pennant on the wall shows a bridge lit up at night, in blue and gold.
+138	A dark green T-shirt hangs on a hanger, printed I love Tokyo with a pink heart.
+# ---- plants and the cat's corner ----
+148	A tall leafy plant stands in a black pot.
+111	A round, plush blue pet bed sits on the floor.
+# ---- plushes and figures ----
+200	A plush of a grinning white imp in a pointed blue jester's hood and collar.
+205	A plush of a grinning black imp in a purple jester's hood, with red eyes and a fanged red mouth.
+201	A plush hamburger with a cartoon face and a star on a stalk, on a round blue base lettered Big Bang Burger.
+202	A round plush, half black and half white, with a crescent moon on the black side and a red button on top.
+204	A plush sheep with a black face and curled horns sits with its legs out.
+206	A plush panda with black polka dots on its white belly, its arms raised.
+207	A plush of a long-faced tan creature with a gaping mouth, in a yellow shirt and green shorts.
+144	A plush of a turquoise bear-like creature in a purple baseball cap and jersey.
+166	A plush sea slug, bright blue with orange frills and yellow spots.
+203	A small charm of a thin orange bear-like creature with long black limbs hangs on a string.
+165	Five superhero action figures in red, yellow, pink, green and black suits strike a pose together.
+142	A small figure of a gentleman thief in a black top hat and a long white cape.
+# ---- souvenirs ----
+130	A model of a white swan boat with a red bow at its neck.
+134	A model of a tall, slender white lattice tower.
+133	A small white statue of an armless goddess, draped from the hips down.
+141	A big wooden shogi piece on a stand, the king, marked in black.
+131	A model of a bowl of ramen in a red bowl, with sliced pork, egg and seaweed.
+136	A big model of a steamed dumpling, pale with a pink filling and a green pea on top.
+146	A small chocolate fountain, four tiers of brown chocolate over a silver base.
+145	A tall white teacup covered in black kanji.
+135	A small flat metal griddle spatula.
+137	Three rabbit-shaped balloons, blue, pink and yellow, float on strings.
+143	A tall red-and-white arrow with a paper charm tied to it.
+147	A bamboo rake charm heaped with bright decorations around a smiling mask.
+# ---- the seasons ----
+090	A blue glass wind chime hangs at the window, and a small white pig-shaped holder for a mosquito coil sits on the floor.
+212	Christmas decorations hang about the room: silver and gold tinsel, paper snowflakes and stars, and strings of red, green and yellow lights.

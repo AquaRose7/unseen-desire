@@ -1,0 +1,4 @@
+# E446_001 - Mementos' depths, after the guards' fight by the Quarantine Cell: the depths must be near; on to the Treasure (in-engine,
+# ~8 s of its own time; 12 lines; December 24; after its battle). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The thieves stand regrouped before walls of red-lit cells, Morgana in their midst.

@@ -1,0 +1,5 @@
+# E828_221 - the attic, Sumire as his girlfriend: her first visit alone (in-engine, ~11 s of its own time; 21 lines and a choice;
+# CORP022, the first time after the romance; after the reveal, so she is Sumire). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^-senpai's room... => In the attic, Sumire, red hair tied back with a red bow, sits stiffly beside [{player}|the boy] on the old sofa.
+@I want to show you a side of me => The room fades to black.

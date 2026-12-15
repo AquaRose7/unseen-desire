@@ -1,0 +1,5 @@
+# E465_001 - the merged world: in a street under a blood-red sky, people panic - where are the police? - and someone turns into
+# black fog and vanishes before their eyes (in-engine, ~8 s of its own time; 3 lines). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^What's going on!? Where are the police => A city street in red light, rusted spires overhead: businesspeople and passers-by mill in confusion.
+^They just disappeared => Black fog drifts up where a person stood.

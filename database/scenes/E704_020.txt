@@ -1,0 +1,4 @@
+# E704_020 - Leblanc's attic: Yusuke shows his finished painting of "desire" and plans to enter it in a public exhibition
+# (in-engine, ~11 s of its own time; 27 lines and a choice; CORP004, Emperor rank 2). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^This is the completed form of my draft => The attic, stacks of old books and a plastic-covered bike behind them: Yusuke stands beside a large canvas, a swirling spiral of black and red like an eye, red petals scattered across it; [{player}|the boy] stands facing it.

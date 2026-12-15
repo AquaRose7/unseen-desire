@@ -1,0 +1,6 @@
+# E444_001 - Shibuya: the news says Shido is ill and the Phantom Thieves never existed; people still want Shido (in-engine, ~17 s of its
+# own time; 24 lines; December 23). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it. The passers-by keep the game's labels.
+^The news is talking about how Shido won => Shibuya, the station's glass-walled walkway above the crossing: the team stands by the rail; a giant screen across the street shows the news.
+^I heard he barely slept => Office workers in suits pass behind them.
+^Goodness... => Everyone looks down at their phones.

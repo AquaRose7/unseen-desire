@@ -1,0 +1,7 @@
+# E740_131 - a day off at the Shinagawa Aquarium with Akechi: a place he hasn't been in a while; Ohya spots the "second Detective
+# Prince" and nearly shouts it; she's curious why the anti-Phantom-Thief detective is friends with the boy, but won't pry into a
+# high schooler's life; Akechi finds his friends from all walks of life interesting (in-engine, ~14 s of its own time; 29 lines and
+# choices; a friends' day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment =>
+# text" = said BEFORE that line.
+^It's been a while since I've come to a place like this => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Akechi, his briefcase in hand, stands with [{player}|the boy] at the glass.
+^I thought I recognized those glasses => Ohya walks up to them.

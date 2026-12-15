@@ -1,0 +1,6 @@
+# E090_100 - the guillotine, a short version that ends before any mask appears (in-engine, ~28 s of its own time; the twin wardens' red-lit version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The Velvet Room's blue prison: two tall guillotines stand side by side, a twin warden at each side.
+0:03.1 Seen through the guillotine's round opening, the slanted blade slides down.
+0:23.3 Blue light spirals through the prison and bursts.

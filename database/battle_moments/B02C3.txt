@@ -1,0 +1,6 @@
+# B02C3 - Shadow Takanashi in Mementos (encounter 707): event script 0x2C3. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02C3_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02C3_BTLSTART
+^I already told you, I didn't do anything wrong => In a dark blue tunnel, a small white snowman-like imp in a blue jester's cap hops on the tracks.

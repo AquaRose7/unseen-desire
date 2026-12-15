@@ -1,0 +1,13 @@
+# E511_080 - January 2: Akechi, alive and free, takes the boy aside to the laundromat - he was released without charge, Wakaba is
+# alive; they make a deal to investigate together; Yoshizawa calls - a Palace in Odaiba; Akechi comes along (in-engine; 39 lines
+# and 9 choices). Out of order it hung at its first line, Akechi's January portrait (RE_FINDINGS section 80); recorded whole
+# 2026-12-03 in a game jumped to January 20 (E511_080_jan: F9 "confidant 35 10|bit 3186|bit 164|date 1 20 3" - the third
+# semester's flags first, or the jump plays the old ending). Cue times: the scene's own clock. Akechi's coat: the scene
+# plays on 1/2, a holiday (CLDWEATHER byte 0) - his holiday coat, rust-brown over a green sweater (E511_080_hol, 1/22);
+# the 1/20 recording, a school day, shows his camel uniform coat instead.
+0:00.6 The back street outside Leblanc: [{player}|the boy] steps out of the door; a young man in a rust-brown coat over a dark green sweater waits by the wall.
+0:04.1 The young man walks off; [{player}|the boy] follows him.
+0:05.6 Inside the cramped laundromat, washing machines along the wall, the two face each other.
+0:26.0 [{player}|The boy] takes out his phone and answers a call; Akechi watches.
+0:31.0 He lowers the phone.
+0:33.8 A gray picture of a crowded train car.

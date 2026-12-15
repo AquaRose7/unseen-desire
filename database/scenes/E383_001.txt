@@ -1,0 +1,3 @@
+# E383_001 - Sae's Palace, a safe room: Crow says he has worked out how to win (in-engine, ~5 s of its own time; 5 lines; in the
+# Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 A dim back room of the casino: the team stands round, Skull and Oracle sitting on the floor, Mona on a desk.

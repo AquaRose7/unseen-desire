@@ -1,0 +1,24 @@
+# MOV004 - the first night: he wakes in the Velvet Room's cell; the two wardens; the old man at his desk (74 s; April 9,
+# right before E107_001). Written 2026-10-20 from the movie's own frames (tools\movie_sheets.py --shots; the USM decrypted
+# offline, RE_FINDINGS section 77). No voices, no subtitle stream. Nobody is named: the wardens and Igor name themselves in
+# E107_001. Their LOOKS are here, at their first appearance. [named|unnamed] = once the player has named the protagonist |
+# before. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (0:27 - 0:31 at full size: no smile - the chuckle is the old man's, off screen; he reacts to it).
+0:02 Close on [{player}|the boy]'s face; his eyes snap open in a red glow.
+0:04 Blue velvet drapes; a heavy chain hangs swaying in the dark.
+0:09.5 The curved rim of a metal toilet gleams in violet light.
+0:14 In black-and-white striped prison clothes, he lies on a cell bench, chains around his ankles.
+0:18 He sits up slowly on the edge of the bench.
+0:25.4 He lifts his hands: heavy iron cuffs on his wrists, a chain hanging between them. He presses a hand to his head, eyes half shut; then his eyes open wide and he looks up.
+0:31 The bars of his cell, wrapped in chains and a padlock, glow in orange light.
+0:33 Beyond the bars stands a small girl in a blue uniform and a peaked cap, an eyepatch over one eye.
+0:35.2 Seen from behind, she watches him through the bars.
+0:38.6 Two girls in profile: one with a long pale braid, the other with her hair in buns.
+0:42 Side by side they face him: pale blond hair, yellow eyes, black eyepatches over opposite eyes.
+0:49.3 Close on his feet: an iron shackle on one ankle, chained to a heavy iron ball.
+0:52.3 Seen from above, he walks to the front of his cell, dragging the ball and chain.
+0:56.3 He grips the bars. Between the two girls, far off, a desk glows in a round chamber.
+1:00 Close on his face behind chain-wrapped bars; the view pulls back over his cell, the two small wardens below it.
+1:04 A round hall ringed with cells; at its center, a desk with a quill pen.
+1:06.5 At the desk sits a bald old man in a black suit, his white-gloved hands folded under a very long, pointed nose.
+1:09.9 He grins, his bloodshot eyes wide.

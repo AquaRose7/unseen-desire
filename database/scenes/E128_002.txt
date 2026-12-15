@@ -1,0 +1,7 @@
+# E128_002 - into the castle: the app's eye and the world warping (in-engine, no lines, 573 frames = 19 s of its own time).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+0:01.2 Close on the phone in Ryuji's hand: the red eye-shaped icon glows and fills the screen.
+0:07.2 Red light floods everything.
+0:08.3 The plain school building wavers under a purple sky.
+0:10.6 Rings of red and black ripple over it, twisting the walls.
+0:15.9 The two boys stand at the gate of a towering red castle, a giant arched door before them.

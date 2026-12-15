@@ -1,0 +1,4 @@
+# E511_442 - Futaba's story, a gray memory: the friends at Leblanc remember everything at once - the young man was Morgana, who
+# is supposed to be a cat, and is one again; the boy went to Odaiba with Akechi - find them (in-engine, ~11 s of its own time; 12
+# lines). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 A gray memory: Leblanc, the friends gathered around the booths.

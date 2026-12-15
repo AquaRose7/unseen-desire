@@ -1,0 +1,6 @@
+# F161_006 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# The Depths of Mementos: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D08_01_e441_025_clear
+^fit in the depression => Set in the barred wall is a pointed panel with a round hollow at its center, glowing red.

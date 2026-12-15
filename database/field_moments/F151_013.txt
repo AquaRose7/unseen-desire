@@ -1,0 +1,7 @@
+# F151_013 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Kamoshida's castle and its prison: written 2026-11-28 late night from the game's own shots, each scene replayed live
+# (scene_live.py: database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D01_04_e159_132
+^still curious about this painting => A large painting hangs on the dark paneled wall: Kamoshida as a king, bare-chested in a red cape trimmed with white fur.
+^It does move => The painting has swung round on its pivot, and the group stands on a balcony of the grand hall under blazing crystal chandeliers.

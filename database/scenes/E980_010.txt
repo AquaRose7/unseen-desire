@@ -1,0 +1,2 @@
+# E980_010 - a CUT prototype: Kamoshida's Palace as a TV studio ("It's Kamoshida's castle." / "a recording studio for a TV station") - never in the shipped story.
+# No script calls it. Nothing to describe: this file only marks it as checked (recorded 2026-10-24).

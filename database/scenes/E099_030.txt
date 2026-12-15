@@ -1,0 +1,5 @@
+# E099_030 - a subway platform: Yusuke asks Ryuji's help with a new battle tactic (in-engine, ~4 s of its own time; ~12 lines;
+# July — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Wassup => On a subway platform beside a waiting train, Yusuke walks up to Ryuji.
+@merely a rough idea at this point => A fade; they stand talking on the platform.
+@...Same here => A gray picture of a crowded train car.

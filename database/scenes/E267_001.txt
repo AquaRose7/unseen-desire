@@ -1,0 +1,5 @@
+# E267_001 - the attic, morning: Makoto calls; Kaneshiro was taken into custody (in-engine, ~12 s of its own time; 21 lines
+# and choices; a calendar "if": sdl_kaneshiro_chk_morning, the morning after his heart is stolen). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It's me, Makoto... Were you sleeping => He picks up his phone and lifts it to his ear.
+0:00.6 In the attic, [{player}|the boy] sits on the edge of his bed in a T-shirt, Morgana curled beside him.

@@ -1,0 +1,10 @@
+# F162_001 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+
+== D_VELVET_ROOM
+# The Velvet Room ENTRY at this field's door: the warden's line, then ONE fixed shot at the door (the camera file
+# FCMR0100_001_000 against the door object, the Velvet Room's blue filter on), about 2 s, then the fade into the Velvet Room.
+# Drawn 2026-11-28 from the script's own data: database\tools\field_moments\jobs\velvet_entry.job.json.
+# Justine's line, Joker pack 32 / Justine 30 (D_VELVET_ROOM_IN_EV_D): he fades out after 1.5 s. Lavenza's (Mementos once she is
+# back, and the last Palaces): packs 31 / 30, both fade.
+@you long to be imprisoned => {player} walks forward while Justine writes on her clipboard, and he fades from sight.
+@guide you to my master => Lavenza turns and walks forward beside {player}, and both fade from sight.

@@ -1,0 +1,6 @@
+# E511_149 - Maruki's Palace: a patrolman in a lab coat - "Do not search for pain"; Kasumi demands to know who the Ruler is, and
+# forces her way through (in-engine, ~6 s of its own time; 6 lines; a battle follows). Recorded 2026-10-24
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line.
+0:00.6 A purple-lit corridor in the Palace: Kasumi, Joker and Akechi walk along it.
+^You are misguided => A guard in a lab coat bursts up before them in a cloud of red.
+^If you won't give me an answer => The guard turns into a red, winged demon; the thieves spring back.

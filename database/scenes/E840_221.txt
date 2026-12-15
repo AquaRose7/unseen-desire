@@ -1,0 +1,6 @@
+# E840_221 - hanging out with Kasumi / Sumire: training together (in-engine, ~6 s of its own time; 3 lines; CORP022, a Confidant hangout; its own
+# script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# The game plays it on BOTH sides of her reveal: its lines say Kasumi at ranks 1-5, Sumire from rank 6 (E840_221.BF's init) —
+# so she is {kasumi}, named as her name tag is (flag 0x849). "Sumire" here was heard in late June at rank 2 (Haru, 2026-11-12).
+0:00.5 A park under big trees: {kasumi} and [{player}|the boy], in tracksuits, sit on a bench resting after their workout.

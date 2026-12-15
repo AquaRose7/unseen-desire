@@ -1,0 +1,13 @@
+# E194_001 - Madarame's shack: Yusuke defends his teacher, "Sayuri", a museum (in-engine, 55 s of its own time; 86 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The keyword is guessed through the game's own choices ("A
+# museum." works; the recorder took the others first).
+^Is... that it => At dusk, on a narrow street under tangled power lines, the three look up at a run-down, two-story wooden house.
+@No one sneeze => They step up to its weathered wooden door.
+^Takamaki-sa— => The door slides open: Yusuke, in his white school jacket.
+^I had no family => Yusuke stands in the doorway, glaring at Ryuji.
+^Yusuke? => Madarame, in a gray kimono jacket, steps out of the house behind him.
+@Now, if you'll excuse me => Madarame goes back inside.
+^his most representative piece => Yusuke holds up his phone: a painting of a woman with long black hair, her face serene, in a red robe, a blossoming plum branch across the top, a long lock of her hair falling over the robe. Pale yellow moon behind her, purple clouds below.
+@If you'll excuse me, then => Yusuke slides the door shut behind him.
+^Hey, the app => Back on the street, Ryuji stares at his phone.
+@Beginning navigation => The street ripples pink and red around them.

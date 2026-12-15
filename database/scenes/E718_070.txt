@@ -1,0 +1,6 @@
+# E718_070 - a diner booth: Mishima boasts of "purging" the Phantom Thieves' critics; an old classmate, Akiyama, sneers at him
+# (in-engine, ~25 s of its own time; 60 lines and choices; CORP018, the Moon Mementos request). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Akiyama is named by the game's label. "^fragment => text" = said BEFORE that line, "@" after it.
+^So you know that actor I suggested => A warmly lit diner booth by an old motorcycle on display: Mishima sits across the table from [{player}|the boy].
+^I haven't seen you since graduation => Akiyama, a young man with light brown hair in a black jacket, stops by their booth.
+@I don't got time to be listening to you => Akiyama walks away; Mishima stares at the table.

@@ -1,0 +1,6 @@
+# E822_061 - Maihama Destinyland with Ann, the first visit: the castle amazes her; she asks to hold his hand in the crowd; at the
+# end of the day she is happiest with him, and thanks him - without his support she'd have given up modeling - before the parade
+# (in-engine, ~10 s of its own time; 20 lines and two choices; a Confidant hangout spot, CORP006). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Wow! This castle is amazing => Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Ann and [{player}|the boy] stand in the plaza.
+^Time flies so fast when you're having fun => In the plaza before the castle.

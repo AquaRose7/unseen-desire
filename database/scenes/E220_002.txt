@@ -1,0 +1,7 @@
+# E220_002 - the interrogation room: Sae turns to the next target (in-engine, 26 s of its own time; 21 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). Kaneshiro is named in Sae's own line; the choices and the story notice are
+# the game's.
+0:01.1 In the interrogation room, [{player}|the boy] sits at the metal table, his head in his hand.
+^So after Shiho Suzui => Sae sits across the dim table from him.
+^your next target was this man => Sae lays an open file on the table, a photo clipped to it.
+@how did you take down such a well-guarded criminal => The room fades to black.

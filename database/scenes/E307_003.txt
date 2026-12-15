@@ -1,0 +1,5 @@
+# E307_003 - Futaba's room, now tidy: she has dealt with Medjed (in-engine, ~6 s of its own time; ~10 lines; August, after her
+# change of heart). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I'm doooooone => In Futaba's cleaned-up room, [{player}|the boy] dozes standing by the bed while Morgana sleeps on it; at her desk Futaba, in a green jacket, throws her arms up from the keyboard.
+@What's wrong!? => Futaba lies slumped over her desk; Z's float up from her.
+@Well, it looks like it's been taken care of => A gray picture of people walking.

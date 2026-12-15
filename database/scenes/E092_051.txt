@@ -1,0 +1,6 @@
+# E092_051 - the gallows: one Persona sacrificed to strengthen another (in-engine, ~22 s of its own time; Lavenza's blue version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 The Velvet Room's blue prison: Lavenza stands by the gallows, a dark trapdoor open in the floor.
+0:08.5 A hooded figure, the Persona to be sacrificed, hangs from the gallows in chains.
+0:13.4 Its power tears free in streaks of pink light, bursts across the prison and pours into a glowing mask.

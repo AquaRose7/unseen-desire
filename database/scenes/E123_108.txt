@@ -1,0 +1,4 @@
+# E123_108 - a girl by the school's glass doors (in-engine, 18 s of its own time; 13 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The game labels her "Shiho" here.
+^...... => By the school's glass doors, a girl with a black ponytail and a pink hair tie stands in the doorway, her head bowed over the phone in her hand, a bandage on her leg.
+@I'll see you around => She hurries off down the corridor.

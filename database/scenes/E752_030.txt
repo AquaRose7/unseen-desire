@@ -1,0 +1,11 @@
+# E752_030 - Valentine's Day on the third-semester path with Futaba, at Leblanc: Sojiro leaves them the store; they're both self-conscious; she panicked when he was gone - "one point of forgiveness" - and asks him not to shut her out again; her chocolates; back in the canon reality, and the hard choice was right; he leaves next month; she joined to learn why her mom died, now she wants to make one "chump" happy (in-engine, ~53 s of its own time; 49 lines and choices;
+# February 14 evening with Futaba as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^...Yo. => Futaba comes in through the front door.
+@...Yo. => [{player}|The boy] steps out by the counter and stands facing the door.
+@Don't get wrapped up in the mood => Sojiro steps out, leaving the two of them alone in the store.
+@Mewhehehee... => Morgana trots off across the floor; the picture goes dark.
+@Can we sit? Together => Futaba sits down beside him on the booth seat.
+0:22.4 Futaba and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.

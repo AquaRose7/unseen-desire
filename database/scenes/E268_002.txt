@@ -1,0 +1,7 @@
+# E268_002 - the principal's office: Makoto ends her investigation; alone, the principal makes a nervous call (in-engine, ~24 s
+# of its own time; 21 lines; July 9 after school, the calendar's "else" once Kaneshiro's Palace is cleared). Recorded 2026-10-22
+# night (frida\scene_capture.py). The man on the phone stays unheard and unnamed. "^fragment => text" = said BEFORE that line,
+# "@" after it.
+@Please excuse me => Makoto turns and walks out.
+@*sigh* => Alone, the principal slumps at his desk, then lifts a phone to his ear.
+0:00.6 In the principal's office, the bald principal sits at his desk in a mustard suit and red bow tie; Makoto walks up beside it.

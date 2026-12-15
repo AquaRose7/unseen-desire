@@ -1,0 +1,6 @@
+# E812_031 - Tsukishima Monja with Haru, the first visit: she has never cooked her own food; they learn monjayaki from the
+# instructions, she burns a few but loves it, and the shop's anniversary gift, a Giant Spatula, goes to him (in-engine, ~13 s of
+# its own time; 18 lines and a choice; a Confidant hangout spot, CORP003). Recorded 2026-10-24 (frida\scene_capture.py). Clothes
+# change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^There's a grill in the table => Tsukishima: a small monja restaurant, its wooden walls covered with handwritten menu slips; Haru sits across a griddle table from [{player}|the boy], other diners at the next table.
+^This is delicious...! => They sit at the table over the griddle.

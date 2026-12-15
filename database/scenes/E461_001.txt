@@ -1,0 +1,12 @@
+# E461_001 - Shibuya on Christmas Eve, after the battle in the depths: Morgana is gone, the Meta-Nav is gone, Mementos with them;
+# did the public's hearts change? The crowd grumbles about dates, Christmas alone, Shido - hard to tell; they leave it to the
+# adults, to Sae's promise - no longer Phantom Thieves; it snows; tomorrow a last party at Leblanc (in-engine, ~33 s of its own
+# time; 38 lines and choices; December 24 evening). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Morgana... => The thieves stand together in the crowd before the station, Morgana not among them.
+^I'm gonna be late for my date => They look around at the passers-by streaming past.
+^It's snowing => From above, the crowd streams past them on the wet square; snow starts to fall.
+0:00.6 Shibuya under a gray sky, the giant screens on the buildings.
+0:24.6 Futaba walks off through the crowd.
+0:27.8 From above, the friends walk off through the crowd.
+0:31.6 The square goes dark.

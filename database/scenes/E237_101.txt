@@ -1,0 +1,5 @@
+# E237_101 - the next morning: Yusuke has gone, "Sayuri" hangs in Leblanc (in-engine, ~16 s of its own time; 13 lines with
+# choices; June 12). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^...You're finally awake => In the attic, [{player}|the boy] stands in a dark T-shirt by the bed; Morgana walks across the floorboards.
+^...You're finally up => Downstairs in Leblanc, Sojiro looks up from behind the counter as the boy comes down.
+^He left this painting before he took off => "Sayuri" on the café wall, beside the clock and a potted plant.

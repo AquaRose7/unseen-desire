@@ -1,0 +1,8 @@
+# E451_001 - the Velvet Room after the vanishing: Igor sentences the boy to execution; the twins hesitate; he rises as Joker (in-engine,
+# ~39 s of its own time; 35 lines and choices; December 24; it leads into the fight with the twins). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.1 Blue chains in darkness; [{player}|the boy] wakes in his cell in striped prison clothes.
+^In the end, your rehabilitation => Igor at his desk; behind him the twins stand at the open cell door.
+^Grant that man a swift death => Inside the cell, the twins stand to either side of him.
+@It's all his fault for losing => Darkness; then [{player}|the boy] lies face down on the floor of the round room; the twins stand over him, holding their batons.
+@I need to do something => He pushes himself up, blue light flaring around him; in a burst of light, he rises in Joker's long black coat and mask.

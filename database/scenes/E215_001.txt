@@ -1,0 +1,8 @@
+# E215_001 - the Treasure room: a crude fake, and the real "Sayuri" (in-engine, 37 s of its own time; 64 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). Here the scene itself shows what was painted over, so the description does too.
+^Treasure! => On a purple cloth on the floor lies a framed sheet with a childish doodle of a face; Morgana pounces on it.
+@Get back => A cage of blue light flashes up around them.
+^Is this what you're looking for => Madarame's Shadow in his gold robe stands among his masked guards, smirking.
+^That's... the real => A guard holds up a gilded frame: the woman in red, and in her arms, painted in, a baby wrapped in white.
+^Mom... => Yusuke stares, frozen, his hand at his mask.
+^This isn't good => Madarame's Shadow folds his arms, glowing in the dim red light.

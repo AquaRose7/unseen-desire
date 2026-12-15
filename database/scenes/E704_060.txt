@@ -1,0 +1,4 @@
+# E704_060 - Yusuke takes him to Madarame's old house, but the door is jammed (in-engine, ~15 s of its own time; 22 lines and a
+# choice; CORP004, Emperor rank 6 when Proficiency is too low to fix the door). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+0:00.6 Before the dark wooden front of Madarame's old shack, a red mailbox by the door, Yusuke faces the door; [{player}|the boy] stands beside him, bag on his shoulder.

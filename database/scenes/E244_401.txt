@@ -1,0 +1,7 @@
+# E244_401 - the Crossroads bar in Shinjuku, meeting Ohya: impressed he came, she'll trade - his questions about why Shibuya is
+# dangerous for an introduction to a student Kamoshida abused (Morgana suggests Mishima); she wonders if the mental shutdowns and
+# the Phantom Thieves are related, then gives him a name: Junya Kaneshiro, and orders a toast (in-engine, ~24 s of its own time;
+# 37 lines and choices; the field event in the bar). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Ugh, she reeks of booze => The Crossroads bar: a red booth under a neon WELCOME sign and a glowing heart; Ohya sits at the table, a glass before her, as [{player}|the boy] sits down beside her, his bag on the seat.
+@stay too long. You should leave right after => The screen goes black. A gray picture of people walking.

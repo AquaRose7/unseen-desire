@@ -1,0 +1,6 @@
+# E108_001 - the principal's office at Shujin (in-engine, 410 frames = 13.7 s of its own time; 19 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The lines come every second, so the descriptions FOLLOW the game's
+# lines ("@fragment => text": said while that line waits) (the opening is timed: the office is on screen from 0.6 s, before the principal speaks).
+# NAMES as the game shows them: "Principal"; the teacher says "I'm Sadayo Kawakami" (her speaker name from then on).
+@This is the teacher in charge => Beside the desk stands a young woman with shoulder-length wavy dark hair, a yellow striped sweater and a long denim skirt; she looks tired.
+0:00.8 The principal's office. A heavyset bald man with bushy eyebrows, a yellow suit and a red bow tie glowers from behind his desk; Sojiro, in a light suit, stands by the desk with [{player}|the boy].

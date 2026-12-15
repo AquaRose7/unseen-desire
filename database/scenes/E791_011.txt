@@ -1,0 +1,4 @@
+# E791_011 - the Velvet Room in the third semester: Lavenza will keep aiding his rehabilitation, but warns that Satanael, the
+# Persona won with the masses' support, can't be freely summoned now (in-engine, ~5 s of its own time; 10 lines and a choice).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Welcome to the Velvet Room => The Velvet Room's blue prison: [{player}|the boy], in a striped prisoner's uniform, stands in his cell; Lavenza waits beyond the bars, Igor at his desk.

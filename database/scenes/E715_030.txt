@@ -1,0 +1,6 @@
+# E715_030 - Crossroads: Ohya scorns the entertainment "hyenas", says quitting would be declaring her partner guilty, then takes
+# a call and rushes off to a source (in-engine, ~22 s of its own time; 47 lines and choices; CORP015, Devil rank 3). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^...A fan site? Oh, you mean => The pink-lit bar Crossroads: Ohya sits at the counter beside [{player}|the boy]; behind the bar stands Lala Escargot.
+^Hello? Mm-hm... Wait, what => Ohya takes a call on her phone.
+@See ya! => Ohya hurries out; [{player}|the boy] sits alone at the counter.

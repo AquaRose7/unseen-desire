@@ -1,0 +1,4 @@
+# E381_001 - Sae's Palace: the high-rate floor's door is barred, "Do you have a reservation?"; Crow's idea, the courtroom (in-engine,
+# ~16 s of its own time; 28 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:01.2 The team steps out of an elevator under a sign reading "High-rate Floor" onto a red checkered carpet, and walks up to a tall wooden gate where a guard in black stands.

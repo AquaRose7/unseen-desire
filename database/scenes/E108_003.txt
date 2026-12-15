@@ -1,0 +1,4 @@
+# E108_003 - the drive home from Shujin, stuck in traffic (in-engine, 239 frames = 8 s of its own time; 12 lines, the radio's
+# news among them). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). Dense lines: the description
+# follows the first one.
+^You're taking the train => Dusk, in Sojiro's car: he sits at the wheel in a white hat, [{player}|the boy] beside him, red brake lights stretching ahead.

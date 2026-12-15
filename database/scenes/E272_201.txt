@@ -1,0 +1,3 @@
+# E272_201 - the girl's room: she reads their chat about Medjed (in-engine, ~3 s of its own time; 3 lines; July). Recorded
+# 2026-10-20 night (frida\scene_capture.py). The girl stays unnamed (her look: E271_101). "^fragment => text" = said BEFORE that line.
+^Damn, this stuff's really not going so good => In her dark room the orange-haired girl types at her screens, giggling.

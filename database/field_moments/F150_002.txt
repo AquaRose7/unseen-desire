@@ -1,0 +1,8 @@
+# F150_002 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# The prologue casino: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+# The leap waits for "More of them!?" to close (@): the script plays it between that line and the next (FSCR0150_002_120 D00_e100_201);
+# said at the line (^) it came over the voice, before anything moved (Haru, 2026-12-14).
+
+== D00_e100_201
+@More of them => A red blur of Shadows streaks across the casino floor, and Joker leaps clear, landing crouched on a ledge above the checkered carpet.

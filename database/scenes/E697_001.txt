@@ -1,0 +1,4 @@
+# E697_001 - the morning train and its news screen: the Kamoshida investigation, the Madarame exhibit (in-engine, 4.9 s of its
+# own time; 8 lines; May 7, morning). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line.
+^Move a little more to the right => A packed commuter train rattles along; [{player}|the boy] stands squeezed among the passengers, a news screen above the door.

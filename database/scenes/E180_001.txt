@@ -1,0 +1,7 @@
+# E180_001 - the hotel buffet: the celebration (in-engine, 26 s of its own time; 49 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). Morgana says the player's own name near the end; the choices are the game's.
+^So good => Morgana peeks out of a bag on the seat.
+@We'll snag somethin' for you => Ann and Ryuji jump up and hurry off toward the buffet.
+^it melts in my mouth => They are back, the table heaped with meat and cakes.
+^B-Beans => Morgana stares at a plate piled with a jumble of beans, fried bananas and eggs.
+0:00.7 In a plush hotel buffet room, Ann, Ryuji and [{player}|the boy] sit around a table crowded with plates.

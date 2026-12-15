@@ -1,0 +1,6 @@
+# E511_552 - Maruki's Palace: Violet's outfit flickers back to her own clothes for a moment (in-engine, ~11 s of its own
+# time; 13 lines; FINI_162_003 D162_03_START_EV). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's
+# own clock.
+0:00.6 A bright white hall with round lights set into the floor. The thieves stand in a loose circle.
+@I feel just a little off => A white flash. When it fades, Violet stands in her own winter clothes; the others start.
+^I let my guard down => Another flash, and she is back in her thief's outfit.

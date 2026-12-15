@@ -1,0 +1,5 @@
+# E354_001 - the Okumura home searched: Sae and an investigator, Haru on the sofa (in-engine, ~16 s of its own time; 14 lines;
+# October 12). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it.
+0:01.2 In the glass-walled living room, officers search in the background; Sae and a tired investigator in glasses stand talking, and Haru sits on the black sofa in her pink cardigan.
+@Just anything that comes to mind => Sae and the investigator walk out; Haru stands alone by the sofa.

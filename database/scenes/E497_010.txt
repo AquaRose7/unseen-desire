@@ -1,0 +1,6 @@
+# E497_010 - Maruki's Palace, a memory seen through static: years ago, in a cheap izakaya booth, the young Maruki tells Shibusawa his
+# research funding was cut (in-engine, ~12 s of its own time; 30 lines; FHIT_162_016, the third semester, a memory in the Palace).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The picture fills with TV static.
+0:02.9 Through the static, a wooden izakaya booth: a younger Maruki in glasses and a white shirt sits across a table of beer bottles from Shibusawa in a dark T-shirt.
+0:10.3 Static again; then Maruki alone at the table, slumped face down among the empty bottles.

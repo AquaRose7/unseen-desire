@@ -1,0 +1,6 @@
+# F155_011 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Futaba's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D04_03_e295_075
+^that scared the shit => The view sweeps over broken wooden scaffolding and a great wooden lever, then follows a beam of green light streaking across the shaft to a tall door marked with a golden sun.

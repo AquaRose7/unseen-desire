@@ -1,0 +1,3 @@
+# E799_002 - coming home to Leblanc in the evening (in-engine, 2.4 s of its own time; no lines; April 11). Recorded 2026-10-20
+# night (frida\scene_capture.py).
+0:00.6 On the narrow backstreet at night, [{player}|the boy] walks up to Leblanc's red door under its striped awning and goes in.

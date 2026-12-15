@@ -1,0 +1,9 @@
+# E702_092 - Makoto's confidant, rank 9: after the fight in the street, she and he talk at Crossroads about love and studying
+# it. "You'll find someone someday." = she resolves to focus on her studies; "I'll be your study partner." leads to her
+# question "Do you... like me?": "I do." = they start dating; "That's not what I meant." = she apologizes, embarrassed (in-engine,
+# ~25 s of its own time; 37-50 lines and choices; ENPC702_090 enpc_CatchD_Talk, after E702_091). The friend answer recorded
+# 2026-10-22 night, the other two 2026-10-23 night (frida\scene_capture.py, with --choice); the cues are shared by all three.
+# Cue times: the scene's own clock.
+0:01.2 The pink-lit bar Crossroads: Makoto and [{player}|the boy] sit side by side at the counter, a row of colorful bottles before them.
+@This is so embarrassing => Makoto turns away from him, back toward the counter.
+^You kids done with your little heart-to-heart => Lala Escargot comes over to them, tall, purple hair, in a black kimono patterned in gold.

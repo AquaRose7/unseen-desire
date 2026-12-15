@@ -1,0 +1,6 @@
+# B0296 - Kaneshiro's security squads (encounter 662): event script 0x296. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\0296_<n>) and matched to their lines through the script (scene_map.py:
+# 101 at the start; 200 / 300, the backup, show the same two).
+
+== BTL_0296_BTLSTART
+^It's Mr. Kaneshiro's orders! Eliminate them at once => In a green-lit bank hall, two hulking red ogres in dark vests stand guard, iron clubs in their hands.

@@ -1,0 +1,5 @@
+# E732_101 - homeroom after Kamoshida's confession: Kawakami's talk instead of gym class (in-engine, 3.7 s of its own time; 20
+# lines; May 6, morning). Recorded 2026-10-20 night (frida\scene_capture.py; the scene player's date banner is the
+# recording's own). "^fragment => text" = said BEFORE that line.
+^Like you heard last week => In the classroom, Kawakami talks from the front by the blackboard; Ann sits at the desk ahead of [{player}|the boy].
+^You all seem more alert => [{player}|The boy] has sat up straight in his chair, listening.

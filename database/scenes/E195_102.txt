@@ -1,0 +1,4 @@
+# E195_102 - the museum gallery: a portrait of Yusuke (in-engine, 9 s of its own time; 14 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice ("Patrons of the museum." / "Madarame's pupils." / "Well-painted.") is
+# the game's; it is asked again until the right answer.
+^isn't this a painting of that guy => In a dark gallery, the four stand before a huge framed portrait of Yusuke, painted in garish purples and blues.

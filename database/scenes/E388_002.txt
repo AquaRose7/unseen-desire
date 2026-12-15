@@ -1,0 +1,11 @@
+# E388_002 - Sae's Palace, the manager's floor: the team is dropped onto a giant roulette wheel; Shadow Sae steps down to face them
+# (in-engine, ~50 s of its own time; voiced subtitles, plays by itself; before the boss). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock, between the voiced lines.
+0:00.6 Shadow Sae's face fills the giant screen, smiling, yellow-eyed.
+0:03.8 The floor drops away: the team lands on a vast green roulette table, its numbered wheel turning around them.
+0:12.4 From high above: a gigantic roulette wheel, the team tiny at its center.
+0:17.5 Shadow Sae strides out under her wide black hat with its golden roses.
+0:22.2 Skull steps forward, pointing at her.
+0:28.7 Close on Shadow Sae under her wide hat: yellow eyes, dark lips, a fishnet top, smiling.
+0:37.8 Queen, her steel mask on, stares at her sister.
+0:43.9 Queen lowers her eyes; Crow, beside her, watches.

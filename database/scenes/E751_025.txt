@@ -1,0 +1,8 @@
+# E751_025 - Christmas Eve on the third-semester path with Ann, part 3 of 3: the best cake ever; her present, Earmuffs, "totally
+# your style"; she gets the cream off his nose; she thanks him for falling in love with her and they say "I love you"; the snow
+# thickens, her fairytale feels unreal, and she can stay out as long as she wants tonight (in-engine, ~22 s of its own time;
+# 35 lines and four choices; after E751_023). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^Soooo goooood => In the attic, Ann and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+^That's a lot more snow than there was earlier => Kneeling on his bed, they look out the attic window at snow falling in the night.
+@not used to actually being content => They hold each other by the window.

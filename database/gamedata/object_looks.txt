@@ -1,0 +1,224 @@
+# OBJECT LOOKS: what the thing at a check prompt looks like (plan database\plans\2026-12-02-object-descriptions.md; Haru, 2026-12-01: "when
+# you walk to the check and it apear it descripe it as well"). Said after the prompt's words the first time (the "Object descriptions"
+# setting), and on Y while the prompt is up or the scanner has the thing selected.
+# MMM_NNN#ID<TAB>text: the area and the check table's name id (FLDCHECKNAME, what the prompt carries); *#ID<TAB>text: the same thing in
+# every real-world area that has no line of its own. One line per kind of thing per area: the ten job-magazine racks of a station share it.
+# Written from the game's own pictures at each check spot (tools\place_object_capture.py), by plans\2026-11-27-audio-description-rules.md.
+003_002#10	An old two-door fridge painted sky blue, covered in round magnets in every color and a few notes.
+003_002#11	Two glass coffee siphons stand on the counter, coffee bubbling in their round flasks over small flames.
+003_002#185	A big yellow enamel pot with a lid sits on the stove in the kitchen.
+003_002#19	Shelves of big glass jars of coffee beans line the wall behind the counter, each jar with a paper label.
+003_002#12	A bright yellow pay phone sits at the end of the counter.
+003_002#17	A small TV hangs high on the kitchen wall behind the counter.
+003_002#13	A booth of worn tan leather seats around a white-topped table.
+003_002#14	A long shelf of manga and magazines runs above the booths.
+003_002#20	Metal shelves stacked with sacks of coffee beans and cardboard boxes.
+003_002#21	A low wooden table with a pale top.
+001_001#65	A large stone statue of a sitting dog on a wide stone base, worn smooth and gray.
+001_001#66	A small open smoking corner walled with tall gray panels lettered Smoking Area, ashtrays standing inside.
+001_001#143	A row of ticket machines set into the station wall, each with a small screen and slots, a big fare map above them.
+001_002#55	A rack of free job magazines in a blue and white stand marked Best Work.
+001_002#58	A row of red fare adjustment machines by the ticket gates, their screens lit.
+001_002#68	A white photo booth with a curtain, its side covered in sample pictures.
+001_002#3	A drinks vending machine with a glowing front of bottles and cans.
+001_003#3	A row of bright blue vending machines, their glass fronts full of drinks.
+001_003#189	A bank of battered coin lockers in a side alley, sprayed with red and blue graffiti.
+001_004#68	A white photo booth with a curtain, plastered with sample photos.
+001_005#3	A drinks vending machine by the ticket gates, its front lit and full of bottles.
+001_005#182	A blue rack of free pamphlets and leaflets beside the ticket windows.
+001_005#217	A tall blue display stand with a bright screen showing an advertisement.
+001_005#143	A row of blue ticket machines under a big subway map.
+002_001#76	A row of three vending machines, blue, white and red, full of drinks.
+002_001#192	A big map board of the neighborhood beside the lane, with a blue sign on top.
+002_002#76	Two blue drinks vending machines against the wall by the entrance.
+002_002#140	A glass case of trophies, plaques and medals.
+002_002#141	A glass case of framed photos and certificates.
+002_002#142	A dark blue bulletin board pinned with notices, posters and club flyers.
+002_003#126	An old cart heaped with dented pots, pans and kettles outside the home economics room.
+002_003#128	A desk outside the room holding a printer, a computer and stacked supplies.
+002_003#127	A small glass tank on a counter, with a model skeleton and a microscope beside it.
+002_003#129	A black instrument case and a keyboard case stand against the red lockers.
+002_003#139	Sheets of calligraphy hang on the wall above the lockers, big black brush strokes on white paper.
+002_004#76	Vending machines stand by the covered walkway, their fronts lit.
+002_006#183	A big green chalkboard across the front of the classroom.
+002_008#206	A round dark table with chairs, stacked with books and papers.
+002_008#205	Tall wooden shelves packed with books.
+002_012#143	Two meal-ticket machines by the cafeteria counter, rows of lit buttons for each dish.
+002_012#209	The cafeteria's kitchen behind a serving window, steel counters and pots inside.
+005_001#257	A long blue couch out on the street in front of a shop.
+005_001#256	Bright folding chairs in purple, yellow and green set out in front of a shop.
+005_001#3	A drinks vending machine against a shop front, glowing with bottles and cans.
+005_001#54	A bank of gray coin lockers under a red sign reading 100 yen coin lockers.
+006_001#76	A blue vending machine against a wall, its front full of drinks.
+007_001#123	Rows of capsule toy machines, stacked high and covered in colorful pictures of the prizes inside.
+007_001#76	A row of vending machines against a brick wall, glowing with drinks.
+007_001#202	A pink car parked by the curb, its whole body painted with a big anime girl.
+007_001#200	Low shelves of cheap goods and boxes set out on the sidewalk.
+007_001#201	Tables of secondhand goods out on the street, with a cutout figure of an anime girl beside them.
+009_001#82	An old wooden nameplate by the noodle shop's doorway, lettered in black.
+009_002#76	A vending machine glowing in the dim laundromat corner, a 100 yen sign on its side.
+009_002#97	A row of old white washing machines along the laundromat's wall.
+009_002#98	Coin dryers stacked in the wall of the laundromat, their round doors in a row.
+009_002#77	Crates of fresh fruit and vegetables stacked out in front of the grocery.
+009_002#89	A faded clinic sign on a wall, its paint stained and peeling.
+009_002#79	A red postbox standing by the lane.
+010_001#166	A small rack of advertising flyers by the clinic's reception window.
+010_002#166	A stand of flyers on the shop's glass counter.
+010_004#214	A pipe organ at the front of the chapel, under the stained-glass windows.
+010_011#124	A crane game with a glowing orange cabinet, plush prizes heaped inside.
+010_011#180	Rows of arcade cabinets with bright screens, their controls ready.
+010_018#180	Rows of arcade cabinets glowing in the dim arcade.
+001_001#59	A small lottery kiosk plastered with bright red and yellow signs and big lettering, its windows crowded with posters.
+001_002#96	A small station kiosk under a red Kiyasuku sign, its shelves packed with snacks, drinks and newspapers.
+001_002#56	A drink stand with a glass counter of sweet pastries and bright cups, pictures of drinks on its sign.
+001_003#73	A drugstore front heaped with bright yellow and pink sale signs, shelves of goods and boxes stacked out on the street.
+001_003#91	A karaoke place's narrow glass doors in a dark building.
+001_003#92	A beef bowl shop's front under a long yellow sign, its banners standing out on the street.
+001_003#94	A diner up a narrow staircase, a lit sign and a yellow caution board by the steps, vending machines beside it.
+001_003#100	A bookstore's front of tall shelves and magazine racks under a big sign in Japanese, a blue sign reading books beside it.
+001_003#74	A convenience store under a striped red, green and white sign reading Triple Seven, its glass front bright.
+001_003#146	A discount store's front of tall orange shelves crammed with goods, a jumble of signs over it.
+001_003#67	A cinema's front under a marquee ringed with yellow star lights, the name Toyo Cinema above it.
+001_003#147	A burger shop's front under a big red and gold Big Bang Burger sign, posters of burgers on stands outside.
+001_003#148	A rental shop up a few steps, shelves of movies behind the glass, a tall red banner by the door.
+001_003#187	A crêpe stand with a pink awning and a glass counter of crêpes, a picture menu of them along its top.
+001_003#188	A clothing store's window of mannequins in bright outfits against a wallpaper of blue lettering.
+001_003#136	A narrow gym entrance in a dark alley, a lit sign reading Protein Lovers beside its elevator door.
+001_004#101	A sports store's open front under a purple sign reading sports shop, red sale signs over racks of shoes and goods.
+001_004#102	A supermarket's open front under a red sign, shelves of food inside.
+001_004#103	A souvenir shop's counters of boxed sweets and gifts under a sign reading miyagemono.
+001_004#104	A jewelry store under a red TSURUKAME sign, glass cases on a black and white checkered floor.
+001_004#105	An accessory shop under glowing blue X signs and the words 37 degrees, glass cases of jewelry inside.
+001_004#106	A shoe store under a red SOLE-mart sign, its shelves stacked with shoes and red sale signs.
+001_004#107	An umbrella store with umbrellas hanging open overhead, red, clear and patterned, and racks of folded ones below.
+001_004#108	A Japanese sundries shop of colorful bags and boxes stacked on red counters under round paper lanterns.
+001_004#109	A small shoe repair stall with a purple wall and a glass case, tools on its counter.
+001_004#110	A bag store of pink and purple handbags on round tables, heart-shaped signs above.
+001_004#111	A clothing store of racks of shirts and coats, a heart-patterned wall and a sign reading Lovely melody.
+001_004#112	A brand-name clothing store of mannequins in red hats and dresses, racks of clothes behind them.
+001_004#113	A flower shop of potted plants and bouquets in buckets around its little counter.
+001_004#114	A watch shop under a black and white zebra-striped sign reading Trillion carat, glass cases of watches.
+001_004#115	A leather goods store under a sign reading leather KIDS, walls hung with bags and belts.
+001_004#116	A cosmetics shop under a big BODY CHOP sign, shelves of bottles and a white lotus display.
+001_004#117	A shoe store under a pink sign reading beauty feet, shelves of shoes in purple light.
+001_005#50	A bakery counter of bread and pastries in a glass case, its sign reading Saint Germain.
+002_002#32	The school store's small window counter by the stairs, a woman behind it.
+005_001#221	A small information booth with a red sign, leaflets on its counter.
+005_001#222	A fried food stall with pictures of croquettes and cutlets over a glass counter of fried snacks.
+005_001#223	A narrow staircase going up under a green sign reading Darts and Billiards, Penguin Sniper.
+005_001#224	A jazz club's door in a brick wall, a small sign reading Jazz Jin above it.
+005_001#225	A crystal shop with a green front and the name stoneon in white letters over its glass door.
+005_001#226	A narrow incense shop with hanging brass lanterns and shelves of incense in a graffiti-covered alley.
+005_001#227	A café with a striped awning and outdoor tables, its sign reading Miel et crêpes.
+005_001#228	An optician's narrow front under a sign reading Two Windows.
+005_001#231	An imported grocery's front of shelves of tins and packets.
+005_001#229	A stationery store with racks of cards and notebooks out front.
+005_001#230	A secondhand clothes shop under a red and white checkered sign, mannequins in old clothes by the door.
+005_001#232	A sweets shop's long glass counter of traditional sweets along the arcade.
+005_001#233	A bank's front with a blue sign, its doors lit.
+005_001#234	A revolving sushi restaurant's lit doorway beside tall banners.
+005_001#235	A hat store with a pink table of hats out front and balloons over its door.
+005_001#236	A taiyaki shop's lit front, fish-shaped cakes pictured on its signs.
+005_001#237	A Japanese confectionery behind a dark blue curtain, a wooden sign board by its door.
+005_001#238	A socks superstore with racks of brightly colored socks hanging by its door.
+005_001#239	A cell phone shop's lit front under a green sign, a big green mascot figure by the door.
+005_001#240	An ice cream shop's lit doorway, a big plastic soft-serve cone standing beside it.
+005_001#241	A real estate office's lit door, its windows covered in listings.
+005_001#243	An Asian general store with colorful bunting over its door and racks of cloth outside.
+005_001#244	A furniture store with sofas, chairs and potted plants set out in front of its window.
+005_001#245	A karaoke place under big colorful lettering, a picture menu board by its door.
+005_001#246	A record store's lit front with boxes of records and a poster by the door.
+005_001#247	A music store's lit glass door with a treble clef sign above it.
+005_001#248	A pasta restaurant with a green front and a yellow sign reading Sussurro di pasta, a bench by its door.
+005_001#249	A cycling shop in a stone building with bicycles parked out front.
+005_001#250	An imported toy store under red letters reading TOYAY, toys and plants around its door.
+005_001#251	A steakhouse with a brick front under a big purple sign reading FIRE STEAK.
+005_001#252	A wine bar's brick doorway with a round sign, barrels and a chalkboard menu outside.
+005_001#253	An antique shop's white sign reading Saigetsu by a lit doorway and stairs.
+005_001#254	A donut shop's lit doors in a dark wooden front.
+005_001#255	An outdoor shop with surfboards standing out front and a sign reading ECHO and WAVE.
+005_001#267	A Chinese bun shop's glass counter of white steamed buns under red signs.
+005_001#268	An udon shop's lit front, a picture menu stand on the street.
+005_001#258	A small temple's gateway in a pale stone wall at the end of the arcade.
+005_001#93	A bar's shuttered door in a dark, dirty alley.
+005_001#131	A ramen shop down a dark, littered back alley.
+006_001#176	A theater's entrance at the bottom of a wide stairway under a dark overhang.
+006_001#130	A general store crowded with goods under a sign reading MRANMRAN.
+006_001#137	A flower shop behind a pulled-down shutter, a striped green awning over it.
+006_001#132	A Chinese restaurant with an orange awning and red paper lanterns, its shutter half down.
+006_001#131	A ramen shop hung with red paper lanterns, a big sign over its door.
+006_001#133	A pawn shop up a narrow stair, a big yellow banner hanging by it.
+006_001#134	A sushi restaurant's narrow doorway with a glowing sign.
+006_001#135	A free information center under a big pink neon sign, a lit board of photos by its door.
+006_001#191	A bookstore stand under a bright pink awning, racks of magazines out front.
+006_001#198	A security company's glass door with a big round mascot by it.
+006_001#199	A pachinko parlor's bright front, its windows covered in big red and gold posters.
+006_001#93	A bar behind a graffitied shutter.
+006_001#138	An adults-only store behind a graffitied shutter.
+006_001#218	An acupuncture clinic's front under a busy sign, a red mat at its door.
+006_001#219	A pet shop with a purple sign reading Happy Dog, its shutter down.
+007_001#118	A narrow stairway up to a maid café, its walls covered in posters of maids.
+007_001#51	An arcade's open front, bright game posters and machines inside.
+007_001#119	An electronics superstore's front under a red awning, crammed with gadgets and price signs.
+007_001#120	An otaku goods shop with cutouts of anime girls flanking its glass doors.
+007_001#121	A machine parts shop's narrow front of racks of cables and parts.
+007_001#122	A retro game shop's front, shelves of old games behind the glass.
+009_002#70	A bathhouse's entrance beside a vending machine, a wooden sign over the doorway.
+009_002#83	A secondhand shop crammed with old clocks, toys and odds and ends.
+009_002#72	A steep, narrow staircase up to a batting center under a yellow sign.
+009_002#71	A small cinema's gray metal doors in an alley.
+009_002#102	A small supermarket with cardboard boxes out front and shelves of food inside.
+009_002#99	A house behind a low stone wall and an iron gate, a parking space beside it.
+009_002#186	A narrow lane with a small restaurant's green doors, plants in pots around them.
+009_002#178	A small dining bar with a white curtain over its door.
+009_002#177	A small bar with a red awning and a door covered in stickers.
+009_002#211	A small clinic with a green awning and green signs in its windows.
+009_002#210	An old apartment building with a rusty outside staircase and mailboxes by the stairs.
+009_002#212	A tiny tobacco shop with a yellow TOBACCO sign, its window counter full of packets.
+010_004#204	A wooden confession booth at the side of the chapel.
+151_002#30	An enormous portrait in a heavy, ornate gold frame hangs high above the grand staircase.
+151_016#30	An enormous portrait in a heavy, ornate gold frame hangs high above the grand staircase.
+151_010#38	A huge statue of Kamoshida as a king, a bust of pink stone with a small gold crown, glowing yellow eyes and a pink cloak around his shoulders.
+152_002#29	A dungeon cell of rusted iron bars set into the brick wall.
+153_002#63	A large portrait in a heavy gold frame, a man in a dark suit painted in bold, flat blues and yellows.
+153_002#64	A large portrait in a heavy gold frame, painted in bold, flat blues and yellows.
+153_006#58	A towering golden statue rising on a stage at the end of the room, ringed by gold walls and peacock-feather fans.
+153_007#57	An enormous painting in a heavy, dark carved frame, leaning over the gallery.
+154_001#90	The bank's doors are taped shut with crossed orange tape, a paper notice stuck on them.
+154_002#90	The bank's doors are taped shut with crossed orange tape, a paper notice stuck on them.
+154_002#89	A long table piled high with bundles of banknotes, leather armchairs around it.
+154_009#98	A huge round vault door of polished gold, its locking bars and dials shining.
+154_009#218	A big golden pig statue sitting on a pedestal, a coin slot in its back.
+155_002#118	A huge golden door in the sandstone, crossed with yellow caution tape under a sign reading Private, Do Not Enter.
+155_004#120	A tall golden statue of a jackal-headed god standing against the sandstone wall.
+155_007#120	A tall golden statue of a jackal-headed god standing against the sandstone wall.
+156_001#150	Through the great window lies open space: the glowing curve of a planet below and a red planet hanging in the dark.
+156_002#152	A dome of glowing blue light rises over a round platform of lit rings.
+156_007#156	Through the window, a vast dim factory floor of conveyor lines and machines far below.
+157_006#172	A casino counter of dark wood with an attendant behind it, red and black checkered walls around.
+157_006#192	A gift box wrapped in red with a big red bow.
+157_007#192	A gift box wrapped in red with a big red bow.
+157_011#192	A gift box wrapped in red with a big red bow.
+157_007#173	A dice table under a big lit board of colored dice, chairs with red cushions around it.
+157_010#175	Rows of slot machines with glowing screens, stools set before them.
+157_010#176	A huge silver slot machine, its reels taller than a person, a lit panel of buttons on its side.
+157_011#172	A long counter of dark wood on the red and black checkered carpet.
+157_012#172	A long registration counter under a lit sign reading Registration.
+157_015#172	A long counter of dark wood on the red and black checkered carpet.
+159_003#233	A tall green restaurant sign with a big white face drawn on it.
+159_020#225	A towering golden statue, its legs rising like gold pillars over the hallway, light blazing off it.
+159_025#225	A towering golden statue, its legs rising like gold pillars over the hallway, light blazing off it.
+159_030#225	A towering golden statue, its legs rising like gold pillars over the hallway, light blazing off it.
+159_035#225	A towering golden statue, its legs rising like gold pillars over the hallway, light blazing off it.
+161_006#215	A dark, ornate railing with a glowing red orb set on it, in a hall of black and red.
+161_009#215	A dark, ornate railing with a glowing red orb set on it, in a hall of black and red.
+161_011#216	Below lies a vast round pit of red rings, a beam of red light falling into its center.
+162_009#258	A clean white reception desk in a bright white lobby, white sofas and a big framed painting on the wall.
+162_011#250	An old boxy TV on a cluttered desk, its screen glowing in the dim room.
+002_008#207	A row of study carrels behind pale yellow partitions in the corner of the library.
+009_001#85	A pachinko parlor's glass front framed in red, tall red banners standing outside it.
+009_001#87	A narrow staircase up to a cram school beside its glass door.
+152_002#25	Iron chains and shackles hang from a rail along the old brick wall.
+153_006#57	An enormous painting of green bamboo leaves on a pale ground, in a heavy gold frame.
+154_007#218	A big golden pig statue sitting on a pedestal, a coin slot in its back.
+154_008#218	A big golden pig statue sitting on a pedestal, a coin slot in its back.

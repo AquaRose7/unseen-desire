@@ -1,0 +1,8 @@
+# E424_004 - Shido's Palace, the boss fight's turn: Shadow Shido recognizes the boy from the night of the assault and strips for the
+# last round (in-engine, ~28 s of its own time; 26 lines and one choice; December, in the Palace; between the boss battle's phases).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it. The memory is a gray flashback.
+^Useless, ignorant masses => Under the glass dome, Shadow Shido in his spiked helmet and medaled uniform glares down at the team, his golden lion slumped behind him.
+@the one from back then => A gray memory: a street at night, a car's headlights glaring; Shido's narrowed eye; the boy in a T-shirt held between two policemen.
+^That damn brat who showed up => A red flash, and back under the glass dome: Shadow Shido faces the thieves.
+@Thus, I will offer proof => Shido flings off his red cape: his bare, muscled chest is bound with coiled metal hoses.

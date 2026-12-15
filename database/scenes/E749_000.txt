@@ -1,0 +1,12 @@
+# E749_000 - Christmas Eve on the old path (no third semester) with Makoto: after the snowy Shibuya walk they come back to Leblanc;
+# her present, a Wristwatch; Sae is struggling to get anyone to testify against Shido, and Makoto fears a fabricated arrest - he
+# knows he must turn himself in to keep her safe, and can't tell her; she senses he's hiding something (in-engine, ~46 s of its own
+# time; 39 lines and five choices; December 24 night after E467_002 and the phone invite E749_101; RE_FINDINGS §94c). Recorded
+# 2026-10-24 (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Makoto and I roamed the snowy Shibuya streets => Leblanc at night, closed: Makoto and [{player}|the boy] stand just inside the door.
+^So... what should we do now => Up in the attic, they sit side by side on the old sofa.
+@fabricate a crime and move to arrest you all => A gray flash of memory: Sae beside him in the Shibuya crowd earlier tonight.
+0:24.5 A white flash, and back in the attic.
+0:36.1 She gets up from the sofa.
+0:40.9 [{player}|The boy] gets up from the sofa.

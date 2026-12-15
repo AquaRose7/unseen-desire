@@ -1,0 +1,5 @@
+# E824_072 - Motomachi Chinatown with Ryuji, a later visit (in-engine, ~6 s of its own time; 3 lines; a Confidant hangout spot,
+@Welp, let's head home. I snagged some soup du => A gray picture of a crowded train car.
+# CORP007, after E824_071). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by visit, so the cue is timed
+# (the scene's own clock).
+0:00.5 Motomachi Chinatown: a narrow street crammed with red signboards and hanging red lanterns, food stalls with steamers out front, crowds passing; Ryuji and [{player}|the boy] stand among the shoppers.

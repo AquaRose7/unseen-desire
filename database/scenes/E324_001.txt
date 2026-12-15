@@ -1,0 +1,5 @@
+# E324_001 - a lounge: Sae and Akechi on Okumura and the Phantom Thieves (in-engine, ~18 s of its own time; 24 lines; September 13).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it.
+0:00.5 In a quiet lounge with potted plants, Sae sits at a small round table with her laptop; Akechi, in a short-sleeved shirt and tie, stands beside her.
+@It's a shame, especially since => Akechi turns and walks away, leaving Sae at her laptop.

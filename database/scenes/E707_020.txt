@@ -1,0 +1,9 @@
+# E707_020 - Ryuji's old training spot behind the school: he wants to run again, they run, then he tells how Kamoshida broke
+# up the track team (in-engine, ~22 s of its own time; 56 lines and choices; CORP007, Chariot rank 2). Recorded 2026-10-23
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Man, this place brings back memories => A grassy yard behind the school: Ryuji, in gym clothes, throws his arms up; [{player}|the boy] stands by, in gym clothes too.
+@You're stuck with the normal ones => Ryuji jogs off, lifting his knees high.
+^Ughhh => Back in the yard, Ryuji doubles over, hands on his knees, panting; [{player}|the boy] catches his breath beside him.
+^Before Kamoshida came along => Ryuji straightens up and stares at the grass.
+^*pant* Holy => Fade to black after another run.
+0:18.6 Ryuji raises an arm over his head.

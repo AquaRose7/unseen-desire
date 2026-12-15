@@ -1,0 +1,4 @@
+# E726_073 - outside the Kichijoji billiards hall after a game: Akechi asks him to join his side instead; Justice rank 7 (in-engine,
+# ~12 s of its own time; 26 lines and choices; CORP008). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is
+# read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+^Even if it was with my self-imposed handicap => Outside a teal-painted hall with a dartboard by its door, Akechi, his white briefcase at his feet, stands facing [{player}|the boy] on the cobbled street.

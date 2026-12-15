@@ -1,0 +1,5 @@
+# E485_120 - the school hallway after the festival: the after-party is announced; Kasumi asks the boy to go with her (in-engine, ~9 s of
+# its own time; 8 lines with a choice; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 A school hallway littered with confetti, festival banners on the walls; [{player}|the boy] stands alone, Morgana in his bag.
+^Huh? => Kasumi, in her blazer, a red bow in her hair, has come up the hallway behind him.

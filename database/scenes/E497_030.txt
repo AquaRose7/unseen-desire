@@ -1,0 +1,9 @@
+# E497_030 - Maruki's Palace, a memory: his old professor throws him out of his office, and Maruki's Persona awakens before his eyes
+# (in-engine, ~27 s of its own time; 50 lines; FHIT_162_011, the third semester). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Persona is not named. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the
+# scene's own clock.
+0:00.5 Static in the shape of a head; then a professor's office, shelves of books and a window over the city: Maruki, in a brown jacket, stands before a gray-haired man seated with his arms folded.
+^enough of this drivel => The professor waves him away from his desk.
+^...The time has come => The window glows red; a towering figure of violet light rises beside Maruki.
+@I'll be on my way => The professor sits on, arms folded; Maruki turns to the door.
+0:14.3 A red light floods the office.

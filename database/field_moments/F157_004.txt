@@ -1,0 +1,7 @@
+# F157_004 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Sae's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== KENJI_FIRST_CONTACT_02_old
+^So you've come => On the casino floor stands Shadow Sae, a tall woman in a long black dress with a high slit and gold trim, bodyguards in dark suits at her side.
+^Dammit, over there => In a white flash she is gone, and then she is riding a glass elevator up a tall glass tower.

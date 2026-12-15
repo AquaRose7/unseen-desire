@@ -1,0 +1,11 @@
+# E750_003 - Valentine's Day on the old path (no third semester) with Futaba, at Leblanc: Sojiro leaves them the store; her chocolate - "Take this!"; he turned himself in without telling her; Kana-chan visits Leblanc next month, after he's gone; she tries the internet's upward-look pose, and before he leaves they make one more memory (in-engine, ~62 s of its own time; 46 lines and
+# choices; February 14 evening after the phone E750_101, "Spend time with Futaba."; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^...Yo. => Futaba comes in through the front door.
+@Don't get wrapped up in the mood => Sojiro steps out, leaving the two of them alone in the store.
+@Mewhehehee... => Morgana trots off across the floor; the picture goes dark.
+^I-I'm not nervous, I swear => Futaba and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+^Here I go! => Futaba sits down beside him on the booth seat.
+@make one more... for the road => She leans her head on his shoulder.

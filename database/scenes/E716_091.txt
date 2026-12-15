@@ -1,0 +1,4 @@
+# E716_091 - the Shibuya street corner: Shinya's mother has had her change of heart, cooked his favorite dinner and apologized;
+# losing brought her back, he says, and strength means protecting people (in-engine, ~15 s of its own time; 39 lines and
+# choices; CORP016, Tower rank 9). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^They really did it! The Phantom Thieves => The busy Shibuya street corner by the vending machine: Shinya, in his red cap, beams up at [{player}|the boy].

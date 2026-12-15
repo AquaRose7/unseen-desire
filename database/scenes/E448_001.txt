@@ -1,0 +1,6 @@
+# E448_001 - the depths of Mementos, the battle's turn: the sphere speaks and names itself the Holy Grail (in-engine, ~19 s of its own
+# time; 17 lines; December 24; inside the battle). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it. The voice keeps the game's labels.
+^This is never gonna end => The huge dark sphere hangs before the thieves, beams of red light sweeping the hall of red cells.
+@transformed into a prison => The thieves stand together, looking up at it.
+^the only suitable end for them => A purple light glows at the sphere's center, growing brighter.

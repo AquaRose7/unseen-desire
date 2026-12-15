@@ -1,0 +1,5 @@
+# E512_090 - Mementos in the third semester: Jose is down - the more flowers he drinks, the less he understands humans; Ryuji:
+# like love; Jose promised someone to study humans; his idea - fight him, the way humans vent (in-engine, ~14 s of its own time;
+# 52 lines and 3 choices; F8 took "not now": "Let me know if you change your mind"). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Oh, hey guys... good job => Mementos: Jose stands by his little teal car piled with luggage; the thieves gather around him in their thief outfits.

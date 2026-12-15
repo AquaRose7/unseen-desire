@@ -1,0 +1,6 @@
+# B033C - Akechi's sparring match in Mementos (encounter 828): event script 0x33C. Written 2026-11-30 from its cutscenes played by a test
+# script in the real battle (battle_live\033C_<n>): 1 and 2 are the start, the first time and a retry. Named as the battle's own lines name him.
+
+== BTL_033C_BTLSTART
+^You won't be able to defeat me unless you actually fight with lethal intent => In a red-lit tunnel, Akechi stands alone in his white suit and red beaked mask, a glowing blade in his hand, tugging at his glove.
+^Make sure that you come at me with the intent to kill me this time => In a red-lit tunnel, Akechi stands alone in his white suit and red beaked mask, a glowing blade in his hand, tugging at his glove.

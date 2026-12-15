@@ -1,0 +1,4 @@
+# E717_200 - the Kanda church, a quiz: Hifumi asks which shogi piece's name also means "deceive"; a wrong answer and she sends
+# him away, putting the Star Confidant in Doubt (in-engine, ~5 s of its own time; 13 lines and a choice; CORP017, a visit that
+# tests her trust). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I'm not sure what to think about your attitude => The Kanda church: Hifumi sits in a pew by the stained glass, her shogi board beside her; [{player}|the boy] stands in the aisle before her.

@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Unseen Desire Installer</AssemblyName>
+    <RootNamespace>P5RAccessInstaller</RootNamespace>
+    <Version>1.0.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <!-- Not trimmed: the shortcuts go through late-bound COM (WScript.Shell), which a trimmer cannot see (P4G's installer). -->
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <!-- no build paths of the developer's PC inside the exe -->
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=.</PathMap>
+    <Product>Unseen Desire Installer</Product>
+    <AssemblyTitle>Unseen Desire Installer</AssemblyTitle>
+    <Company>Haru</Company>
+    <Copyright>Copyright © Haru</Copyright>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Description>Installs and updates Unseen Desire, the screen-reader mod for Persona 5 Royal.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- the CPK reader of Reloaded's CriFs (Sewer56), the same build the game's mods load: the game data is extracted from the
+         player's own BASE.CPK / EN.CPK with P5R's decryption (a null decryptor is a hard crash on the compressed entries) -->
+    <Reference Include="CriFsV2Lib"><HintPath>..\lib\CriFsV2Lib.dll</HintPath></Reference>
+    <Reference Include="CriFsV2Lib.Definitions"><HintPath>..\lib\CriFsV2Lib.Definitions.dll</HintPath></Reference>
+    <!-- the ONE list of game files, shared with the mod (a manual install extracts on its first start) -->
+    <Compile Include="..\..\p5r.accessibility\Native\GameDataFiles.cs" Link="GameDataFiles.cs" />
+    <Compile Include="..\..\p5r.accessibility\Native\GameLanguage.cs" Link="GameLanguage.cs" />
+  </ItemGroup>
+</Project>

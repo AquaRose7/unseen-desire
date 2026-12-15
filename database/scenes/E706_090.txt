@@ -1,0 +1,17 @@
+# E706_090 - the school rooftop: Shiho, back on her feet, stands where she fell and says goodbye before she moves away; then
+# Ann, alone with him, cries. "You have me." = she confesses and they become a couple; "You have the others." = she resolves to
+# fight for everyone (in-engine, ~55 s of its own time; 86 lines and choices; CORP006, Lovers rank 9). Both answers recorded
+# 2026-10-23 night (frida\scene_capture.py; the friend answer with --choice); the anchors of each answer exist only in it.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^*pant* *pant* => The school rooftop by its blue door: Ann and [{player}|the boy] have helped Shiho up the stairs; Shiho, black ponytail, a brace on one knee, catches her breath between them.
+^We're so high up => Shiho has walked to the tall wire fence at the roof's edge and looks down at the courtyard below.
+^Shiho left with her family => The screen fades to black.
+^I need to be the number one model => Ann and [{player}|the boy] stand alone on the roof by the blue door.
+^*sniff* Dammit => Ann turns away, wiping her eyes.
+#(removed 2026-11-27: "@You have me." is a reply choice, which never reaches the cues)
+^H-Hey... Wait a => He pulls her into his arms.
+@Are you trying to kill me => Ann stands close against him, a hand over her mouth; the picture fades to black.
+@...See you later => The picture fades to black.
+0:22.0 Shiho steps up to Ann and hugs her.
+0:33.0 Ann steps close and leans against his chest, her head lowered.
+0:47.3 Ann stands a few steps from him, wiping her eyes.

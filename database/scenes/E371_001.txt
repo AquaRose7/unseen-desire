@@ -1,0 +1,7 @@
+# E371_001 - the festival panel in the gym: Makoto questions Akechi on stage; a phone call stops him before he names anyone (in-engine,
+# ~31 s of its own time; 66 lines; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The gym, dark and packed with an audience; on the stage, before the red curtain and the school's banner, Makoto stands with a microphone beside Akechi at a lectern, flowers and flags around them.
+^How much do you think he knows => From the gallery above the seats, Ann, Ryuji, [{player}|the boy] and Yusuke watch, leaning on the rail.
+^Mako-chan's really pressing => Down among the audience, Haru and Futaba sit watching.
+@Please don't troll me online => Akechi stands back by the curtain; Makoto stands at the front of the stage.

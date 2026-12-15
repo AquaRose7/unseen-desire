@@ -1,0 +1,2 @@
+# E996_002 - the interrogation room, the drugged boy woken, a second earlier version. A COPY in the test range (E9xx): the game plays E101_001 (and E389_010) instead (most of the same lines; this
+# one is an earlier version, and no script calls it). Nothing to record: this file only marks it as checked (2026-10-24).

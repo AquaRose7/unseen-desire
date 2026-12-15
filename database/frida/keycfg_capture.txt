@@ -1,0 +1,636 @@
+   0.0s OK-ish: +0x82=0x2 +0x7A=0x3
+   1.1s device=2 category=0 scroll=5 shot=075_kc_d2c0s5.png  (2562x1453)
+        row  0 action= 20 Send Message                           flags=01010000 padmask=0x1000
+        row  1 action= 21 Auto                                   flags=01010000 padmask=0x8000
+        row  2 action= 22 Fast-Forward                           flags=01010000 padmask=0x0008
+        row  3 action= 24 Pause/Skip                             flags=00010000 padmask=0x0008
+        row  4 action= 23 Network                                flags=01010100 padmask=0x0001
+   2.2s device=2 category=1 scroll=0 shot=076_kc_d2c1s0.png  (2562x1453)
+        row  0 action= 20 Send Message                           flags=01010000 padmask=0x1000
+        row  1 action= 21 Auto                                   flags=01010000 padmask=0x8000
+        row  2 action= 22 Fast-Forward                           flags=01010000 padmask=0x0008
+        row  3 action= 24 Pause/Skip                             flags=00010000 padmask=0x0008
+        row  4 action= 23 Network                                flags=01010100 padmask=0x0001
+   2.4s OK-ish: +0x82=0x22 +0x7A=0x3
+   2.5s OK-ish: +0x82=0x2 +0x7A=0x3
+   3.6s OK-ish: +0x82=0x22 +0x7A=0x3
+   3.7s OK-ish: +0x82=0x2 +0x7A=0x3
+   5.3s OK-ish: +0x82=0x22 +0x7A=0x3
+   5.4s OK-ish: +0x82=0x2 +0x7A=0x3
+   6.9s OK-ish: +0x82=0x22 +0x7A=0x3
+   7.0s OK-ish: +0x82=0x2 +0x7A=0x3
+   9.3s device=2 category=2 scroll=0 shot=077_kc_d2c2s0.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+   9.5s OK-ish: +0x82=0x22 +0x7A=0x3
+   9.6s OK-ish: +0x82=0x2 +0x7A=0x3
+  10.7s OK-ish: +0x82=0x22 +0x7A=0x3
+  10.8s OK-ish: +0x82=0x2 +0x7A=0x3
+  11.9s OK-ish: +0x82=0x22 +0x7A=0x3
+  12.0s OK-ish: +0x82=0x2 +0x7A=0x3
+  13.3s OK-ish: +0x82=0x22 +0x7A=0x3
+  13.4s OK-ish: +0x82=0x2 +0x7A=0x3
+  14.6s OK-ish: +0x82=0x22 +0x7A=0x3
+  14.7s OK-ish: +0x82=0x2 +0x7A=0x3
+  17.1s device=2 category=2 scroll=1 shot=078_kc_d2c2s1.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  18.2s device=2 category=2 scroll=2 shot=079_kc_d2c2s2.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  19.4s device=2 category=2 scroll=3 shot=080_kc_d2c2s3.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  20.5s device=2 category=2 scroll=4 shot=081_kc_d2c2s4.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  21.7s device=2 category=2 scroll=5 shot=082_kc_d2c2s5.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  22.8s device=2 category=2 scroll=6 shot=083_kc_d2c2s6.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  24.0s device=2 category=2 scroll=7 shot=084_kc_d2c2s7.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  25.1s device=2 category=2 scroll=8 shot=085_kc_d2c2s8.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  26.2s device=2 category=2 scroll=9 shot=086_kc_d2c2s9.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  27.4s device=2 category=2 scroll=10 shot=087_kc_d2c2s10.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  28.6s device=2 category=2 scroll=11 shot=088_kc_d2c2s11.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  29.8s device=2 category=2 scroll=12 shot=089_kc_d2c2s12.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  30.9s device=2 category=2 scroll=13 shot=090_kc_d2c2s13.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  32.0s device=2 category=2 scroll=14 shot=091_kc_d2c2s14.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+  32.1s OK-ish: +0x82=0x22 +0x7A=0x3
+  33.2s device=2 category=2 scroll=0 shot=092_kc_d2c2s0.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  33.2s OK-ish: +0x82=0x2 +0x7A=0x3
+  34.3s device=2 category=3 scroll=0 shot=093_kc_d2c3s0.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  35.1s OK-ish: +0x82=0x22 +0x7A=0x3
+  35.2s OK-ish: +0x82=0x2 +0x7A=0x3
+  36.2s OK-ish: +0x82=0x22 +0x7A=0x3
+  36.2s OK-ish: +0x82=0x2 +0x7A=0x3
+  37.0s OK-ish: +0x82=0x22 +0x7A=0x3
+  37.1s OK-ish: +0x82=0x2 +0x7A=0x3
+  38.0s OK-ish: +0x82=0x22 +0x7A=0x3
+  38.1s OK-ish: +0x82=0x2 +0x7A=0x3
+  40.0s device=2 category=3 scroll=1 shot=094_kc_d2c3s1.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  41.1s device=2 category=3 scroll=2 shot=095_kc_d2c3s2.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  42.3s device=2 category=3 scroll=3 shot=096_kc_d2c3s3.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  43.4s device=2 category=3 scroll=5 shot=097_kc_d2c3s5.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  44.6s device=2 category=3 scroll=6 shot=098_kc_d2c3s6.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  45.7s device=2 category=3 scroll=7 shot=099_kc_d2c3s7.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+  46.3s OK-ish: +0x82=0x22 +0x7A=0x3
+  47.3s device=2 category=3 scroll=0 shot=100_kc_d2c3s0.png  (2562x1453)
+        row  0 action=  5 Character Movement (Forward)           flags=01010000 padmask=0x0000
+        row  1 action=  6 Character Movement (Backward)          flags=01010000 padmask=0x0000
+        row  2 action=  7 Character Movement (Left)              flags=01010000 padmask=0x0000
+        row  3 action=  8 Character Movement (Right)             flags=01010000 padmask=0x0000
+        row  4 action=  0 Confirm/Action                         flags=01000100 padmask=0x4000
+        row  5 action=  1 Cancel                                 flags=01000100 padmask=0x2000
+        row  6 action=  2 General Menu Control                   flags=01010100 padmask=0x1000
+        row  7 action=  3 Open Details                           flags=01010100 padmask=0x8000
+        row  8 action= 16 Pages/Change List (Left)               flags=01010100 padmask=0x0400
+        row  9 action= 17 Pages/Change List (Right)              flags=01010100 padmask=0x0800
+        row 10 action= 18 Log                                    flags=01010100 padmask=0x0002
+        row 11 action= 19 System                                 flags=01010100 padmask=0x0008
+  47.4s OK-ish: +0x82=0x2 +0x7A=0x3
+  48.5s device=2 category=0 scroll=0 shot=101_kc_d2c0s0.png  (2562x1453)
+        row  0 action=  5 Character Movement (Forward)           flags=01010000 padmask=0x0000
+        row  1 action=  6 Character Movement (Backward)          flags=01010000 padmask=0x0000
+        row  2 action=  7 Character Movement (Left)              flags=01010000 padmask=0x0000
+        row  3 action=  8 Character Movement (Right)             flags=01010000 padmask=0x0000
+        row  4 action=  0 Confirm/Action                         flags=01000100 padmask=0x4000
+        row  5 action=  1 Cancel                                 flags=01000100 padmask=0x2000
+        row  6 action=  2 General Menu Control                   flags=01010100 padmask=0x1000
+        row  7 action=  3 Open Details                           flags=01010100 padmask=0x8000
+        row  8 action= 16 Pages/Change List (Left)               flags=01010100 padmask=0x0400
+        row  9 action= 17 Pages/Change List (Right)              flags=01010100 padmask=0x0800
+        row 10 action= 18 Log                                    flags=01010100 padmask=0x0002
+        row 11 action= 19 System                                 flags=01010100 padmask=0x0008
+ 195.2s device=2 category=1 scroll=0 shot=104_kc_d2c1s0.png  (2562x1453)
+        row  0 action= 61 Aim Gun                                flags=01010100 padmask=0x0010
+        row  1 action= 63 Select Target (Left)                   flags=01010000 padmask=0x0080
+        row  2 action= 64 Select Target (Right)                  flags=01010000 padmask=0x0020
+        row  3 action= 65 Check Intel                            flags=01010100 padmask=0x0040
+        row  4 action= 66 Melee Attack                           flags=01010100 padmask=0x4000
+        row  5 action= 67 Guard                                  flags=01010100 padmask=0x2000
+        row  6 action= 68 Skill                                  flags=01010100 padmask=0x1000
+        row  7 action= 69 Items                                  flags=01010100 padmask=0x8000
+        row  8 action= 70 Analyze                                flags=01010100 padmask=0x0400
+        row  9 action= 71 Order                                  flags=01010100 padmask=0x0100
+        row 10 action= 72 Assist                                 flags=01010100 padmask=0x0800
+        row 11 action= 73 Baton Pass                             flags=01010100 padmask=0x0200
+        row 12 action= 75 Showtime                               flags=01010100 padmask=0x0001
+        row 13 action= 74 Rush                                   flags=01010100 padmask=0x0008
+ 196.4s device=2 category=3 scroll=0 shot=105_kc_d2c3s0.png  (2562x1453)
+        row  0 action=  5 Character Movement (Forward)           flags=01010000 padmask=0x0000
+        row  1 action=  6 Character Movement (Backward)          flags=01010000 padmask=0x0000
+        row  2 action=  7 Character Movement (Left)              flags=01010000 padmask=0x0000
+        row  3 action=  8 Character Movement (Right)             flags=01010000 padmask=0x0000
+        row  4 action=  0 Confirm/Action                         flags=01000100 padmask=0x4000
+        row  5 action=  1 Cancel                                 flags=01000100 padmask=0x2000
+        row  6 action=  2 General Menu Control                   flags=01010100 padmask=0x1000
+        row  7 action=  3 Open Details                           flags=01010100 padmask=0x8000
+        row  8 action= 16 Pages/Change List (Left)               flags=01010100 padmask=0x0400
+        row  9 action= 17 Pages/Change List (Right)              flags=01010100 padmask=0x0800
+        row 10 action= 18 Log                                    flags=01010100 padmask=0x0002
+        row 11 action= 19 System                                 flags=01010100 padmask=0x0008
+ 197.5s device=2 category=0 scroll=0 shot=106_kc_d2c0s0.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+ 198.6s device=2 category=2 scroll=0 shot=107_kc_d2c2s0.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+ 204.6s device=2 category=3 scroll=0 shot=108_kc_d2c3s0.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+ 205.7s device=2 category=2 scroll=0 shot=109_kc_d2c2s0.png  (2562x1453)
+        row  0 action= 25 Camera Zoom In                         flags=01010100 padmask=0x0010
+        row  1 action= 26 Camera Zoom Out                        flags=01010100 padmask=0x0040
+        row  2 action= 28 Turn Camera (Up)                       flags=01010000 padmask=0x0000
+        row  3 action= 29 Turn Camera (Down)                     flags=01010000 padmask=0x0000
+        row  4 action= 30 Turn Camera (Left)                     flags=01010000 padmask=0x0000
+        row  5 action= 31 Turn Camera (Right)                    flags=01010000 padmask=0x0000
+        row  6 action= 32 Chat                                   flags=00010000 padmask=0x8000
+        row  7 action= 33 Third Eye                              flags=01010100 padmask=0x0100
+        row  8 action= 34 Map                                    flags=01010000 padmask=0x0800
+        row  9 action= 43 Map Zoom In/Zoom Out                   flags=00010000 padmask=0x1000
+        row 10 action= 35 Dash                                   flags=01010100 padmask=0x0200
+        row 11 action= 36 Camera Reset                           flags=01010100 padmask=0x0004
+        row 12 action= 37 Assist Menu                            flags=01010100 padmask=0x0001
+        row 13 action= 38 Assist: Everyone's Activity Log        flags=01010000 padmask=0x00f0
+        row 14 action= 39 Assist: Social Stats                   flags=00010000 padmask=0x4000
+        row 15 action= 40 Assist: Confidants                     flags=00010000 padmask=0x1000
+        row 16 action= 41 Assist: Hideout                        flags=00010000 padmask=0x8000
+        row 17 action= 42 Thief Assist                           flags=00010000 padmask=0x8000
+        row 18 action= 58 Grappling Hook                         flags=01010000 padmask=0x0400
+        row 19 action= 59 Thieves Den: Reveal                    flags=00010000 padmask=0x0008
+        row 20 action= 60 Thieves Den: Hide UI and Protagonist   flags=00010000 padmask=0x0001
+end

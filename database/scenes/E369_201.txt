@@ -1,0 +1,3 @@
+# E369_201 - the street to school by the vending machines: students talk about Akechi as the festival guest (in-engine, ~7 s of its own
+# time; 11 lines; October 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 On the street to school, students in uniform walk past a row of vending machines; [{player}|the boy] walks along, Morgana in his bag.

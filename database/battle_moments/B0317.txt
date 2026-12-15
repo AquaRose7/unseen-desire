@@ -1,0 +1,10 @@
+# B0317 - Justine and Caroline in the Velvet Room (encounter 791): event script 0x317. Written 2026-11-30 from its cutscenes played by a
+# test script in the real battle (battle_live\0317_<n>). Named as the battle's own lines name them; "What's the matter?" is also a
+# negotiation bark: not an anchor.
+
+== BTL_0317_BTLSTART
+^Don't resist, Inmate. Just accept your sentence => In a blue prison hall with a gold-patterned floor, the twin wardens stand side by side: two small girls with pale silver hair and a black eye-patch marked with a gold V each, in blue uniforms and caps, black shorts and white knee socks; Caroline swings a long baton.
+^One's final moments should be spent in good grace => Justine holds her clipboard close beside her sister.
+
+== BTL_0317_BTLEND
+^No, this isn't right... Our duty isn't to kill him => The twins stand still, their weapons lowered, looking at each other.

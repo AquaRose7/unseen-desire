@@ -1,0 +1,7 @@
+# E318_101 - Waikiki Beach: the four in their swimsuits, all on their phones (in-engine, ~25 s of its own time; 27 lines with a
+# choice; September 8). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:00.5 Waikiki Beach under palm trees, tall hotels along the shore: [{player}|the boy] and Ryuji in swim trunks, Makoto and Ann in bikinis, outrigger canoes on the sand behind them.
+@Isn't that Diamond Head => Far down the beach, past the swimmers, a broad green mountain rises from the shore.
+^Ah, there we go => All four stand looking down at their phones.
+@I ain't down for that... => A gray picture of people walking.

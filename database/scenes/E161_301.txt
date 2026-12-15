@@ -1,0 +1,4 @@
+# E161_301 - back from the Velvet Room in the castle (in-engine, 8 s of its own time; 5 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). Plays after a visit to the Velvet Room from inside the Palace.
+0:00.6 In a blue glow by the Velvet Room's door, [{player}|the boy] stands still, eyes closed.
+^Something wrong => On the castle's cobbles, Ann, Ryuji and Morgana have gathered around him.

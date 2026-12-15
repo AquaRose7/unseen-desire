@@ -1,0 +1,7 @@
+# E178_001 - the rooftop: Shiho awake, the medal, a celebration planned (in-engine, 34 s of its own time; 83 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). Morgana says the player's name at the end (it is the player's own
+# name); the choices are the game's.
+^I totally freaked out => On the sunny rooftop, Ryuji sits on a stool by the old desks with Morgana on one; [{player}|the boy] sits on the low wall nearby.
+^Do you have to be so loud => Ann walks up to join them.
+@I was able to tell her that Kamoshida admitted => Ann, crouched by Morgana's desk, gets to her feet.
+^leave that to you guys => Ann smiles; [{player}|the boy] sweats a little.

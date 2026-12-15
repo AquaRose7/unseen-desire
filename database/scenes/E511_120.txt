@@ -1,0 +1,6 @@
+# E511_120 - Maruki's Palace after the first fight: Akechi - they handled it well for a last-minute team; the Shadow spoke of
+# research, pain and salvation; he finds a map; Kasumi asks if he's always this ruthless - he heard (in-engine, ~15 s of its own
+# time; 17 lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^I think we handled that rather well => A white, sterile hall in the Palace: Joker stands between Akechi, in his black masked suit, and Kasumi.
+@...Oh? => Akechi has found a map of the place.

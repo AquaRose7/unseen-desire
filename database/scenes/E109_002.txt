@@ -1,0 +1,4 @@
+# E109_002 - the second night: the train route, the strange app again (in-engine, 369 frames = 12.3 s of its own time; his
+# thoughts). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+@I need to take the train to school => Back in bed in the attic, [{player}|the boy] lies on his back, checking the train route on his phone.
+@It keeps showing up => On his home screen, among the apps, sits the red eye-shaped icon.

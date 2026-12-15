@@ -1,0 +1,5 @@
+# E760_611 - Leblanc's attic: repairing the old PC under its plastic sheet; it opens to the Shady Commodities site (in-engine,
+# ~7 s of its own time; 6 lines and a social-stat banner; FHIT_003_002_01 MAIN_MY_Desk). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.3 In a corner of the attic, under a hanging plastic sheet, [{player}|the boy] sits at an old desk, tinkering with a dusty computer. Clunk, clunk.
+0:02.4 He sits back from the desk.

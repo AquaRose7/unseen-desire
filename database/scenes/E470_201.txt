@@ -1,0 +1,4 @@
+# E470_201 - while he is held: Sojiro questioned about him in a bare office (in-engine, ~6 s of its own time; 4 lines; January 5).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.3 A bare gray room with high barred windows: Sojiro sits at a table, a man in a dark suit facing him across it.

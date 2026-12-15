@@ -1,0 +1,16 @@
+# E710_090 - Chihaya's table: she gives back her Holy Stone money; Yokoda and two other ADP members come begging their Maiden to
+# save them, and she shouts at them in her country dialect that only their own strength can change fate; then she asks why he
+# keeps coming. "I like having my fortune read." = she hides her disappointment and goes home; "So I can be with you." = with
+# the right answers at earlier ranks (flag 3824: 3810 and 3815, or the Kudoki ability) she confesses in her dialect and they
+# become a couple; without them she thinks her parents sent him to watch her (in-engine, ~31 s of its own time; 88 lines and
+# choices; CORP010, Fortune rank 9). All three recorded 2026-10-23 night (frida\scene_capture.py; `E710_090_love` with F9
+# `bit 3824`, `E710_090_misread` without); the anchors after the answer exist only in their branch. "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^So, I got all the members of the ADP together => The dim back street: Chihaya, in her black headband, sits at her purple-draped table; [{player}|the boy] sits on the stool across from her.
+^Yokoda-san!? What are you all doing here => Yokoda and two others, a woman in a beige sweater and a man in a dark suit, have come up the street; Chihaya stands to face them.
+^Oh, will you shut yer traps => Chihaya clenches her fists and glares.
+@I'm just Chihaya Mifune => The three leave; Chihaya sits back down at her table.
+^I-I mean, 'course I like you too => Chihaya puts a hand to her flushed cheek.
+^Um, my parents sent you here => Chihaya smiles at him.
+^Wait, do I have it wrong => Startle marks flash over [{player}|the boy]'s head.
+^Good night => The picture fades to black.

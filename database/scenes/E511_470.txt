@@ -1,0 +1,8 @@
+# E511_470 - the third semester, Shujin's nurse's office: Lavenza appears and asks for the others (in-engine, ~20 s of its own
+# time; 18 lines and a choice; FHIT_002_003 SUB_KFEVT_CHK_HOKENSITU). Recorded 2026-10-22 night (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:01.0 The empty nurse's office: a brown leather loveseat, a bookcase, a pink folding screen and a bed beyond it. A blue butterfly flutters over the loveseat.
+0:06.4 [{player}|the boy] walks in, Morgana in his bag.
+0:07.3 The butterfly bursts into blue light, and Lavenza sits on the loveseat in her blue dress.
+^Wait, "rest" => Lavenza dozes off, her head nodding.
+0:17.8 Then the loveseat is empty again.

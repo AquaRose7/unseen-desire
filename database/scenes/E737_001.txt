@@ -1,0 +1,5 @@
+# E737_001 - the second day of the midterm exams (in-engine, 5.2 s of its own time; 7 lines with exam questions; May 12).
+# Recorded 2026-10-20 night (frida\scene_capture.py). Mr. Hiruta is named by the game's own speaker plate. "^fragment => text" =
+# said BEFORE that line.
+^second day of exams. You may begin => The classroom bends over its papers again; Mr. Hiruta watches from the front.
+^What is the origin of the English word => From above, [{player}|the boy] works at his desk by the window.

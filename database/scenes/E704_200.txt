@@ -1,0 +1,13 @@
+# E704_200 - the third semester: in his dorm room, Yusuke finds his teacher in his friend; his Persona changes (in-engine, ~48 s of
+# its own time; 55 lines and choices; CORP004, the third semester's Persona change). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that line.
+# Cue times: the scene's own clock.
+^I know my call was rather sudden => Yusuke's cramped room: a huge bold painting covers one wall, an easel with sketches, fruit and paint jars on the floor; Yusuke, in a white shirt, stands facing [{player}|the boy].
+@led me to so many beautiful revelations => Yusuke has seized him by the shoulders.
+0:15.3 Yusuke stands before his paintings as blue sparks rise around him.
+0:17.3 Close on Yusuke, eyes shut, as light swirls around him and floods white.
+0:19.4 In blue space: a samurai warrior with a wild white mane and a long spear; beside him, a smaller figure in a robe painted with waves.
+0:28.1 They burst apart in white light.
+@Is it sweet bean jelly => A sweat drop appears over [{player}|the boy]; the picture fades to black.
+0:32.5 A new figure rises: a flamboyant warrior in a pink-and-leopard coat and gold chains, a huge brush-like spear in his hand.
+0:39.4 A white flash; back in the room, Yusuke stands before [{player}|the boy], a blue glow at his chest.

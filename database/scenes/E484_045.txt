@@ -1,0 +1,4 @@
+# E484_045 - a school meeting room: a teacher warns Kasumi her honor status may be revoked, Maruki objects (in-engine, ~9 s of its own
+# time; 22 lines; October, Kasumi's story, a calendar "if"). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:01.3 A meeting room lined with bookshelves: at a long table sit Maruki in his white coat and a teacher in a dark suit, facing Kasumi across it.

@@ -1,0 +1,6 @@
+# E500_001 - Mementos, the twin wardens: so they meet again; how did the inmate learn of Mementos? A private examination of his
+# strength - fight them, his friends may help; they won't kill him; if he wins, an embarrassing secret - Justine's intricate
+# bookmark, "important" somehow; let's fight (in-engine, ~18 s of its own time; 60 lines and 3 choices; a battle follows).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So we meet again, Inmate => Deep in Mementos, on a dim platform, the twin wardens in blue uniforms stand before Joker.
+@do not disappoint us => The twins strike their battle poses: Caroline swings her baton, Justine raises her clipboard.

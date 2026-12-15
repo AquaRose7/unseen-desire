@@ -1,0 +1,4 @@
+# E840_131 - hanging out with Takemi: a checkup at her clinic (in-engine, ~5 s of its own time; 3 lines; CORP013, a Confidant hangout; its own
+# script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 Takemi's examination room, X-rays lit on the wall: she sits in her white coat, legs crossed, facing [{player}|the boy] on the exam bed.

@@ -1,0 +1,6 @@
+# B02C7 - Shadow Mogami in Mementos (encounter 711): event script 0x2C7. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02C7_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02C7_BTLSTART
+^Urghhhh! Don't get in the way of romance => In a dim tunnel, a big red teddy bear with a tattered, grinning face lumbers toward the party.

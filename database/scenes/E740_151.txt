@@ -1,0 +1,5 @@
+# E740_151 - a day out in Shinjuku with Ryuji, Yusuke and Haru: they run into Lala Escargot (in-engine, ~14 s of its own time;
+# 26 lines and choices; a calendar "if": the group outing chosen, sdl_Active_Coop_Holiday_Event). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I don't know how to put this => A Shinjuku back street of neon signs and shop banners by day: Ryuji, Haru, [{player}|the boy] and Yusuke stroll in among the passers-by.
+^Gah! Duck and cover => Behind them stands Lala Escargot, tall, purple hair, in a black kimono patterned in gold.

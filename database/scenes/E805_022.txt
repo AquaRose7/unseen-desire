@@ -1,0 +1,4 @@
+# E805_022 - Harajuku's Takenoko Street with Makoto, a later visit: they stroll and snack on crêpes (in-engine, ~6 s of its own
+# time; 3 lines; a Confidant hangout spot, CORP002, after E805_021). Recorded 2026-10-23 (frida\scene_capture.py). Its thought
+# lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 Harajuku: the flower-topped arch of Takenoko Street, its colorful shop signs; Makoto and [{player}|the boy] stand at the entrance among the shoppers.

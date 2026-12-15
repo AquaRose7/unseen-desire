@@ -1,0 +1,12 @@
+# E511_520 - Shujin's counseling office after school, the team with Akechi: Lavenza explains - Maruki changed Mementos with his
+# Persona's power, actualization; the masses wished for a god after the false one fell, and turned to Maruki - because the
+# thieves themselves wished for this reality; Mementos and reality will fuse in a month - February 3rd; secure the route by the
+# 2nd; they vote to fight; Sumire can wait until she's ready (in-engine, ~60 s of its own time; 139 lines and 6 choices).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Infiltration: success => Shujin's counseling office after school: the whole team stands around the sofas and the low table, Akechi among them.
+^It appears that everyone's arrived => A small girl in a blue dress stands among them: Lavenza.
+^Is that really true => A gray memory: the Palace's arena, Dr. Maruki facing the thieves.
+@What about our counseling => A gray memory: Dr. Maruki in this office, a friend in the chair across from him, listening.
+@Heh, thanks => A white flash, and back in the counseling office.
+@Please show me the path => Lavenza is gone; a glowing butterfly flutters out past the door.
+0:58.8 The picture fades to black.

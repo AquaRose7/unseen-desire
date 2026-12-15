@@ -1,0 +1,10 @@
+# E422_001 - Shido's Palace, the engine room: Crow waits for the team; Shido is his father; his revenge; he calls his Shadows (in-engine,
+# ~42 s of its own time; 57 lines and choices; December, in the Palace; it leads into the battle). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.5 Shido's ship, deep inside: the team runs onto a rusted metal floor lit by pink light.
+0:05.3 From high above, a figure in white drops into the dark engine room.
+0:06.4 Crow lands crouched, then rises with his head bowed: the white princely suit, the red beaked mask.
+^That's when I learned about the cognitive world => Seen from above, Crow flings his arms wide, laughing.
+^Masayoshi Shido is finally within my grasp => Crow paces before them, raising a clenched fist.
+@You can take that knowledge with you => Red mist bursts around Crow: dark figures rise behind him.
+@Kill them => The figures tear open in red light: Shadows, a great white beast among them.

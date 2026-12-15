@@ -1,0 +1,18 @@
+# MOV058 - the credits' pictures: where everyone's road leads (7 min 14 s; Royal's ending; where it plays is not pinned: no
+# script calls it by its number). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots; the USM
+# decrypted offline, RE_FINDINGS section 77). Still pictures that fade in and out while the credits roll; from 3:04 to 6:48
+# the screen stays black. Cue times: the movie's frame clock (frame / 29.97).
+# The credits of the ending where Maruki's reality is ACCEPTED (its pictures are his reality: Madarame teaching Yusuke, Wakaba,
+# Okumura, Makoto's father, Akechi free): names as that ending's own text - "Kasumi", human Morgana labelled "Morgana" (E522_020).
+# Rechecked 2026-12-05 with Haru, every 3 s (the last picture at full size: the boy, not Sojiro, behind the counter).
+0:06 A picture: under a blue summer sky, Ryuji, in a red running vest with a race number, cheers with his teammates, one holding a relay baton.
+0:26 Ann holds up a crepe, a boy beside her laughing, his arms full of gift boxes and shopping bags.
+0:46 Ann and Shiho, side by side and smiling, look at a magazine together.
+1:06 Yusuke, in a white shirt, paints at an easel; Madarame, in a kimono, a pipe in his mouth, points at the canvas.
+1:26 Makoto, in a red apron, holds out a pan of food; Sae sits at the table below her, and their father's hand points at the dish.
+1:46 Under cherry blossoms, Futaba laughs in a school uniform, her long hair flying; Sojiro, in a white suit and hat, and her mother, Wakaba, short black hair and glasses, her arm in Futaba's, stand with her.
+2:06 Outside a Big Bang Burger with an "Open!" sign, Haru beams, a sash across her coat, her father beside her, a fist raised.
+2:26 By a sunny window, Akechi, his chin in his gloved hand, plays chess against {player}.
+2:46 In a bright arena, Kasumi, in a pink leotard, holds up a golden trophy, her mouth open in joy.
+3:04 The screen goes black while the credits roll.
+6:50 A last picture: everyone together in Leblanc. {player}, in an apron, pours coffee behind the counter; Akechi sits at it. In the booths Makoto, Morgana as a dark-haired young man, Haru and Ann laugh; Futaba grabs at the snacks Yusuke holds high while Ryuji cowers behind them, and Kasumi's mouth falls open. The word "End".

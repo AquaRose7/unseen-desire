@@ -1,0 +1,4 @@
+# E760_700 - the attic: a game on the old TV (in-engine, ~6 s of its own time; 2 lines; a console mini-game that wants live input -
+# F8 stalls in it, so only its opening was seen; the mod's mini-game readers speak the game itself). Recorded 2026-10-23
+# (frida\scene_capture.py, frames 0 - 31). Described 2026-12-03 from those frames. Cue times: the scene's own clock.
+0:00.6 The attic: [{player}|the boy] sits on a chair before the old TV, a game controller in his hands; Morgana sits on the red chair beside him.

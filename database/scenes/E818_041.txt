@@ -1,0 +1,6 @@
+# E818_041 - Ikebukuro Planetarium with Yusuke, the first visit: the stars overwhelm him - beauty ruled by the laws of space, art in
+# the harsh wilderness; he thanks him for widening his perception, notices a couple glaring, and gives him Star Stickers for his
+# "Space Memorial Day" (in-engine, ~8 s of its own time; 18 lines and a choice; a Confidant hangout spot, CORP004). Recorded
+# 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said
+# BEFORE that line.
+^I don't mind waiting before the show begins => Ikebukuro Planetarium: rows of reclining blue seats under the dome, stars and a purple galaxy projected overhead; Yusuke sits beside [{player}|the boy], other visitors in the seats around them.

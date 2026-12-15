@@ -1,0 +1,11 @@
+# E713_081 - the clinic's waiting room after Oyamada's change of heart: the girl's father and the old lady bring the news that
+# he confessed; Takemi learns Miwa is alive and takes up the medicine again (in-engine, ~32 s of its own time; 48 lines and
+# choices; CORP013, Death rank 8, after E713_080). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^...So what did you need to talk about => The waiting room, red vinyl benches along the wall: [{player}|the boy] sits on a bench; Takemi, in her white coat, stands by the blue door.
+^Oh, Doctor! Doctor! => The girl's father and his little daughter, in pink, hurry in.
+^Oh, dear. I'm afraid everyone => The old lady in the maroon cardigan has come in behind them.
+^There's... no way => [{player}|the boy] has stood up from the bench beside Takemi.
+@Ah, yeah, you're right => The family has gone; Takemi and [{player}|the boy] stand alone in the waiting room.
+@into the examination room you go => Takemi walks toward the blue door; the picture fades to black.
+@That's all for today. Take care. => A gray picture of people walking.

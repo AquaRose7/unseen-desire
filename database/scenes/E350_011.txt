@@ -1,0 +1,5 @@
+# E350_011 - asleep, in the Velvet Room: Igor on the contingency; Fool rank 9 (in-engine, ~18 s of its own time; 16 lines with a
+# choice; October 11, night). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock. The Confidant card
+# is read by the mod's own reader.
+0:01.2 Close on [{player}|the boy] asleep in his striped prison clothes; his eyes open.
+0:05.3 The Velvet Room from above: Igor at his desk on the round blue carpet in the mist; behind him, between the twin wardens, [{player}|the boy] steps up to the bars.

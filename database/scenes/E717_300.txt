@@ -1,0 +1,4 @@
+# E717_300 - the Kanda church: Hifumi asks to swap IDs as he leaves (in-engine, ~7 s of its own time; 7 lines and a choice;
+# CORP017: her parting scene when the next rank is not ready yet). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times:
+# the scene's own clock.
+0:00.6 By the church's altar under the stained glass, [{player}|the boy] walks toward the pews; Hifumi stands by the window behind him.

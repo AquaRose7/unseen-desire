@@ -1,0 +1,8 @@
+# E225_001 - the vending machines: Ann and Makoto clash (in-engine, 37 s of its own time; 38 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+^that detective from yesterday => In the shelter by the vending machines, Ryuji fumes in front of a machine; [{player}|the boy] stands by the bench.
+^Ow. => Ann has walked up and smacked Ryuji on the head; she holds a drink.
+^The hell => Makoto stands at the shelter's entrance.
+@show up to your classes => Makoto turns and walks away.
+0:19.0 Startle marks flash over the three.
+0:33.4 Makoto walks down the path.

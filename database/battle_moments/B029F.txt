@@ -1,0 +1,6 @@
+# B029F - Shadow Nejima, the rematch (encounter 671): event script 0x29F. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\029F_<n>) and matched to their lines through the script (scene_map.py:
+# 100 at the start; his end, 900 - 902, shows him only standing). Named as the battle's own lines name him.
+
+== BTL_029F_BTLSTART
+^Hey, you guys again? It's useless no matter how many times you come => Shadow Nejima stands in the dark purple tunnel again: a muscular figure in a lion-faced mask and a green hood, a sword in each hand, a red cape behind him.

@@ -1,0 +1,7 @@
+# E767_001 - the darts bar in Kichijoji: this recording alone, Morgana cheering; the bar also plays it with a partner (in-engine, ~9 s of its own time; 16 lines, a choice
+# and the darts tutorials; FINI_005_002 SUB_EventStartAndEnd). Recorded 2026-10-22 night (frida\scene_capture.py) up to the
+# darts game itself, which then waits for the player (the recorder called it a stall; the scene before it is whole). Cue
+# times: the scene's own clock.
+0:02.0 The darts bar: dartboard machines line the dark walls, the floor checkered in purple. [{player}|the boy] stands by a high table with his bag on it.
+0:07.0 He steps up to the line before a dartboard machine.
+@Focus => The view swings to the dartboard itself.

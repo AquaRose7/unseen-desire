@@ -1,0 +1,4 @@
+# E394_002 - the SIU Director's office: his mental shutdown (in-engine, ~9 s of its own time; 4 lines; November 20). Recorded 2026-10-21
+# night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The office flashes red: the SIU Director sits at his broad desk, then lurches forward, clutching his chest.
+@E-Even me => He collapses face-down across the desk.

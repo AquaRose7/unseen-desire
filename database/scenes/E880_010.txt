@@ -1,0 +1,4 @@
+# E880_010 - passers-by grumbling in the station corridor (in-engine, 2.5 s of its own time; 5 thought bubbles; April 18). The
+# same picture and lines as E880_007. Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line.
+0:01.0 A station corridor by a ticket office: commuters and students pass by, their grumbles floating above them.

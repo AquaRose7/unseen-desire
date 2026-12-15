@@ -1,0 +1,4 @@
+# E483_020 - after the finals, by the stairs: gossip about Kasumi; Maruki asks a favor (in-engine, ~8 s of its own time; ~10
+# lines with a choice; July — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^My parents are gonna kill me => On the school's second floor by the stairwell, [{player}|the boy] passes two girls gossiping.
+^Hey there, => Maruki walks up in his white coat.

@@ -1,0 +1,6 @@
+# E379_001 - Leblanc: the police come for the boy (in-engine, ~17 s of its own time; 15 lines with choices; the scene the calendar plays
+# when a Palace's deadline has passed, October 11 or November 20: a game over). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. The man in the suit stays unnamed.
+0:01.4 Leblanc: [{player}|the boy] sits slumped at the counter in a haze; Sojiro works behind it.
+^That is your name, yes => A man in a dark suit and a uniformed policeman stand behind him; the man holds up a paper.
+@You really screwed things up => Sojiro looks away, his hands clasped.

@@ -1,0 +1,35 @@
+# MOV044 - the escape and the capture, again (2 min 19 s; November, when the story catches up with the casino; MOV040's
+# variant, which the prologue plays). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots; the
+# USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the shot changes. [named|unnamed] = once
+# the player has named the protagonist | before. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py: the same 25 lines in MOV040 and
+# MOV044, "He's not alone!" ... "Cuff him!"): the grin on the rail ("See ya!"), the man's hand on his head, the cuffs, the placard.
+0:02 At the foot of a stairwell, Joker peeks out, then dashes down a dark corridor papered with flyers.
+0:04.7 He stops beside a poster reading Success and peers through a big window.
+0:08.7 Beyond the glass: a control room of wall screens and rows of computers, staff in suits at every desk.
+0:11.3 Inside, a man in a suit barks into a phone while the staff stare at their screens.
+0:14.7 A stairwell plastered with posters: Victory Addiction, Everyone's Enemy, Losing is not an option. Joker races down the stairs.
+0:18.2 Guards in black run after him down the corridor.
+0:24.7 He sprints along a hallway of posters, coat flying, and bursts through a door.
+0:27.5 He leans over a balcony rail high above the casino floor, still packed with people, and looks down.
+0:32.6 Gold light pours through a giant stained-glass window. Close on his masked face, wary.
+0:44.4 At the end of a corridor, guards in black suits raise their pistols.
+0:47.8 He stands calm before the blazing stained glass while the guards close in, guns aimed at him.
+0:52.7 He runs up a sloping rail as a guard fires; on it he turns back to the guards with a grin, crouches, then dives at the stained-glass window.
+0:59.2 He crashes through it, upside down, and falls into the night in a shower of glittering glass.
+1:03.1 Against the full moon he somersaults, grinning, shards of glass sparkling around him.
+1:08.6 He lands on the dark street and crouches, smirking.
+1:14.9 As he rises, blinding floodlights blaze up all around him; he throws an arm up against the glare.
+1:22.6 Police cars with flashing red and blue lights, and a crowd of officers, have him surrounded.
+1:25.9 Riot police stand in a wall of shields marked POLICE; an officer barks into his radio.
+1:27.2 His silhouette leaps up the wall through a searchlight's beam, coat flying.
+1:31.2 In a cold blue light he climbs a fire escape ladder up a brick wall.
+1:36.5 He grips the rail and glances back; above him, riot police in helmets and goggles line the landing.
+1:39.2 He reaches up, and his face freezes in shock as a riot officer's boot swings at him.
+1:44 He falls backward, arm outstretched, toward a street full of police below.
+1:46.2 Riot police swarm the alley; a sea of officers fills the street behind them.
+1:50.4 He lies face down on the pavement, pinned, boots and a rifle all around him.
+1:52.9 A man in a white suit walks up and crouches beside him, a hand on his head, leaning in close to his ear.
+2:06.4 He lies still, his mask knocked askew, eyes half closed.
+2:09.2 Gloved hands snap handcuffs onto his wrists.
+2:15.7 A police mugshot: {player}, unmasked, with messy black hair, a black jacket over a white turtleneck, holding up a placard: P508954TS.

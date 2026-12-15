@@ -1,0 +1,10 @@
+# E445_001 - Leblanc: the case against Shido is blocked; Sae asks for help; Morgana's plan to steal Mementos' Treasure, the thieves' last
+# job (in-engine, ~45 s of its own time; 80 lines and choices; December 23). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+^The assembly of Shido's case is in danger => Leblanc: the team waits at the booth and along the counter, Sojiro behind it, Morgana on a stool.
+^...I'm sorry. => Sae has come in; she stands by the door, the team turned toward her.
+@There's even the possibility that crimes using the Metaverse => Exclamation marks flash over the friends.
+^Sounds good to me => Ryuji gets up from the table.
+@there's one thing you all need to realize => Question marks pop up over several of them.
+@the Phantom Thieves will be going out of business => Exclamation marks flash over the friends; no one speaks.
+^I think we need to do this => Ann stands up.

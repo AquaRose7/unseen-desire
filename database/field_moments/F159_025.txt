@@ -1,0 +1,7 @@
+# F159_025 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Shido's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D07_02_e410_015
+^We're at max capacity here => Inside a small iron cage on the red carpet, the group sits crammed together as mice around a piece of cheese.
+^Thanks, Oracle => The cage is open; the mice stretch on the carpet outside it, and the cat-shaped one sits among them.

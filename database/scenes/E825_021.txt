@@ -1,0 +1,6 @@
+# E825_021 - Odaiba Seaside Park with Makoto, the first visit: beyond the bridge, the noisy city they live in; her boring old life
+# led her to the Phantom Thieves - your world changes with your actions, he taught her that - and she hopes a boyfriend will take
+# her across this bridge someday (in-engine, ~6 s of its own time; 12 lines and a choice; a Confidant hangout spot, CORP002).
+# Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" =
+# said BEFORE that line.
+^Look, beyond the bridge => Odaiba Seaside Park: a promenade by the bay, a railing and a wooden bench. The great Rainbow Bridge is overhead, the city skyline across the water; Makoto and [{player}|the boy] stand at the railing.

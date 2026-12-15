@@ -1,0 +1,6 @@
+# B02E5 - Shadow Uchimura in Mementos (encounter 741): event script 0x2E5. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02E5_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02E5_BTLSTART
+^I'm gonna punch you too => In a dim tunnel, a hulking armored figure in yellow plate with purple arms and a horned helmet swings a long blade at the party.

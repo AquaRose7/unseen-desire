@@ -1,0 +1,4 @@
+# E309_501 - Leblanc: Futaba takes the orders (in-engine, ~20 s of its own time; ~30 lines with choices; August). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^So, what should we do today => In Leblanc, Ryuji and Yusuke sit in a booth; [{player}|the boy] stands by the counter, where Futaba sits; Sojiro works behind it.
+@I want the same. Extra large => After a fade, the table is covered in empty plates.

@@ -1,0 +1,8 @@
+# B0340 - Kasumi joins a fight (encounter 832; the same scene as 823, script 0x337, with its speakers named): event script 0x340. Written
+# 2026-11-30 from its cutscenes played by a test script in the real battle (battle_live\0340_<n>). Named as the battle's own lines name her.
+
+== BTL_0340_BTLSTART
+^The enemy readings have decreased => In a dim warehouse, a figure with vast red wings hovers between two green swordsmen.
+
+== BTL_0340_EVENT
+^It's been a while since we last fought side-by-side => Kasumi stands among the crates, a girl with long red hair, a black mask with silver swirls and a long black coat, one hand on her hip, a slim rapier in the other.

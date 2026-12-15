@@ -1,0 +1,4 @@
+# E709_040 - Leblanc: the next promise, "go to school"; Futaba decides to go right away, and Sojiro catches himself and tells
+# them to have fun (in-engine, ~6 s of its own time; 6 lines; CORP009, Hermit rank 4, its start). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^The next promise on the list is => Leblanc by its front door: Futaba, in her headphones, stands with [{player}|the boy], his bag on his shoulder, Morgana at their feet; behind the counter, Sojiro.

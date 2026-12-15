@@ -1,0 +1,5 @@
+# E511_345 - the third semester, Leblanc: the friends gather while he is out with Akechi, and admit that something is wrong
+# (in-engine, ~23 s of its own time; 44 lines; ENPC656_101 MAIN_Talk_Akechi). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+@I'm done with trying to escape my problems => The café's colors shift and split, then the picture cracks apart like breaking glass.
+0:01.0 Leblanc, in the afternoon. Ryuji comes in by the door and stops: the others are already here. Yusuke stands by the counter, Makoto sits on a stool, and Haru, Ann and Futaba sit around a booth table.

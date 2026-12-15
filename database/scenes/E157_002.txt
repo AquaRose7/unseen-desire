@@ -1,0 +1,19 @@
+# E157_002 - Ann's awakening: Carmen (in-engine, voiced subtitles that run by themselves, 93 s of its own time; 19 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py; times = the scene's clock). Carmen is named in Ann's
+# own line (0:27.4); the demon at the end stays unnamed (the battle names it). Cues sit in the gaps between the voices.
+0:06 Bound to the cross, Ann writhes, her head thrown back, her eyes glowing gold.
+0:13.8 Across the room, [{player}|the boy], Ryuji and Morgana look on.
+0:18.3 Tears run down her face; she grits her teeth.
+0:23.4 Her head drops forward, her pigtails falling over her face.
+0:30.6 A blue flash: a red cat-eared mask covers her face.
+0:34.3 Her bound fist clenches, and blue fire tears the bonds from her wrists.
+0:39.7 She grips the mask and rips it off; blue fire roars up around her.
+0:44.5 Out of the light rises Carmen: a woman with long black curls and a cat-eyed mask, a flaring red-and-white striped dress, two men with pink heart-shaped heads chained at her feet.
+0:48 Ann stands in a skin-tight red catsuit, zipped low, cat ears on her head, a long tail at her back.
+0:51 She fights her way through the knights, flipping and kicking.
+0:55.8 Beside the king, her double in the bikini dissolves into light.
+0:58.9 The king sweats behind his gold captain.
+1:02 Ann drags a fallen sword across the floor toward the king.
+1:07.6 She stands tall, Carmen towering behind her; [{player}|the boy], Ryuji and Morgana line up at her side.
+1:16.3 The gold captain raises his sword and shield, knights at his back.
+1:19.5 He bursts into red and black ooze that swirls up into a huge horned demon with a fanged, bearded face.

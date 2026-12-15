@@ -1,0 +1,7 @@
+# E453_101 - the prison of the depths: Joker finds Ryuji in a cell; they talk, and Ryuji's thief outfit returns as the bars open
+# (in-engine, ~29 s of its own time; 35 lines and choices; FHIT_160_010, freeing the team, December 24). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line. Cue times: the scene's own clock.
+0:00.6 In a dark prison of blue-lit cells, Joker stands at a barred door; inside, Ryuji, in his purple hoodie, sits on the floor.
+0:14.0 Ryuji gets to his feet.
+0:18.7 A blaze of blue light fills the cell; Ryuji stands up in his thief outfit, skull mask on his face.
+0:22.2 The bars are gone; Skull steps out beside Joker.

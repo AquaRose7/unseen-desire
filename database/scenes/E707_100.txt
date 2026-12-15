@@ -1,0 +1,11 @@
+# E707_100 - Ryuji, Chariot at MAX rank, over ramen: the track team is back and Yamauchi is out; his Persona changes
+# (in-engine, ~42 s of its own time; 40 lines and choices; CORP007, the last rank). Recorded 2026-10-23 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader; the new Persona is named by the game's own line
+# after it. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the scene's own clock.
+^Ahhh. This is the perfect way => The ramen shop's long red counter: Ryuji and [{player}|the boy] sit side by side over steaming bowls.
+@the ramen's gonna get soggy => A short fade to black while they eat.
+0:17.3 Ryuji sits with his eyes closed as blue sparks swirl up around him.
+0:20.8 In blue space: Captain Kidd, the pirate on his ship, a cannon on his arm, in a storm of blue light.
+0:25.1 A burst of white light.
+0:28.4 A new figure rises: a monkey king in a golden cape, crouched on a dark cloud, a long red staff across his shoulders.
+0:35.9 A white flash; back at the counter, Ryuji sits beside [{player}|the boy], a blue glow at his chest.

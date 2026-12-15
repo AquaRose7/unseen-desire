@@ -1,0 +1,4 @@
+# E840_051 - hanging out with Sojiro: helping out behind Leblanc's counter (in-engine, ~5 s of its own time; 3 lines; CORP005, a
+# Confidant hangout; its own script picks the thought lines by his rank, so the cue is timed by the scene's own clock). Recorded
+# 2026-10-24 (frida\scene_capture.py).
+0:00.6 Behind Leblanc's counter, shelves of coffee jars and siphons: Sojiro and [{player}|the boy], both in aprons, work side by side.

@@ -1,0 +1,12 @@
+# E752_020 - Valentine's Day on the third-semester path with Ann, at Leblanc: Sojiro leaves them the store; part two of his homecoming party; he scared her by turning himself in - from now on they beat things together; "chocolate time!"; more modeling, and she talks with Shiho sometimes; he leaves next month - their hearts will stay close; she started out stopping bad guys like the ones who hurt Shiho, now she wants to make someone happy, as Ann (in-engine, ~52 s of its own time; 45 lines and choices;
+# February 14 evening with Ann as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^...Hi there! => Ann comes in through the front door.
+@Do you have a minute => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+@*sigh* => Morgana trots off across the floor; the picture goes dark.
+^All right, time for part two => Ann and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@So, can I sit next to you => Ann sits down beside him on the booth seat.
+^Take a wild guess. => She leans her head on his shoulder.

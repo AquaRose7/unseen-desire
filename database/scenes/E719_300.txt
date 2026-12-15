@@ -1,0 +1,4 @@
+# E719_300 - by the Shibuya station entrance: Yoshida catches him to give his speech schedule (in-engine, ~7 s of its own time; 7
+# lines and a choice; CORP019: his parting scene when the next rank is not ready yet). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 At the station entrance by the Teikyu sign, [{player}|the boy] walks off through the commuters; Yoshida, in his green sash, hurries after him.

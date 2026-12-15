@@ -1,0 +1,7 @@
+# E433_001 - election night: on the giant screen in Shibuya, Shido's victory speech turns into a confession (in-engine, ~16 s of its own
+# time; 16 lines; December 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:01.5 Under a dark sky, a crowd looks up at a giant screen on a glass tower: Shido on stage at his victory party.
+^That is exactly why... I cannot forgive => On stage before a wall of candidates' names and red rosettes, Shido grips the microphone, his aides around him.
+@I request that I be judged at once => Back to the crowd, seen from behind, looking up at the screen.
+@This can't be true! Shido-san => The screen cuts to plain blue, with a line of Japanese text.

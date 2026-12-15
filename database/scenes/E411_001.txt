@@ -1,0 +1,7 @@
+# E411_001 - Shido's Palace, a stateroom: Oracle goes in alone to the IT president; he made the fake Medjed (in-engine, ~32 s of its own
+# time; 66 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.4 Outside a stateroom door the team stands in thief outfits, peering in at a luxurious room.
+@Just yell if things get dangerous => Inside the dim stateroom of leather chairs and lamps, a man in glasses and a dark jacket stands by a big desk with his staff; Oracle walks in.
+^Huh!? Is that your laptop => Oracle sits in a leather chair at the desk, a glowing green laptop open in front of her.
+@G-Guys => The team bursts in round the desk; the room flashes red.

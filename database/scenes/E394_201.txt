@@ -1,0 +1,6 @@
+# E394_201 - the interrogation room door: Sae sends the guard away (in-engine, ~23 s of its own time; 19 lines; November 20). Recorded
+# 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 At the end of the gray corridor, a uniformed guard stands at the interrogation room's door; Sae walks up to him.
+^Yes, the guard will be one of ours => A gray memory: Sae in the corridor, the phone in her hand.
+@Yes, the guard will be one of ours => Back in the corridor: Sae stands before the guard.
+@Trust nobody. Forget this ever happened => The guard hurries off down the corridor; Sae watches him go.

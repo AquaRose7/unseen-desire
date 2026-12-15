@@ -1,0 +1,5 @@
+# E119_001 - back in the real world: two police officers (in-engine, 19 s of its own time; 26 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The game calls them "Aggressive Officer" and "Timid Officer".
+# He is "Sakamoto": the game's label for him until the rooftop, E124_001 (Haru, 2026-10-26).
+^Are you students of Shujin => Two police officers walk up, one wheeling a bicycle.
+0:01.2 On the street, Sakamoto doubles over as people walk past.

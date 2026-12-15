@@ -1,0 +1,3 @@
+# E481_025 - the notice of a school assembly during exam week (in-engine, 4.9 s of its own time; 5 lines; May 11, morning).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^A school assembly? During exam week => In a school hallway, students crowd around a notice board; [{player}|the boy] stands at the back, his bag on his shoulder.

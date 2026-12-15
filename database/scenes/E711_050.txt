@@ -1,0 +1,4 @@
+# E711_050 - the Velvet Room: the handwriting on the task list seems familiar to both wardens; Justine finds Caroline's own
+# practice notes; they grant Special Treatment (in-engine, ~23 s of its own time; 50 lines and choices; CORP011, Strength rank
+# 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^You know, I never thought you'd keep at this => The Velvet Room: [{player}|the boy], in his striped prison clothes, sits on his cell's floor; the twin wardens stand outside the bars.

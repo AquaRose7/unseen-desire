@@ -1,0 +1,10 @@
+# E266_002 - the attic, after Kaneshiro's Treasure: a golden attaché case with a rotary lock - Makoto memorized the combination
+# from watching him; thirty stacks of a million yen... "Children's Bank" play money, Kaneshiro's act of seeming tough; Ann's "we
+# totes busted this case" sets Makoto laughing; the case at least will sell; Morgana's lost memories; and the "criminal" using
+# the Metaverse Kaneshiro mentioned - for now, lay low (in-engine, ~38 s of its own time; 49 lines). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^This place is oddly calming => Leblanc's attic: the thieves gather around the table, a golden attaché case on it; Yusuke kneels before the case's lock.
+@A rotary lock, hm => Makoto walks to the table and bends over the case beside Yusuke.
+^How much is this => The case stands open, packed with stacks of banknotes.
+^Children's Bank => One bill, up close: a hundred-million note printed "Children's Bank", a cartoon face on it.
+0:15.2 Makoto lifts the case's lid.

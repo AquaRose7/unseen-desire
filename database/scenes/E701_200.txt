@@ -1,0 +1,13 @@
+# E701_200 - the third semester, the attic at night: Morgana, ashamed he fell for Maruki's reality, promises to stand on his own
+# four feet and protect him; his Persona changes (in-engine, ~49 s of its own time; 36 lines and choices; CORP001, Magician, the
+# third semester's scene). Recorded 2026-10-23 night (frida\scene_capture.py). The new Persona is named by the game's own line
+# after it. The first line is only "......", so the opening cue is timed. "^fragment => text" = said BEFORE that line. Cue
+# times: the scene's own clock.
+0:00.5 The dark attic at night: [{player}|the boy] lies in bed; Morgana, curled up at the foot of it, lifts his head.
+^I was just... remembering what happened that night => [{player}|the boy], in a dark T-shirt, sits up on the edge of the bed; Morgana sits beside him.
+0:16.8 Close on Morgana, sitting on the bed in the dark.
+0:18.4 Morgana sits on the bed, his eyes closed, as blue sparks swirl up around him.
+0:22.2 In blue space: Mercurius, his winged Persona with a long lance, and beside it the dark caped figure of Zorro.
+0:29.5 A whirl of blue light, then a burst of white.
+0:35.9 A new figure rises: a masked swordsman in a long white coat with a blue rose at his chest, a rapier in his hand.
+0:41.0 A white flash; back in the attic, Morgana sits beside [{player}|the boy] on the bed, a blue glow about him.

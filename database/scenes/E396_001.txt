@@ -1,0 +1,5 @@
+# E396_001 - a recollection: the TV station hallway on the social studies trip; Akechi's slip about the pancakes (in-engine, ~4 s of its
+# own time; 4 lines; November 21, remembering April). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 A gray memory turning to color: a TV station hallway, Ann, Ryuji and [{player}|the boy] in summer uniforms.
+^Oh, am I mistaken => Akechi, in his school blazer, a briefcase in hand, has walked up behind them.

@@ -1,0 +1,11 @@
+# F156_007 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Okumura's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D159_09_arm_console_01
+^It appears to have broken => The robotic arm's long mechanical boom lies stretched out across the factory, stopped dead.
+
+# The blocks below are written from the LIVE replays (2026-11-29).
+
+== D05_02_e341_063
+^We almost got crushed => A wall of dark crates laced with glowing blue lines lies heaped across the way, dropped by a broken robotic arm.

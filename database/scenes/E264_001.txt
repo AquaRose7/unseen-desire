@@ -1,0 +1,6 @@
+# E264_001 - Kaneshiro's Palace, the vault: a giant safe that wasn't there before; Shadow Kaneshiro welcomes them to his "private
+# city bank", preaches that the strong devour the weak - he crawled out of the dregs himself - and calls them fools to be squeezed
+# for every penny (in-engine, ~12 s of its own time; 29 lines; before the boss battle). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^What the hell => An enormous round vault door fills the wall; the thieves stare up at it.
+^Greetings. Welcome to my private city bank => Before the vault door Shadow Kaneshiro stands in a white suit, a short, heavy man with a thin mustache and yellow eyes, his men in suits and loud shirts beside him; banknotes drift down around them.

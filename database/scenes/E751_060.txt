@@ -1,0 +1,7 @@
+# E751_060 - Christmas Eve on the third-semester path with Kawakami, part 1 of 3 (then E751_063, E751_065): a dinner she'll pay for
+# as the working adult; holding hands is out - someone might see a teacher and her student - but his puppy-dog eyes win "just for
+# a little bit" (in-engine, ~13 s of its own time; 16 lines and two choices; December 24 evening with Kawakami as his lover;
+# RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Oh, there you are! It gets so crowded => Christmas Eve night in Shibuya: Kawakami, in a yellow cardigan and denim skirt, meets [{player}|the boy], in a leather jacket, on the station square.
+^By the way, are you hungry => The square fills with the Christmas Eve crowd around them.
+^we can't let anyone see us => She takes his hand.

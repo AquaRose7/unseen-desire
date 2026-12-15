@@ -1,0 +1,4 @@
+# E738_003 - the last test of the exams at Shujin: he has stopped writing - Morgana warns it's a disaster unless he studies
+# regularly (in-engine, ~4 s of its own time; 4 lines; count 112 reset). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^This is the final test => A classroom during the exam: [{player}|the boy] sits at a desk, a teacher at the front.

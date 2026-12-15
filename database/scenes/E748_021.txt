@@ -1,0 +1,4 @@
+# E748_021 - the school festival's after-party with Ann, part 2 of 2: so embarrassing - he spoke up to help her; a dependable guy, they'd be good together... too heavy; Ann Cream Puffs for him (in-engine, ~15 s of its own time; 23 lines and choices; after
+# E748_020). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^It's finally over => The school rooftop at dusk, the garden beds beside them: Ann and [{player}|the boy] stand alone.
+@Wanna head home together? => A gray picture of a crowded train car.

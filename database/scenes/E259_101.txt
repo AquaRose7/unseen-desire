@@ -1,0 +1,4 @@
+# E259_101 - Kaneshiro's Palace, the first visit with Makoto: her code name, Queen (in-engine, ~23 s of its own time; 33 lines
+# and a choice; FINI_001_006 GOTO_DUNGEON, the first trip in after her awakening). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 At the foot of a stone stairway in the Palace, lit by warm windows above, the thieves gather around Makoto in her new outfit: a black biker suit with spiked shoulder pads, a metal mask over her eyes.

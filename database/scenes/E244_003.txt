@@ -1,0 +1,4 @@
+# E244_003 - the student council room: Iida, a mafia victim, begs Makoto for help (in-engine, ~5 s of its own time; 11 lines;
+# June 18). Recorded 2026-10-20 night (frida\scene_capture.py). Iida is named by the game's speaker plate. "^fragment => text" =
+# said BEFORE that line.
+^Aren't you going to help me => In the student council room by the windows, Makoto stands with her arms crossed; a dark-haired boy in uniform faces her, his back to the view.

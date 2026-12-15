@@ -1,0 +1,6 @@
+# E377_001 - the attic at night: Morgana asks Futaba to look into Sae (in-engine, ~13 s of its own time; 16 lines with a choice;
+# October 28). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it.
+0:01.0 The attic at night: Futaba kneels on the floor by the table, Morgana on the table beside her; [{player}|the boy] stands facing them.
+^Oww! => Futaba tugs Morgana's tail.
+@There's something else we want you => Morgana whispers to Futaba; the room fades to white.

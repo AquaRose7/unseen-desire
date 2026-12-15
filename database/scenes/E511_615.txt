@@ -1,0 +1,8 @@
+# E511_615 - after the battle, on the Palace's wreckage: Maruki has lost - this place is done for, and the reality he dreamed of;
+# he asks the boy to help him kill every last regret; no Personas left - a fistfight (in-engine, ~33 s of its own time; 14 lines
+# and a choice). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line.
+0:00.6 High above the city at night, on a floating shard of glass, Joker drops down and lands on one knee.
+^Sorry to cut your flight short => Facing him across the glittering shards, Dr. Maruki stands in his long cape, a staff in his hand.
+0:09.5 The glass shatters into flying shards; Maruki, his cape spread, recedes among them.
+0:23.3 Light swirls around Maruki; his cape and staff dissolve, and he stands in his plain white coat.

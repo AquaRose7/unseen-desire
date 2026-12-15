@@ -1,0 +1,15 @@
+# E709_101 - Futaba, Hermit at MAX rank, as his girlfriend, in her tidied room: she went to Akihabara alone and calls the list
+# complete; she says he gave her her life back; her Persona changes; for her reward she wants the right never to leave him,
+# and holds him, crying (in-engine, ~70 s of its own time; 92 lines and choices; CORP009, the last rank, the lover's version).
+# Recorded 2026-10-23 night (frida\scene_capture.py). The Confidant card is read by the mod's own reader; the new Persona is
+# named by the game's own line after it. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the scene's own
+# clock.
+^Th-This can't be helped => Futaba's room, tidied now, a starry blue curtain over the window and shelves of figures: Futaba, in her headphones, sits curled at one end of her bed, [{player}|the boy] at the other.
+^Phew... => Futaba has scooted over and leans against his side.
+0:28.9 Futaba sits with her eyes closed as blue sparks swirl up around her.
+0:32.9 In blue space: Necronomicon, her saucer-shaped Persona, in a storm of blue light.
+0:36.1 A burst of white light.
+0:39.0 A new figure rises: a huge black sphere laced with glowing red, blue and yellow circuit lines, ringed in red flame.
+@I want the right to not have to leave you => They both stand; Futaba turns her back to him.
+@R-Really...? => Futaba turns around and throws her arms around him.
+0:47.8 A white flash; back in her room, Futaba sits beside [{player}|the boy] on the bed.

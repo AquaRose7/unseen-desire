@@ -1,0 +1,6 @@
+# E817_091 - Nakamise Street in Asakusa with Futaba, the first visit: the crowd makes her want her futon, but it's training; the
+# many foreigners excite her, she sends him ahead to push through, and gives him an "I HEART TOKYO" shirt to wear next time
+# (in-engine, ~8 s of its own time; 15 lines and a choice; a Confidant hangout spot, CORP009). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^There are... so many people => Asakusa's Nakamise Street: a lane of souvenir stalls under red lanterns and bright signs, a temple gate at its far end; Futaba and [{player}|the boy] stand at the edge of a thick crowd.
+^Snrk... It says => Futaba comes back to him through the crowd.

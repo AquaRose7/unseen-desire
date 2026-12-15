@@ -1,0 +1,7 @@
+# E490_010 - Kamoshida's castle, a memory door: a TV studio in shades of gray, where a young Kamoshida, the volleyball captain, is
+# interviewed (in-engine, ~23 s of its own time; 65 lines; FDOOR151_006, the first of the castle's memory rooms). Recorded
+# 2026-10-22 night (frida\scene_capture.py; played out of order its lines came in Japanese, so its cues are timed, not anchored).
+# Cue times: the scene's own clock.
+0:00.6 Everything has gone gray: the thieves stand among rows of folding chairs, a silent studio audience seated all around them.
+0:07.3 On a gray stage of checkered floor and star-shaped lights, a host in a pale suit and a woman sit on a couch beside a young Kamoshida in a white shirt.
+0:19.4 Back among the gray audience, the thieves look at one another.

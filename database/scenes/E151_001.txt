@@ -1,0 +1,9 @@
+# E151_001 - the PE faculty office: expelled (in-engine, 38 s of its own time; 47 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py). The choices are the game's.
+^...Huh => A cluttered faculty office: Kamoshida turns from his desk as Ryuji storms in, [{player}|the boy] and Mishima behind him.
+^That is enough => Ryuji kicks a box aside.
+^Basically, you're simply making => Kamoshida gets up from his desk and folds his arms.
+^poor girl => Kamoshida shrugs with a hand on his brow, smirking.
+^Why're you stoppin' me => [{player}|The boy] holds Ryuji back by the arm.
+@He told me to do it => Mishima sinks to his knees on the floor.
+^go ahead and try => Kamoshida turns back to his desk; Ryuji and [{player}|the boy] head out, Mishima still on the floor.

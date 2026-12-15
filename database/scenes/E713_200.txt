@@ -1,0 +1,5 @@
+# E713_200 - Takemi's clinic, a quiz: since he says he studies for entrance exams, she quizzes him instead of a trial, and his
+# answer keeps her trust (in-engine, ~7 s of its own time; 7 lines and a choice; CORP013, a visit that keeps her rank).
+# Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^How's your preparation for your entrance exams => The exam room: [{player}|the boy] sits on the exam bed; Takemi, in her white coat, sits at her desk with her legs crossed.
+@I was somehow able to maintain her trust! => A gray picture of people walking.

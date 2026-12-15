@@ -1,0 +1,10 @@
+# E345_001 - Okumura's Palace after the boss: his confession, the Treasure, the escape; a figure stands over him (in-engine, ~57 s of its
+# own time; 30 lines; the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it. The figure is labelled "Mysterious Figure": a dark silhouette, no name.
+0:01.2 From above: the team surrounds Shadow Okumura, slumped on the floor in his cape.
+@Look! Up there => The machine in the ceiling glows; the Treasure sparkles down to the team, gathered in a line, Mona among them.
+@Panther => The team turns and runs, Panther dashing past in a streak of pink.
+^Only you can follow through => Noir stands alone beside her kneeling father.
+0:35.1 She turns and walks away; Shadow Okumura stays on his knees, then pitches forward onto the floor.
+0:48.5 In the empty hangar, a dark figure walks up and stands over Shadow Okumura's body.
+@*chuckle* => The body dissolves into black flakes; the figure stands alone.

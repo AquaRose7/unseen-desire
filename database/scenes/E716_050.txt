@@ -1,0 +1,4 @@
+# E716_050 - a bench in the arcade's dim corner: Shinya blames Takekuma's "cheat armor", says his mother only said "Okay" to his
+# loss, that the weak get preyed on, and calls him a big brother (in-engine, ~17 s of its own time; 44 lines and choices;
+# CORP016, Tower rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I can't stop thinking about my battle => The arcade's dim corner by the vending machine: Shinya, in his red cap, and [{player}|the boy] sit side by side on a black bench, a bag at his feet.

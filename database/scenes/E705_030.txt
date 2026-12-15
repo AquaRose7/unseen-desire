@@ -1,0 +1,6 @@
+# E705_030 - Leblanc after hours: Sojiro's lesson on the grind, then a phone call he takes coldly and leaves for (in-engine,
+# ~22 s of its own time; 25 lines and choices; CORP005, Hierophant rank 3). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^All right, that's it for tomorrow's curry => Leblanc, empty: behind the counter Sojiro, in his apron, stirs the curry pot; [{player}|the boy] comes in to join him.
+^Now then... there are three factors => [{player}|the boy], in a green apron, stands at the counter beside Sojiro, the coffee siphons before them.
+@Who could this be => Sojiro takes out his phone.

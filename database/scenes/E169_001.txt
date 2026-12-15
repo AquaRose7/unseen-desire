@@ -1,0 +1,7 @@
+# E169_001 - the deadline missed: arrested at Leblanc (in-engine, 15 s of its own time; 14 lines; a BAD END — it plays only when
+# the Palace is not cleared in time, then E170_001). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The
+# men are "Man in a Suit" and a police officer; the choice is the game's.
+@Coffee good for you => Sojiro sets a cup in front of him.
+^That is your name => A man in a dark suit stands by the door with a police officer.
+^coming with us => [{player}|The boy] slumps over the counter, head down, the two men standing over him.
+0:00.7 A hazy memory: [{player}|the boy] sits slumped at Leblanc's counter while Sojiro makes coffee behind it.

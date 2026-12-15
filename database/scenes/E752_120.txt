@@ -1,0 +1,13 @@
+# E752_120 - Valentine's Day on the third-semester path with Sumire, at Leblanc: stopping by after practice, she sees his face and
+# none of what she meant to say matters; her chocolate, handmade - she has a knack for baking; back in the real world; since
+# "that day" she lives for herself, as herself; he leaves soon, and wherever he is he'll hear about her; she finally understands
+# Kasumi - she performed best thinking of someone she loved (in-engine, ~48 s of its own time; 43 lines and choices; February 14
+# evening with Sumire as his lover; count 352 = 120; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). Out of order
+# the models wore the recording save's season clothes: not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^I didn't know you were still working => Sumire comes in through the front door.
+@Sorry for stopping by so late => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^That's considerate of him => Sumire and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@May I sit next to you => Sumire sits down beside him on the booth seat.
+^...I think you know what I mean. => She leans her head on his shoulder.

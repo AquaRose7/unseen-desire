@@ -1,0 +1,7 @@
+# E729_012 - Big Bang Burger with the twin wardens: he takes on the Big Bang Challenge for them (in-engine, ~36 s of its own time;
+# 68 lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^it is indeed shaped like a mysterious craft => A booth at Big Bang Burger: the twin wardens, Caroline and Justine, in their blue uniforms and caps, sit across the table from [{player}|the boy], a small burger tray between them.
+^Thank you for waiting => A waitress in a yellow jacket and star-print skirt sets down a towering stack of burgers before him.
+^this truly was too much for him => [{player}|The boy] slumps over the table.
+^Hey! Person => The twins wave the waitress over to the table.

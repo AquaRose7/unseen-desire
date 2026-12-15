@@ -1,0 +1,7 @@
+# E393_002 - the recollection: the PE faculty office at the festival, after Akechi's deal; Morgana: "We can't trust him" (in-engine, ~26 s
+# of its own time; 14 lines with choices; November 20, remembering October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+@...You realized it too, then => A white flash washes over the office.
+0:02.0 The cluttered PE faculty office: the team stands among the desks with Akechi; Morgana sits on a desk; then they file out, leaving [{player}|the boy] and Morgana.
+@It was your social studies trip => A gray memory: a TV station hallway, Akechi with Ann, Ryuji and [{player}|the boy].
+^There's no way that this is the first time => A white flash, and back in the office.

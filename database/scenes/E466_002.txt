@@ -1,0 +1,5 @@
+# E466_002 - the final Palace: a winged guardian blocks the way - it bears no malice, turn back to save your lives; Futaba scoffs
+# at its "mercy", and it resolves to punish them (in-engine, ~7 s of its own time; 8 lines; before a battle; the nameplate reads
+# "Declarer of Anguish"). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hold. => In a blaze of golden light, a winged figure with a halo descends before the thieves among the twisted spires.
+0:00.6 The thieves run across the orange plaza.

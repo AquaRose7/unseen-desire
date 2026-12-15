@@ -1,0 +1,5 @@
+# E286_001 - the Sakura house: Sojiro comes home and finds them (in-engine, ~25 s of its own time; ~30 lines; July). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^You? What're you doing in my house => In the dim hallway, Makoto kneels on the floor, clinging to [{player}|the boy]'s leg; Sojiro, in a light jacket, stands facing them.
+@Things happened... and => Ann, Ryuji and Yusuke come up the hallway behind them.
+@Let's talk at my shop. She'll hear us if we s => A gray picture of people walking.

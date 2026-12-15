@@ -1,0 +1,9 @@
+# MOV105 - the people's support (25 s; in-engine, the English version: it is in EN.CPK, its poll and comments in English). No
+# script plays it: most likely the Thieves Den theater's copy of the final battle's moment when the people believe again. The Thieves Den's theater
+# lists "Support for the Phantom Thieves continues to spread..." Written 2026-10-22 night from the movie's own frames
+# (tools\movie_sheets.py --shots; RE_FINDINGS section 77). No subtitle stream. Cue times: the movie's frame clock (frame / 29.97).
+0:00 On a red-lit street, a crowd of people raise their fists, mouths wide open.
+0:02 A fan site's poll appears: "Do the Phantom Thieves really exist?" Yes, 64 percent. A comment: "Do it, Phantom Thieves!"
+0:07.5 More people cheer as the bar climbs past 70, then 90 percent: "We believe in you", "Payback time!"
+0:16.5 From above, a sea of cheering people; the poll fills to 100 percent.
+0:20.5 The picture bursts into white light.

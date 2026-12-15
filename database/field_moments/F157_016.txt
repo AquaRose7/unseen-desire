@@ -1,0 +1,6 @@
+# F157_016 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Sae's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== f157_016_OTAKARA_LOOK
+^You curious about the Treasure => Above a pedestal among palm trees and tall windows floats the Treasure: a hazy cloud of white light with a shimmering rainbow edge.

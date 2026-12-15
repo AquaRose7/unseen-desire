@@ -1,0 +1,8 @@
+# E378_001 - the sidewalk outside the courthouse at sunset: Akechi joins the team, swaps contacts, the keyword "casino" (in-engine, ~50 s
+# of its own time; 42 lines with a choice; October 29). Recorded 2026-10-21 night (frida\scene_capture.py); the recording stops as the
+# Navigator starts. Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 At sunset on a sidewalk along a long, dark government building, the team and Akechi stand in a row by the railing, Morgana perched on a sign post.
+^Huh? What about my smartphone => Futaba has darted up to Akechi, staring at the phone in his hand.
+@She's praising you... I believe => A sweat drop appears over Akechi's head.
+@It must be a "casino" => Akechi turns to look at Makoto.
+@Welp, it's time we head in => The world ripples red around them.

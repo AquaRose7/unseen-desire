@@ -1,0 +1,8 @@
+# E511_290 - the third semester, Maruki's reality: Makoto and Sae out shopping, their father alive and honored; Makoto starts
+# to remember (in-engine, ~25 s of its own time; 42 lines and choices; FNPC001_002 npc_01030108_makoto, January 3-8).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 A station concourse in Shibuya by a big pillar marked "Inogami Line", stairs going up behind. Makoto, her bag on her shoulder, and Sae, in a long camel coat, stand talking with [{player}|the boy].
+^But... I'll be okay => A gray, flickering memory: Makoto alone on a sofa in a dim living room.
+@But... I'll be okay => Back in the station concourse.
+@I'll see you later => Makoto walks off; Sae lingers a moment by [{player}|the boy].
+@We'll chat again soon => Sae follows her sister, and he is left by the pillar.

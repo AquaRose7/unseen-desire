@@ -1,0 +1,5 @@
+# E762_700 - a training room (in-engine, ~9 s of its own time; 3 lines; a mini-game that wants live input - F8 stalls in it, so
+# only its opening was seen). Recorded 2026-10-23 (frida\scene_capture.py, frames 0 - 40). Described 2026-12-03 from those frames.
+# Cue times: the scene's own clock.
+0:00.6 A concrete-walled training room, racks of dumbbells along the wall, a red punching ball hanging: [{player}|the boy], shirtless, stands before a wooden training dummy, a blue helmet on its top.
+0:01.3 He strikes at it.

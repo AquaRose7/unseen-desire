@@ -1,0 +1,4 @@
+# E762_300 - meeting a friend at the movie theater; they arrive late but in time for the start (in-engine, ~6 s of its own time;
+# 1 line; its messages vary by who comes - F8 played Ryuji's "Shit, my bad! I was killin' time at the convenience store..."; the
+# cue names no one). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Outside the movie theater: a red carpet before a wall of film posters, [{player}|the boy] waiting on it as his friend hurries up.

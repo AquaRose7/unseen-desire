@@ -1,0 +1,6 @@
+# F154_003 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Kaneshiro's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D03_03_e259_045
+^Our path has been blocked => Across the passage at the top of the steps, bars of crackling blue electricity block the way.

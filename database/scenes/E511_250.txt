@@ -1,0 +1,15 @@
+# E511_250 - the attic, the night after: Akechi calls - her family thinks she is at "training camp", Maruki is changing reality;
+# he will investigate Maruki, the boy will try to wake the others; Morgana, human, dreams of a hot spring trip; the boy asks if he
+# is happy, and makes him remember - the Palace, Mementos, turning into a...; Morgana goes out to think (in-engine, ~25 s of its
+# own time; 42 lines). Out of order it hung at Akechi's January portrait (RE_FINDINGS section 80); recorded 2026-12-04 in a game
+# jumped to January 24 (F9 "confidant 35 10|bit 3186|bit 164|date 1 24 3"). Cue times: the scene's own clock.
+0:00.5 The attic: a red banner with the thieves' logo and the words "Take your heart" hangs above the sofa, where Morgana, now a young man, sits.
+0:02.0 [{player}|The boy] has come up the stairs; his phone buzzes.
+0:03.3 He takes the call, the phone at his ear.
+0:10.3 The picture flashes white.
+0:12.1 A question mark pops over Morgana.
+0:17.4 Another white flash.
+0:19.0 Morgana stands up from the sofa.
+0:20.4 He walks past [{player}|the boy] and down the stairs.
+0:23.2 [{player}|The boy] stands alone.
+0:24.4 The picture fades to black.

@@ -1,0 +1,6 @@
+# E116_020 - the cells of prisoners on the way out (in-engine, 576 frames = 19 s of its own time; 14 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py).
+@Hold on a sec => Sakamoto walks over to a cell.
+^I feel like I've seen what this dude => Through the bars of the cell: a battered student in a red tracksuit lies face down on the stone floor.
+@There! => An armored knight blocks the way ahead, by a crowned stone bust.
+0:17.9 The knight bursts into red ooze and becomes a winged fairy in a skimpy outfit.

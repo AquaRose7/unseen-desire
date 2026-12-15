@@ -1,0 +1,7 @@
+# E704_071 - a sushi restaurant with Kawanabe, a gallery manager whose foundation once backed Madarame: he offers to sell
+# Yusuke as a "tragic, handsome artist"; Yusuke refuses and is dared into the foundation's competition (in-engine, ~20 s of its
+# own time; 76 lines and choices; CORP004, Emperor rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^Come, I've ordered your portion as well => A dim sushi bar of dark wood and lit lanterns: Kawanabe, a gray-haired man in a suit, sits at the counter beside Yusuke and [{player}|the boy], plates of sushi before them.
+^Excuse me!? => Yusuke has jumped up from his seat and stands over Kawanabe.
+@You can have them send the bill => Kawanabe leaves.

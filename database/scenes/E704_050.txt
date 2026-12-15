@@ -1,0 +1,8 @@
+# E704_050 - a small church: Yusuke wants to paint anguish, the crucifixion, and has him pose arms raised by the altar; a
+# priest tells them the cross also means resurrection and forgiveness (in-engine, ~32 s of its own time; 61 lines and choices;
+# CORP004, Emperor rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^Our prior theme, love => A small church, candles and framed icons on the altar, a wooden confessional by the wall: Yusuke stands before the altar; [{player}|the boy] stands near him.
+^Like this! => Up on the altar step, [{player}|the boy] spreads his arms wide; Yusuke throws his own arms up beside him.
+^Wh-What are you children doing => A priest in a black cassock has come in behind them.
+^I bid you farewell => The priest has gone; Yusuke strikes a sweeping farewell pose by the altar.

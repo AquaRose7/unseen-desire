@@ -1,0 +1,4 @@
+# E711_090 - the Velvet Room: the wardens have talked at last; the arcana as the Fool's journey, a list written to be completed;
+# they may know whose voice Caroline heard but won't say yet (in-engine, ~14 s of its own time; 38 lines and choices; CORP011,
+# Strength rank 9). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Thinking back on our encounters here => The Velvet Room: [{player}|the boy], in his striped prison clothes, sits on his cell's floor; the twin wardens stand outside the bars.

@@ -1,0 +1,5 @@
+# E763_001 - Shujin's library: studying at a carrel while students whisper about him (in-engine, ~13 s of its own time; 9
+@Well, it's getting late. You should probably => A gray picture of a crowded train car.
+# lines and social-stat banners; FHIT_002_008 Main_StudyDesk_Chair, in April). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The school library: [{player}|the boy] sits at a desk in a row of carrels with yellow partitions, writing; Morgana sits on the next desk. Students whisper behind them.

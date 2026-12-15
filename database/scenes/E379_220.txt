@@ -1,0 +1,5 @@
+# E379_220 - Sae's Palace, a security room of monitors: Oracle registers the dropped member's cards (in-engine, ~27 s of its own time;
+# 21 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.5 A dim security room lined with monitors showing color bars and static: the team stands among the desks, Mona on the floor.
+0:16.4 Words flash up: "New Map!" over a map of the casino.
+0:23.6 Joker and the team move off between the desks.

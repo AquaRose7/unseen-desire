@@ -1,0 +1,10 @@
+# E726_032 - an outdoor café terrace: Akechi tries a popular cake; passersby recognize the Detective Prince, so the boy puts
+# his own glasses on him and ruffles his hair, and the fans decide it isn't him (in-engine, ~26 s of its own time; 44 lines
+# and choices; CORP008, Justice rank 3). Recorded 2026-10-23 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^The cake here's fairly popular => An outdoor café terrace above a flight of stone steps, crowds passing under lit shop fronts: Akechi, his white briefcase on the next chair, sits at a round table across from [{player}|the boy], plates of cake between them.
+^Hey, look! Isn't that him => Two young women on the street below point up at their table.
+@Huh? Hey, what are you => [{player}|The boy] stands over Akechi; the picture fades to black.
+^Oh, he's back. This time => Akechi sits again in the boy's glasses, his hair ruffled into a mess.
+^...I can't believe you actually did that => The two women have walked off.
+0:13.0 [{player}|The boy] gets up from his chair.

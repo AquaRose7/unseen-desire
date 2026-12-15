@@ -1,0 +1,4 @@
+# E881_203 - an evening in the attic: he sits on the bed with his phone (in-engine, 6.6 s of its own time; no lines; May 16,
+# night). Recorded 2026-10-20 night (frida\scene_capture.py).
+0:00.5 In the attic, [{player}|the boy] sits on the edge of his bed in his uniform, among stacked boxes and books.
+0:02.5 His phone buzzes beside him; he picks it up and looks at it.

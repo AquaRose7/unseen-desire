@@ -1,0 +1,14 @@
+# E102_001 - the prosecutor arrives and questions him (prologue). Follows the game's lines ("@fragment => text").
+# Names: the game names her itself ("Are you Prosecutor Sae Niijima?"), so she is named from that line on.
+# 2026-10-20: each line-bound one checked against the frames: "^" where it shows WITH its line, "@" after it.
+# Written 2026-10-18 night from burst frames; re-recorded 2026-10-19 by its own clock (33 s, 48 lines; her label is
+# "Businesswoman" until then): the walk and the room got timed cues where the picture shows them.
+0:00.6 High heels click down a gray corridor; a woman in black walks toward a guarded door.
+^this area's off => She stops before two detectives: long, wavy ash-gray hair, dark red eyes, a black suit over a black turtleneck, a bag on her shoulder, a cool, sharp stare.
+^Are you Prosecutor Sae Niijima => An older detective in a dark suit approaches her down the corridor; she stands her ground, arms crossed.
+@I won't be expecting much => Sae lowers her phone, frowning, a hand at her temple.
+@I understand => The detectives step aside. Sae walks past the uniformed guards into the room.
+0:17.2 A dim room with a long metal table: [{player}|the boy] slumps over it, handcuffed, head down; Sae sits across from him.
+^Those bastards => On the table lies a used syringe.
+^What was your objective => Sae leans forward on her elbows, watching him closely; he stays bowed over the table.
+0:29.8 He bows his head and presses a hand to his brow as the picture fades.

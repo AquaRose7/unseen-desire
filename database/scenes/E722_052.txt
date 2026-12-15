@@ -1,0 +1,10 @@
+# E722_052 - the batting cages: Kasumi wants to recover the fearless swing of her childhood; she misses every ball, tries
+# once more at his urging and hits one; Faith reaches its first-semester top rank (in-engine, ~33 s of its own time; 62 lines
+# and choices; CORP022, Faith rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^Probably didn't expect to be meeting me => The batting center's lobby, vending machines and posters along the wall: Kasumi, her red hair tied with a big red bow, and [{player}|the boy] stand inside the door.
+^Kasumi Yoshizawa! Here I go => In a green-netted cage, Kasumi steps up to the plate with a bat; [{player}|the boy] watches from behind the net.
+^Eep! => Black screen: the balls fly past her.
+^Senpai... => Kasumi stands at the plate again, the bat lowered.
+^Come on...! => Black screen as she swings.
+^I did it... => Kasumi has turned to [{player}|the boy] behind the net, her hand on her chest.

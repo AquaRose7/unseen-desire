@@ -1,0 +1,6 @@
+# E702_205 - the third semester, on the way to school: Makoto catches up with him in a side street and asks to talk (in-engine,
+# ~7 s of its own time; 6 lines and a choice; CORP002, before E702_200). Recorded 2026-10-23 night (frida\scene_capture.py).
+# Her first line holds the player's name, so the opening cue is timed (the scene's own clock); "@fragment => text" = said
+# AFTER that line.
+0:00.5 A gray side street of vending machines and a hedge: [{player}|the boy], in a winter coat and a blue scarf, walks along; Makoto, in a dark coat, comes up behind him.
+@Then let's keep moving for now => They walk off together.

@@ -1,0 +1,9 @@
+# B0359 - Maruki and Adam Kadmon (encounter 857): event script 0x359. Written 2026-11-30 from its cutscenes played by a test script in the
+# real battle (battle_live\0359_<n>). Named as the battle's own lines name them.
+
+== BTL_0359_BTLSTART
+^I refuse to let it end like this => On a rooftop among glowing towers under a swirling purple sky, Maruki stands in his white cape before a towering golden machine-like giant, its chest lit with rings of glowing teal.
+^Adam Kadmon! Guide us all => Maruki flings out his arm, his cape sweeping, as the golden giant looms behind him.
+
+== BTL_0359_EVENT0
+^And my reality is right before my eyes => Maruki staggers, his white cape whipping around him.

@@ -1,0 +1,5 @@
+# E485_280 - Kasumi greets him at the school entrance after Shido's change of heart (in-engine, ~13 s of its own time; 12 lines and one
+# choice; December 20; her story, a calendar "if"). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+^But, I suppose we ought to deal with exams first => A sweat drop appears over Kasumi's head.
+0:01.4 Shujin's entrance hall by the shoe lockers: [{player}|the boy] walks in, and Kasumi turns to him.

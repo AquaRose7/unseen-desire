@@ -1,0 +1,6 @@
+# E717_030 - the Kanda church: a pushy fan pesters Hifumi; then over shogi she speaks of her "Venus of Shogi" photoshoot and her
+# overzealous mother, who set it up (in-engine, ~19 s of its own time; 50 lines and choices; CORP017, Star rank 3). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Thank you for shaking my hand => The Kanda church: [{player}|the boy] comes up the aisle; by a pew near the altar, a young man in a dark jacket stands over Hifumi.
+^Oh... good evening => The fan gone, Hifumi and [{player}|the boy] sit at either end of a pew by the stained glass, a shogi board between them.
+@Are you ready...? => The picture fades to black.

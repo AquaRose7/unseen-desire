@@ -1,0 +1,5 @@
+# E718_030 - a Shibuya street by a row of vending machines: Mishima set up a meet-up with two "Phangirls" from the Phan-Site,
+# who cancel by phone (in-engine, ~31 s of its own time; 47 lines and choices; CORP018, Moon rank 3). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Oh, I forgot to mention => A busy Shibuya street lined with blue vending machines, a lit sign beside them: Mishima and [{player}|the boy] stand waiting as people pass.
+@It's way past our meeting time => Mishima lifts his phone to his ear.

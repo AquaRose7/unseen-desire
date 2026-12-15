@@ -1,0 +1,6 @@
+# F153_006 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Madarame's Palace: written 2026-11-28 late night from the game's own shots, each scene replayed live (scene_live.py:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D02_e210_142
+^What a giant painting => The group stands small beneath an enormous gold-framed painting of bamboo that fills the wall.

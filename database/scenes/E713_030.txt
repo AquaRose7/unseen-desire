@@ -1,0 +1,6 @@
+# E713_030 - Takemi's clinic: another dose, checked by her; an ambulance calls her by mistake and hangs up on her name; she
+# tells him she's called the Plague over a medical error (in-engine, ~36 s of its own time; 44 lines and choices; CORP013,
+# Death rank 3). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Here you go... The effects should be instant => The exam room: [{player}|the boy] sits on the stool by the desk, a small bottle in hand; Takemi, in her white coat, sits beside him in her chair, legs crossed.
+@Once I compile all the data => Takemi turns to her computer; a phone rings, and she lifts the receiver.
+^Hello, Dr. Takemi's Clinic => The phone rings again; Takemi answers it.

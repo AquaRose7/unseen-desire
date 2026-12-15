@@ -1,0 +1,7 @@
+# E482_040 - at the station gates: whispering first-years, her father's call (in-engine, 19 s of its own time; ~20 lines with
+# choices; June 6 — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@"
+# = after it.
+^I'll be fine from here out => In the station concourse by the ticket gates, Kasumi turns to [{player}|the boy].
+^Hey, isn't that Yoshizawa => Two first-years by the ticket office look over at them, whispering.
+@But I just don't like getting special treatment => Kasumi's phone rings; she takes it out.
+@Excuse me! => Kasumi bows and hurries off through the ticket gates. A gray picture of people walking.

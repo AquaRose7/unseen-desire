@@ -1,0 +1,25 @@
+# MOV018 - a day at the beach (100 s; August 29). Written 2026-10-20 night from the movie's own frames (tools\movie_sheets.py
+# --shots; the USM decrypted offline, RE_FINDINGS section 77). VOICED with no subtitle stream: short lines at the shot changes.
+# Everyone here is already named by the story. [named|unnamed] = once the player has named the protagonist | before. Cue times:
+# the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (0:38 - 0:44 twice a second at a larger size: Ann's arm around Ryuji), beside its spoken lines (tools\movie_subs.py).
+0:02 A bright summer sky over the sea; a crowded beach of colorful umbrellas and tents.
+0:07 Under a beach-house awning sit Yusuke in a white hoodie, [{player}|the boy] in swim trunks with a can of soda, and Ryuji with an ice pop in his mouth.
+0:13.4 [{player}|The boy] holds his cold can to his head, and Yusuke presses a cold glass against it too.
+0:15 Ryuji leans on a chair back, sucking his ice pop, bored.
+0:19.5 Ann steps out in a bright flowered bikini, a pink float under her arm; she tugs at her bikini, glancing down shyly, then looks up.
+0:26.3 The boys turn to look as Ann and Makoto walk up, Makoto in a white frilled swimsuit with a blue beach bag.
+0:31.8 Ryuji stares, the ice pop stick still in his mouth, then grins wide, his hands raised, fingers wriggling.
+0:35 Ann waves and points at the boys, laughing; Makoto stands beside her.
+0:38.3 Ann throws an arm around Ryuji's shoulders and leans her head against him, laughing, her other hand on his arm; he stands stiff, wide-eyed, the ice pop stick still in his mouth. Makoto turns with a smile.
+0:44.8 Sandaled feet step out of the beach house's shade onto the sand.
+0:48 The boys and Ann watch, waiting.
+0:50 Close on the feet in orange flip-flops, shuffling at the doorway, then stepping out into the sun.
+1:01.7 Futaba comes out in a yellow frilled swimsuit, a towel wrapped round her head, waving her hands.
+1:05 Ryuji gapes; [{player}|the boy] and Yusuke stare blankly; Ann closes her eyes.
+1:08.6 The whole group stands on the sand: Futaba, still in her towel, waves at them all.
+1:16.3 Makoto pulls the towel off Futaba's head; her long orange hair falls loose.
+1:19.5 Yusuke frames her with his fingers like a painter; [{player}|the boy] smiles.
+1:22 Makoto smooths Futaba's hair; Futaba, in her round glasses, squeezes her eyes shut, then glances around at the others.
+1:31 [{player}|The boy] smiles at her.
+1:34 Futaba looks back at him, then slowly smiles.

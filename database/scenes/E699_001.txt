@@ -1,0 +1,4 @@
+# E699_001 - a seat on the morning train, before reading a book (in-engine, ~7 s of its own time; 2 lines; a calendar "if":
+# sdl_Coop_Train_Book / sdl_read_book_in_train, when a book is on hand). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^We were able to grab a seat => A packed commuter train rattles along; [{player}|the boy] has a seat among the standing passengers.

@@ -1,0 +1,7 @@
+# E729_050 - the Akihabara maid café with the twin wardens, who take it for a slave camp (in-engine, ~23 s of its own time; 68
+# lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night (frida\scene_capture.py). The maid
+# is named by her own label (Clara). "^fragment => text" = said BEFORE that line, "@" after it.
+^So this is a slave camp => A pink maid café of checkered floors and frilled posters: the twin wardens and [{player}|the boy] sit at a round orange table among the customers.
+^Welcome home, Master => A maid with curly brown hair, in a black dress and white apron, bounces up to their table.
+^Oh no! I messed it up => The maid sets a plate of omelette rice before the twins.
+^But the only thing that matters to YOU => The maid has gone; the twins sit before the omelette rice.

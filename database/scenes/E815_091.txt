@@ -1,0 +1,6 @@
+# E815_091 - Inokashira Park with Futaba, the first visit: Kichijoji's crowds wore her out, but she's no shut-in now; her last
+# park visit was with her mom and Sojiro, and her mom's lesson - discoveries are everywhere - makes going out fun again (in-engine,
+# ~7 s of its own time; 11 lines and a choice; a Confidant hangout spot, CORP009). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^There're way too many people in Kichijoji => Inokashira Park: a path among tall trees beside the pond, a low log fence along the water; Futaba and [{player}|the boy] stand by the fence.
+@Nature power maximum! Welp, let's go home. => A gray picture of a crowded train car.

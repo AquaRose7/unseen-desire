@@ -1,0 +1,6 @@
+# E297_001 - Futaba's pyramid: a door taped over with CAUTION and a "PRIVATE, DO NOT ENTER" sign; her Shadow says the real Futaba
+# must let them in (in-engine, ~16 s of its own time; 41 lines and a choice; FHIT_155_002, the sealed Pharaoh's Chamber). Recorded
+# 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hey, this ain't openin' => Before a glowing green door crossed with yellow CAUTION tape and a sign reading "PRIVATE, DO NOT ENTER", the thieves stand puzzled, Mona among them.
+^surprised that you made it this far => Futaba's Shadow, in her pale gown, stands on the stone walkway behind them.
+^But I remember Boss saying => The Shadow is gone; the thieves gather before the door again.

@@ -1,0 +1,4 @@
+# E407_200 - Shido's Palace, the ship's grand hall: a red-carpeted staircase between giant statues, masked guests everywhere (in-engine,
+# ~13 s of its own time; 6 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.4 A vast, gilded hall: a red-carpeted staircase climbs between the legs of two giant golden statues in suits, posters on the walls; masked guests in suits and party dresses mingle below.
+0:06.8 The team walks onto the hall's checkered floor, a large red character painted on the carpet.

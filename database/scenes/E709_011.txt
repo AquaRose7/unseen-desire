@@ -1,0 +1,3 @@
+# E709_011 - Leblanc in the evening: Sojiro hears Futaba went to Akihabara (in-engine, ~4 s of its own time; 10 lines; August
+# 31). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Back in Leblanc: Sojiro, in his pink shirt, stands by the counter as Futaba and [{player}|the boy] come in.

@@ -1,0 +1,8 @@
+# E729_090 - Leblanc with the twin wardens: Sojiro's curry, then coffee they brew themselves (in-engine, ~50 s of its own time; 80
+# lines and choices; CORP011, the twins' last outing). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Hey, welcome back => [{player}|The boy] comes in with the twin wardens behind him.
+^Here you go => In a booth, the twins sit side by side across from [{player}|the boy], plates of curry before them; Sojiro stands by the table.
+^Why is everything on the godslayer's menu => [{player}|The boy], now in a green apron, stands by the booth; the twins sit before cups of coffee and their curry.
+0:00.6 Leblanc: Sojiro, in his apron, stands behind the counter.
+0:21.8 Sojiro leaves; the three are alone in the café.

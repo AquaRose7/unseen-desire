@@ -1,0 +1,6 @@
+# E812_021 - Tsukishima Monja with Makoto, the first visit: shocked that customers cook their own food, she orders one of
+# everything and finds monjayaki a whole new kind of fun, begging for one more try (in-engine, ~10 s of its own time; 16 lines
+# and a choice; a Confidant hangout spot, CORP002). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the
+# season, so they are not described. "^fragment => text" = said BEFORE that line.
+^so you cook it yourself => Tsukishima: a small monja restaurant, its wooden walls covered with handwritten menu slips; Makoto sits across a griddle table from [{player}|the boy], other diners at the next table.
+^I think I'm starting to learn => They sit at the table over the griddle.

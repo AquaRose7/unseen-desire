@@ -1,0 +1,7 @@
+# E343_101 - Okumura's Palace: the Treasure appears, the alarms sound, the launch sequence (in-engine, ~21 s of its own time; 13 lines;
+# the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+0:01.2 High above a vast hall, a glowing orb of light sparkles: the Treasure.
+@What!? => The lights turn orange; the team stands braced on the deck.
+@What in the world => Across the hall, a great machine looms up.
+@Hahahahahahaha => The team turns and runs.

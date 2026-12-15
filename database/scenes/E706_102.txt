@@ -1,0 +1,10 @@
+# E706_102 - Ann, Lovers at MAX rank, over dinner; her Persona changes (in-engine, ~38 s of its own time; 29 lines and choices;
+# CORP006, the friendship version of her last rank). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is
+# read by the mod's own reader; the Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that
+# line. Cue times: the scene's own clock.
+^Ann seems to be thinking => In a dim restaurant of dark wood and warm lamps, Ann sits across a small table from [{player}|the boy], plates of food between them.
+0:12.1 White light; in blue space, a woman in red with a whip, a figure kneeling at her feet, hearts of red light around her.
+0:16.9 She bursts apart in a flash of light.
+0:20.6 A new figure rises: a tall horned woman in black and red with spiked balls on chains, her face a red-and-black mask.
+0:28.9 A white flash; back at the table, Ann sits across from him.
+0:36.0 The picture fades to black.

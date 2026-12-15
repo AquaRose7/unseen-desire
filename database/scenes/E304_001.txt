@@ -1,0 +1,6 @@
+# E304_001 - back from Futaba's collapsing Palace: the thieves lie in a heap in the back street by Sojiro's house - Ann tangled up
+# with someone; Sojiro hears the noise and comes out; where's Futaba? Makoto covers - coffee at Leblanc! - and sends the others
+# along while she stays: "Let's go see Futaba" (in-engine, ~18 s of its own time; 18 lines). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hey... You guys still alive => A narrow back street at dusk by traffic cones: the thieves lie sprawled on the asphalt, Morgana among them.
+^What was that sound => Sojiro walks up the street toward them.

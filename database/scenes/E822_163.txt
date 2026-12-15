@@ -1,0 +1,6 @@
+# E822_163 - Maihama Destinyland with Shinya: amazed that people come alone, he remembers touring arcades by himself when he
+# started Gun About; he's long wanted to come, wants to ride everything, and shares the kids' balloons he was given (in-engine,
+# ~8 s of its own time; 14 lines and a choice; a Confidant hangout spot, CORP016). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^people actually come here by themselves => Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Shinya and [{player}|the boy] stand in the plaza.
+^They gave me this => In the plaza before the castle.

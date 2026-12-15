@@ -1,0 +1,7 @@
+# E718_100 - Mishima, Moon at MAX rank, in the pond park: he understands now that heroes fight for others, and that he changed
+# his own heart; he will root for him whatever the world says (in-engine, ~23 s of its own time; 53 lines and choices;
+# CORP018, the last rank). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^You know, I've been thinking about what => The wooded slope above the pond: Mishima and [{player}|the boy] sit on the log fence.
+^You know... I've always wanted to change => Mishima stands up from the fence and looks out over the water.
+@I'll be rooting for you => Mishima holds out his hand; [{player}|the boy] gets up from the fence and they shake.

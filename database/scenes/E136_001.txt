@@ -1,0 +1,7 @@
+# E136_001 - Ann and Shiho by the vending machines; Kamoshida sends for Shiho (in-engine, 31 s of its own time; 27 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The boy is labelled "Well-Behaved Student".
+0:00.8 After school in the courtyard, Ann and Shiho sit on a bench by the vending machines; students in red tracksuits jog past behind them.
+0:07.4 Ann chatters away; Shiho sits hunched, rubbing her bandaged knee.
+@Good luck => Shiho walks off past the boy, head down.
+^Hang in there => Ann stands alone by the vending machines, watching her go.
+0:16.8 A boy in a beige sweater comes up to the bench.

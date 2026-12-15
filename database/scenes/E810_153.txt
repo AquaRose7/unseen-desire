@@ -1,0 +1,6 @@
+# E810_153 - Ginza Sushi Bar with Ohya: her bonus pays for the good sushi, as thanks for his tips; she takes some to go for
+# Lala-chan and gives him a Sushi Teacup, one of a matching pair (in-engine, ~10 s of its own time; 15 lines and a choice; a
+# Confidant hangout spot, CORP015). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not
+# described. "^fragment => text" = said BEFORE that line.
+^I just got my bonus => Ginza Sushi Bar: a dim wooden counter, lanterns glowing behind lattice windows; Ohya sits beside [{player}|the boy] at the counter, the chef in white working before them.
+^Wow, you ate a ton => The meal eaten, they sit at the counter.

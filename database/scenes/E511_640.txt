@@ -1,0 +1,5 @@
+# E511_640 - Maruki's Palace, after a fight: back to infiltrating - but Sumire, just awakened, stumbles; she insists she's fine;
+# Morgana and Makoto call a withdrawal for today; she'll keep up next time (in-engine, ~11 s of its own time; 16 lines).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@Yes, let's keep up the => Sumire falters; the others turn to her, startled.
+0:00.6 At the foot of a stair in a dark teal hall, the thieves gather.

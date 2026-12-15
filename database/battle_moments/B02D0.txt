@@ -1,0 +1,6 @@
+# B02D0 - the Takase couple's Shadows in Mementos (encounter 720): event script 0x2D0. Its cutscene numbers are set at run time: played
+# from its cutscene folder (folder_list.py) in the real battle (battle_live\02D0_<n>) and matched to their lines through the script
+# (scene_map.py: 101, the second line: the first is also a negotiation bark). Which Shadow is which is not shown: the line names neither.
+
+== BTL_02D0_BTLSTART
+^Take them down! => In a dim tunnel stand two Shadows: a tall figure in red with golden insect wings, a crown and a long sword, and a small glowing fairy in green.

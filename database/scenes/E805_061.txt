@@ -1,0 +1,5 @@
+# E805_061 - Harajuku's Takenoko Street with Ann, the first visit: her favorite shop is sold out; she enjoys people-watching with
+# him rather than alone, and is handed an idol poster she gives him (in-engine, ~10 s of its own time; 19 lines and a choice; a
+# Confidant hangout spot, CORP006). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so they are
+# not described. "^fragment => text" = said BEFORE that line.
+^There's a shop I like around here => Harajuku: the flower-topped arch of Takenoko Street, its colorful shop signs, shoppers streaming beneath; Ann stands with [{player}|the boy] at the entrance.

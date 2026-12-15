@@ -1,0 +1,4 @@
+# E704_090 - Mementos: on the tracks Fox wonders what his mother felt painting the "Sayuri", and resolves to paint hope over a
+# dark world (in-engine, ~10 s of its own time; 41 lines and choices; CORP004, Emperor rank 9). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^This place never fails to amaze me => The dark tracks of Mementos, red veins on the tunnel wall: Fox, in his white fox mask, and Joker stand on the rails, gazing down the passage.

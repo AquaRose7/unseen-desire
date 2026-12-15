@@ -1,0 +1,9 @@
+# E714_020 - the attic, Becky the maid: Kawakami cleans his room, dozes off exhausted on his bed, and takes a call demanding
+# more money; she warns him not to get involved with his teacher (in-engine, ~31 s of its own time; 54 lines and choices;
+# CORP014, Temperance rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^I love cleaning shabby => Leblanc's attic: Kawakami, in a black-and-white maid outfit and headdress, her hair in two long ponytails, sweeps the floor with a broom; [{player}|the boy] sits on the old sofa.
+@I'll go ahead and get this over with => The view cuts to another side of the attic; Kawakami stands holding the broom upright by a bucket.
+^*groan* I'm exhausted => Kawakami has flopped face down across his bed.
+^And before you know it, time's up => Kawakami is up again and stands by the bed.
+^...Hello! => She takes a call on her phone.

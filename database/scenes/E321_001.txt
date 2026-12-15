@@ -1,0 +1,8 @@
+# E321_001 - back at Leblanc after Hawaii: phantom thief goods on TV, Akechi softens; Futaba's analysis is done (in-engine, ~22 s of
+# its own time; 34 lines with choices; September 12). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 A little plane flies across a black screen. Then Leblanc: [{player}|the boy] comes in with his suitcase, a flower lei round his neck; Futaba sits in a booth, Morgana on a stool, Sojiro behind the counter, the TV on.
+^So, I've heard the surprisingly hot => On the TV: a red calling card, then a graph.
+^What do you think, Akechi-kun => On the TV, Akechi sits as a guest.
+^I finished the analysis => Sojiro has gone; Futaba stands by the counter beside Morgana.
+@Wanna meet now? => [{player}|The boy] nods off where he stands, a "Zzz" over his head.

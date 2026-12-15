@@ -1,0 +1,5 @@
+# E166_001 - the treasure room: a shapeless Treasure (in-engine, 19 s of its own time; 25 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice and the system notice are read by the game's / the mod's readers.
+^Whoa, what is this place => A vast vault heaped with gold coins, barrels and chests; a hazy ball of light floats high above the gold.
+@floating in the air => The four gather below it, gazing up at the shimmering glow.
+^send a calling card => Ryuji imagines it: a black-and-white card that reads Calling Card, with a crowned king beside it.

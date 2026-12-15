@@ -1,0 +1,9 @@
+# THE LEVERS' COLOURS: field stem, hit index, colour, the switch's flag - from the game's own scripts (database/tools/lever_colours.py)
+F156_005_00 26 blue 7994
+F156_005_00 27 blue 7994
+F156_005_00 28 blue 7994
+F156_005_00 29 yellow 7995
+F156_006_00 57 blue 7996
+F156_006_00 58 blue 7996
+F156_006_00 59 blue 7996
+F156_006_00 60 yellow 7997

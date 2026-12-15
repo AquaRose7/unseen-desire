@@ -1,0 +1,5 @@
+# E308_001 - Leblanc: the news that Medjed's site was hacked with the Phantom Thieves' mark (in-engine, ~25 s of its own time; ~35
+# lines; August). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^So you're finally up => In Leblanc, the friends sit round the booth table with glasses of water; [{player}|the boy] comes down the stairs, Sojiro behind the counter.
+^Late last night, it was discovered => On the TV a red calling-card mark fills the screen; the friends turn, startled.
+@It's about time my regulars show up anyway => After a fade, the friends are gone; two old regulars sit in a booth, and Sojiro stands at the counter.

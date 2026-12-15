@@ -1,0 +1,4 @@
+# E800_032 - Ogikubo's ramen shop with Haru, a later visit: they eat at the counter and she enjoys it (in-engine, ~6 s of its own
+# time; 3 lines; a Confidant hangout spot, CORP003, after E800_031). Recorded 2026-10-23 (frida\scene_capture.py). Its thought
+# lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 At the ramen shop's long red counter, Haru and [{player}|the boy] sit side by side over their bowls, other customers eating down the row.

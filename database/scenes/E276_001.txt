@@ -1,0 +1,3 @@
+# E276_001 - a crowded convenience store, sheltering from the rain (in-engine, ~12 s of its own time; ~15 lines; July 18, night).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Ack... We're just tryin' to get outta the rain => Inside a packed convenience store, the five stand between the shelves, Ann and Makoto in their wet yukata.

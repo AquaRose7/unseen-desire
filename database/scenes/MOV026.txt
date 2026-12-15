@@ -1,0 +1,44 @@
+# MOV026 - the sinking ship: the escape in the lifeboat, Ryuji stays behind (2 min 19 s; December, the escape from Shido's
+# Palace; played by the field's own script, not the calendar). Written 2026-10-21 night from the movie's own frames
+# (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the
+# shot changes. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py: "We're gonna die!" ... Ryuji's
+# "Here goes! Aaaaaaah!" and "Hraaaaagh!", "All right!", "RYUJI!" at 2:13.3 - Panther's cry is heard).
+0:01 In the ship's engine room, fire bursts through the machinery.
+0:02.6 Explosions rip through a grand dining hall; tables and teacups fly.
+0:05.1 On a deck lit orange by the fire, a bald man in a suit and a woman stagger along; seawater surges across the boards behind them.
+0:07.6 Night: the great ship lists in the sea, smoke pouring from the Diet Building on its deck.
+0:10.8 High on the tilted deck, the Phantom Thieves cling to the edge, looking down.
+0:13.2 Behind them: the dark water, far below; one of them points out across it.
+0:20.2 They gather at the rail.
+0:22.2 The ship burns and leans further.
+0:24.9 Seen from behind, the team stares at a lifeboat hanging from its crane.
+0:28.2 The ship's stern settles into the waves.
+0:30.7 Ann and Ryuji, side by side; Ryuji's eyes harden.
+0:38.9 Ryuji turns away from the others.
+0:42.1 Ryuji drops to a crouch on the tilted deck, then runs.
+0:48.6 He runs alone under a sky full of glittering stars.
+0:53.6 An explosion bursts behind him; he stumbles on the slope, gets up, and shouts.
+1:00.9 From above: the team on the deck, staring after him.
+1:03.2 The Phantom Thieves stand together, shocked; Ann cries out.
+1:06.2 Ryuji climbs a steep ladder through the smoke and fire.
+1:10.3 His gloved hand grabs the lever on the crane's control box, and he heaves on it.
+1:14.6 The others cheer, Ann and Joker throwing up their fists.
+1:16 The crane swings the lifeboat out over the water and lowers it.
+1:19 The team stands at the ship's edge as the boat reaches them, spray rising.
+1:23.2 Ryuji, hanging on to the crane high above, looks down at the sea.
+1:27.7 Futaba and Ann climb into the lifeboat.
+1:30.5 Ryuji winks, grins and gives a thumbs-up.
+1:33.5 In the boat the others look back at him.
+1:37.9 The little lifeboat drifts away from the huge sinking hull.
+1:39.9 In the boat, the team clings to the seats and stares up; Morgana among them.
+1:42.9 Ryuji hangs from the crane against the ship's side, alone, a faint smile on his face.
+1:46.9 Fire bursts up behind him and swallows the ship in a blaze.
+1:47.6 In the boat the team shields their faces from the blast.
+1:49.5 Ann lowers her arm from her mask, stunned.
+1:51.7 Explosions tear through the ship.
+1:54.7 Silhouetted against the flames, the team watches from the boat.
+1:59.4 They lean over the side, staring down.
+2:05.4 Close on Panther, the wind in her hair, staring at the burning ship.
+2:12.6 Panther throws her head back, crying out; then her teeth clench.
+2:15.2 Flames rise from the water where the ship was.

@@ -1,0 +1,6 @@
+# E705_101 - Sojiro, Hierophant at MAX rank: in a quiet church on the anniversary of Wakaba's death, with Futaba; the uncle has
+# withdrawn his report, and Sojiro calls him family too (in-engine, ~24 s of its own time; 46 lines and choices; CORP005, the
+# last rank). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^I always think about Wakaba => A small church, candles on the altar, framed icons along the wall, a wooden confessional by the door: Sojiro stands before the altar with [{player}|the boy].
+^Sojiro? What are you smirking for => Futaba, in her headphones, comes up behind them.
+^Phew... => Futaba has wandered off toward the stained-glass window; Sojiro and [{player}|the boy] stand by the altar.

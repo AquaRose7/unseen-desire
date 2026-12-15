@@ -1,0 +1,7 @@
+# E822_091 - Maihama Destinyland with Futaba, the first visit: braving the crowd for thrill rides, a haunted house, anything
+# space-themed; the Universe Coaster leaves her queasy, there's no hot water for her emergency yakisoba, but roast chicken saves
+# the day and she feeds him a bite (in-engine, ~9 s of its own time; 24 lines and two choices; a Confidant hangout spot,
+# CORP009). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^Where did all these people come from => Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Futaba and [{player}|the boy] stand in the plaza.
+^I'm gonna puke => In the plaza before the castle.

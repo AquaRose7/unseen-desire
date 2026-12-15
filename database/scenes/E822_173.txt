@@ -1,0 +1,5 @@
+# E822_173 - Maihama Destinyland with Hifumi: unsure what couples do here, nervous on a date she doesn't know how to have; being
+# with him calms her and makes her heart race, and she asks him to hold her hand so they don't get separated (in-engine, ~6 s of
+# its own time; 11 lines and a choice; a Confidant hangout spot, CORP017). Recorded 2026-10-24 (frida\scene_capture.py). Clothes
+# change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^There are so many facilities => Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Hifumi and [{player}|the boy] stand in the plaza.

@@ -1,0 +1,5 @@
+# E729_060 - Destinyland with the twin wardens: the parade, the lines, souvenirs for their master (in-engine, ~27 s of its own
+# time; 48 lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^That bear's walking on its hind legs => The theme park's plaza, a purple-spired castle behind the crowds and pennants: the twin wardens stand near [{player}|the boy].
+@Lead the way, Inmate => [{player}|The boy] walks off across the plaza, the wardens following.

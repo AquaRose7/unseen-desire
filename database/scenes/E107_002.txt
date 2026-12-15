@@ -1,0 +1,8 @@
+# E107_002 - arriving at Shujin Academy with Sojiro, before the principal's office (in-engine, 260 frames = 8.7 s of its own
+# time; April 10 — the calendar plays E107_002, E489_030, E108_101, E108_002, E480_080 in that order). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py; times = the scene's clock). His three lines at 0:07.2.
+# 2026-10-20: it is the ARRIVAL, not the leaving, and the light was the recording's own day (April 19, after school): no
+# time of day said.
+0:00.6 The front of Shujin Academy: a concrete school building above a flight of steps, its name on the wall.
+0:03.4 Sojiro walks up along the sidewalk; [{player}|the boy] follows him to the school's front.
+0:07.7 Sojiro turns and walks on.

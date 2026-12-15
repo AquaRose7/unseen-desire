@@ -1,0 +1,5 @@
+# E704_040 - a rowboat on the pond at Inokashira Park: he rows while Yusuke sketches the "lovers" in the next boat, who turn
+# out to be a brother and sister (in-engine, ~24 s of its own time; 60 lines and choices; CORP004, Emperor rank 4). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Thank you for your assistance today => A wooded pond: [{player}|the boy] sits at the oars of a red rowboat; Yusuke sits facing him.
+^Look at all the ducks => In another red boat close by, a young man in a dark jacket and a young woman with short brown hair look out over the water.

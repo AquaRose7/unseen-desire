@@ -1,0 +1,11 @@
+# E153_001 - the attic: Morgana moves in; then Sae (in-engine, 66 s of its own time; 61 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The Confidant card after "I am thou" is read by the mod's own Confidant reader; the
+# choices are the game's.
+0:00.5 In the dusty attic room over Leblanc, [{player}|the boy] sets his bag down; Morgana hops out onto the bed.
+^Hey, are you => Sojiro has come up the stairs.
+@That's all on you => Sojiro turns and heads down the stairs.
+@Was that the ruler of this place => Morgana sits up on the bed.
+^Seriously... It had to keep calling out => Sojiro is back with a plate of food, and sets it down on the bed for the cat.
+@I was hoping I'd get to name it => Sojiro heads back downstairs.
+@I didn't get hungry over in that world => Morgana bends over the plate and eats.
+0:45.4 The interrogation room: [{player}|the boy] sits at the metal table, his head in his hand; across from him Sae waits, arms folded.

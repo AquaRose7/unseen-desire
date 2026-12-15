@@ -1,0 +1,3 @@
+# E109_003 - the interrogation room again: Sae asks about Shujin (in-engine, 444 frames = 14.8 s of its own time; 12 lines
+# from 0:06.4). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+0:01.1 A dim interrogation room: [{player}|the boy] slumps at a metal table, clutching his head, across from Sae.

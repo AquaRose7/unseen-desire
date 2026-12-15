@@ -1,0 +1,8 @@
+# E718_080 - a back alley: two thugs, Yuuta and Tohru, are shaking down Akiyama and threaten his girlfriend; Mishima bluffs
+# with a video on his phone until they back off, then helps Akiyama (in-engine, ~34 s of its own time; 75 lines and choices;
+# CORP018, Moon rank 8). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^A-Akiyama-kun!? => A narrow back alley of brick walls and traffic cones. Mishima and [{player}|the boy] come upon two young men, one in a white tracksuit, one in a camouflage shirt, standing over Akiyama, who crouches by a dumpster.
+^You'd better lay off Akiyama-kun => Mishima has walked up to the thugs.
+@I've had enough of this shit => The two thugs leave down the alley.
+^Akiyama-kun, are you okay => Akiyama, beaten, sits slumped against the wall; Mishima and [{player}|the boy] stand over him.

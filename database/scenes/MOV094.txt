@@ -1,0 +1,5 @@
+# MOV094 - Showtime: Mona and Noir (16 s; the battle animation as a movie; MOV094_J = the Japanese voices). The Thieves Den
+# theater's copy (its list: "Showtime: ..."); in battle the Showtime is said by Components\Battle\Showtimes.cs, the same
+# words (no movie plays there). Written 2026-10-22 night. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the key moves at 4 frames a second, larger).
+0:00.5 Showtime: Mona and Noir. A purple paw-shaped wipe, then a spotlight finds Mona and Noir on a dark stage. On a rooftop under a golden sunset sky Noir readies her gun as Mona leaps into a puff of smoke and becomes the Mona bus; she rides on its roof down a city street at dusk, then stands in the road and fires her grenade launcher; the bus charges back with her on top, and she leaps clear of a huge explosion. Mona ends up flattened on the asphalt, and Noir kneels to scoop him up.

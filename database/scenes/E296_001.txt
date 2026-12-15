@@ -1,0 +1,5 @@
+# E296_001 - Leblanc: the police come for the boy and for Sojiro (in-engine, ~16 s of its own time; 20 lines and choices; the
+# calendar's "if" of August 21 when Futaba's Palace was not cleared in time: a game over). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The man in the suit stays unnamed. "^fragment => text" = said BEFORE that line.
+0:00.6 Leblanc, hazy: [{player}|the boy] sits slumped at the counter; Sojiro works behind it.
+^That is your name, yes => A man in a dark suit and a uniformed policeman stand inside the door behind him.

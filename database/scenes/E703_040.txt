@@ -1,0 +1,9 @@
+# E703_040 - a luxury hotel buffet: Haru treats him to a six-thousand-yen cup of Dark Ivory coffee, brewed from beans gathered
+# from elephant dung; Takakura, Okumura Foods' new president, stops by to press her about her shares and the wedding; she
+# doubts him and tells of her fiancé Sugimura's gifts (in-engine, ~43 s of its own time; 79 lines and choices; CORP003,
+# Empress rank 4). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Do you remember how I mentioned before => A luxury hotel's buffet room of dark wood and red velvet chairs: Haru and [{player}|the boy] sit facing each other across a long table.
+^Well, here we go => Their two cups of coffee have come.
+@Well, here we go => They both lift their cups and sip.
+^Haru-chan? => A stocky man in a green plaid three-piece suit and glasses walks up to their table.
+@if you'll excuse me => Takakura walks off through the room.

@@ -1,0 +1,7 @@
+# E748_031 - the school festival's after-party with Ryuji and Mishima, part 2 of 2: Mishima can't stop laughing at "the brilliant
+# Sakamoto-kun"; Ryuji thanks him - he'd have been done for - and gives him a Ryuji Dog; Mishima laughs on without a care about
+# Akechi, and Ryuji's kind of jealous (in-engine, ~20 s of its own time; 20 lines and choices; after E748_030). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^Turns out you're just a big chicken => The school rooftop at dusk, the garden beds beside them: Ryuji, Mishima and [{player}|the boy] stand together.
+@Oh, wait! Saka— Ahahaha! => A gray picture of a crowded train car.
+0:16.6 Ryuji walks off along the rooftop.

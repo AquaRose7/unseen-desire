@@ -1,0 +1,8 @@
+# E511_130 - Maruki's Palace with Kasumi and Akechi: a hall of awards and trophies, and Kasumi's unease about the Ruler
+# (in-engine, ~24 s of its own time; 23 lines; FHIT_162_002). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times:
+# the scene's own clock.
+0:00.6 A bright white hall in the Palace, lined with low white benches and partitions hung with posters. Joker, Crow and Kasumi, in their thief outfits, stop to look around.
+^Accept yourself... => A gray memory: a girl in a Shujin uniform on her hands and knees, a monstrous armored Shadow hovering over her.
+@Let's keep moving. => Crow and Joker walk on. Kasumi stays where she is.
+^Ngh... => Alone, Kasumi presses a hand to her head.
+0:22.8 Kasumi shakes it off and hurries after the others.

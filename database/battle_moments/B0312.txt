@@ -1,0 +1,6 @@
+# B0312 - the Holy Grail (encounter 786, right after the Treasure of Mementos, 789, script 0x315): event script 0x312 (its cutscenes
+# load from 789's folder). Written 2026-11-30 from its cutscenes played by a test script in the real battle (battle_live\0315_<n>). Its
+# color change as it heals is not seen in the pictures.
+
+== BTL_0312_ACTEND
+^Damn that thing... Let's break it for sure this time => The dark grail of twisted black metal looms over the red chamber, red cables streaming up from inside it.

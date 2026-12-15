@@ -1,0 +1,7 @@
+# E800_071 - Ogikubo's ramen shop with Ryuji, the first visit: a longer line than ever; the soy sauce ramen wins them both over;
+# outside, the shop hands out a gift and Ryuji gives him his ramen bowl (in-engine, ~13 s of its own time; 14 lines and a
+# choice; a Confidant hangout spot, CORP007). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with the season,
+# so they are not described. "^fragment => text" = said BEFORE that line.
+^The line's even longer than last time => A narrow street before a ramen shop, a red sign in Chinese characters over its curtained door: Ryuji and [{player}|the boy] stand at the end of a line of customers.
+^Super freakin' good, down to the last drop => Inside, at the long red counter, Ryuji and [{player}|the boy] sit side by side, bowls before them, other customers eating down the row.
+^Huh, looks like they're givin' out presents => Back outside the shop, Ryuji and [{player}|the boy] stand by the door, the line still waiting.

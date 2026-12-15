@@ -1,0 +1,4 @@
+# E825_103 - Odaiba Seaside Park with Chihaya: she's never walked across the bridge, and her reading says they absolutely must
+# go there today (in-engine, ~5 s of its own time; 9 lines and a choice; a Confidant hangout spot, CORP010). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^This is such a great place => Odaiba Seaside Park: a promenade by the bay, a railing and a wooden bench. The great Rainbow Bridge is overhead, the city skyline across the water; Chihaya and [{player}|the boy] stand at the railing.

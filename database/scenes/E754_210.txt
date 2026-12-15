@@ -1,0 +1,6 @@
+# E754_210 - March 13 night on the third-semester path, with a lover: in the attic he calls Sojiro's restaurant - fully booked,
+# until he says he's a friend of Sojiro Sakura; a table for two on the 14th; flowers, aquarium, dinner tomorrow (in-engine, ~14 s
+# of its own time; 16 lines; after E754_200; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^The reservation comes first => Night in the attic: [{player}|the boy], in a T-shirt and green pants, sits on the edge of his bed, Morgana on the blanket beside him.
+@The reservation comes first => He takes out his phone and holds it to his ear.

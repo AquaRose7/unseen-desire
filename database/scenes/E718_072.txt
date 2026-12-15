@@ -1,0 +1,7 @@
+# E718_072 - the pond park: Mishima drops the plan to target Akiyama, admits he only wanted fame, tries to run off and trips;
+# he resolves to keep the Phan-Site a refuge for people in trouble (in-engine, ~22 s of its own time; 45 lines and choices;
+# CORP018, Moon rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^I've been thinking a little bit about => The wooded slope above the pond, a log fence along it: Mishima, a school bag in hand, stands facing [{player}|the boy].
+@...Well, thanks for everything! Bye => Mishima runs off down the path, and falls flat out of sight.
+^Man, I totally ate dirt => [{player}|the boy] has gone after him; Mishima sits on the fence, rubbing his knee.

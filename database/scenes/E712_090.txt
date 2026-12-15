@@ -1,0 +1,6 @@
+# E712_090 - Untouchable: Tsuda has been cast out of the clan, until a phone call: Masa has abducted Kaoru, and Iwai rushes to
+# Seaside Park (in-engine, ~14 s of its own time; 24 lines and choices; CORP012, Hanged Man rank 9, before E712_091). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Be careful with this gun => The dim airsoft shop, glass cases along the floor: Iwai, in his cap, stands behind the counter; [{player}|the boy] stands across from him.
+^Hello? Oh, it's you => Iwai, sitting at the counter now, takes a call on his phone.
+@C'mon, let's go! => A gray picture of a crowded train car.

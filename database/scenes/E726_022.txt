@@ -1,0 +1,11 @@
+# E726_022 - the Kichijoji billiards hall: Akechi invites him to a game of pool and wins narrowly; remembering, he sees Akechi
+# played with his off hand on purpose; Akechi is impressed and promises to use his right hand next time (in-engine, ~47 s of
+# its own time; 40 lines and choices; CORP008, Justice rank 2). Recorded 2026-10-23 (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^I found myself with some free time => A billiards hall in Kichijoji, rows of blue pool tables under green lamps, dart machines along the wall: Akechi stands at a table with [{player}|the boy], each with a cue.
+@Now, let's play a game => Akechi breaks.
+@Oof... Bad move on my part => [{player}|The boy] leans over the table for his shot.
+@It didn't even reach the pocket => Akechi lines up his shot and sinks it.
+^Thank you, that's great news => In gray memory: the TV studio where they first met.
+@I guess you can call it my detective's intuition => In gray memory: Akechi breaking at this table at the start of the game.
+^Is something the matter => Back in the hall, Akechi stands by the table, cue in hand.

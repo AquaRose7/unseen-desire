@@ -1,0 +1,7 @@
+# E449_002 - thrown out of Mementos: the friends wake on the street in Shibuya, back in their own clothes (in-engine, ~21 s of its own
+# time; 13 lines and one choice; December 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:02.1 In the dark, the friends lie sprawled on a paved street; [{player}|the boy] stands among them.
+^Is everyone okay => A Shibuya street: they pick themselves up off the pavement among passers-by, in their winter clothes again.
+^Huh? Shibuya => The station's glass front rises before them, crowds all around.
+^Right... => From above, the friends stand in a loose ring on the paved square.

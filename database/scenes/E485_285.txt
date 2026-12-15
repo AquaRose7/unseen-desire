@@ -1,0 +1,11 @@
+# E485_285 - Shibuya on Christmas Eve on the third-semester path, after the battle in the depths: Morgana is gone, the Meta-Nav and
+# Mementos with him; was the public changed? Hard to tell; no longer Phantom Thieves - so Ryuji calls a victory huddle right in the
+# crowd, Joker leads it: "We did it!"; it snows; tomorrow a last party at Leblanc (in-engine, ~46 s of its own time; 60 lines and
+# choices; the Royal version of E461_001). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^Morgana... => The thieves stand together in the crowd before the station, Morgana not among them.
+^I'm gonna be late for my date => They look around at the passers-by streaming past.
+^Fine... Let's get this over with => They gather in a tight circle in the middle of the crowd, hands together.
+^That actually made me feel a bit better => The gray sky over the square, the giant screens glowing; then they stand together again in the crowd.
+0:00.6 Shibuya under a gray sky, the giant screens on the buildings.
+0:43.6 From above, the friends walk off through the crowd.

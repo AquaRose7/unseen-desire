@@ -1,0 +1,8 @@
+# E760_771 - the attic: the Legend of Gambla Goemon on the old console, Morgana watching (in-engine, ~6 s of its own time; the
+# other version of E760_711, the same picture; the game's own text is the mini-game's). Recorded 2026-12-03
+# (frida\scene_capture.py; it played through). Cue times: the scene's own clock.
+0:00.6 The attic: [{player}|the boy] sits before the old TV, a game's title over red flames on its screen.
+0:00.7 ?66 Morgana watches from the chair beside him.
+0:01.0 Closer: he holds the controller.
+0:03.2 The screen glows orange as he plays on.
+0:05.3 The picture fades to black.

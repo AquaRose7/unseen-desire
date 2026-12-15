@@ -1,0 +1,5 @@
+# E136_101 - Leblanc in the evening: Sojiro's warning, Ryuji's messages (in-engine, 15 s of its own time; 21 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The phone's chat is read by the mod's own chat reader.
+^You're home => In the empty café, Sojiro sits on a stool at the counter with his newspaper.
+@your life is not a free one => [{player}|The boy]'s phone buzzes in his pocket.
+@bad influences => Sojiro tosses his paper onto the counter and gets up.

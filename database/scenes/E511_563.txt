@@ -1,0 +1,27 @@
+# E511_563 - Leblanc, the night before the heist on Maruki, the version with Akechi (FHIT_003_002_01 MAIN_Goto1F, flag 5292).
+# Out of story order it hung at 13 s (2026-10-22: Akechi's January portraits), then at 36.7 s on CALL_ALERT_SPECIAL (the Palace's
+# danger card is missing without flag 10241, RE 148d). Played whole on 2026-12-04 at 2/2's evening with 10241 + 10262 (96.3 s):
+# E511_563_full2 answers "We're stopping Maruki" - Akechi's Persona changes (57 - 86 s); E511_563_offer answers "We're taking
+# the offer", "I am serious" - its clock jumps from 56.1 to 86.9 s, so the change's cues pass unsaid (a jump = a skip), and
+# Akechi leaves without his card. Maruki's visit plays as in E511_562 until he calls Akechi out. Cue times: the scene's own clock.
+0:01.0 Leblanc, dim and quiet: Dr. Maruki, in a brown jacket, sits in a booth across the table from [{player}|the boy]; Morgana sits on the seat beside him, a cup of coffee before each of them.
+@You're here, aren't you => By the counter behind them stands Akechi, in a camel coat and a red scarf; [{player}|the boy] and Morgana start.
+0:17.2 A gray memory: in a ship's engine room, a young man stands among armored Shadows; across from him, another in a dark costume stands before a huge emblem on the wall.
+0:18.6 Startle marks pop over [{player}|the boy] and Morgana.
+0:20.6 A gray memory: Akechi, in a black-striped costume and mask, leans his head against a heavy door.
+0:29.6 Maruki gets up and stands by the table.
+0:34.6 The calling card: red, with the thieves' top-hat logo and cut-out letters.
+0:36.8 Maruki turns away from Akechi and walks out past the table, his eyes lowered.
+0:39.6 Maruki is gone; Akechi stands at the end of the booth, his eyes on [{player}|the boy] and Morgana.
+0:45.9 [{player}|The boy] turns to look up at Akechi; Morgana leans forward.
+0:46.8 At the counter now, [{player}|the boy] stands facing Akechi.
+1:00.7 Akechi closes his eyes; a blue light glows at his chest, and sparks rise around him.
+1:04.0 A white flash. In a dark blue void full of sparks and black scraps, Loki hangs in the air: a lean figure in black-and-white zigzag stripes, a red-hot blade pointing down beneath him.
+1:08.4 A white-and-gold masked face with a pink crest fills the view: Robin Hood. He and Loki hang side by side, his golden bow at his side, Loki's stripes twisting.
+1:12.7 The two whirl into blue cyclones that burst in a blinding white light.
+1:17.1 From the light rises a new figure: a towering archer in black armor, a huge black bow at his side and a long ragged cloth streaming from one shoulder; his helmet has a single glowing red eye.
+1:19.3 He draws the bow in a streak of light, then stands tall, one fist raised.
+1:24.9 Back at the counter, a glowing blue card floats before Akechi, sinks to his chest and fades.
+1:27.3 Akechi turns away and walks off toward the door.
+1:30.4 [{player}|The boy] stands alone at the counter, his head lowered.
+@Did I really make the right decision => The picture blurs, every light around him smearing into rainbow ghosts.

@@ -1,0 +1,7 @@
+# E750_101 - the attic on the night of February 13: Morgana content; a message - only spam, or with a girlfriend her wish to see
+# him alone tomorrow at Leblanc (then the phone's "What should I do tomorrow?") (in-engine, ~12 s of its own time; 7-15 lines; a
+# calendar "if" of the old path). Recorded 2026-10-22 night with no lover and 2026-10-24 with Makoto's lover bit (F9)
+# (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Delicious food, fluffy sheets => Night in the attic: [{player}|the boy], in a dark jacket and jeans, sits on the edge of his bed; Morgana, a black cat with a yellow collar, sits on the blanket beside him.
+@take care of me like this back home => His phone buzzes; he takes it out and reads it.

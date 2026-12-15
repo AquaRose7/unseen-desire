@@ -1,0 +1,7 @@
+# E412_001 - Shido's Palace, the engine control room: the "cleaner", a tattooed gangster; Fox draws him a phoenix (in-engine, ~25 s of
+# its own time; 48 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.3 A control room of consoles and screens: the team faces a shirtless man covered in tattoos, flanked by his men in loud shirts.
+^Bring me a brush and a piece of paper => Fox kneels on the floor before the tattooed man, the others standing round.
+@It's finished => On the floor lies Fox's drawing, a wild ink splash of a bird.
+^We're still gonna fight after all that => The room flashes red; the tattooed man bursts into a Shadow.

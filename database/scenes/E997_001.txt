@@ -1,0 +1,2 @@
+# E997_001 - Sae arrives at the interrogation room's door, an earlier version. A COPY in the test range (E9xx): the game plays E102_001 (and E389_020) instead (most of the same lines; this
+# one is an earlier version, and no script calls it). Nothing to record: this file only marks it as checked (2026-10-24).

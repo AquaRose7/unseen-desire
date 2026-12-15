@@ -1,0 +1,4 @@
+# E309_301 - Leblanc: Futaba helps out, washing the dishes (in-engine, ~20 s of its own time; ~25 lines with a choice; August).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^You want me to let Futaba help out => Behind Leblanc's counter, Sojiro, in his apron, faces Futaba and [{player}|the boy].
+@Just don't push yourself too hard => From behind the counter: Futaba stands at the sink, washing up beside Sojiro.

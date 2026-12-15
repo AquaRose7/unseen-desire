@@ -1,0 +1,6 @@
+# E421_001 - outside the Diet Building on the calling card day: a crowd at the gates, Ohya and Mishima among them (in-engine, ~16 s of its
+# own time; 21 lines with a choice; December). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+@That keen journalist nose => Exclamation marks pop up over the friends' heads.
+0:00.3 A gray flash of a packed train; then, under a cloudy sky, the friends stand with their backs to us before the Diet Building, a crowd of people and reporters gathered at its gates.
+0:15.7 The picture fades to black.

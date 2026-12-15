@@ -1,0 +1,5 @@
+# E718_040 - a hotel buffet: Mishima means to treat him with donations from the Phan-Site, then decides the money should go back,
+# leaving them unable to pay for the meal (in-engine, ~19 s of its own time; 36 lines and choices; CORP018, Moon rank 4). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Heheh, today's my treat => A dim, elegant hotel buffet, red velvet chairs and white tables, a tiered dessert fountain lit at the back: Mishima stands with [{player}|the boy].
+@I'm flat broke => A sweat drop appears over [{player}|the boy]; the picture fades to black.

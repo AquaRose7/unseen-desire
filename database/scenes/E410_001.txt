@@ -1,0 +1,6 @@
+# E410_001 - Shido's Palace, the ship's casino floor: Noir approaches a TV station president; he mocks her father's death (in-engine,
+# ~32 s of its own time; 41 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.3 A casino floor on the ship, rows of glowing slot machines on a checkered carpet; the team stands together, Mona at their feet.
+@Yes, Senpai => By the slot machines, Noir walks up to a gray-haired man in a gray jacket, flanked by men in suits.
+@Time to save her => The team strides up behind Noir.

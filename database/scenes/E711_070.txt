@@ -1,0 +1,4 @@
+# E711_070 - the Velvet Room: Justine's hypothesis, that the Strength arcana's awakening may not be the inmate's alone; the
+# answer lies at the end of the list (in-engine, ~12 s of its own time; 32 lines and a choice; CORP011, Strength rank 7).
+# Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^All right, let's keep moving to the next task => The Velvet Room: [{player}|the boy], in his striped prison clothes, sits on his cell's floor; the twin wardens stand outside the bars.

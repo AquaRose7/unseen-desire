@@ -1,0 +1,44 @@
+# B0301 - Kamoshida's boss battle: event script 0x301, played by Royal's encounter 839 (0x347; Haru's own fight) and the old 769
+# (plan database\plans\2026-11-29-battle-moments.md). Written 2026-11-29 from the cutscenes CALLED one by one in the real battle
+# (battle_test_script.py + battle_live.py: database\screenshots\battle_live\0301_<n>) and from Royal's fight recorded whole
+# (battle_live.py record 839: battle_live\0347_record, the lines' times in 0347_record.txt) - the volleyball players (Mishima, Suzui)
+# come only in Royal's: the old 769 has the same lines but no players.
+
+== BTL_0301_BTLSTART
+^You goddamn, no-good => Kamoshida has become a towering pink demon sprawled across the throne room: curling ram's horns under a jeweled red-and-gold crown, a gaping mouth of jagged teeth with a long pale tongue lashing out of it, and four arms holding a glass of red wine, a golden knife, a golden fork and a long whip. A golden trophy stands before him among orange volleyballs.
+^Look! The Treasure's over there => The jeweled red-and-gold crown on his head fills the view.
+
+== BTL_0301_EVENT0
+@Slaves! Bring over you-know-what => Little naked slaves in metal bucket helmets, chained at the neck, scurry across the floor dragging their chains toward a giant volleyball beside his throne.
+
+== BTL_0301_EVENT5
+@What's the holdup? Where's my ball => Mishima comes running across the court in a white shirt and plaid trousers, clutching a volleyball, and stops before the throne.
+@I-I'm sorry, King Kamoshida => Mishima scurries off the court.
+@Next slave, get out here => Suzui walks across the court to the throne in a white bunny outfit, a volleyball in her hands.
+^Now there's a good girl, Suzui => Kamoshida leans down over her, leering.
+
+== BTL_0301_AISTART
+^Good, Mishima => Mishima tosses the volleyball high up to Kamoshida.
+
+== SPECIAL_ORDER
+@Is this going to work => Ann slips away from the others and edges along the side of the hall toward the terrace.
+@Gotcha. Keep him distracted by attackin' him => Ryuji darts off along the side of the hall toward the terrace.
+@Keep him distracted by attacking him => Morgana dashes off across the floor, kicking up a little trail of dust.
+
+== BTL_0301_EVENT2
+^Where do you think you're going, Takamaki => Kamoshida swings round and leers at Ann as she sneaks along the wall.
+^Hey, Sakamoto! Why the hell => Kamoshida whips round and spots Ryuji, who scrambles back down to the others.
+
+== BTL_0301_EVENT1
+^Anyway. Now's my chance => Behind Kamoshida's back, Ryuji creeps from pedestal to pedestal along the side of the hall.
+^What a total moron => Ryuji has climbed onto the terrace and crouches right behind Kamoshida's head.
+^...It's all going as planned => Behind Kamoshida's back, Morgana sneaks from pedestal to pedestal along the side of the hall.
+^He hasn't noticed a thing here => Morgana is up on the terrace, crouching right behind Kamoshida's head.
+# the theft: cutscene 225 after the thief's last line (called with each thief, 0301_225 / 0301_225_2)
+@Took you too long to notice, moron => Ryuji stands on the terrace right behind Kamoshida, and the crown on his head swells with red and gold light, then vanishes in a burst of sparks.
+@It's already check and mate => Morgana stands on the terrace right behind Kamoshida, and the crown on his head swells with red and gold light, then vanishes in a burst of sparks.
+
+== BTL_0301_EVENT3
+^Nooo! My... my precious => Kamoshida clutches at his head with both hands, his tongue thrashing.
+^Good, Kamoshida's shaken up => He slumps forward, his head drooping.
+^I think we can do this => Ann swings up her submachine gun, ready.

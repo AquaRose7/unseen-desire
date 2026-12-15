@@ -1,0 +1,6 @@
+# E713_100 - Takemi, Death at MAX rank, the friendship version: the girl, nearly well, asks her about crushes; Takemi thanks
+# him, guesses he is one of the Phantom Thieves and promises them her strongest medicine (in-engine, ~19 s of its own time; 45
+# lines and choices; CORP013, the last rank; E713_101 is the lover's version). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Hey, Doctor, does it matter who likes => The clinic's waiting room: Takemi, in her white coat, sits on a red bench beside the little girl in pink; [{player}|the boy] stands by the blue door.
+^That girl's gotten a lot better => The girl has gone; Takemi stands by the reception window facing [{player}|the boy].

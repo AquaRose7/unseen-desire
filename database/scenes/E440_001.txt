@@ -1,0 +1,4 @@
+# E440_001 - Mementos' depths, after the guard's fight: Morgana has seen this place before (in-engine, ~10 s of its own time; 16 lines;
+# December 24; after its battle). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+0:01.0 The round prison hall again, bars all around: the thieves stand in a loose line, Morgana among them.

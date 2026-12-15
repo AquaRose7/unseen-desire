@@ -1,0 +1,4 @@
+# E747_101 - the hotel room, the last free afternoon: a chat from Ryuji, the choice of whom to spend it with (in-engine, ~5 s of its
+# own time; a phone chat and a choice, read by the mod's own readers; September 10). Recorded 2026-10-21 night
+# (frida\scene_capture.py; the recorder picked Ryuji). Cue times: the scene's own clock.
+0:00.5 In the empty hotel room, [{player}|the boy] walks between the beds toward the window.

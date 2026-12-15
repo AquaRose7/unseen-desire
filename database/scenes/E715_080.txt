@@ -1,0 +1,4 @@
+# E715_080 - Crossroads: Ohya, worn down, talks about her chief, Shinpei Honjo (in-engine, ~11 s of its own time; 33 lines and
+# choices; CORP015, the Devil Mementos request). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+^It's no use => In the pink-lit bar, Ohya sits slumped at the counter beside [{player}|the boy]; Lala Escargot stands behind it.

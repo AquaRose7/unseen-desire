@@ -1,0 +1,5 @@
+# E150_001 - by the lockers: Mishima talks (in-engine, 15 s of its own time; 19 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The choice is the game's.
+^That hurts => In a corner by blue lockers and a vending machine, Ryuji has Mishima pinned against the lockers; Morgana watches from on top of them.
+@That son of a bitch => Ryuji storms off; [{player}|the boy] follows.
+@Ah... => Mishima, left alone by the lockers, runs after them.

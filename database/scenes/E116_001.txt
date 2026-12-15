@@ -1,0 +1,5 @@
+# E116_001 - the creature in the cell (in-engine, 576 frames = 19.2 s of its own time; 28 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). NAMES as the game shows them: "Strange Creature" until it says "I am Morgana".
+^What is this thing => Behind the bars of another cell stands a small black creature like a cat on two legs. A big round head with pointed ears, huge blue eyes, a white muzzle and paws, a yellow scarf around its neck.
+^How the hell do we get out => The creature presses against the bars, waving them over.
+^Freedom tastes so great => The cell door swings open, and the creature hops out, stretching.

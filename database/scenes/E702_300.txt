@@ -1,0 +1,5 @@
+# E702_300 - outside the arcade, Makoto says goodbye after a hangout (in-engine, ~5 s of its own time; 9 lines and a choice;
+# CORP002: her parting scene when the next rank is not ready yet). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Thanks for setting aside some time for me => Outside the Shibuya arcade, under its flashing "GAME" sign, Makoto stands facing [{player}|the boy].
+@Careful on your way home => Makoto walks away down the street.

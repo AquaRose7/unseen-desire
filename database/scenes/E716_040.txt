@@ -1,0 +1,8 @@
+# E716_040 - the Shibuya arcade: Takekuma, a pro gamer, goads Shinya into a match at Gun About and beats him ten times running
+# before a jeering crowd; Shinya refuses to accept the loss (in-engine, ~31 s of its own time; 60 lines and choices; CORP016,
+# Tower rank 4). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^How are the Phantom Thieves doing => The Shibuya arcade, by the Gun About cabinet: Shinya, in his red cap, stands with [{player}|the boy].
+^Hey, kid. You may be small => A young man in a red jacket has walked up to them.
+^...I'm gonna win! I have to => A crowd gathers as Shinya and the man in red face the screen side by side, plastic guns raised.
+@...Th-That doesn't count! Let's play again => They play again and again.
+^Make sure you practice for the next time => Takekuma turns to leave as the crowd laughs.

@@ -1,0 +1,12 @@
+# E760_301 - Leblanc: cooking curry with Morgana watching (in-engine, ~11 s of its own time; 16 lines; a free afternoon or
+# evening at Leblanc when curry is chosen: a calendar "if", bit 5005). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+# With a friend over (flags 4992 / 4994 / 4996 -> 3828 in its init; the friend is a model swapped into the same frames, so the
+# lines carry ?3828): recorded 2026-12-03 with Ryuji (E760_301_f1). Futaba's visit (5173, frames 63 - 115) applies only with no
+# friend; that run had one (her part played with the friend's model in her place). Recorded 2026-12-04 on a fresh launch
+# (E760_301_futaba, F9 "bit 5173"): her arrival is ?5173, and her visit sets 3828 too - the ?3828 booth line played on her run.
+0:00.6 ?3828 A friend sits at the counter while [{player}|the boy] cooks at the stove behind it; Morgana watches from a stool.
+0:04.2 ?3828 In a booth, the two eat plates of curry, glasses of water before them.
+^going well so far => Behind Leblanc's counter, [{player}|the boy] stirs a pot of curry on the stove; Morgana watches from a stool.
+^Ta-daaa! Futaba has arrived => ?5173 Futaba stands just inside Leblanc's door.
+^You look awfully proud of yourself => In a booth, [{player}|the boy] eats a plate of curry with a glass of water; Morgana sits across the table.

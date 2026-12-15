@@ -1,0 +1,12 @@
+# E702_101 - Makoto, Priestess at MAX rank, as his girlfriend, in the attic: Eiko has made up with her; Makoto's dream is to
+# become police commissioner; her Persona changes; then she asks to stay a while (in-engine, ~58 s of its own time; 59 lines and
+# choices; CORP002, the last rank, the lover's version). Recorded 2026-10-23 night (frida\scene_capture.py). The Confidant card
+# is read by the mod's own reader; the new Persona is named by the game's own line after it. "^fragment => text" = said BEFORE
+# that line. Cue times: the scene's own clock.
+^So, I finally made up with Eiko => The attic: Makoto and [{player}|the boy] sit side by side on the old sofa, stacks of books behind them and a glass of red on the crate beside them.
+0:17.8 Makoto sits with her eyes closed as blue sparks swirl up around her.
+0:21.1 In blue space: Johanna, her motorcycle Persona, in a storm of blue light.
+0:24.3 A burst of white light.
+0:27.5 A new figure rises: a silver armored warrior with long curved horns, clawed hands and a red face, in a swirl of blue.
+^By the way, you can rely on me for anything => Back in the attic, Makoto sits beside [{player}|the boy] on the sofa.
+@...I want to be with you => Makoto leans her head on his shoulder; the picture fades to black.

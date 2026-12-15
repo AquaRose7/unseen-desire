@@ -1,0 +1,17 @@
+# E301_001 - Futaba's Palace, the pyramid's summit: the thieves are beaten down - and Futaba has entered her own Palace; the jeering
+# voices of the past, the winged monster with her mother's face crying "You killed me!"; her Shadow makes her remember: the suicide
+# note the men in black read aloud was a forgery - they blamed her; the voice within asks whom she'll obey, and she stands: "I'll
+# never forgive them!" (in-engine, ~46 s of its own time; 89 lines; before her awakening, E302/E303). Recorded 2026-10-24
+# (frida\scene_capture.py). The monster is called "Cognitive Wakaba" on screen; the cues describe it. "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^The hell!? We ain't doin' shit to it => The top of the pyramid in a haze of orange sand: the thieves lie battered on the glowing floor, Morgana beside them.
+^You came into your cognitive world => Futaba, in her striped clothes and headphones, stands among them.
+^You killed her => A memory tinted red: little Futaba stands alone in a dim room, voices jeering around her.
+^That's right! => The winged monster looms over the pyramid: its face is a woman's, black-haired, in glasses.
+^It's her Shadow => Futaba's Shadow stands at the pyramid's edge, in a white Egyptian gown and golden headdress.
+@Futaba Sakura! Remember => In a dark green void, Futaba crouches with her hands over her head; her Shadow stands over her.
+^Why did you think it was suicide => Inside Futaba's mind, a glowing green maze: she kneels on it, her Shadow standing over her.
+^Futaba-chan!? => A white flash: back on the pyramid, Futaba staggers as the others look on.
+^This time, you'll be the one to die => The monster's face fills the view: the woman in glasses glares, her great wings spread.
+^I won't let those distorted lies deceive me => Futaba rises and stands tall on the pyramid, facing it.
+@I'll never forgive them => The thieves stagger to their feet around her.

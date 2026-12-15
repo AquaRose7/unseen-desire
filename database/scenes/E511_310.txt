@@ -1,0 +1,7 @@
+# E511_310 - the third semester, Maruki's reality: Haru with her father, alive, scouting a new store in Kichijoji; she starts
+# to remember (in-engine, ~24 s of its own time; 40 lines and choices; FHIT_005_001 EX_NPC_0103_HARU, January 3). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 A Kichijoji street corner by a wide flight of steps. Haru, in a winter coat, stands beside her father, a man with slicked black hair in a navy blazer and tan trousers; [{player}|the boy] walks up.
+^What happiness can be found => The street flickers, then a gray flash: in a vast futuristic hall, Haru in her thief's outfit stands before a tall dark figure, the other thieves behind her.
+^What!? => Back on the street corner.
+@hope we'll have the chance to speak more => Haru and her father walk off up the street; [{player}|the boy] stays by the steps.

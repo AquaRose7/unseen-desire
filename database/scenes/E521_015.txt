@@ -1,0 +1,12 @@
+# E521_015 - the Velvet Room fades: Lavenza's farewell and the World arcana; Igor's last words (in-engine, ~69 s of its own
+# time; 10 lines; February 13, a calendar "if": bits 164 and 165, the third semester's ending). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line. Cue times: the scene's own clock.
+0:02.7 In blue light, close on [{player}|the boy]'s face, calm, in a plain dark shirt.
+^You escaped the prison of the heart => The Velvet Room, round and blue: Igor sits at his desk, Lavenza in her blue dress beside it; [{player}|the boy] stands before them.
+^The final arcana you have acquired => A glowing card floats above his open hand.
+@you are no longer without a place to belong => Blue light swirls round the card until it vanishes into a point of light on his chest; white light fills the screen. Then he holds a fist to his chest, ringed in blue light. The room again: Igor at his desk, Lavenza standing beside it.
+0:30.1 White light pours down over Igor's desk and fills the room.
+0:36.9 The desk stands empty; [{player}|the boy] looks at the empty chair.
+0:41 Blue light rises around him; everything turns white.
+0:48.3 He stands alone in a dark, endless space scattered with stars; small points of light flit around him.
+1:03.4 The light swells, and everything fades to white.

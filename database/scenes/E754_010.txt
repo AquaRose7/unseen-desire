@@ -1,0 +1,5 @@
+# E754_010 - White Day (March 14, the third-semester path) with Haru, part 1 of 2 (then E754_013): aquarium dates were something from romance movies she'd given up on - another dream he made come true; his return for Valentine's, and a dinner reservation (in-engine, ~9 s of its own
+# time; 16 lines and choices; with Haru as his lover and her own Valentine value in count 352 - another value plays the two-timing
+# variant; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 10"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Haru at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Haru and [{player}|the boy] stand at the glass, other visitors along it.

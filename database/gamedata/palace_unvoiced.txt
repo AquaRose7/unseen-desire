@@ -1,0 +1,5 @@
+# Palace field lines whose voice (a bank-1 cue of the Palace's VOICE_DUNGEON bank) lasts under half of the line:
+# voice mode reads them (MessageVoice). "F153 30 31" = field major 153, those cues. Written by
+# database\tools\voice_cues.py — do not edit.
+F153 30 31 33 35 44
+F154 36 41

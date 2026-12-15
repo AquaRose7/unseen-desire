@@ -1,0 +1,2 @@
+# E494_020 - a cut scene of Okumura's past: the food-fraud scandal and his vice president (Japanese text only). Never shipped: its lines are untranslated Japanese (the English game
+# translated every scene it shows) and no script calls it by number. This file only marks it as checked (2026-10-24).

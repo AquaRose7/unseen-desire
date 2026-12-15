@@ -1,0 +1,7 @@
+# E115_001 - after the first fight: the king locked in the cell (in-engine, 593 frames = 19.8 s of its own time; 19 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The king stays "the king".
+^What... => The knights are gone. [{player}|The boy] stands in his black coat and red gloves; Sakamoto sits stunned against the wall.
+^Aagh => [{player}|The boy] shoves the king into the cell.
+^Y-You mean this => A ring of keys lies on the stone floor; Sakamoto snatches it up.
+@Okay, it's locked => The king, in his crown and heart cape, grips the bars from inside the cell.
+^Whoa, it went back to normal => In a flash of blue, the coat and mask vanish; [{player}|the boy] is back in his school uniform.

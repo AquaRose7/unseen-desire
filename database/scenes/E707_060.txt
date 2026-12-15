@@ -1,0 +1,7 @@
+# E707_060 - behind the gym: Takeishi and two others accuse Nakaoka of snitching for Kamoshida; Ryuji steps in, then tells
+# Nakaoka he only wants to be free (in-engine, ~30 s of its own time; 76 lines and choices; CORP007, Chariot rank 6). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Man, we really don't got a good place => A covered walkway by the gym: Ryuji and [{player}|the boy], in gym clothes, stand by a metal fence.
+^Takeishi? The hell you guys => The yard behind the gym: three boys in red tracksuits have cornered a fourth, Nakaoka; Ryuji has run in, [{player}|the boy] beside him.
+@Shit like you isn't welcome => The three walk off, leaving Nakaoka with Ryuji and [{player}|the boy].
+@Free, huh? Haha => Nakaoka walks off past them without looking back.

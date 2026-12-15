@@ -1,0 +1,9 @@
+# E729_030 - the gym with the twin wardens: they put him through the bench press, the treadmill and the wooden dummy (in-engine,
+# ~30 s of its own time; 42 lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So this is a training area => The gym, its checkered red floor, weight racks and mats: the twin wardens stand on either side of [{player}|the boy], in his black tracksuit.
+^Now you can train to your heart's content => He lies on the bench under a loaded bar while the twins pile on more weights, Caroline perched on one end of it.
+@The weights aren't too heavy => He gets up from the bench, bent and winded.
+^What is this bizarre object => By a wooden training dummy on the mats, the twins look it over.
+^Were we to try, it would be obliterated => [{player}|The boy] lies face down on the mat beside the dummy.
+0:18.2 On the treadmill row he is down on all fours, the twins standing over him.

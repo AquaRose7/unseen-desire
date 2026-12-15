@@ -1,0 +1,7 @@
+# E511_559 - Maruki's Palace: the sunlit garden paradise at its heart, and the Treasure's route secured (in-engine, ~27 s of
+# its own time; 34 lines; FINI_162_005 D162_05_START_EV). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:01.0 The thieves step out into golden sunlight: a garden of tall grass and bright flowers under green trees.
+@This is... => Among the flowers, pale people in loincloths and laurel wreaths dance and raise their cups. Further off stands a stone pergola draped in vines, the garden spreading wide around it.
+0:10.2 The thieves gather by a glowing stairway of floating blue-edged steps.
+@Look again => The view rises past roots and leaves to a nest of woven golden branches; in its heart, a shimmering haze among shards of crystal.

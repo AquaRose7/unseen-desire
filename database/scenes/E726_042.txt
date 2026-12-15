@@ -1,0 +1,7 @@
+# E726_042 - a Kichijoji back street: Akechi leads him to the jazz club where he is a regular, a safe place after the café
+# (in-engine, ~10 s of its own time; 9 lines and choices; CORP008, Justice rank 4, its start: the club itself is E726_043).
+# Recorded 2026-10-23 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.4 A Kichijoji street corner of lit shop fronts: Akechi, his white briefcase in hand, walks ahead with [{player}|the boy].
+0:03.0 They reach a narrow brick entrance with a "Jazz Jin" sign above the door and a chalk menu board out front.
+@In any case, let's head in => They step inside.

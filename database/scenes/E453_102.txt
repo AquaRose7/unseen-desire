@@ -1,0 +1,7 @@
+# E453_102 - the prison of the depths: Joker finds Ann in a cell; she resolves never to give in again, and her thief outfit
+# returns (in-engine, ~27 s of its own time; 31 lines and a choice; FHIT_160_010, freeing the team). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 Through the bars of a blue-lit cell, Ann sits on the floor hugging her knees, in her red-and-white jacket; Joker stands outside.
+0:14.2 Ann stands up in her cell, looking out.
+0:18.5 A blaze of white light; she stands in her red catsuit and mask.
+0:21.1 The bars are gone; Panther steps out to face Joker.

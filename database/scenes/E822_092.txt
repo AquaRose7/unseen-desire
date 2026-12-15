@@ -1,0 +1,5 @@
+# E822_092 - Maihama Destinyland with Futaba, a later visit (in-engine, ~6 s of its own time; 3 lines; a Confidant hangout spot,
+@Thanks for today! We didn't get to ride every => A gray picture of a crowded train car.
+# CORP009, after E822_091). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by visit, so the cue is timed
+# (the scene's own clock).
+0:00.6 Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Futaba and [{player}|the boy] stand in the plaza.

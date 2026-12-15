@@ -1,0 +1,8 @@
+# E206_001 - the locked room: the copies of "Sayuri", and the real one (in-engine, 34 s of its own time; 54 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The paintings are described as they look (RE_FINDINGS §80).
+^Are these the lights => The lights come up on a cramped storeroom: racks of canvases, and leaning against the wall, painting after painting of the same woman in red.
+^Get out => Madarame stands at the top of the stairs, arms folded, glaring.
+@This one seems different => Ann pulls a purple cloth off a painting propped by the wall.
+^This is the real => It is the woman in red again, more vivid than all the others: the blossoming plum branch across the top, a long lock of her hair falling over the robe.
+^I've reported you => Madarame lowers his phone.
+@Lady Ann, let's run => Ann bolts past Madarame toward the stairs; Morgana darts out after her.

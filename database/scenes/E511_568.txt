@@ -1,0 +1,8 @@
+# E511_568 - the bad ending's morning: the boy wakes, his phone dead; sleepy - he doesn't want to think anymore; the game offers
+# to return one week prior (in-engine, ~32 s of its own time; 10 lines). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Looks like I forgot to charge it => In the dim attic, [{player}|the boy]'s hand holds up his dead phone.
+0:05.8 He lies face down on his bed under the blanket.
+0:15.6 The view draws back over the dim attic, its shelves stacked with books.
+0:19.8 A small glowing butterfly flutters beside the bed.
+0:29.5 The room fades to dark.

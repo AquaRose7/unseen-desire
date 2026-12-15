@@ -1,0 +1,7 @@
+# E485_310 - New Year's Eve, a strange dream: in prison clothes, the boy wakes in an armchair in a dim room at school (in-engine, ~14 s
+# of its own time; 5 lines; December 31). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.1 Close on [{player}|the boy], his head lolling, eyes half open, in striped prison clothes; the picture flickers with colored fringes.
+0:04.8 He sits up in a leather armchair, raising a hand.
+0:06.4 A dim room with glass cabinets and white counters, like a school infirmary; he sits hunched in the armchair, holding his head.
+@I need to go home => He bows his head in the armchair.

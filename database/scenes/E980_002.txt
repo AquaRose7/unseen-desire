@@ -1,0 +1,2 @@
+# E980_002 - a TEST build of the darts bet with Matoba: placeholder lines ("My score is ●●. Temp message.", "Success? Failure?").
+# No script calls it. Nothing to describe: this file only marks it as checked (recorded 2026-10-24).

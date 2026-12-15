@@ -1,0 +1,5 @@
+# E175_001 - back in the alley: the Palace gone, the crown a medal (in-engine, 25 s of its own time; 35 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^That sucked => In the back alley by the air-conditioner units, Ryuji doubles over, catching his breath; Ann leans on the wall, Morgana at her feet.
+^Look at the nav => Ryuji stares at his phone.
+^where'd that crown go => [{player}|The boy] holds up a small, shining gold medal.

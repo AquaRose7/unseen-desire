@@ -1,0 +1,5 @@
+# E481_140 - Madarame's Palace: a giant painting - Yusuke's hand goes right into it; with no other way forward, they go inside
+# (in-engine, ~11 s of its own time; 6 lines). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line.
+^What a giant painting => The thieves stand before it.
+0:00.7 A gallery in the Palace: an enormous gold-framed painting of bamboo fills the wall.

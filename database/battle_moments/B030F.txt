@@ -1,0 +1,15 @@
+# B030F - Shido's last battle (encounter 850 in Royal, 783 in the old game; Royal's 0x352 plays this script), after his first fight
+# (782, script 0x30E). Written 2026-11-30 from his cutscenes played one by one by a test script in the real battle (battle_live\030E_<n>:
+# the script loads them from 782's folder). His final form; the one-on-one with Joker.
+# His half-health moment from the phase test (phase_test.py; battle_live\0352_phases, 2026-11-30).
+
+== BTL_30F_EVENT5
+^I never would've imagined... That impertinent brat => Shido stands wreathed in swirling red light: a towering bald man stripped to the waist, his muscles bulging under crossed black straps and coiled metal hoses.
+^I will reduce you to nothing => He raises an open hand toward Joker.
+^...I have to finish this myself => Joker stands alone before Shido, beams of light sweeping a purple sky behind him.
+
+== BTL_30F_ACTSTART
+^Not bad... => Wreathed in swirling red light, Shido rubs his face, then raises both open hands with a grin.
+
+== BTL_30F_EVENT3
+^No way! He's even stronger now => Shido hunches over, straining in a swirl of red light; the straps and coiled hoses burst off him, and he rises as a hulking giant with dark red skin, bulging veins and glaring yellow eyes.

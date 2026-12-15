@@ -1,0 +1,4 @@
+# E822_222 - Maihama Destinyland with Sumire, a later visit (in-engine, ~5 s of its own time; 3 lines; a Confidant hangout spot,
+# CORP022, after E822_221). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by visit, so the cue is timed
+# (the scene's own clock).
+0:00.6 Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Sumire and [{player}|the boy] stand in the plaza.

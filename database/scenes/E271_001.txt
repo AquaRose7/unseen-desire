@@ -1,0 +1,8 @@
+# E271_001 - study session at Leblanc: Makoto hears his story; Akechi on TV; the fireworks festival (in-engine, ~46 s of its own
+# time; ~75 lines with choices; early July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^It's Ryuji... => He answers his phone.
+^'Sup? We're here to hang out => The door opens: Ryuji, Ann, Yusuke and Makoto come in with their bags.
+^It's where this guy lives => They stand along the counter; Makoto looks around the café.
+^...Why don't we take a break => They are gathered round a booth table spread with notebooks, textbooks and drinks; the TV glows above the counter.
+0:00.6 Alone behind Leblanc's counter in an apron: [{player}|the boy].

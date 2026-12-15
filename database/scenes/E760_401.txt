@@ -1,0 +1,17 @@
+# E760_401 - Leblanc's attic: a workout (in-engine, ~9 s of its own time; FHIT_003_002_01 Main_Training_Chair). Recorded 2026-10-22
+# night (April 9, before Morgana) and again 2026-11-15 at every stage (frida\scene_capture.py --name=c0_m1, c4_m1, c8_m1, c12_m1).
+# THE WORKOUT FOLLOWS HOW OFTEN HE HAS TRAINED (COUNT 65; Haru, 2026-11-15: "the mod describes the scene with the old one"): the scene
+# sets one stage flag (TRANING_DETAILS) and its timeline plays that stage's picture (E760_401.EVT, Joker's animation at frame 100 by
+# flags 3836 - 3839): up to 3 and 4 - 7 pull-ups (3836, 3837); 8 - 11 pull-ups with Morgana hanging on his legs (3838; without
+# Morgana, 3837's); 12 and more shirtless, hanging upside down by his legs (3839). Flag 66: Morgana is about. "?n" = only while flag n
+# is on, "!n" = only while it is off (SceneScript.Conditioned). Cue times: the scene's own clock.
+0:00.5 The attic: [{player}|the boy], in a black tracksuit, stands in the middle of the room.
+0:00.6 ?66 Morgana sits on the chair beside him.
+0:02.8 ?3836 He hangs from a ceiling beam, pulling himself up again and again.
+0:02.9 ?3837 He hangs from a ceiling beam, pulling himself up again and again.
+0:03.0 ?3838 He hangs from a ceiling beam, pulling himself up again and again, Morgana clinging to his legs as extra weight.
+0:03.1 ?3839 Shirtless, he hangs upside down from a ceiling beam by his legs, curling up toward it again and again.
+0:03.2 ?66 !3838 Morgana watches from the beam above.
+0:06.7 !3839 He lies sprawled face down on the floorboards, worn out.
+0:06.8 ?3839 Shirtless, he lies sprawled face down on the floorboards, worn out.
+0:06.9 ?66 Morgana watches from the chair.

@@ -1,0 +1,4 @@
+# E881_102 - the attic at night: Morgana scolds him for leaving an invitation unanswered - no wonder they doubt him - then says to
+# get to bed (in-engine, ~4 s of its own time; 3 lines; CORP008; its script picks Morgana's lines by which invitation was missed,
+# so the cue is timed by the scene's own clock). Recorded 2026-10-24 (frida\scene_capture.py).
+0:00.5 Night in the attic: [{player}|the boy] sits on the edge of his bed; Morgana sits on the blanket beside him. He rubs his head.

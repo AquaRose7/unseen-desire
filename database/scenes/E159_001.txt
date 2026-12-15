@@ -1,0 +1,8 @@
+# E159_001 - the subway platform: Ann joins; then Sae; the rooftop hideout (in-engine, 53 s of its own time; 69 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The Confidant card and the hideout notice are read by the mod's
+# own readers; the choices are the game's.
+^Which one you want => The red ripples of the other world fade away. On a tiled subway platform by a ticket machine and a green pay phone, Ryuji, back in his school clothes, holds out two cans to Ann.
+0:20 The interrogation room: [{player}|the boy] slumps at the metal table, his head in his hand; Sae sits across from him.
+^give me your number => Back on the platform, Ann and [{player}|the boy] take out their phones.
+@The pleasure is all mine, Lady Ann => Ann walks off along the platform.
+@meet there tomorrow => Ann has gone; Ryuji waves and heads off down the platform.

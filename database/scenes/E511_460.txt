@@ -1,0 +1,4 @@
+# E511_460 - Shujin at lunchtime: Morgana's lunch order is cut short - a butterfly flutters down the hall, and they follow
+# it (in-engine, ~7 s of its own time; 6 lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line.
+^You've been awfully busy => Shujin's stairwell at lunchtime: [{player}|the boy] stands by the stairs as students pass.

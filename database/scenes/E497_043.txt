@@ -1,0 +1,5 @@
+# E497_043 - Maruki's Palace: the room with the old TV and a videotape; the thieves decide to watch it (in-engine, ~13 s of
+# its own time; 15 lines; FHIT_162_012, then E497_040 plays the tape's memory and E497_045 follows). Recorded 2026-10-22
+# night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A dim storeroom in the Palace: shelves of files and tapes, cardboard boxes, papers strewn over the floor. The thieves gather around a desk where a boxy old CRT TV glows green.
+0:04.0 The tape goes in. The thieves wait in a half circle, all eyes on the little screen.

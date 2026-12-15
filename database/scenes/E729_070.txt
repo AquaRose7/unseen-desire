@@ -1,0 +1,4 @@
+# E729_070 - the aquarium with the twin wardens: sea cucumbers against the killer whale, then a penguin show (in-engine, ~17 s of
+# its own time; 40 lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^These glass walls certainly make it appear => In the aquarium's blue hall, a huge tank of silver fish fills the glass wall; the twin wardens stand by it beside [{player}|the boy] among the visitors.

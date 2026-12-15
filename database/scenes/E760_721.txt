@@ -1,0 +1,8 @@
+# E760_721 - the attic: Star Forneus on the old console, Morgana watching (in-engine, ~12 s of its own time; the boss is a
+# button-mash - the result is the mini-game's own text). Recorded 2026-12-03
+# (frida\scene_capture.py; it played through). Cue times: the scene's own clock.
+0:00.6 The attic: [{player}|the boy] sits before the old TV, a space game's title on its screen.
+0:00.7 ?66 Morgana watches from the chair beside him.
+0:01.7 Closer: he holds the controller.
+0:07.3 Seen from behind, he sits before the TV, the game's result on its screen.
+0:11.0 The picture fades to black.

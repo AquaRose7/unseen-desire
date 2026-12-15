@@ -1,0 +1,4 @@
+# E748_102 - a festival classroom being cleared away: Haru's chat inviting the boy to the after-party (in-engine, ~8 s of its own time;
+# a phone chat and a choice, read by the mod's own readers; October 26, a variant of the after-party). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:04.3 A classroom strewn with festival decorations, boxes and bags of trash; [{player}|the boy] walks in and takes out his phone.

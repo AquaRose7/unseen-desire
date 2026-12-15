@@ -1,0 +1,18 @@
+# MOV060 - the construction site: the Navigator starts on its own, a strange world (45 s; Royal, autumn; played by the calendar's
+# helper for Kasumi's first awakening, so it may come on several days). Written 2026-10-21 night from the movie's own frames
+# (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the
+# shot changes. [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock
+# (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py).
+0:02 At sunset under an elevated road, [{player}|the boy] walks along, Morgana peeking from his bag.
+0:03.8 Ahead, a construction site behind tall fences hung with banners; Kasumi stands alone before it.
+0:06.3 [{player}|The boy] stops; Morgana looks up at him.
+0:07.7 Kasumi, her bag on her shoulder, looks up at the fence, then turns around, taking out her phone.
+0:10.9 In a hand, a phone: a message flashes across the screen, and the Navigator's red eye appears.
+0:15.4 The construction site warps; red ribbons whirl through the air.
+0:21.5 Kasumi looks around, startled.
+0:25 Morgana stares, wide-eyed.
+0:26.7 [{player}|The boy] looks up.
+0:28 Above them hangs a strange machine: clusters of great brass lenses, glowing blue.
+0:33 It towers over a city at night, a ring of lenses around a glowing sphere where golden ribbons writhe.
+0:41 [{player}|The boy] stares, stunned, Morgana beside him.

@@ -1,0 +1,35 @@
+# MOV040 - the escape and the capture (140 s; the prologue's end, and it plays again when the story catches up in autumn).
+# Written 2026-10-18 night from burst frames timed to the movie clock; its two gaps (0:00-0:12, 1:14-1:31) filled 2026-10-19
+# from the movie's own frames (decrypted offline, RE_FINDINGS section 77). [named|unnamed] = once the player has named the
+# protagonist | before.
+# Rechecked 2026-12-04 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py: the same 25 lines in MOV040 and
+# MOV044, "He's not alone!" ... "Cuff him!"): the grin on the rail ("See ya!"), the man's hand on his head, the cuffs, the placard.
+0:00.7 At the foot of a stairwell, [{player}|the masked thief] peeks out, then dashes down a dark corridor papered with flyers.
+0:05.5 He stops beside a poster reading Success and peers through a big window.
+0:09 Beyond the glass: a control room of wall screens and rows of computers, staff in suits at every desk.
+0:13 Inside, a man in a suit barks into a phone while the staff stare at their screens.
+0:16.5 A stairwell plastered with graffiti posters: WINNER, Victory Addiction. [{player}|The masked thief] races down the stairs.
+0:21 A guard in black charges down after him. He spins along a wall, coat flaring, and bursts through a door.
+0:28.5 He leans over a balcony rail high above the casino floor, still packed with people, and looks down.
+0:33.5 Gold light pours through a giant stained-glass window. Close on his masked face, wary.
+0:45 At the end of a corridor, guards in black suits raise their pistols.
+0:48.5 He stands calm before the blazing stained glass while the guards close in, guns aimed at him.
+0:52 He runs up a sloping rail as a guard fires; on it he turns back to the guards with a grin, crouches, then dives at the stained-glass window.
+0:59.5 He crashes through it, upside down, and falls into the night in a shower of glittering glass.
+1:03 Against the full moon he somersaults, grinning, shards of glass sparkling around him.
+1:08 He lands on the street in a pool of red and blue police lights and crouches, smirking.
+1:13 He stays low, one red-gloved hand on the pavement, watching.
+1:16 As he rises, blinding floodlights blaze up all around him; he throws an arm up against the glare.
+1:21 Police cars with flashing red and blue lights, and a crowd of officers, have him surrounded.
+1:25 Riot police stand in a wall of shields marked POLICE; an officer barks into his radio.
+1:28.5 His silhouette leaps up the wall through a searchlight's beam, coat flying.
+1:31.5 In a cold blue light he climbs a fire escape ladder up a brick wall.
+1:35.5 He grips the rail and glances back; above him, riot police in helmets and goggles line the landing.
+1:39.5 He reaches up, and his face freezes in shock as a riot officer's boot swings at him.
+1:44.5 He falls backward, arm outstretched, toward a street full of police below.
+1:46.5 Riot police swarm the alley; a sea of officers fills the street behind them.
+1:50.5 He lies face down on the pavement, pinned, boots and a rifle all around him.
+1:57 A man in a white suit crouches beside him, a hand on his head, and leans in close to his ear.
+2:07 He lies still, his mask knocked askew, eyes half closed.
+2:09 Gloved hands hold up a pair of handcuffs; they snap shut on his wrist.
+2:15.5 A police mugshot: [{player}|a boy], unmasked, with messy black hair, a black jacket over a white turtleneck, holding up a placard: P508954TS.

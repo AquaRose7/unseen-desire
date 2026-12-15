@@ -1,0 +1,5 @@
+# E483_110 - Leblanc: the homework marathon ends; talk turns to Yoshizawa and the rumors about the school (in-engine, ~14 s of
+# its own time; ~45 lines; August 30). Recorded 2026-10-21 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^Whew, I'm done => In Leblanc, the friends sit round a table strewn with notebooks and homework sheets, Ryuji slumped over his; Futaba sits apart on a stool at the counter, and Sojiro stands behind it, the TV on above it.
+^The sports club has aggressively => Sojiro has gone; glasses of iced coffee sit among the notebooks, and the news plays on the TV.

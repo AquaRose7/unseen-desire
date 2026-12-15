@@ -1,0 +1,7 @@
+# E511_270 - the third semester, Maruki's reality: Ann and Shiho, a volleyball star coming back to Shujin; Ann starts to
+# remember (in-engine, ~21 s of its own time; 43 lines and choices; FHIT_001_004 EX_NPC_0103_ANN, January 3). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 A busy fashion store in Shibuya under a pink neon sign, racks and mannequins all around. Ann and Shiho stand talking among the shoppers, Shiho in a navy coat and red scarf; [{player}|the boy] walks in.
+^Shiho's still alive even after => The store flickers, then a gray flash: a memory of a school hall, Ann among students in uniform.
+^Huh!? I just => Back in the store.
+@I'll call you later => Ann and Shiho walk off through the store; [{player}|the boy] stays among the racks.

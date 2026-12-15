@@ -1,0 +1,10 @@
+# B0288 - the Guard Captain, Ryuji's first fight with his Persona (encounter 648): event script 0x288. Its cutscene numbers are set at run
+# time (sVar0), so its scenes were played from its cutscene folder (folder_list.py) in the real battle (battle_live\0288_<n>) and matched
+# to their lines through the script (100 + 102 at the start, 800 + 900 at the end). Named as the battle's own lines name them.
+
+== BTL_0288_BTLSTART
+^What troublemakers that bother King Kamoshida => A knight in horned red armor sits astride a dark horse with a pale mane, a long lance in his hand.
+^Let's do this, Captain Kidd => Blue flames swirl up around Ryuji, and Captain Kidd towers behind him in the blue fire.
+
+== BTL_0288_BTLEND
+^I am... a loyal subject... of the glorious King Kamoshida => The knight sags in his saddle, and the dark horse sinks, its head drooping to the floor.

@@ -1,0 +1,10 @@
+# E484_140 - back from Mementos with Kasumi, by a construction fence: they tell her everything - the Metaverse, Palaces, Personas -
+# and the cat talks ("Morgana-senpai"); he returns her good luck charm; she placed third, the school may revoke her honors status,
+# the vice principal called her a waste - but now she'll realize her dream; her phone's battery is dead, so no Nav history; yes,
+# they're the Phantom Thieves - and she turns down their invitation to focus on gymnastics, keeping their secret (in-engine,
+# ~36 s of its own time; 98 lines and choices). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^Oh, we're back at => A gray back street by a construction fence, sandbags and a traffic cone: Kasumi and [{player}|the boy] stand facing each other in their uniforms, Morgana at their feet.
+^Thank you. => The picture goes dark for a moment.
+^A cat's talking => Close on Kasumi, wide-eyed, staring down at Morgana.
+^Well, see you later => The back street goes dark; only Kasumi's face is left.

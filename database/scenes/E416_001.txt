@@ -1,0 +1,5 @@
+# E416_001 - a gray police corridor: the police director and the chief detective; the phantom thief's body is missing from the morgue
+# (in-engine, ~13 s of its own time; 15 lines; the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 In a dim gray corridor by a door, as a uniformed officer walks off, a man in black, his back to us, berates a man in a dark suit and glasses.
+@Excuse me... => The man in glasses takes a call on his phone.

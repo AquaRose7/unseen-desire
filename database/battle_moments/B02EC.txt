@@ -1,0 +1,6 @@
+# B02EC - Shadow Isshiki in Mementos (encounter 748): event script 0x2EC. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02EC_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02EC_BTLSTART
+^Life is one big gamble => In a red-lit tunnel, a bulky green elephant-headed figure with golden tusks raises a curved sword in one hand and spreads the other wide.

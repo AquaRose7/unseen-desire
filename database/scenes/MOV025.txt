@@ -1,0 +1,37 @@
+# MOV025 - the calling card for Shido takes over every screen in the city (3 min 8 s; November 25, after the calling card is
+# announced). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots; the USM decrypted offline,
+# RE_FINDINGS section 77). No subtitle stream: short lines at the shot changes; on-screen Japanese given in English ("Phantom
+# Thief case believed closed", Shido's name, "Villain"). Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 1 s, beside its spoken lines (tools\movie_subs.py: the thieves' broadcast, "Da hell!?
+# It was getting good!", "I win!", "Ain't that right... Leader?", the aide's call, "I'll crush them beneath my heel!").
+0:02 Night in Shibuya under the winter lights, crowds below the giant screens.
+0:10 On a screen, a newscaster: "Phantom Thief case believed closed."
+0:14 The picture breaks into static, and the Phantom Thieves' red top-hat logo appears: "Take Your Heart."
+0:24.5 From above, the crowded crossing: every screen around it shows the logo, then a blue cartoon cat's grinning face.
+0:33.4 In an electronics shop, two men stare at a wall of TVs all showing the grinning cat.
+0:39.9 Outside a store hung with "Winter Festival" banners, people stop and look up at the cat on the big screen.
+0:45.9 On the screen "BANG!" bursts, and the cat splits into little blue cats that tumble about, then comes back together.
+0:56.6 In a neon street under a giant crab sign, the crowd stares at the screen; someone holds up a phone to film it.
+1:01.9 On the screen by the crab sign, the little cats bounce in a yellow starburst.
+1:13 Police cars outside a lit building; an officer runs past.
+1:19.9 In a police office, an officer on the phone watches the screen as his colleagues hurry in.
+1:25.9 Out in the street by the crab sign, people hold up their phones to film the screen; a man in a headband lifts a yellow megaphone as it flips to color bars.
+1:30.9 A green radar map of Japan; red warnings flash over cities one after another.
+1:33.6 Futaba grins at her keyboard, the green glow on her glasses, then laughs, mouth wide.
+1:41.2 Before a glittering Christmas tree, a crowd watches a screen go from color bars to the cat.
+1:49.2 "BANG!" flashes on a screen, then a portrait: Shido, with his name beside it.
+1:54.8 By a Ferris wheel, a screen shaped like a snowman shows Shido.
+1:58.8 On another building, the screen changes to the silhouettes of the Phantom Thieves.
+2:02.9 Snow falls; a tram passes before a screen of their silhouettes, a crowd gathered beneath it.
+2:08.8 In the police office the officers stare at the screen.
+2:18.8 Police hold back a cheering crowd at the crossing.
+2:25.1 A cartoon: the grinning cat beside Shido's face, the word "Villain" scrawled by him.
+2:29.1 On the screen two silhouettes: one holds up the cartoon and gestures to the other, their leader, who steps forward.
+2:34.3 Joker's masked eyes fill the screen.
+2:38 Seen through the snow, his face glows above the whole crowd.
+2:40.9 In a dark bar, a hand holds a tablet showing his masked face.
+2:43.9 In a private lounge, Shido sits by the window while a man stands nearby on the phone.
+2:48.3 Shido glares behind tinted glasses, bares his teeth, then smirks.
+2:53.3 Joker's eyes again.
+2:57 An officer at the crossing waves a light baton at the crowd; the masked face looks down from the screens.
+3:04 The screens go dark over the glowing street.

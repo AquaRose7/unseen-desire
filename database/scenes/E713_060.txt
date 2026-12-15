@@ -1,0 +1,7 @@
+# E713_060 - outside Takemi's clinic: an old lady thanks her for a handkerchief and praises her medicines; word has spread and
+# the clinic is busy with odd requests, though Takemi says it only gets in her way (in-engine, ~19 s of its own time; 41 lines
+# and choices; CORP013, Death rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^...Thank you, dear. This is my favorite => The narrow street before the clinic, its sign lit on the wall: Takemi, in her white coat, stands with an old lady in a maroon cardigan; [{player}|the boy] stands by the steps.
+@I'll see you again soon => The old lady walks off.
+@thanks for your hard work => A gray picture of people walking.

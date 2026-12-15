@@ -1,0 +1,7 @@
+# E483_090 - a construction site: the new stadium has barely begun (in-engine, ~6 s of its own time; ~12 lines; July — Royal).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^So, that's it => They stand looking at a sign about the stadium.
+^Hey, isn't that Yoshizawa => Down by the traffic cones along the fence, a girl with red hair walks past: Kasumi.
+@Yes, catch you later => Ryuji and Yusuke walk off; he walks over to Kasumi.
+@It may be best to accompany her... => A gray picture of a crowded train car.
+0:01.3 Before a tall construction fence under the cranes, Yusuke, [{player}|the boy] and Ryuji walk up.

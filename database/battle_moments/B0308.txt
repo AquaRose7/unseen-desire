@@ -1,0 +1,23 @@
+# B0308 - Okumura's boss battle: event script 0x308, played by Royal's encounter 845 (0x34D) and the old 776. Written 2026-11-29 from
+# Royal's fight recorded from slot 9 (party Joker, Morgana, Ann, Makoto: battle_live\034D_record) - it got through the first two waves.
+
+== BTL_0308_BTLSTART
+^Give up...? => In a futuristic control room, Okumura sits on a high-tech throne inside a black-and-red armored robot suit, his blue face behind a glass dome helmet.
+@Try saying that after you've taken down my company's elite soldiers => White capsules stamped with red writing drop from above and open, and robot workers in blue uniforms step out, their pale faces set with glowing yellow slit eyes.
+^Targeting them at random won't do the trick => Okumura stretches out a hand from his throne, and a red target mark locks onto one of the party.
+
+== BTL_0308_EVENT4
+@Teach our employees how to demonstrate their loyalty properly => A robot girl glides up beside his throne on a hovering machine: a pink bodysuit, short wavy peach hair with two thin antennae, and a smooth pale-blue face.
+
+== BTL_0308_AISTART
+^Hey! What's the holdup? Can't you scrap heaps do one simple job => Okumura jabs a finger from his throne, and the red target mark swings onto another of the party.
+
+== WAVES
+@Chief Clerk! Get in here => The capsules drop again, and robots in red uniforms with gold trim step out.
+@Section Chief! Get these loudmouth brats => The capsules drop again, and slim robots in pale blue suits step out.
+@Chief Director! Go forth => The capsules drop again, and bulky robots in green suits and red ties step out.
+@Executive Director! Come to me => A single capsule drops and opens, and out steps a huge robot in a dark suit with yellow buttons, a pink tie and steel shoulders.
+@Grrr, someone! Is there anyone here => A capsule drops into the hall, but no one steps out of it.
+
+== HARU
+@As you wish, Father => The robot girl steps away from the throne. Black mist swirls up around her, and she comes out of it rebuilt for battle: pink armor plates, two antennae on her head and one green eye glowing in her blank face.

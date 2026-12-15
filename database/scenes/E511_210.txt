@@ -1,0 +1,13 @@
+# E511_210 - Maruki's Palace, the truth: she remembers - "Kasumi Yoshizawa" died last spring, protecting her from a car; she is
+# the younger sister, Sumire; Maruki changed her cognition at her own wish after counseling her; his goal: to save everyone by
+# granting their wishes; Akechi calls it brainwashing; Sumire can't go back to being herself and stays at Maruki's side; Maruki
+# asks the boy to accept his reality - no decision yet (in-engine, ~34 s of its own time; 81 lines and 4 choices). Recorded
+# 2026-10-24 (frida\scene_capture.py). Names follow the reveal: until her own line ("I'm... her younger sister, Sumire Yoshizawa") the
+# game labels her "??? Yoshizawa" - so "Yoshizawa" here (Haru, 2026-12-04) - and "Sumire" from that line on. "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^Seems you remembered => Under a giant screen, Yoshizawa stands in a red coat, her thief outfit gone; Joker and Akechi flank her.
+@I robbed her of her dreams => She lifts a hand to her face, turned away from them.
+@Did something happen to make you believe => A white flash: a gray memory of a park in spring, a girl in a Shujin uniform by a bench.
+^It seems to be a Shujin Academy pocketbook => A man crouches by the bench and picks up a small notebook; words in a bubble: "It seems to be a Shujin Academy pocketbook. The name 'Kasumi Yoshizawa' is written inside."
+^Then I believe that reality is what would make => Dr. Maruki stands on the stage in his white suit, beside a figure in white whose face is a blank black mask.
+@I can't be the one who led her sister => Sumire has gone to Dr. Maruki's side and stands with her back to Joker and Akechi.

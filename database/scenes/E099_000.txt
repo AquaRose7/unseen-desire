@@ -1,0 +1,7 @@
+# E099_000 - Mementos: Jose gives the thieves a star (in-engine, ~18 s of its own time; 32 lines; FHIT_191_011
+# MEME_LOCK_CLEAR_01, the first time). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 A red-lit concourse in Mementos, by a closed elevator door. Joker and the thieves turn.
+@Here it is => Jose holds it up: a glowing star, shimmering blue and green.
+@Off I go now => Jose climbs into his car and drives off.
+@there he goes => The car is gone. Joker holds the glowing star in his hand.
+0:04.7 Jose stands by his little teal car piled with luggage, the thieves around him.

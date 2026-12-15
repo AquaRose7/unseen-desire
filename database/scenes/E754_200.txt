@@ -1,0 +1,8 @@
+# E754_200 - March 13 on the third-semester path, with a lover: Sojiro asks if he's ready for White Day - he forgot a present;
+# Sojiro hands over his "ultimate date" recipe: flowers bought beforehand, the new aquarium exhibit in Shinagawa, a nice dinner -
+# booked out, but mention Sojiro's name at a place he knows - and the flowers near the end; Morgana takes notes (in-engine, ~18 s
+# of its own time; 39 lines and choices; the calendar's March 13 with bit 3819, then E754_210; RE_FINDINGS §94c). Recorded
+# 2026-10-24 (frida\scene_capture.py; F9 "bit 3819 | bit 3792 | confidant 3 10"). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^You ready for tomorrow => Leblanc in the evening: [{player}|the boy], in his apron, works behind the counter, Morgana on a stool; Sojiro, in his white jacket, stands nearby.
+@Now it's up to you => Sojiro walks out; Morgana and [{player}|the boy] are alone in the café.

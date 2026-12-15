@@ -1,0 +1,4 @@
+# E828_172 - the attic, Hifumi as his girlfriend: a later visit (in-engine, ~5 s of its own time; 3 lines; CORP017, after
+# E828_171). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by visit, so the cue is timed (the scene's own
+# clock).
+0:00.6 In the attic, Hifumi and [{player}|the boy] sit side by side on the old sofa.

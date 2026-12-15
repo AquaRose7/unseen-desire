@@ -1,0 +1,5 @@
+# E280_001 - Leblanc: Sae confronts Sojiro about Futaba and Wakaba (in-engine, ~12 s of its own time; ~20 lines; July). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@it will just be for a nice cup of coffee => Sae walks off along the counter and out of sight.
+@Lock the store up => [{player}|The boy] stands alone by the café's glass door.
+0:00.6 At Leblanc's counter, Sae stands facing Sojiro across it; [{player}|the boy] stands by the register, his bag on his shoulder.

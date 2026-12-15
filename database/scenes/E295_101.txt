@@ -1,0 +1,7 @@
+# E295_101 - Futaba's pyramid: a giant boulder covered in glowing green code chases the thieves down the stairs (in-engine, ~18 s
+# of its own time; 4 lines; FHIT_155_002). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it. Cue times: the scene's own clock.
+0:00.5 On a stone stairway between torches and green-glowing windows, the thieves stop short.
+^Oh crap! Bad, bad, bad => A huge round boulder, wrapped in glowing green symbols, rumbles down the stairs toward them.
+0:10.5 They run flat out down the stairs, the boulder crashing after them.
+0:14.1 They dive aside into an alcove; the boulder smashes into the wall and shatters.

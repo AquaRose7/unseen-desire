@@ -1,0 +1,7 @@
+# E710_030 - Chihaya's table again: a timid salaryman is torn between his childhood fiancée and a business partner's daughter;
+# the cards foresee ruin, he chooses his fiancée at his urging, and the reading turns; Chihaya accepts that fate can change
+# (in-engine, ~20 s of its own time; 55 lines and choices; CORP010, Fortune rank 3). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^This is your first time coming => The dim back street: Chihaya, in her black headband, sits at her purple-draped table; [{player}|the boy] stands behind her; across from her sits a gray-haired man in a dark suit.
+@Please relax. The divine power => The picture fades to black and returns; Chihaya reads the cards on the table, the view blurring.
+@Thank you so much => The man hurries off.

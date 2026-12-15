@@ -1,0 +1,5 @@
+# E312_101 - Leblanc in the evening: Morgana's missing sushi, Futaba's chat about Akihabara (in-engine, ~9 s of its own time;
+# ~21 lines with a choice and a chat; August 31). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line. The phone chat is read by the mod's own reader.
+0:00.6 Leblanc, closed for the evening: [{player}|the boy], in a white shirt, comes in through the door; Morgana trots up to meet him.
+@where's my anago => In a booth, [{player}|the boy] sits beside Morgana and takes out his phone; Futaba's messages pop up in a chat.

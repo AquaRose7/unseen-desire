@@ -1,0 +1,7 @@
+# E475_001 - the bad ending's branch on November 20: Sae meets Akechi in the basement corridor and leaves him to it (in-engine, ~24 s of
+# its own time; 18 lines). Plays when the boy gave his friends up in the interrogation. Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.3 A bare basement corridor: Sae walks away from an elevator; Akechi in his gray-green school blazer stands waiting by the wall.
+@Good luck in there => Sae walks off; Akechi stands alone, then raises a gloved hand to his face.
+0:16.7 Akechi stands in an open elevator, facing out.
+0:19.6 Akechi walks down the long corridor alone.

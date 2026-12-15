@@ -1,0 +1,6 @@
+# E807_071 - Suidobashi Dome Town with Ryuji, the first visit: two guys at an amusement park; after the roller coaster they head
+# for the muscle-power attractions, and he notices couples everywhere (in-engine, ~11 s of its own time; 12 lines and a choice;
+# a Confidant hangout spot, CORP007). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are
+# not described. "^fragment => text" = said BEFORE that line.
+^Just two dudes alone at an amusement park => Suidobashi Dome Town: a roller coaster loops through the hub of a giant Ferris wheel above a busy plaza, office towers beyond; Ryuji and [{player}|the boy] stand among the crowd.
+^just as thrillin' as always => Ryuji and [{player}|the boy] stand in the plaza before the rides.

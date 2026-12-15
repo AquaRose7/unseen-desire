@@ -1,0 +1,4 @@
+# E293_001 - at the pyramid's foot, in the heat (in-engine, ~7 s of its own time; ~12 lines; July, summer break). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It's so hot => On sandstone flagstones by a carved wall, the five stand bent over in the heat, Morgana beside them.
+0:04.5 Before them rises a huge stone staircase between pillars carved with hieroglyphs: the entrance of a pyramid.

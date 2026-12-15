@@ -1,0 +1,4 @@
+# E127_301 - Kamoshida stops Ann in the hallway (in-engine, 13 s of its own time; 12 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py). Her label is "Ann" here.
+^Hey there, Takamaki => In the hallway by the stairs, Kamoshida in his T-shirt calls out to the blonde girl with pigtails, a white hoodie under her blazer, red tights on her legs.
+@Please excuse me => She walks off down the hall; Kamoshida's grin drops.

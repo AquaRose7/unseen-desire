@@ -1,0 +1,6 @@
+# E267_004 - Sae at her desk on Kaneshiro's confession, and a memory of Makoto's question (in-engine, ~5 s of its own time; 8
+# lines; July 9 morning, a calendar "if": bit 7144). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^No matter how hard they looked => In a pinkish office, Sae sits at a round table with an open laptop, by a potted plant.
+^Is it a crime to manipulate => A memory in gray: at home, Makoto sits across the dining table from Sae, the TV on behind them.
+^I hope she hasn't fallen => Back in the office, Sae sits alone at her laptop.

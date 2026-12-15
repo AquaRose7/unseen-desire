@@ -1,0 +1,8 @@
+# E705_040 - Leblanc: his first cup brewed under Sojiro's eye, blends and the curry; the old acquaintance comes back asking for
+# money and won't leave until a phone call scares him off (in-engine, ~25 s of its own time; 53 lines and choices; CORP005,
+# Hierophant rank 4). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^Okay, today we're gonna try brewing => Leblanc, empty, a coffee siphon bubbling on the counter: Sojiro stands beside [{player}|the boy], both in aprons.
+^You... => The old man in the dark jacket stands by the door again; Sojiro turns from the counter.
+^Oh, there's that social services call => Sojiro takes out his ringing phone.
+^Does he really have nothing better to do => The man has gone; Sojiro and [{player}|the boy] stand behind the counter.

@@ -1,0 +1,7 @@
+# E500_003 - the Velvet Room after Joker beats the twin wardens in battle: they talk of their own goal and confide what they miss
+# (in-engine, ~42 s of its own time; 62 lines and choices; FNPC190_001, the twins' fight, the version where he wins outright;
+# E500_013 - 073 are the versions for other outcomes). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line. Cue times: the scene's own clock.
+0:02.3 On the Velvet Room's blue carpet, Joker stands over the twin wardens, who kneel, beaten.
+0:07.5 The twins get to their feet and face him.
+^To be perfectly honest => Before the cell walls, Justine holds her clipboard; Caroline stands beside her with her baton.

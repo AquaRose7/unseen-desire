@@ -1,0 +1,6 @@
+# E379_203 - Sae's Palace, the casino floor: Shadow Sae tells them where the Treasure is, and vanishes; the elevator (in-engine, ~15 s of
+# its own time; 7 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 On the red-carpeted casino floor, the team faces a woman in a black gown at the far end, guards in dark suits around her. Shadow Sae: a wide black hat with gold roses and playing cards, long dark gray hair, yellow eyes, dark lips, a spiked collar over a fishnet top.
+@We will continue this there => A white flash; she is gone, and the team looks around, startled.
+0:11.2 Up a level, a glass elevator glides up inside a tall cylinder of neon.

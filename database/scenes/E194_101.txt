@@ -1,0 +1,6 @@
+# E194_101 - the shack becomes a museum (in-engine, 13 s of its own time; 10 lines). Written 2026-10-19 from the scene's own frames
+# (frida\scene_capture.py).
+^when did you activate the Nav => Under a night sky crossed by searchlights, the four stand in their thief outfits before a glittering golden building.
+@Forget that... Look => They turn to look up at it.
+@Let's go check it out => The four walk toward it.
+0:07.6 A towering gold museum with a red seal on its front fills the sky.

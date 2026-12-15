@@ -1,0 +1,6 @@
+# B029E - Shadow Nejima, the first try (encounter 670): event script 0x29E. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\029E_<n>) and matched to their lines through the script (scene_map.py:
+# 100 at the start). Named as the battle's own lines name him.
+
+== BTL_029E_BTLSTART
+^Hahaha! I'm strong! I'm the most powerful => In a dark purple tunnel, Shadow Nejima stands tall: a muscular figure in a lion-faced mask and a green hood, a sword in each hand, a red cape behind him.

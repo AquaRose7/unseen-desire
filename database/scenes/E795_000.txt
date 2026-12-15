@@ -1,0 +1,4 @@
+# E795_000 - studying together with a friend (here Makoto) in the school library (in-engine, ~13 s of its own time; 9 lines and a
+# choice; a Confidant's "study together" hangout, CORP002 / 003, the school version of E795_001). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 In the school library, among tall bookshelves, [{player}|the boy] sits writing at a round table with an open notebook.

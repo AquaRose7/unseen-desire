@@ -1,0 +1,5 @@
+# E425_001 - Shido's Palace after the boss: Shadow Shido on his knees apologizes (in-engine, ~13 s of its own time; 11 lines with a
+# choice; the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.0 On the assembly hall's red-carpeted floor, Shadow Shido lies crumpled before the team, black flakes swirling around them.
+^I did it to protect myself => From above: Shadow Shido kneels, head bowed, the team standing around him.

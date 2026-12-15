@@ -1,0 +1,21 @@
+# MOV008 - the back alley into the castle (73 s; April 11, after E110_001). Written 2026-10-19 from the movie's own frames
+# (decrypted offline, RE_FINDINGS section 77). The blond boy is still "Vulgar Boy" by the game's label; the castle is not
+# named yet. [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the drawbridge and the ripples at full size: planks on chains; the real school shows through the rings).
+0:02 [{player}|The boy] looks up at the gray sky; glowing letters slide across his glasses.
+0:05 The red eye in its black starburst fills the picture.
+0:07.5 He follows the blond boy along a wet street, past a long flight of steps.
+0:11 The blond boy leads the way down a narrow alley between brick walls.
+0:14.5 A back alley crowded with air-conditioner units; puddles shine on the ground.
+0:18.5 [{player}|The boy] walks on; a splash from a puddle rises glowing red and white.
+0:22 He stops and looks around, startled.
+0:26.5 His phone's screen glows red: the app announces that he has arrived.
+0:32 The alley is bathed in purple light; the blond boy stands staring.
+0:35 Where the school should be stands a red castle under a purple sky, gold gates between round towers, banners hanging from its walls.
+0:39.5 The two boys turn and look back the way they came, bewildered.
+0:45 On the castle wall hangs the school's own nameplate.
+0:48 The blond boy turns to [{player}|the boy], baffled.
+0:55 A wooden drawbridge on chains, lit red, leads to the gate.
+0:58 They walk across it side by side.
+1:03 The castle gate looms over them.
+1:07 Red rings ripple across the picture; through them the ordinary school building shows, then it goes dark.

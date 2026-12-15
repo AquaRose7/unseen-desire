@@ -1,0 +1,6 @@
+# E818_061 - Ikebukuro Planetarium with Ann, the first visit: the dark makes her imagine rocket seats and the moon outside; a
+# shooting star, then a meteor shower; she hasn't looked at the night sky like this since she was little, and wants to come back
+# together (in-engine, ~7 s of its own time; 17 lines and a choice; a Confidant hangout spot, CORP006). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Oh wow...! => Ikebukuro Planetarium: rows of reclining blue seats under the dome, stars and a purple galaxy projected overhead; Ann sits beside [{player}|the boy], other visitors in the seats around them.
+@Come on, we should go home. I think I'll have => A gray picture of a crowded train car.

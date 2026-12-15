@@ -1,0 +1,13 @@
+# E511_570 - February 3, the top of Maruki's Palace: he has their answer - no more hesitation; if he wins, his reality becomes the
+# only one; his own rebellion; his clothes change, and he calls forth his Persona - the final battle (in-engine, ~66 s of its own
+# time; 20 lines; a boss battle follows). Recorded 2026-10-24 (frida\scene_capture.py). The Persona stays unnamed here. Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 A glowing walkway climbs into a dark chamber of twisted black roots.
+0:02.4 The thieves run up the walkway, leaving a trail of red light.
+0:03.1 Red, eye-like globes hang among the roots.
+^Thank you for coming => At the top, Dr. Maruki waits in his white coat.
+@I will fix this torturous world => Maruki holds one hand out, palm open.
+@That... is my own rebellion => A blinding white flash engulfs him; when it fades, he wears a long white cape and a tall golden headdress, a staff in his hand.
+@His apparel just... => The view climbs him from his gold-striped legs to the gold mask.
+@Persona. => Black, twisting shapes burst up out of the roots around him into a huge dark form, ribbed and glowing, a golden figure at its heart.
+0:54.2 Pale blue light ripples across the towering form.

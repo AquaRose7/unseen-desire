@@ -1,0 +1,8 @@
+# E705_020 - Leblanc: Sojiro starts teaching him the café's ways, among his regulars; an old acquaintance from his past
+# drops in and he turns cold (in-engine, ~23 s of its own time; 46 lines and choices; CORP005, Hierophant rank 2). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Now then, since you're gonna be working => Leblanc, curry steaming on the stove: Sojiro and [{player}|the boy], both in aprons, stand behind the counter.
+^Let me tell you, So-chan => At a table sits a woman in a pink suit over a plate of curry and a cup of coffee.
+^Welco => Sojiro turns toward the door.
+^Hello there! It's been quite a while => A cheerful old man in a dark jacket stands by the door.
+^Ugh... I don't know where he caught wind => The man has gone; Sojiro and [{player}|the boy] stand alone behind the counter.

@@ -1,0 +1,8 @@
+# E704_080 - Leblanc with Ann and Ryuji: Yusuke asks them for a subject for Kawanabe's competition; Ann speaks of the gentleness
+# of the "Sayuri", Ryuji of running for his team, and Yusuke sees beauty as a gift to the viewer and rushes off to paint
+# (in-engine, ~32 s of its own time; 90 lines and choices; CORP004, Emperor rank 8). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^My apologies for calling all of you here => Leblanc, coffee cups on a booth's table: Ann and Yusuke sit on one side; Ryuji and [{player}|the boy] sit across from them.
+@How interesting... => Yusuke rests his chin on a hand, then bends forward over the table.
+^...How exactly? => Yusuke has jumped up and strides toward the door.
+@If you'll excuse me! => Yusuke hurries out of the café.

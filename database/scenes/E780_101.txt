@@ -1,0 +1,5 @@
+# E780_101 - the school cafeteria: Morgana smells grilled fish; he's been eating lunch alone - eating together deepens bonds, so
+# invite someone on the phone (in-engine, ~13 s of its own time; 6 lines; the first time the cafeteria opens for lunch with
+# friends). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@Try inviting them on the phone => In the cafeteria, red and white chairs at long tables: he sits alone with his lunch, students eating at another table.
+0:00.6 A school hallway: [{player}|the boy], his bag on his back, walks past the cafeteria's glass doors.

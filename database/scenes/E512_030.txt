@@ -1,0 +1,5 @@
+# E512_030 - Mementos in the third semester: Violet's first visit, the new cables, and Morgana's transformation (in-engine,
+# ~23 s of its own time; 31 lines; FINI_190_001). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's
+# own clock.
+0:01.2 Mementos' entrance: a red-lit station concourse, its ticket gates and ticket machines dark. The thieves gather in the middle.
+@Morganaaa... transfoooooorm => Morgana leaps forward; in a puff of smoke he becomes the big black cat-faced bus, blue headlight eyes glowing.

@@ -1,0 +1,5 @@
+# MOV096 - Showtime: Joker and Crow (20 s; the battle animation as a movie; MOV096_J = the Japanese voices). The Thieves Den
+# theater's copy (its list: "Showtime: ..."); in battle the Showtime is said by Components\Battle\Showtimes.cs, the same
+# words (no movie plays there). Written 2026-10-22 night. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the key moves at 4 frames a second, larger).
+0:00.5 Showtime: Joker and Crow. A wipe to a rainy night rooftop in a black-and-white city, under billboards reading Justice, Murder of Crows, Prodigal Sons and Two Sides Same Coin. Down on the roof Crow, in a black helmet with glowing red eyes and a dark striped suit, cuts at the enemy with his glowing red beam saber; Joker tugs at his mask on a rooftop vent, leaps down and slashes with his knife, then flips high through the rain. Lightning, and the screen floods red as their two silhouettes tear through the enemy. Joker draws his pistol and fires; a burst of red, and Crow's black helmet turns to face us, its eyes glowing red.

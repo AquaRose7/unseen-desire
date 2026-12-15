@@ -1,0 +1,3 @@
+# E409_101 - Shido's Palace, the pool deck after the fight: the second letter (in-engine, ~5 s of its own time; 12 lines; in the Palace).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 On the sunset deck, the team in thief outfits stands round the beaten "former noble", who sits on the boards in his swim trunks.

@@ -1,0 +1,8 @@
+# E702_070 - the student council room: Tsukasa texts Makoto often; she tells how her father, a police officer chasing a gang,
+# was killed by a truck, how her sister became a prosecutor, and his words "how you choose to live"; Eiko texts of a double
+# wedding (in-engine, ~38 s of its own time; 76 lines and choices; CORP002, Priestess rank 7). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@...... => Makoto sits down on the sofa.
+^But I feel comfortable discussing it with you => Makoto stands up from the sofa.
+0:00.6 The student council room: Makoto, in her uniform, stands by the black sofa along the wall, facing [{player}|the boy].
+0:29.0 Her phone buzzes; she takes it out to read the message.

@@ -1,0 +1,4 @@
+# E763_011 - Shujin's library: reading a book at a round table (in-engine, ~3 s of its own time; the book's own lines;
+# FHIT_002_008 CHK_TABLE_LEFT; the base message file is still Japanese, the book's words come from the book). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.4 The school library: [{player}|the boy] sits at a round table among the bookshelves, reading.

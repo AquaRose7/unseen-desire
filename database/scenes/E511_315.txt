@@ -1,0 +1,3 @@
+# E511_315 - the attic at night, a thought before sleep (in-engine, ~2 s of its own time; 2 lines; January 3). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 The attic at night: [{player}|the boy] lies in bed under the quilt, his hands behind his head.

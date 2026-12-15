@@ -1,0 +1,10 @@
+# E468_001 - the fight against the god turns: Morgana - a god who destroys what he can't guide just wants to flaunt himself; the
+# god swallows the thieves in darkness and strikes them down one by one; he lets them hear the masses mock them; Morgana alone
+# gets up - human hope is a desire too; the thieves will never yield (in-engine, ~42 s of its own time; 33 lines; December 24).
+# Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:00.7 Under the burning sky, the thieves stand bruised and panting at the feet of Yaldabaoth, the giant silver god.
+@What drivel => Yaldabaoth's head turns; darkness swallows the sky, and the thieves are left looking around in a pitch-black void.
+@Since you've been forsaken by the world => A blinding pink light blasts the thieves, lightning crackling around them; they fall, scattered across the ground.
+@I need to... get back up => A white flash; smoke drifts over the thieves lying on the ground, Yaldabaoth looming above them.
+^Not letting that happen => Alone among his fallen friends, Morgana pulls himself up and faces Yaldabaoth.

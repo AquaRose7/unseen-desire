@@ -1,0 +1,4 @@
+# E711_010 - the Velvet Room: the twin wardens take the Persona they asked for and make a deal with him; the Strength
+# Confidant begins (in-engine, ~14 s of its own time; 30 lines and a choice; CORP011, Strength rank 1). Recorded 2026-10-23
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It seems you brought the specified Persona => The Velvet Room, blue light through its iron bars: [{player}|the boy], in his striped prison clothes, sits on the floor of his cell. Outside the bars stand the twin wardens, Caroline and Justine, in blue uniforms and caps.

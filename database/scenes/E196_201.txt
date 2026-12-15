@@ -1,0 +1,4 @@
+# E196_201 - the station walkway: Ann arrives, ready to model (in-engine, 12 s of its own time; 21 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^We finally landed a big target => On the sunlit walkway by the station, Ryuji and [{player}|the boy] wait at the railing as people pass.
+^Sorry. => Ann hurries up to them, out of breath.

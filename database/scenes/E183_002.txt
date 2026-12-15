@@ -1,0 +1,5 @@
+# E183_002 - the Velvet Room: Igor names the rehabilitation (in-engine, 31 s of its own time; 36 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The Confidant card and the tutorial are read by the mod's own readers; the
+# choices are the game's.
+0:01 In his cell, [{player}|the boy] lies on the cot in striped prison clothes; he opens his eyes.
+0:04.9 Seen from behind Igor's desk on the round blue carpet: [{player}|the boy] gets up and walks to the bars, between the twin wardens.

@@ -1,0 +1,6 @@
+# E710_010 - Chihaya's table: a woman with an abusive boyfriend is being sold another stone; he steps in (in-engine, ~22 s of its
+# own time; 65 lines and choices; CORP010, the Fortune Confidant's start). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^How are you healing => At Chihaya's purple-draped table in the Shinjuku back street, a young woman in a black hoodie sits with her; [{player}|the boy] stands watching nearby.
+^I'm not entirely sure who you are => [{player}|The boy] has walked up beside the table.
+^You! What do you think you're doing => The woman has gone; Chihaya stands up from her table, glaring at [{player}|the boy].

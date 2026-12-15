@@ -1,0 +1,2 @@
+# E000_203 - a story-summary card: a line of text (speaker "Summary") over a plain blue background; the mod reads the text.
+# Nothing to show: this file only marks it as checked (recorded E000_200 / 202, 2026-10-24).

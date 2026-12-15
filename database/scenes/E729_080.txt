@@ -1,0 +1,7 @@
+# E729_080 - the Kanda church with the twin wardens: they both squeeze into the confession booth (in-engine, ~25 s of its own
+# time; 56 lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^this is where one prays to the gods => Inside the church, under stained glass, the twin wardens stand before the altar beside [{player}|the boy]; a priest in black stands at the altar, a wooden confession booth to the side.
+^We're here for the confession booth => By the confession booth, the twins face the gray-haired priest in black.
+^Hmmmm, what to confess => The twins have gone into the booth; [{player}|the boy] waits outside it by the pews.
+^Odd as it may be, I actually feel => The twins stand before him by the altar again.

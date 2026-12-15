@@ -1,0 +1,23 @@
+# MOV000 - the original Persona 5's opening (95 s), in red, black and white, to its song. No script plays it: the Thieves Den
+# theater's "Intro video for Persona 5". Written 2026-10-22 night from the movie's own frames (tools\movie_sheets.py --range, a
+# frame every 3 s). Names: no character is named, as in the Royal opening; the on-screen credits are read (rule 22: no voice says them). Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s: the credits no voice says are read (rule 22).
+0:03 Under a red sky, the camera rushes beneath elevated highways and stairways drawn in black and white.
+0:04 On a walkway, a sign reads "Director: Katsura Hashino".
+0:06.5 Atop a tower, a cube of letters: "Character design: Shigenori Soejima".
+0:09 A tiny figure in a black coat drops through the red sky between towers.
+0:12 He lands on a station platform; graffiti along its edge reads "Composer: Shoji Meguro".
+0:18 Close on the boy in black, a red-gloved hand at his white mask, grinning; then, the mask gone, he smiles, his eyes red.
+0:21 He leaps over a passing train.
+0:24 Far below, crowds swarm a crossing; red pours down like a curtain.
+0:30 The title, Persona 5, bursts out of red ink splatter.
+0:33 In the rain, on a white road, the boy in a school blazer walks away, then breaks into a run.
+0:39 A blond boy grins, rain falling around him, and runs along a curving road.
+0:48 A blue-haired boy in a white jacket paints red words across the walls with a brush and a bucket, "never give in", then flings out an arm.
+0:54 A blonde girl in a red-striped skirt dances along a road of black poles, kicking high.
+1:00 A black cat with red eyes leaps across the red; the word "Luxuria" flashes in broken letters.
+1:06 An orange-haired girl in round glasses stares out; at a keyboard, with two other girls behind her, she reaches toward the screen.
+1:12 Two small girls in tall hats stand in a barred red cell, mirror images of each other.
+1:15 A huge grinning face, all teeth and dark nose.
+1:18 On a white highway the friends dance one after another: the boy, the blue-haired boy, the blonde girl, the blond boy with the cat.
+1:30 A billboard on a tower: Persona 5. "Presented by Atlus."

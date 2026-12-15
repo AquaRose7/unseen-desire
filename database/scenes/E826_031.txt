@@ -1,0 +1,5 @@
+# E826_031 - the Ferris wheel in Odaiba with Haru, the first visit: she always longed for a normal date - not parties or cruise
+# ships, just a Ferris wheel with the one she loves; staring into his eyes, she says she loves him and hates to part (in-engine,
+# ~8 s of its own time; 13 lines and a choice; a Confidant hangout spot, CORP003). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Look how tiny everything is down there => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Haru sits beside [{player}|the boy].

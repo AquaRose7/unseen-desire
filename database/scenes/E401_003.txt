@@ -1,0 +1,4 @@
+# E401_003 - Leblanc, after Shido's speech: everyone, Sojiro and Sae too, takes in that Shido is the man who set him up
+# (in-engine, ~22 s of its own time; 28 lines and a choice; FHIT_009_002 SUB_KFEVT_AlleySouth_Arcade, after E401_002).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Leblanc, crowded: [{player}|the boy] sits at a booth table with Futaba, Morgana and Haru; Ann, Makoto, Yusuke and Ryuji stand around them, Sojiro and Sae by the counter.

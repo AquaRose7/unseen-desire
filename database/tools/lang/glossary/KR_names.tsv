@@ -1,0 +1,3638 @@
+# The game's names of things in KR (NAME.TBL): English <TAB> KR <TAB> kind (desc_glossary.py)
+Fool	광대	arcana
+Magician	마법사	arcana
+High Priestess	여법황	arcana
+Empress	여황제	arcana
+Emperor	황제	arcana
+Hierophant	법황	arcana
+Lovers	연인	arcana
+Chariot	전차	arcana
+Justice	정의	arcana
+Hermit	은둔자	arcana
+Fortune	운명	arcana
+Strength	힘	arcana
+Hanged Man	사형수	arcana
+Death	사신	arcana
+Temperance	절제	arcana
+Devil	악마	arcana
+Tower	탑	arcana
+Star	별	arcana
+Moon	달	arcana
+Sun	태양	arcana
+Judgement	심판	arcana
+Aeon	영겁	arcana
+???	???	arcana
+World	세계	arcana
+Faith	신념	arcana
+Councillor	고문관	arcana
+Attack	어택	skill
+Agi	아기	skill
+Agilao	아기라오	skill
+Agidyne	아기다인	skill
+Maragi	마하라기	skill
+Maragion	마하라기온	skill
+Maragidyne	마하라기다인	skill
+Fire Ball	화염 구슬	skill
+Raging Flames	쭉쭉 구슬	skill
+Bufu	부흐	skill
+Bufula	부흐라	skill
+Bufudyne	부흐다인	skill
+Mabufu	마하부흐	skill
+Mabufula	마하부흐라	skill
+Mabufudyne	마하부흐다인	skill
+Snow Ball	결빙 구슬	skill
+Megidolaon	메기도라온	skill
+Garu	갈	skill
+Garula	갈라	skill
+Garudyne	갈다인	skill
+Magaru	마하갈	skill
+Magarula	마하갈라	skill
+Magarudyne	마하갈다인	skill
+Gale Ball	질풍 구슬	skill
+Bless Ball	축복 구슬	skill
+Curse Ball	주원 구슬	skill
+Zio	지오	skill
+Zionga	지온가	skill
+Ziodyne	지오다인	skill
+Mazio	마하지오	skill
+Mazionga	마하지온가	skill
+Maziodyne	마하지오다인	skill
+Volt Ball	전격 구슬	skill
+Make it Rain	골든 레인	skill
+Hama	하마	skill
+Hamaon	하마온	skill
+Mahama	마한마	skill
+Mahamaon	마한마온	skill
+Kouha	코우하	skill
+Kouga	코우가	skill
+Kougaon	코우가온	skill
+Makouha	마하코우하	skill
+Makouga	마하코우가	skill
+Makougaon	마하코우가온	skill
+Mudo	무드	skill
+Mudoon	무드온	skill
+Mamudo	마하무드	skill
+Mamudoon	마하무드온	skill
+Eiha	에이하	skill
+Eiga	에이가	skill
+Eigaon	에이가온	skill
+Maeiha	마하에이하	skill
+Maeiga	마하에이가	skill
+Maeigaon	마하에이가온	skill
+Megido	메기도	skill
+Megidola	메기도라	skill
+Frei	프레이	skill
+Freila	프레이라	skill
+Freidyne	프레이다인	skill
+Mafrei	마하프레이	skill
+Mafreila	마하프레이라	skill
+Mafreidyne	마하프레이다인	skill
+Nuke Ball	핵열 구슬	skill
+Dazzler	현기증	skill
+Nocturnal Flash	암야의 섬광	skill
+Pulinpa	프린파	skill
+Tentarafoo	텐타라후	skill
+Evil Touch	데빌 터치	skill
+Evil Smile	데빌 스마일	skill
+Makajama	마카쟈마	skill
+Makajamaon	마카쟈마온	skill
+Famine's Breath	기아의 한숨	skill
+Famine's Scream	기아의 외침	skill
+Dormina	도르미나	skill
+Lullaby	슬립 송	skill
+Taunt	도발	skill
+Wage War	선전 포고	skill
+Ominous Words	불길한 말	skill
+Abysmal Surge	나락의 파동	skill
+Marin Karin	마린카린	skill
+Brain Jack	브레인 잭	skill
+Trapped Rat	독 안에 든 쥐	skill
+Psy Ball	염동 구슬	skill
+Self-destruct	자폭	skill
+Life Drain	흡혈	skill
+Spirit Drain	흡마	skill
+Life Leech	초흡혈	skill
+Spirit Leech	초흡마	skill
+NOT USED	카쟈노획 미실장	skill
+Foul Breath	무거운 한숨	skill
+Stagnant Air	무거운 공기	skill
+Reverse Rub	거스르기	skill
+Ghastly Wail	망자의 탄식	skill
+Drain	흡수	skill
+Launch	발사	skill
+Special Fireworks	특대 불꽃	skill
+Drift	드리프트	skill
+Inferno	인페르노	skill
+Blazing Hell	대화염	skill
+Low Burn	낮은 확률로 화상 부여	skill
+Med Burn	중간 확률로 화상 부여	skill
+High Burn	높은 확률로 화상 부여	skill
+Low Freeze	낮은 확률로 동결 부여	skill
+Med Freeze	중간 확률로 동결 부여	skill
+High Freeze	높은 확률로 동결 부여	skill
+Low Shock	낮은 확률로 감전 부여	skill
+Med Shock	중간 확률로 감전 부여	skill
+Diamond Dust	다이아몬드 더스트	skill
+Ice Age	대빙하기	skill
+High Shock	높은 확률로 감전 부여	skill
+Low Dizzy	낮은 확률로 현기증 부여	skill
+Med Dizzy	중간 확률로 현기증 부여	skill
+High Dizzy	높은 확률로 현기증 부여	skill
+Low Confuse	낮은 확률로 혼란 부여	skill
+Med Confuse	중간 확률로 혼란 부여	skill
+High Confuse	높은 확률로 혼란 부여	skill
+Low Fear	낮은 확률로 공포 부여	skill
+Panta Rhei	만물유전	skill
+Vacuum Wave	진공파	skill
+Med Fear	중간 확률로 공포 부여	skill
+High Fear	높은 확률로 공포 부여	skill
+Low Forget	낮은 확률로 망각 부여	skill
+Med Forget	중간 확률로 망각 부여	skill
+High Forget	높은 확률로 망각 부여	skill
+Low Brainwash	낮은 확률로 세뇌 부여	skill
+Med Brainwash	중간 확률로 세뇌 부여	skill
+High Brainwash	높은 확률로 세뇌 부여	skill
+Thunder Reign	진리의 번개	skill
+Wild Thunder	엘 지하드	skill
+Low Sleep	낮은 확률로 수면 부여	skill
+Med Sleep	중간 확률로 수면 부여	skill
+High Sleep	높은 확률로 수면 부여	skill
+Low Rage	낮은 확률로 격노 부여	skill
+Med Rage	중간 확률로 격노 부여	skill
+High Rage	높은 확률로 격노 부여	skill
+Low Despair	낮은 확률로 절망 부여	skill
+Med Despair	중간 확률로 절망 부여	skill
+Divine Judgment	신의 심판	skill
+Samsara	회전설법	skill
+High Despair	높은 확률로 절망 부여	skill
+Low All Ail	드물게 모든 상태 이상 효과	skill
+Med All Ail	때때로 모든 상태 이상 효과	skill
+High All Ail	빈번하게 모든 상태 이상 효과	skill
+Adam Skill 1	아담 스킬1	skill
+Revitalize Soul	영혼의 활성	skill
+Grand Palm	거대한 손바닥	skill
+Full Force	혼신의 일격	skill
+Demonic Decree	악마의 심판	skill
+Die For Me!	죽어 줄래?	skill
+Support Plus 3	서포트 플러스3	skill
+Support Plus 2	서포트 플러스2	skill
+Support Plus 1	서포트 플러스1	skill
+Support Rate Up	서포트 빈도 UP	skill
+Atomic Flare	아토믹 플레어	skill
+Cosmic Flare	코즈믹 플레어	skill
+Mindfulness	마인드풀니스	skill
+Wakefulness	웨이크풀니스	skill
+Black Viper	칠흑의 뱀	skill
+Morning Star	새벽의 명성	skill
+Abyssal Eye	심연의 눈	skill
+Champion's Cup	왕자의 술잔	skill
+Bleeding Dry Brush	착취의 위작	skill
+Vault Guardian	금고 파수꾼	skill
+Wings of Wisdom	지성의 날개	skill
+President's Insight	사장의 마음가짐	skill
+Gambler's Foresight	승부사의 선견	skill
+Tyrant's Will	흑막의 위령	skill
+Psi	사이	skill
+Psio	사이오	skill
+Psiodyne	사이다인	skill
+Mapsi	마하사이	skill
+Mapsio	마하사이오	skill
+Mapsiodyne	마하사이다인	skill
+Attack Position	공격 태세	skill
+Psycho Force	사이코키네시스	skill
+Psycho Blast	사이코 포스	skill
+Universal Power	만상의 힘	skill
+Lunge	돌격	skill
+Assault Dive	어설트 다이브	skill
+Megaton Raid	메가톤 레이드	skill
+God's Hand	갓 핸드	skill
+Lucky Punch	럭키 펀치	skill
+Miracle Punch	미라클 펀치	skill
+Kill Rush	킬 러시	skill
+Gatling Blow	개틀링 블로	skill
+Piercing Strike	관철하는 마수	skill
+Cleave	슬래시	skill
+Giant Slice	대절단	skill
+Brave Blade	브레이브 재퍼	skill
+Sword Dance	검의 춤	skill
+Holy Benevolence	성모의 자애	skill
+Hassou Tobi	팔척뛰기	skill
+Ayamur	마이무르	skill
+Death Scythe	데스 사이드 컷	skill
+UNUSED	곡해 방어 약화	skill
+Cornered Fang	궁서아	skill
+Rising Slash	레이즈 슬래시	skill
+Deadly Fury	사망유희	skill
+Nuclear Crush	핵열의 폭쇄	skill
+Snap	지탄	skill
+Triple Down	트리플 다운	skill
+One-shot Kill	원 샷 킬	skill
+Riot Gun	지고의 마탄	skill
+Double Shot	더블 슛	skill
+Origin Light	태초의 빛	skill
+Vajra Blast	금강발파	skill
+Vorpal Blade	공간살법	skill
+Vicious Strike	열풍파	skill
+Heat Wave	히트 웨이브	skill
+Gigantomachia	기간토마키아	skill
+Swirling Psychokinesis	소용돌이치는 염동	skill
+Tyrant's Purge	패왕의 숙청	skill
+Mass Ball	왕창 구슬	skill
+Rampage	난동 부리기	skill
+Swift Strike	전광석화	skill
+Deathbound	데스바운드	skill
+Agneyastra	아그네야스토라	skill
+Regeneration	자기 재생	skill
+Tyrant's Judgement	패왕의 심판	skill
+Double Fangs	이연아	skill
+Power Slash	파워 슬래시	skill
+Shapeless Guard	무형의 수호	skill
+Tempest Slash	장대비 베기	skill
+Myriad Slashes	찰나 장대비 베기	skill
+Amplify Force	만력의 증폭	skill
+Amplify Magic	마성의 증폭	skill
+Raining Seeds	빗발치는 씨앗	skill
+Energy Stream	흘러드는 생기	skill
+Flow	존	skill
+Sledgehammer	슬레지 해머	skill
+Skull Cracker	정수리 찍기	skill
+Terror Claw	테라 클로우	skill
+Headbutt	박치기	skill
+Stomach Blow	보디 블로	skill
+Dream Needle	몽견침	skill
+Hysterical Slap	히스테리 싸대기	skill
+Negative Pile	네거티브 파일	skill
+Brain Shake	브레인 셰이크	skill
+Flash Bomb	플래시 봄	skill
+Mind Slice	마인드 슬라이스	skill
+Bloodbath	피의 축제	skill
+Memory Blow	망살 러시	skill
+Insatiable Strike	끝없는 갈증	skill
+Dormin Rush	도르민 러시	skill
+Oni-Kagura	귀신락	skill
+Bad Beat	배드 비트	skill
+Brain Buster	브레인 버스터	skill
+Laevateinn	레바테인	skill
+Handgun	핸드 건	skill
+Shotgun	샷 건	skill
+Slingshot	새총	skill
+Machine Gun	머신 건	skill
+Assault Rifle	어설트 라이플	skill
+Revolver	리볼버	skill
+Grenade Launcher	그레네이드 런처	skill
+Laser Gun	레이저 건	skill
+Antique Rifle	앤티크 라이플	skill
+Tyrant Stance	만마의 자세	skill
+Fighting Spirit	투혼 주입	skill
+Miracle Rush	미러클 러시	skill
+Checkmate	체크메이트	skill
+Hyakka Ryouran	백화요란	skill
+High Energy	하이텐션	skill
+Ultimate Support	궁극 서포트	skill
+Life Wall	생명의 벽	skill
+Rebellion Blade	반역의 칼날	skill
+Masquerade	마스커레이드	skill
+Guiding Tendril	선도의 촉수	skill
+Dia	디아	skill
+Diarama	디아라마	skill
+Diarahan	디아라한	skill
+Brave Step	브레이브 스텝	skill
+Maruki Punch	마루키 펀치	skill
+Media	메디아	skill
+Mediarama	메디라마	skill
+Mediarahan	메디아라한	skill
+Brutal Impact	비정의 충격	skill
+Cursed Strike	주격형	skill
+Recarm	리캄	skill
+Samarecarm	사마리캄	skill
+Recarmdra	리캄드라	skill
+Sleuthing Instinct	탐정의 안목	skill
+Sleuthing Mastery	명탐정의 관찰안	skill
+Amrita Drop	암리타 드롭	skill
+Amrita Shower	암리타 샤워	skill
+Holy Strike	광격형	skill
+Salvation	메시아라이저	skill
+Nuclear Strike	핵격형	skill
+Psychokinesis Strike	염격형	skill
+Taunting Aura	오라오라	skill
+Storm Punishment	광풍형	skill
+Concealment	잠복	skill
+Lightning Punishment	번개형	skill
+Patra	파트라	skill
+Punishing Hail	빙살형	skill
+Energy Shower	에너지 샤워	skill
+Energy Drop	에너지 드롭	skill
+Baisudi	바이스디	skill
+Me Patra	메파트라	skill
+Mabaisudi	마하바이스디	skill
+Charge Ball	차지 구슬	skill
+Concentrated Ball	컨센트레이트 구슬	skill
+Inferno Punishment	업화형	skill
+Tarukaja	타루카쟈	skill
+Rakukaja	라쿠카쟈	skill
+Sukukaja	스쿠카쟈	skill
+Heat Riser	히트라이저	skill
+Gunfire Punishment	총살형	skill
+Matarukaja	마하타루카쟈	skill
+Marakukaja	마하라쿠카쟈	skill
+Masukukaja	마하스쿠카쟈	skill
+Thermopylae	테르모필라이	skill
+Guillotine Punishment	참수형	skill
+Tarunda	타룬다	skill
+Rakunda	라쿤다	skill
+Sukunda	스쿤다	skill
+Debilitate	랜더마이저	skill
+Quadruple Summon	4체 소환	skill
+Matarunda	마하타룬다	skill
+Marakunda	마하라쿤다	skill
+Masukunda	마하스쿤다	skill
+Analysis	애널라이즈	skill
+Dekunda	데쿤다	skill
+Dekaja	데카쟈	skill
+Explosion!	폭발한다!	skill
+Sphinx Swipe	스핑크스의 팔	skill
+Charge	차지	skill
+Concentrate	컨센트레이트	skill
+Nose Dive	급강하	skill
+Kill Reward Up	처리 보수 증가	skill
+Guard Reward Up	호위 보수 증가	skill
+Rebellion	리벨리온	skill
+Revolution	레볼루션	skill
+Special Guards	특별 호위 계약	skill
+Fake Artist's Grace	허식 일본화의 세계	skill
+Tetrakarn	테트라칸	skill
+Makarakarn	마카라칸	skill
+Tetraja	테트라쟈	skill
+Taste of Wrath	분노의 테이스팅	skill
+True Fake	진품 모작	skill
+Tetra Break	테트라 브레이크	skill
+Makara Break	마카라 브레이크	skill
+Killshot of Love	사랑의 조교 스파이크	skill
+Fire Wall	방염의 벽	skill
+Ice Wall	방빙의 벽	skill
+Elec Wall	방전의 벽	skill
+Wind Wall	방람의 벽	skill
+Fire Break	화염 가드킬	skill
+Ice Break	빙결 가드킬	skill
+Wind Break	질풍 가드킬	skill
+Elec Break	전격 가드킬	skill
+Trafuri	트라프리	skill
+Traesto	트라에스트	skill
+Active Barrier	액티브 배리어	skill
+Nuke Wall	방핵의 벽	skill
+Psy Wall	방념의 벽	skill
+Nuke Break	핵열 가드킬	skill
+Psy Break	염동 가드킬	skill
+All-out Lv 1	총공격·LV1	skill
+All-out Lv 2	총공격·LV2	skill
+All-out Lv 3	총공격·LV3	skill
+Emergency Escape	긴급이탈	skill
+Down Shot	다운 샷	skill
+Summon	소환	skill
+Call for Backup	구원요청	skill
+Outlaw Attack	아웃로우 공격	skill
+Barrage	흩어뿌리기	skill
+Follow Crush	팔로우 크래시	skill
+Follow Claw	팔로우 크로우	skill
+Follow Whip	팔로우 휩	skill
+Follow Blade	팔로우 블레이드	skill
+Follow Knuckle	팔로우 너클	skill
+Follow Axe	팔로우 액스	skill
+Follow Saber	팔로우 사벨	skill
+Dispose Item	아이템 폐기	skill
+Heal Enemy	적을 회복	skill
+Death (Despair)	사망(절망)	skill
+Member 1 Pursue Up	동료1·강화 추격용	skill
+Member 2 Pursue Up	동료2·강화 추격용	skill
+Member 3 Pursue Up	동료3·강화 추격용	skill
+Member 4 Pursue Up	동료4·강화 추격용	skill
+Member 5 Pursue Up	동료5·강화 추격용	skill
+Member 6 Pursue Up	동료6·강화 추격용	skill
+Member 7 Pursue Up	동료7·강화 추격용	skill
+Power Up Enemy	적을 강화	skill
+Steal Info	정보 탈취	skill
+Sup Matarukaja	지원 마하타루카쟈	skill
+Sup Marakukaja	지원 마하라쿠카쟈	skill
+Sup Masukukaja	지원 마하스쿠카쟈	skill
+Sup All Kaja	지원 모든 카쟈	skill
+Sup Charge	지원 차지	skill
+Sup HP +30%	지원 전원 HP 30% 회복	skill
+Sup SP +10%	지원 전원 SP 10% 회복	skill
+Sup Escape Route	지원 도주 경로 확보	skill
+Sup Third Eye	지원 서드 아이	skill
+Subrecover HP	서브 리커버 HP	skill
+Subrecover SP	서브 리커버 SP	skill
+Deep Analysis	하이 애널라이즈	skill
+Full Analysis	풀 애널라이즈	skill
+All-Out Attack	총공격	skill
+Dust Flurry	풍진	skill
+Tongue Whip	혀 휘두르기	skill
+Whip Strike	채찍질	skill
+Lustful Slurp	안 인형 빨기	skill
+Libido Boost	정력 증강	skill
+Golden Knife	금 나이프	skill
+Lick	핥기	skill
+Gold Medal Spike	금메달급 스파이크	skill
+Volleyball Assault	발리볼 어택	skill
+Maelstrom	회오리 바람	skill
+Flame Dance	불꽃 춤	skill
+Silent Snowscape	눈 소리	skill
+Thunderclap	맹렬한 우레	skill
+Hunger All	공복 전체 마법	skill
+Ocular Vulcan	대인용 발칸	skill
+Missile Party	미사일 파티	skill
+Fear Gas	공포 가스	skill
+Super VIP Form	초 VIP 폼	skill
+March of the Piggy	줄부상 행진	skill
+Wing Blast	날갯짓	skill
+Rapid Ascent	급상승	skill
+Sphinx Dive	스핑크스의 맹공격	skill
+Dreadful Scream	전율의 절규	skill
+Bite	물어뜯기	skill
+Restore	복원	skill
+The Artist's Grace	아름다운 일본화의 세계	skill
+Work Order	출근 명령	skill
+Sacrifice Order	자폭 명령	skill
+Selfless Devotion	멸사봉공	skill
+Penalty	페널티	skill
+Coin Attack	코인 공격 전체	skill
+Severing Slash	일도양단	skill
+Gatling Gun	개틀링 포	skill
+Berserker Dance	광전사의 춤	skill
+Roulette: HP	룰렛: HP	skill
+Roulette: SP	룰렛: SP	skill
+Roulette: Money	룰렛: 돈	skill
+Roulette: Support 1	룰렛: 보조 1	skill
+Roulette: Support 2	룰렛: 보조 2	skill
+Roulette: Support 3	룰렛: 보조 3	skill
+Beast King's Wrath	짐승의 일격	skill
+Hunting Stance	사냥 준비	skill
+Arm of Destruction	짐승의 팔	skill
+Gryphon's Breath	날짐승의 호흡	skill
+Royal Wing Beam	날개의 휘광	skill
+Cannon Fire	포격	skill
+Cannon Barrage	포격의 비	skill
+Unholy Convergence	마광 응축	skill
+Pyramid Blast	왕묘의 마포	skill
+Tyrant's Fist	패왕의 주먹	skill
+Tyrant's Glare	패왕의 안광	skill
+Tyrant's Wave	패왕의 파동	skill
+Fig Seed	무화과 열매	skill
+Medicine	치료약	skill
+Ointment	연고약	skill
+Antibiotic Gel	힐 젤리	skill
+Life Stone	마석	skill
+Bead	보옥	skill
+Value Medicine	치료약 세트	skill
+Medical Kit	긴급 의료 키트	skill
+Maka Leaf	마카 잎	skill
+Bead Chain	보옥륜	skill
+Soul Drop	소울 드롭	skill
+Snuff Soul	스너프 소울	skill
+Chewing Soul	츄잉 소울	skill
+Soul Food	소울 푸드	skill
+Revival Bead	소생옥	skill
+Balm of Life	반혼향	skill
+Royal Jelly	로열 젤리	skill
+Organic Herb	유기농 허브	skill
+Disclose	디스클로즈	skill
+Tranquilizer	신경안정제	skill
+Kopi Luwak	소우 루왁	skill
+Goho-M	도라가	skill
+Vanish Ball	잠적 구슬	skill
+Soma	소마	skill
+Amrita Soda	암리타 소다	skill
+Hiranya	히란야	skill
+Muscle Drink	머슬 드링크	skill
+Odd Morsel	미스터리 푸드	skill
+Rancid Gravy	스멜 그레이비	skill
+Plume of Dusk	황혼의 깃털	skill
+Magic Mirror	마반경	skill
+Physical Mirror	물반경	skill
+Universe Ring	건곤권	skill
+Sleipnir	슬레이프니르	skill
+Obsidian Mirror	흑요석 거울	skill
+Purifying Water	정화의 물	skill
+Purifying Salt	정화의 소금	skill
+Firecracker	불꽃 로켓	skill
+San-zun Tama	3촌 구슬	skill
+Ice Cube	각얼음	skill
+Dry Ice	드라이아이스	skill
+Pinwheel	풍차	skill
+Yashichi	야시치	skill
+Ball Lightning	딸랑이 북	skill
+Tesla Coil	테슬라 코일	skill
+Smart Bomb	풍선폭탄	skill
+Segami Rice	공양미	skill
+Curse Paper	주살 페이퍼	skill
+Flame Magatama	맹화의 곡옥	skill
+Wind Magatama	폭풍의 곡옥	skill
+Freeze Magatama	극한의 곡옥	skill
+Bolt Magatama	만뢰의 곡옥	skill
+Homunculus	호문쿨루스	skill
+Removal Potion	해제약	skill
+Kouga Ball	코우가 구슬 임의	skill
+Makouha Ball	마하코우하 구슬 임의	skill
+Eiga Ball	제가 구슬 임의	skill
+Maeiga Ball	마하제드 구슬 임의	skill
+Psio Ball	사이오 구슬 임의	skill
+Mapsi Ball	마하사이 구슬 임의	skill
+Freila Ball	프레이라 구슬 임의	skill
+Mafrei Ball	마하프레이 구슬 임의	skill
+Nuke Magatama	핵열의 곡옥	skill
+Psy Magatama	염동의 곡옥	skill
+Bless Magatama	축복의 곡옥	skill
+Curse Magatama	주원의 곡옥	skill
+Cooking	요리	skill
+Snack	과자	skill
+Juice 1	주스 1	skill
+Juice 2	주스 2	skill
+Juice 3	주스 3	skill
+Juicer Bar 1	주서 바 1	skill
+Juicer Bar 2	주서 바 2	skill
+Juicer Bar 3	주서 바 3	skill
+Juicer Bar 4	주서 바 4	skill
+Health Drink 1	에너지 음료 1	skill
+Health Drink 2	에너지 음료 2	skill
+Health Drink 3	에너지 음료 3	skill
+Canned Juice 1	캔 주스 1	skill
+Canned Juice 2	캔 주스 2	skill
+Canned Juice 3	캔 주스 3	skill
+Canned Juice 4	캔 주스 4	skill
+Military Food 1	군용 식량 1	skill
+Military Food 2	군용 식량 2	skill
+Military Food 3	군용 식량 3	skill
+Drug Store 1	드러그 스토어 1	skill
+Drug Store 2	드러그 스토어 2	skill
+Drug Store 3	드러그 스토어 3	skill
+Drug Store 4	드러그 스토어 4	skill
+Drug Store 5	드러그 스토어 5	skill
+Drug Store 6	드러그 스토어 6	skill
+Drug Store 7	드러그 스토어 7	skill
+Drug Store 8	드러그 스토어 8	skill
+Drug Store 9	드러그 스토어 9	skill
+Drug Store 10	드러그 스토어 10	skill
+Drug Store 11	드러그 스토어 11	skill
+Drug Store 12	드러그 스토어 12	skill
+Special Coffee 1	특수 커피 1	skill
+Special Coffee 2	특수 커피 2	skill
+Twins Down Attack	쌍둥이 전용 전체 다운 기술	skill
+Caro Rod	카롤린 로드	skill
+Caro Attack	카롤린 어택	skill
+Rays of Control	통제의 광망	skill
+Arrow of Light	빛의 화살	skill
+Diffraction Arrow	난반사하는 빛의 화살	skill
+Light Edge	베어 넘기는 빛의 검	skill
+Gathering Light	수렴되는 무한한 빛	skill
+Eternal Light	성배의 무한한 빛	skill
+Holy Change	광륜의 변화	skill
+Distortion Wave	왜곡의 파동	skill
+Tough Law	강인의 법	skill
+Frail Law	쇠약의 법	skill
+New Creation	새로운 창조	skill
+Distortion Surge	진 왜곡의 파동	skill
+Manifest Sword	검의 창조	skill
+Manifest Gun	총의 창조	skill
+Manifest Bell	종의 창조	skill
+Sword of Judgment	단죄의 검	skill
+Capital Punishment	총살형	skill
+Manifest Book	서의 창조	skill
+Distorted Lust	왜곡된 색욕	skill
+Gospel	복음	skill
+Distorted Wrath	왜곡된 분노	skill
+Distorted Vanity	왜곡된 허식	skill
+Song of Salvation	구제의 시	skill
+Wrath of God	분노한 신의 철퇴	skill
+Distorted Gluttony	왜곡된 폭식	skill
+Distorted Envy	왜곡된 질투	skill
+Song of Placation	진무의 시	skill
+Divine Apex	신의의 파도	skill
+Distorted Avarice	왜곡된 탐욕	skill
+Will of the People	대중의 바람	skill
+Moral Support	모럴 서포트	skill
+Active Support	액티브 서포트	skill
+Mental Hack	심리 해킹	skill
+Emergency Shift	이머전시	skill
+Final Guard	파이널 가드	skill
+Position Hack	포지션 해킹	skill
+Fitness Talk	스포츠 근성 토크	skill
+Treasure Skimmer	보물 스키밍	skill
+Subrecover HP EX	서브 리커버 HP EX	skill
+Subrecover SP EX	서브 리커버 SP EX	skill
+Big Bang Treat	빅뱅 대서비스	skill
+Big Bang Order	빅뱅 오더	skill
+Roulette Time	룰렛 타임	skill
+Trip-Upper	콜로배셔	skill
+Shot of Lust	색욕의 강속구	skill
+Down Shot 2	다운 샷 2	skill
+Down Shot 3	다운 샷 3	skill
+Down Shot 4	다운 샷 4	skill
+Electro Attack	일렉트로 어택	skill
+Sinful Shell	대죄의 철갑탄	skill
+Madara-Megido	메기도	skill
+Curry Raku	카레 방어력 상승	skill
+Enemy Benefit	이적 행위	skill
+Curry Suku	카레 속도 상승	skill
+Decoy Ball	미끼 구슬	skill
+Super Decoy Ball	초 미끼 구슬	skill
+Metabolic Wave	뱃살 웨이브	skill
+Desperation	데스퍼레이트	skill
+Call of Chaos	폭주의 유혹	skill
+Big Bang Challenge	빅뱅 챌린지	skill
+Grail Light 2	성배의 무한한 빛 2	skill
+Rage Transmission	분노의 전파	skill
+Hundred Slaps	싸대기 작렬	skill
+Distorted Pride	왜곡된 오만	skill
+Divine Punishment	천벌	skill
+Wind Cutter	진공도	skill
+Shoot Up	난사	skill
+Executive Punch	임원 펀치	skill
+Big Bang Burger	빅뱅 버거	skill
+Earth Burger	봄의 어스 버거	skill
+Mars Burger	여름의 화성 버거	skill
+Moon Burger	가을의 문 버거	skill
+Saturn Burger	겨울의 새턴 버거	skill
+Justine Attack	쥐스틴 공격	skill
+Caroline Attack	카롤린 공격	skill
+Curry Makara	카레 마반	skill
+Curry Tetra	카레 물반	skill
+Curry Endure	카레 사방	skill
+Curry Charge	카레 기합	skill
+Curry Concentrate	카레 집중	skill
+Curry Heat Riser	카레 전승	skill
+Magic Wall	마법의 벽	skill
+Cadenza	카덴차	skill
+Cross Slash	십자 베기	skill
+Door of Hades	저승의 문	skill
+Magatsu Mandala	마가츠만다라	skill
+Shining Arrows	빛의 화살	skill
+Beast Weaver	스트링 아츠 맹수	skill
+Titanomachia	티타노마키아	skill
+Abyssal Wings	연옥의 날개	skill
+Oratario	오라토리오	skill
+Myriad Truths	기만의 진언	skill
+Neo Cadenza	네오 카덴차	skill
+Akashic Arts	아카샤 아츠	skill
+Phantom Show	팬텀 쇼	skill
+Confuse Ball	혼란 구슬	skill
+Baptism Ball	세례 구슬	skill
+Exorcism Ball	제령 구슬	skill
+Slam	두드리기	skill
+Eternal Radiance	만겁의 휘광	skill
+Tyrant Chaos	만마의 혼돈	skill
+New Curry 1	새 카레 1	skill
+New Curry 2	새 카레 2	skill
+Reviv-All	타케미나 웨이크	skill
+Reviv-All Z	타케미나 웨이크 Z	skill
+Dark Akechi・For pursuing	검은 아케치 추격용	skill
+Dark Akechi・For Gun pursuing	검은 아케치 총 추격용	skill
+Wild Talk	와일드 토크	skill
+Baton Pass	배턴 터치	skill
+Punk Talk	양아치 토크	skill
+Pickpocket	보물 강탈	skill
+Harisen Recovery	쥘부채 리커버	skill
+Protect	감싸기	skill
+Girl Talk	걸스 토크	skill
+Crocodile Tears	우는 연기	skill
+Sexy Technique	뇌쇄술	skill
+Smooth Talk	카리스마 토크	skill
+Art Talk	아티스트 토크	skill
+Diplomacy	협상술	skill
+Fundraising	지원금 모금	skill
+Manipulation	인상 조작술	skill
+Mind Control	인심 장악술	skill
+Charismatic Speech	카리스마 연설술	skill
+Black Belt Talk	범생이 토크	skill
+Koma Sabaki	장기말 교환	skill
+Kakoi Kuzushi	포위 해제	skill
+Touryou	투료	skill
+Togo System	토고 시스템	skill
+Bullet Hail	랜덤 파이어	skill
+Warning Shot	위협 사격	skill
+Celeb Talk	셀럽 토크	skill
+Kitty Talk	야옹이 토크	skill
+Womanizing	여성 킬러 오의	skill
+Indignant Revenge	배로 갚는 분격	skill
+Healing Power	치유의 힘이 새어 나왔다!	skill
+Iridescent Change	형광색 변화	skill
+Adam Skill 5	아담 스킬 5	skill
+Adam Skill 6	아담 스킬 6	skill
+Mona/Ryuji Unison Attack	모나 류지 합체기	skill
+Mona/Ann Unison Attack	모나 안 합체기	skill
+Mona/Haru Unison Attack	모나 하루 합체기	skill
+Yusuke/Ann Unison Attack	유스케 안 합체기	skill
+Ryuji/Yusuke Unison Attack	류지 유스케 합체기	skill
+Ryuji/Makoto Unison Attack	류지 마코토 합체기	skill
+Protag/Akechi Unison Attack	주인공 아케치 합체기	skill
+Makoto/Haru Unison Attack	마코토 하루 합체기	skill
+UNUSED: Akechi Unison Attack	미사용 아케치 합체기	skill
+Protag/Kasumi Unison Attack	주인공 카스미 합체기	skill
+Unused: Akechi Unison Attack	미사용 아케치 합체기	skill
+Counter	카운터	skill
+Counterstrike	헤비 카운터	skill
+High Counter	하이퍼 카운터	skill
+Resist Burn	화상 내성	skill
+Null Burn	화상 무효	skill
+Endure	이 악물기	skill
+Enduring Soul	불굴의 투지	skill
+Resist Freeze	동결 내성	skill
+Null Freeze	동결 무효	skill
+Survival Trick	생환 트릭	skill
+Dodge Fire	화염 회피	skill
+Evade Fire	극 화염 회피	skill
+Dodge Ice	빙결 회피	skill
+Evade Ice	극 빙결 회피	skill
+Dodge Wind	질풍 회피	skill
+Evade Wind	극 질풍 회피	skill
+Dodge Elec	전격 회피	skill
+Evade Elec	극 전격 회피	skill
+Dodge Phys	물리 회피	skill
+Evade Phys	극 물리 회피	skill
+Fire Boost	화염 부스터	skill
+Fire Amp	화염 하이부스터	skill
+Ice Boost	빙결 부스터	skill
+Ice Amp	빙결 하이부스터	skill
+Wind Boost	질풍 부스터	skill
+Wind Amp	질풍 하이부스터	skill
+Elec Boost	전격 부스터	skill
+Elec Amp	전격 하이부스터	skill
+Angelic Grace	대천사의 가호	skill
+Divine Grace	신들의 가호	skill
+Regenerate 1	치유 촉진 소	skill
+Regenerate 2	치유 촉진 중	skill
+Regenerate 3	치유 촉진 대	skill
+Dodge Bless	축복 회피	skill
+Dodge Curse	주원 회피	skill
+Invigorate 1	기공 소	skill
+Invigorate 2	기공 중	skill
+Invigorate 3	기공 대	skill
+Evade Bless	극 축복 회피	skill
+Evade Curse	극 주원 회피	skill
+Attack Master	공격의 마음가짐	skill
+Auto-Mataru	마하타루카 오토	skill
+Resist Shock	감전 내성	skill
+Defense Master	방어의 마음가짐	skill
+Auto-Maraku	마하라쿠카 오토	skill
+Null Shock	감전 무효	skill
+Speed Master	신속함의 마음가짐	skill
+Auto-Masuku	마하스쿠카 오토	skill
+Resist Hunger	공복 내성	skill
+Null Hunger	공복 무효	skill
+Fast Heal	급속 회복	skill
+Insta-Heal	순간 회복	skill
+Arms Master	무도의 마음가짐	skill
+Spell Master	마술의 소양	skill
+Rage Atk Up	격노 시 공격력 UP	skill
+Sharp Student	코칭	skill
+Apt Pupil	어드바이스	skill
+Ali Dance	얼리 댄스	skill
+Firm Stance	인왕 자세	skill
++50% EXP	경험치 1.5배	skill
+Life Aid	승리의 숨결	skill
+Victory Cry	승리의 포효	skill
+Growth 1	로우 그로우	skill
+Growth 2	미들 그로우	skill
+Growth 3	하이 그로우	skill
+Unshaken Will	부동심	skill
+Null Bless Insta-kill	축복 즉사 무효	skill
+Soul Touch Unused	소울 터치 미사용	skill
+Resist Fire	화염 내성	skill
+Null Fire	화염 무효	skill
+Repel Fire	화염 반사	skill
+Drain Fire	화염 흡수	skill
+Null Curse Insta-kill	주원 즉사 무효	skill
+Resist Ice	빙결 내성	skill
+Null Ice	빙결 무효	skill
+Repel Ice	빙결 반사	skill
+Drain Ice	빙결 흡수	skill
++15% EXP	경험치 15% UP	skill
+Resist Wind	질풍 내성	skill
+Null Wind	질풍 무효	skill
+Repel Wind	질풍 반사	skill
+Drain Wind	질풍 흡수	skill
+All-Out Attack Boost	총공격 위력 UP	skill
+Resist Elec	전격 내성	skill
+Null Elec	전격 무효	skill
+Repel Elec	전격 반사	skill
+Drain Elec	전격 흡수	skill
+Money Boost	입수 금액 UP	skill
+Resist Bless	축복 내성	skill
+Null Bless	축복 무효	skill
+Repel Bless	축복 반사	skill
+Drain Bless	축복 흡수	skill
+Hide	은신술	skill
+Resist Curse	주원 내성	skill
+Null Curse	주원 무효	skill
+Repel Curse	주원 반사	skill
+Drain Curse	주원 흡수	skill
+Life Boost	생체 부스터	skill
+Resist Phys	물리 내성	skill
+Null Phys	물리 무효	skill
+Repel Phys	물리 반사	skill
+Drain Phys	물리 흡수	skill
+Null Bless/Curse	축복 주원 무효	skill
+Ailment Boost	상태 이상 성공률 UP	skill
+Hama Boost	하마 성공률 UP	skill
+Mudo Boost	무드 성공률 UP	skill
+Gun Accuracy +5%	총격 명중률 5% UP	skill
+Samurai Spirit	사무라이의 마음가짐	skill
+Dizzy Boost	현기증률 UP	skill
+Confuse Boost	혼란율 UP	skill
+Fear Boost	공포율 UP	skill
+Forget Boost	망각률 UP	skill
+Sleep Boost	수면율 UP	skill
+Rage Boost	격노율 UP	skill
+Despair Boost	절망률 UP	skill
+Kuzunoha Emblem	쿠즈노하의 훈장	skill
+Brainwash Boost	세뇌율 UP	skill
+Critical Rate Up (High)	크리티컬 확률 크게 UP	skill
+Resist Dizzy	현기증 내성	skill
+Resist Confuse	혼란 내성	skill
+Resist Fear	공포 내성	skill
+Resist Forget	망각 내성	skill
+Resist Sleep	수면 내성	skill
+Resist Rage	격노 내성	skill
+Resist Despair	절망 내성	skill
+Fusion Accident Up	합체 사고율 UP	skill
+Resist Brainwash	세뇌 내성	skill
+Tyrant's Mind	마왕의 경지	skill
+Null Dizzy	현기증 무효	skill
+Null Confuse	혼란 무효	skill
+Null Fear	공포 무효	skill
+Null Forget	망각 무효	skill
+Null Sleep	수면 무효	skill
+Null Rage	격노 무효	skill
+Null Despair	절망 무효	skill
+Holy Whisper	성모의 속삭임	skill
+Null Brainwash	세뇌 무효	skill
+Holy Embrace	성모의 포옹	skill
+Burn Boost	화상률 UP	skill
+Freeze Boost	동결률 UP	skill
+Shock Boost	감전율 UP	skill
+Fortified Moxy	하이 볼티지	skill
+Adverse Resolve	역경의 각오	skill
+Last Stand	배수의 진	skill
+Heat Up	히트 업	skill
+Touch n' Go	터치 앤 고	skill
+Climate Decorum	빗속의 노래	skill
+Ambient Aid	우중충한 하늘	skill
+RESERVE	예비	skill
+Gun Boost	총격 부스터	skill
+Gun Amp	총격 하이부스터	skill
+Trigger Happy	트리거 해피	skill
+Resist Nuke	핵열 내성	skill
+Null Nuke	핵열 무효	skill
+Repel Nuke	핵열 반사	skill
+Drain Nuke	핵열 흡수	skill
+Resist Psy	염동 내성	skill
+Null Psy	염동 무효	skill
+Repel Psy	염동 반사	skill
+Drain Psy	염동 흡수	skill
+Nuke Boost	핵열 부스터	skill
+Nuke Amp	핵열 하이부스터	skill
+Psy Boost	염동 부스터	skill
+Psy Amp	염동 하이부스터	skill
+Dodge Nuke	핵열 회피	skill
+Evade Nuke	극 핵열 회피	skill
+Detox	디톡스	skill
+Dodge Psy	염동 회피	skill
+Evade Psy	극 염동 회피	skill
+Bless Boost	축복 부스터	skill
+Bless Amp	축복 하이부스터	skill
+Curse Boost	주원 부스터	skill
+Curse Amp	주원 하이부스터	skill
+Not Found by Enemy	적에게 들키지 않는다	skill
+Magic Ability	마도의 재능	skill
+Fortify Spirit	정신 내성	skill
+Almighty Boost	만능 부스터	skill
+Almighty Amp	만능 하이부스터	skill
+Zenith Defense	풀 디스트로이어	skill
+Soul Chain	소울 체인	skill
+Vanity Copy	허식의 복제	skill
+Gluttonous Snuff	폭식 스너프(가칭)	skill
+Sloth Defense	나태의 방어	skill
+Brush of Vanity	허식의 위작	skill
+Life Rise	사분의 활천	skill
+Mana Rise	사분의 마맥	skill
+Soul Touch	소울 터치	skill
+Trait DLC for Bitedown	특성 DLC 이 악물기용	skill
+Ailment Effect Up	상태 이상에 대미지 UP	skill
+Ailment Effect Up+	상태 이상에 대미지 크게 UP	skill
+Instakill SP Heal Low	즉사 시 SP 조금 회복	skill
+Instakill SP Heal Mid	즉사 시 SP 중간 회복	skill
+Instakill SP Heal High	즉사 시 SP 크게 회복	skill
+Technical Effect Up	테크니컬 시 위력 UP	skill
+Technical Effect Up+	테크니컬 시 위력 크게 UP	skill
+Low HP Attack Up	빈사 시 공격력 UP	skill
+Low HP Attack Up+	빈사 시 공격력 크게 UP	skill
+WEAK Hit Effect Up	WEAK 시 위력 UP	skill
+WEAK Hit Effect Up+	WEAK 시 위력 크게 UP	skill
+Null Insta-kill	즉사 무효	skill
+HP Cost Down 10%	HP 코스트 10% 감소	skill
+HP Cost Down 25%	HP 코스트 25% 감소	skill
+SP Cost Down 10%	SP 코스트 10% 감소	skill
+SP Cost Down 25%	SP 코스트 25% 감소	skill
+Heal Magic Up 10%	회복 마법 효과 10% UP	skill
+Heal Magic Up 25%	회복 마법 효과 25% UP	skill
+Chance of 0 HP Cost	드물게 HP 코스트 제로	skill
+Chance of 0 SP Cost	드물게 SP 코스트 제로	skill
+Target ATK Up	단일 공격 시 위력 UP	skill
+Target ATK Up+	단일 공격 시 위력 크게 UP	skill
+All Crits, No Evasion	절대 명중·회피 불가	skill
+Heal Cost Down 25%	회복 코스트 25% 감소	skill
+Heal Cost Down 10%	회복 코스트 10% 감소	skill
+ATK Up, Aim Down	물리 명중 반감 효과 2배	skill
+Ailment Success Up	상태 이상 성공률 조금 UP	skill
+4-Affinity Boost	4속성 모으면 위력 크게 UP	skill
+3-Affinity Light Boost	3속성 모으면 위력 UP	skill
+Support Turn Extend	보조 턴 수 연장	skill
+Insta-kill Up	즉사 확률 UP	skill
+Insta-kill Up+	즉사 확률 크게 UP	skill
+Life Bonus	일분의 활천	skill
+Life Gain	이분의 활천	skill
+Life Surge	삼분의 활천	skill
+Mana Bonus	일분의 마맥	skill
+Mana Gain	이분의 마맥	skill
+Mana Surge	삼분의 마맥	skill
+Critical Effect Up	크리티컬 위력 UP	skill
+Critical Effect Up+	크리티컬 위력 크게 UP	skill
+Hit Damage Doubled	피격 대미지 배가	skill
+All Target ATK Up	전체 공격 시 위력 UP	skill
+All Target ATK Up+	전체 공격 시 위력 크게 UP	skill
+Auto Barrier	오토 배리어	skill
+Backup Support	정보 지원	skill
+Absolute Escape	절대 도주	skill
+Shield of Loyalty	충성의 방패	skill
+All Amp	전 속성 하이부스터	skill
+Not Used	사용 금지	enemy
+Shadow of God	신의 깊은 그림자	enemy
+Fly of the Dead	사장의 파리	enemy
+Spear-Wielding General	마창 쓰는 맹장	enemy
+Crypt-dwelling Pyromaniac	지하실의 램프남	enemy
+Mocking Snowman	비웃는 눈사람	enemy
+Beguiling Girl	미혹으로 이끄는 소녀	enemy
+Guard Dog of Hades	저승의 파수견	enemy
+Woman Who Brings Ruin	파멸로 이끄는 악녀	enemy
+War-Hungry Horseman	전란을 기다리는 기병	enemy
+Hero-Gathering Tyrant	영령을 원하는 폭군	enemy
+Girl of the Hanging Tree	목 조르는 꽃소녀	enemy
+Vicious Pentagram	끔찍한 오망성	enemy
+Throbbing King of Desire	우뚝 솟은 번뇌의 대왕	enemy
+Cruel Leopard	잔인한 숫표범	enemy
+Thunder Emperor	암야의 뇌제	enemy
+Expressionless Beast	무표정한 일각수	enemy
+Herald of Death	사형의 선고자	enemy
+Strumming Veena Player	물보라 일으키는 비파 여인	enemy
+Funerary Warrior	장송하는 여기사	enemy
+Human-eating Lady	식인 여귀	enemy
+Auspicious Pachyderm	기연의 코끼리 신	enemy
+Bearer of the Scales	망자를 심판하는 자	enemy
+Coffin-borne God	석관에 잠든 왕후	enemy
+Cleanser of Heaven	결벽의 소탕자	enemy
+The Shadowed One	그림자를 다루는 주술사	enemy
+Prankster Leader	장난을 좋아하는 소녀 대장	enemy
+Dancing Lion	열병에 춤추는 사자	enemy
+Rebellious Elephant	반역의 검은 코끼리	enemy
+Monarch of Snow	빙설의 패자	enemy
+Self-Infatuated Star	자만 화형	enemy
+She of Life and Death	생사의 여신	enemy
+Slithering Snakewoman	회랑을 기는 뱀 여인	enemy
+Fused Ghost	조화 없는 영	enemy
+Battle Fiend	건달 전투광	enemy
+Night-Walking Warrior	밤을 걷는 괴전사	enemy
+Rhetorician of the Sea	궤변의 바다 괴어	enemy
+Vicious Young Warrior	무서운 어린이 기사	enemy
+Scandalous Queen	연문의 연회 퀸	enemy
+Bedside Brute	침대의 정귀	enemy
+Chivalrous Fiend	협객 간수	enemy
+Harlot of Desire	오래된 본능의 대요부	enemy
+Dancing Witch	흑무도의 마녀	enemy
+Hunting Wolf Spirit	기회를 노리는 늑대 혼령	enemy
+Destructive Beauty	멸망을 비추는 미녀	enemy
+Declarer of Anguish	시련의 고지자	enemy
+Angry Warrior	노발대발한 무인	enemy
+Mysterious Little Girl	이계에서 온 소녀	enemy
+The Blackened Fury	분노가 극에 달한 검은 여왕	enemy
+Monk of the Valley	유곡의 괴승	enemy
+Unfaithful Dream-King	변덕스러운 꿈의 왕	enemy
+Bringer of Misfortune	흉을 부르는 신의 그릇	enemy
+Drunken Serpents	만취한 머리 여럿 달린 뱀	enemy
+Equine Sage	파산을 아는 말 남자	enemy
+Nimble Monkey King	소란스러운 원숭이 왕자	enemy
+Heavenly Punisher	하늘의 형벌관	enemy
+Piggyback Demon	업어달라고 조르는 도깨비	enemy
+Midnight Queen	밤마다 웃는 여걸	enemy
+Prison Master	감옥의 총독	enemy
+Abyssal King of Avarice	땅밑의 탐욕왕	enemy
+Rooftop Lion	지붕 밑의 작은 사자	enemy
+Envoy of Slumber	졸음 주머니를 든 남자	enemy
+Missionary of Depravity	타락한 전도사	enemy
+Jealous Lover	애증의 재녀	enemy
+Bloody Goddess	선혈의 대모신	enemy
+The Black Avenger	검은 복수자	enemy
+RESERVE	RESERVE	enemy
+Embittered Blacksmith	고통받는 대장장이	enemy
+Twin-headed Guardian	비밀 금고의 쌍두견	enemy
+Twilight Prostitute	황혼의 창녀	enemy
+Vampire Moth	기어오는 흡혈 나방	enemy
+Merciless Inquisitor	자비 없는 심문관	enemy
+Ascended Feline	젊은 날의 노묘	enemy
+Evil Snowman	최악의 눈사람	enemy
+Awakened God	무덤에서 깨어난 조상신	enemy
+Zealous Messenger	맹신에 빠진 신의 사자	enemy
+Quaking Lady of Shadow	땅을 울리는 그림자 여자	enemy
+Mountain Girl	이별 고개의 산속 처녀	enemy
+Divine Warrior	사선을 오가는 신병	enemy
+Possessing Dog Ghost	들러붙는 개의 혼령	enemy
+Wandering Reviver	방랑하는 반혼사	enemy
+Viscid Rotting Meat	죽지 못한 끈끈이	enemy
+Thief of Tablets	묘비를 새기는 괴조	enemy
+Grudging Warrior Arisen	원한을 품은 패주 무사	enemy
+Defeated Avenger	복수하는 도망자	enemy
+Captivating Dancer	세상을 잊은 무희	enemy
+Lamenting Sacrifice	한탄하는 빗질 여인	enemy
+Life-Draining Spirit	정기를 먹는 이웃	enemy
+Shadowy Ninja	그림자에 깃든 비밀	enemy
+Samurai Killer	무사 죽이는 전쟁귀	enemy
+Raging Water Demon	격류에 뛰노는 괴동	enemy
+Tornado Devil	선풍을 두른 악한	enemy
+Arrogant Vulture	오만불손한 대머리수리	enemy
+Wishless Star	소원 없는 별	enemy
+Mad Marsh Horse	끝없는 늪의 미치광이 말	enemy
+Chanting Baboon	주문을 외는 비비	enemy
+Hedonistic Braggart	큰소리치는 주정뱅이	enemy
+Waterside Nymph	물가의 처녀	enemy
+Menacing Owlman	살기 어린 올빼미 남자	enemy
+Torn King of Desire	갈갈이 찢긴 번뇌의 대왕	enemy
+Leafy Old Man	풀 속에 숨은 장로	enemy
+Foolish Monk	장난꾸러기 수도자	enemy
+Regent	리젠트	enemy
+Queen's Necklace	여왕의 목걸이	enemy
+Stone of Scone	스콘의 돌	enemy
+Koh-i-Noor	코이누르	enemy
+Orlov	오를로프	enemy
+Emperor's Amulet	대제의 호부	enemy
+Hope Diamond	호프 다이아몬드	enemy
+Crystal Skull	수정 해골	enemy
+Orichalcum	오리할콘	enemy
+Gallows-Flower	사형대에 핀 인면화	enemy
+Reviled Dictator	저주스러운 독재자	enemy
+Bloodthirsty Demoness	피의 축제를 즐기는 여전사	enemy
+Troublesome Housemaid	불화를 부르는 가정부	enemy
+Killer Teddy Bear	대를 끊는 곰인형	enemy
+Pulsing Mud	진창의 맥동	enemy
+Dirty Two-horned Beast	부정한 이각수	enemy
+Dark Sun	암혈의 태양	enemy
+Noisy Mountain Spirit	수런대는 산의 정령	enemy
+Wavering Tree Spirit	휘청대는 나무의 정령	enemy
+Apprentice in a Jug	병 속의 견습생	enemy
+Corpse Bird	신음하는 송장 새	enemy
+Night Chimera	밤에 우는 키메라	enemy
+Corpse-eating Corpse	시체를 먹는 시체	enemy
+Pagan Savior	이단의 구세주	enemy
+Heretic Goat	사이비 교단의 염소 전도사	enemy
+Snake King	교활한 뱀 왕	enemy
+Cavern Snakeman	동굴의 뱀 사나이	enemy
+Raging Bird God	날뛰는 조류신	enemy
+Sacrificial Pyrekeeper	제물을 태우는 우면귀	enemy
+Final Assessor	종말을 계측하는 자	enemy
+Ambassador of Filth	부정한 마신	enemy
+Brutal Cavalryman	포악한 중기병	enemy
+Gathering Devil	모여드는 사령	enemy
+Apocalyptic Guide	종말의 인도자	enemy
+Execurobo MDL-ED	간부 로봇·TYPE 전무	enemy
+Corporobo MDL-?	노예 로봇·TYPE ?	enemy
+Corporobo MDL-CH	노예 로봇·TYPE 주임	enemy
+Corporobo MDL-WKR	노예 로봇·TYPE 평사원	enemy
+Shadow Takanashi	섀도 타카나시	enemy
+Shadow Nakanohara	섀도 나카노하라	enemy
+The Reaper	거둬들이는 자	enemy
+Incubus	인큐버스	enemy
+Justine	쥐스틴	enemy
+Caroline	카롤린	enemy
+Holy Grail Tentacle A	성배 무촉수 A	enemy
+Holy Grail Tentacle B	성배 무촉수 B	enemy
+Holy Grail Tentacle C	성배 무촉수 C	enemy
+Suguru Asmodeus Kamoshida	카모시다 아스모데우스 스구루	enemy
+Trophy of Obsession	망집의 트로피	enemy
+Teacher Boss Post Aff Change	상성 변화 후 교사 보스	enemy
+Weak Tomb of Human Sacrifice	약체화·인주의 묘지	enemy
+Holy Grail	성배	enemy
+Painter's Right Eye	화백의 오른눈	enemy
+Painter's Left Eye	화백의 왼눈	enemy
+Painter's Nose	화백의 콧날	enemy
+Painter's Mouth	화백의 입	enemy
+Ichiryusai Azazel Madarame	마다라메 아자젤 이치류사이	enemy
+Museum Boss All Weakness	미술관 보스 전체 약점	enemy
+Treasure of Mementos?	메멘토스의 보물?	enemy
+Junya Bael Kaneshiro	카네시로 바알 쥰야	enemy
+Piggytron	돼지트론	enemy
+Beast That Rules the Palace	팰리스를 지배하는 괴물	enemy
+Goro Akechi	아케치 고로	enemy
+Cognitive Wakaba Isshiki	인지 존재 『잇시키 와카바』	enemy
+Kunikazu Mammon Okumura	오쿠무라 마몬 쿠니카즈	enemy
+Corporobo MDL-GM	노예 로봇·TYPE 부장	enemy
+Corporobo MDL-DM	노예 로봇·TYPE 과장	enemy
+Corporobo MDL-AM	노예 로봇·TYPE 계장	enemy
+Shadow Sae	섀도 사에	enemy
+Sae Leviathan Niijima	니지마 레비아탄 사에	enemy
+Beast of Human Sacrifice	인주의 짐승	enemy
+Wings of Human Sacrifice	인주의 날개	enemy
+Tomb of Human Sacrifice	인주의 묘지	enemy
+Masayoshi Samael Shido	시도 사마엘 마사요시	enemy
+True Masayoshi Samael Shido	진 시도 사마엘 마사요시	enemy
+God of Control Yaldabaoth	통제신 얄다바오트	enemy
+Sword of Conviction	단죄의 검	enemy
+Gun of Execution	처형의 총	enemy
+Bell of Declaration	선포의 종	enemy
+Book of Commandments	율법의 서	enemy
+Haru's Fiancé	하루의 약혼자	enemy
+Museum Boss, Right Eye	미술관 보스·오른눈	enemy
+Museum Boss, Left Eye	미술관 보스·왼눈	enemy
+Museum Boss, Nose	미술관 보스·코	enemy
+Museum Boss, Mouth	미술관 보스·입	enemy
+Shadow TV President	특이 섀도·방송국 사장	enemy
+Shadow Cleaner	특이 섀도·처리 담당	enemy
+Guard Captain	파수병 대장	enemy
+Shadow Mr. Takase	섀도 타카세	enemy
+Shadow Mrs. Magario	섀도 마가리오 부인	enemy
+Shadow Oyamada	섀도 오야마다	enemy
+Shadow Mr. Magario	섀도 마가리오	enemy
+Shadow Nejima	섀도 네지마	enemy
+Shadow Uchimura	섀도 우치무라	enemy
+Shadow Akitsu	섀도 아키츠	enemy
+Security Shadow	경비원 섀도	enemy
+Shadow Wakasa	섀도 와카사	enemy
+Shadow Politician	정치가 오에	enemy
+Shadow Shimizu	섀도 시미즈	enemy
+Shadow IT President	특이 섀도·IT 기업 사장	enemy
+Shadow Honjo	섀도 혼죠	enemy
+Shadow Jochi	섀도 죠치	enemy
+Shadow Fukurai	섀도 후쿠라이	enemy
+Shadow Oda	섀도 오다	enemy
+Shadow Sakoda	섀도 소다	enemy
+Shadow Mrs. Takase	섀도 타카세 부인	enemy
+Shadow Mogami	섀도 모가미	enemy
+Shadow Togo	섀도 토고	enemy
+Shadow Tsuda	섀도 츠다	enemy
+Shadow Isazuka	섀도 이사즈카	enemy
+Shadow Hashisato	섀도 하시사토	enemy
+Shadow Isshiki	섀도 잇시키	enemy
+Shadow Asakura	섀도 아사쿠라	enemy
+Shadow Arita	섀도 아리타	enemy
+Shadow Shimomi	섀도 시타미	enemy
+Shadow Kishi	섀도 키시	enemy
+Shadow Takena	섀도 타케나	enemy
+Shadow Naguri	섀도 나구리	enemy
+Shadow Yoshioka	섀도 요시오카	enemy
+Shadow Odo	섀도 오도	enemy
+Shadow Mrs. Togo	섀도 토고 부인	enemy
+Shadow Tsuboi	섀도 츠보이	enemy
+Shadow Former Noble	특이 섀도·구 귀족	enemy
+Shadow Kiritani	섀도 키리타니	enemy
+Shadow Makigami	섀도 마키가미	enemy
+Dancer of Death	죽음과 노는 춤꾼	enemy
+Decadent False God	퇴폐의 우상	enemy
+Storm-Invoking Ptarmigan	폭풍을 부르는 뇌조	enemy
+Evil Voracious Dragon	탐식하는 사악한 용	enemy
+Evil Synthetic Organism	사악함을 숭배하는 합성체	enemy
+Warped Abyss	뒤틀린 심연	enemy
+Trembling Fairy Knight	전율의 요정 기사	enemy
+Fire Assassin	화염과 회전하는 자객	enemy
+Burning Giant	불사르는 거인	enemy
+Dream-Dwelling Skull	몽환의 세계에 사는 해골	enemy
+Deformed Lion God	기형적인 사자신	enemy
+Infuriated Wisdom King	노발대발한 명왕	enemy
+Hunting Puss in Boots	목을 노리는 장화 신은 고양이	enemy
+Dragon-slaying Genius	용살의 귀재	enemy
+ラヴェ専用ケルピー	라벤차 전용 켈피	enemy
+ラヴェ専用ベリス	라벤차 전용 베리스	enemy
+ラヴェ専用イヌガミ	라벤차 전용 이누가미	enemy
+ラヴェ専用ヌエ	라벤차 전용 누에	enemy
+ラヴェ専用オニ	라벤차 전용 오니	enemy
+ラヴェ専用アヌビス	라벤차 전용 아누비스	enemy
+ラヴェ専用ミトラス	라벤차 전용 미트라스	enemy
+ラヴェ専用オセ	라벤차 전용 오세	enemy
+ラヴェ専用アタバク	라벤차 전용 아타바크	enemy
+ラヴェ専用トール	라벤차 전용 토르	enemy
+ラヴェ専用ルシファー	라벤차 전용 루시퍼	enemy
+P3 Orpheus	P3용 오르페우스	enemy
+P4 Izanagi	P4용 이자나기	enemy
+P3 Thanatos	P3용 타나토스	enemy
+P3 Messiah	P3용 메사이어	enemy
+P3 Attis	P3용 아티스	enemy
+P3 Siegfried	P3용 지크프리트	enemy
+P4 Kohryu	P4용 황룡	enemy
+P4 Kaguya	P4용 카구야	enemy
+P4 Sraosha	P4용 스라오샤	enemy
+P4 Yoshitsune	P4용 요시츠네	enemy
+P4 Izanagi-no-Okami	P4용 이자나기오오카미	enemy
+Lavenza	라벤차	enemy
+Maruki	마루키 타쿠토	enemy
+Cendrillon	상드리용	enemy
+Kasumi	카스미	enemy
+Ersatz Sorrow	슬픔의 위작 마다라메	enemy
+Ersatz Fury	분노의 위작 마다라메	enemy
+Ersatz Mirth	즐거움의 위작 마다라메	enemy
+Ersatz Joy	기쁨의 위작 마다라메	enemy
+Sumire	요시자와 스미레	enemy
+Azathoth	아자토스	enemy
+Adam Kadmon	아담 카드몬	enemy
+Additional Employee	추가 사원	enemy
+Azathoth 2	아자토스 2	enemy
+EX Kamoshida Color Change	EX 카모시다 색 변화	enemy
+Cognitive Yuuki Mishima	인지 존재 『미시마 유키』	enemy
+Cognitive Shiho Suzui	인지 존재 『스즈이 시호』	enemy
+Pisaca	피샤차	enemy
+Hitman-For-Hire	금으로 휘두르는 자	enemy
+Bodyguard-For-Hire	금으로 막는 자	enemy
+EXカネシロ攻略用踏み台	EX 카네시로 공략용 발판	enemy
+Shadow Nagata	섀도 나가타	enemy
+Cognitive Kyoto Nagata	인지 존재 『신도 나가타』	enemy
+Adam Target 1	아담 타깃 1	enemy
+Adam Target 2	아담 타깃 2	enemy
+Dirty Two-Horned Beast	부정한 이각수	enemy
+Tentacle of Assistance	보좌의 촉수	enemy
+Tentacle of Protection	방호의 촉수	enemy
+Tentacle of Healing	치유의 촉수	enemy
+Lilith's Eldest Daughter	릴리스의 첫째 딸	enemy
+Lilith's Second Daughter	릴리스의 둘째 딸	enemy
+Lilith's Third Daughter	릴리스의 셋째 딸	enemy
+Lilith's Fourth Daughter	릴리스의 넷째 딸	enemy
+Azatoth Tendril Second Half 1	아자토스 촉수 후반 1	enemy
+Azatoth Tendril Second Half 2	아자토스 촉수 후반 2	enemy
+Azatoth Tendril Second Half 3	아자토스 촉수 후반 3	enemy
+Azatoth Tendril Second Half 4	아자토스 촉수 후반 4	enemy
+Azatoth Tendril Second Half 5	아자토스 촉수 후반 5	enemy
+Azatoth Tendril Second Half 6	아자토스 촉수 후반 6	enemy
+Blazing Giant	불타오르는 거인	enemy
+Maruki Second Half	후반 마루키	enemy
+Adam Kadmon Second Half	후반 아담 카드몬	enemy
+Oni	오니	enemy
+Cognitive Haru Okumura	인지 존재 『오쿠무라 하루』	enemy
+Jose	조제	enemy
+Girl Enthralled by a Dream	몽상에 매료된 소녀	enemy
+Hallucinating Captain	환시에 빠진 소녀 대장	enemy
+Daydreaming Queen	백주몽에 빠져 노래하는 퀸	enemy
+Laughing Snow King	옥좌에서 웃는 눈과 얼음의 왕	enemy
+Pleasant Snowman	향락의 눈사람	enemy
+Snowman Living an Evil Life	악독한 눈사람	enemy
+Joyful Snake King	즐거워하는 뱀의 왕	enemy
+Snakeman in an Ominous Place	마경에 똬리를 튼 뱀 남자	enemy
+Militant Elephant	패도를 걷는 검은 코끼리	enemy
+Wealth-Cultivating Pachyderm	부를 축적하는 코끼리 신	enemy
+Insolent Cavalryman	방약무인한 중기병	enemy
+Night Guard Horseman	불야성을 지키는 기병	enemy
+Delusive Leopard	이성을 무너뜨리는 암표범	enemy
+Omniscient Fish of the Sea	지식에 취한 괴어	enemy
+Shadowless Pentagram	빛이 들지 않는 오망성	enemy
+Light Guardian	빛을 모시는 쌍두견	enemy
+Guard Dog of Paradise	낙원을 사수하는 파수견	enemy
+Immortal Feline	쇠하지 않는 노묘	enemy
+Playful Puss in Boots	영원히 노는 장화 신은 고양이	enemy
+Endless Pulsing Mud	끝나지 않는 진창의 맥동	enemy
+Bloated Rotting Meal	비대해진 끈끈이	enemy
+Satiated Bird God	포식하는 조류 신	enemy
+Ecstatic Vulture	기뻐 날뛰는 대머리수리	enemy
+Light-Indulgent Messenger	빛에 빠진 신의 사자	enemy
+Shining Punisher	빛으로 가득한 형벌관	enemy
+Sacred Warrior	성역의 신병	enemy
+Entranced Dancer	무아지경에 다다른 무희	enemy
+Raptured Mountain Girl	법열의 산속 처녀	enemy
+Jade Comb Wielder	탐미를 추구하는 빗질 여인	enemy
+Blood-Thirsty Ogress	살인에 취한 여자 귀신	enemy
+Debaucherous Demoness	주지육림의 여전사	enemy
+The Blackened Bloom	다시 피어난 검은 여왕	enemy
+Inviting Pyromaniac	연회에 초대하는 램프남	enemy
+会話クエ1相性変更用	회화 퀘스트 1 상성 변경용	enemy
+会話クエ2相性変更用	회화 퀘스트 2 상성 변경용	enemy
+会話クエ3相性変更用	회화 퀘스트 3 상성 변경용	enemy
+会話クエ4相性変更用	회화 퀘스트 4 상성 변경용	enemy
+会話クエ6相性変更用	회화 퀘스트 6 상성 변경용	enemy
+会話クエ7相性変更用	회화 퀘스트 7 상성 변경용	enemy
+会話クエ8相性変更用	회화 퀘스트 8 상성 변경용	enemy
+会話クエ9相性変更用	회화 퀘스트 9 상성 변경용	enemy
+会話クエ10相性変更用	회화 퀘스트 10 상성 변경용	enemy
+Cait Sith	카트시	enemy
+Archangel	아크엔젤	enemy
+Succubus	서큐버스	enemy
+Kelpie	켈피	enemy
+High Pixie	하이픽시	enemy
+Berith	베리스	enemy
+Yaksini	야크시니	enemy
+Eligor	엘리고르	enemy
+Ippon-Datara	잇폰다타라	enemy
+Shiki-Ouji	시키오우지	enemy
+Nekomata	네코마타	enemy
+Shiisaa	시사	enemy
+Rakshasa	락샤사	enemy
+S.E.E.S. Boy	특별과외 활동부 소년	enemy
+Investigation Team Boy	자칭 특별 수사대 소년	enemy
+Shadow Kaneshiro	섀도 카네시로	enemy
+Shadow Aino	섀도 아이노	enemy
+Shadow Yatagai	섀도 하치야	enemy
+Shadow Arihara	섀도 아리하라	enemy
+Shadow Ono	섀도 오노	enemy
+Shadow Amasaki	섀도 아마사키	enemy
+Shadow Saeki	섀도 사에키	enemy
+Shadow Amai	섀도 아마이	enemy
+Shadow Kagami	섀도 카가미	enemy
+Shadow Oi	섀도 오이	enemy
+Shadow Chiyo	섀도 치요	enemy
+Shadow Ushiwata	섀도 우시와타	enemy
+Shadow Saburi	섀도 사부리	enemy
+Shadow Fuwa	섀도 후와	enemy
+Shadow Minamoto	섀도 미나모토	enemy
+会話クエ12パラ変更	회화 퀘스트 12 파라미터 변경	enemy
+Pixie	픽시	enemy
+Arahabaki	아라하바키	enemy
+Jack Frost	잭 프로스트	enemy
+Koppa Tengu	콧파텐구	enemy
+Jack-o'-Lantern	잭 오 랜턴	enemy
+Bicorn	바이콘	enemy
+Decarabia	데카라비아	enemy
+Kaiwan	케완	enemy
+Mini Mara	미니 마라	enemy
+Dakini	다키니	enemy
+Thoth	토트	enemy
+Scathach	스카아하	enemy
+Cu Chulainn	쿠 훌린	enemy
+Setanta	세탄타	enemy
+Koropokguru	코로포클	enemy
+Ongyo-Ki	온교우키	enemy
+Raja Naga	나가라자	enemy
+Angry Wisdom King	노발대발한 명왕	enemy
+Skadi	스카디	enemy
+Loa	로아	enemy
+Dionysus	디오니소스	enemy
+Yamata-no-Orochi	야마타노오로치	enemy
+Titania	티타니아	enemy
+000	000	Persona
+Metatron	메타트론	Persona
+Beelzebub	베엘제붑	Persona
+Cu Chulainn	쿠 훌린	Persona
+Jack-o'-Lantern	잭 오 랜턴	Persona
+Jack Frost	잭 프로스트	Persona
+Pixie	픽시	Persona
+Cerberus	케르베로스	Persona
+Lilim	릴림	Persona
+Eligor	엘리고르	Persona
+Odin	오딘	Persona
+Hua Po	화백	Persona
+Decarabia	데카라비아	Persona
+Mara	마라	Persona
+Ose	오세	Persona
+Thor	토르	Persona
+Unicorn	유니콘	Persona
+Uriel	우리엘	Persona
+Sarasvati	사라스바티	Persona
+Valkyrie	발키리	Persona
+Yaksini	야크시니	Persona
+Ganesha	가네샤	Persona
+Anubis	아누비스	Persona
+Mot	모트	Persona
+Raphael	라파엘	Persona
+Scathach	스카아하	Persona
+High Pixie	하이픽시	Persona
+Barong	바롱	Persona
+Girimehkala	기리메칼라	Persona
+King Frost	킹 프로스트	Persona
+Narcissus	나르키소스	Persona
+Isis	이시스	Persona
+Lamia	라미아	Persona
+Legion	레기온	Persona
+Rakshasa	락샤사	Persona
+Mokoi	모코이	Persona
+Forneus	포르네우스	Persona
+Setanta	세탄타	Persona
+Titania	티타니아	Persona
+Incubus	인큐버스	Persona
+Oni	오니	Persona
+Lilith	릴리스	Persona
+Rangda	랑다	Persona
+Makami	마카미	Persona
+Parvati	파르바티	Persona
+Gabriel	가브리엘	Persona
+Zaou-Gongen	자오우곤겐	Persona
+Alice	앨리스	Persona
+Kali	칼리	Persona
+Kurama Tengu	쿠라마텐구	Persona
+Oberon	오베론	Persona
+Shiki-Ouji	시키오우지	Persona
+Yamata-no-Orochi	야마타노오로치	Persona
+Orobas	오로바스	Persona
+Hanuman	하누만	Persona
+Archangel	아크엔젤	Persona
+Obariyon	오바리욘	Persona
+Queen Mab	퀸 메이브	Persona
+Sandalphon	산달폰	Persona
+Abaddon	아바돈	Persona
+Shiisaa	시사	Persona
+Sandman	샌드맨	Persona
+Belial	벨리알	Persona
+Leanan Sidhe	랴난시	Persona
+Cybele	키벨레	Persona
+Chernobog	체르노보그	Persona
+Flauros	플라로우스	Persona
+Ippon-Datara	잇폰다타라	Persona
+Orthrus	오르트로스	Persona
+Succubus	서큐버스	Persona
+Mothman	모스맨	Persona
+RESERVE	보류	Persona
+Dominion	도미니온	Persona
+Nekomata	네코마타	Persona
+Black Frost	사악한 프로스트	Persona
+Arahabaki	아라하바키	Persona
+Angel	엔젤	Persona
+Skadi	스카디	Persona
+Kikuri-Hime	키쿠리히메	Persona
+Chi You	치우	Persona
+Power	파워	Persona
+Inugami	이누가미	Persona
+Nebiros	네비로스	Persona
+Slime	슬라임	Persona
+Anzu	안즈	Persona
+Yatagarasu	야타가라스	Persona
+Yoshitsune	요시츠네	Persona
+Take-Minakata	타케미나카타	Persona
+Ame-no-Uzume	아메노우즈메	Persona
+Kushinada	쿠시나다히메	Persona
+Kumbhanda	쿠반다	Persona
+Ongyo-Ki	온교우키	Persona
+Kin-Ki	킨키	Persona
+Sui-Ki	스이키	Persona
+Fuu-Ki	후우키	Persona
+Jatayu	자타유	Persona
+Kaiwan	케완	Persona
+Kelpie	켈피	Persona
+Thoth	토트	Persona
+Dionysus	디오니소스	Persona
+Apsaras	아프사라스	Persona
+Andras	안드라스	Persona
+Koropokguru	코로포클	Persona
+Koppa Tengu	콧파텐구	Persona
+Regent	리젠트	Persona
+Queen's Necklace	여왕의 목걸이	Persona
+Stone of Scone	스콘의 돌	Persona
+Koh-i-Noor	코이누르	Persona
+Orlov	오를로프	Persona
+Emperor's Amulet	대제의 호부	Persona
+Hope Diamond	호프 다이아몬드	Persona
+Crystal Skull	수정 해골	Persona
+Orichalcum	오리할콘	Persona
+Mandrake	맨드레이크	Persona
+Baal	바알	Persona
+Dakini	다키니	Persona
+Silky	실키	Persona
+Bugs	벅스	Persona
+Black Ooze	블랙 우즈	Persona
+Bicorn	바이콘	Persona
+Mithras	미트라스	Persona
+Sudama	스다마	Persona
+Kodama	코다마	Persona
+Agathion	아가시온	Persona
+Onmoraki	온모라키	Persona
+Nue	누에	Persona
+Pisaca	피샤차	Persona
+Melchizedek	멜키세덱	Persona
+Baphomet	바포멧	Persona
+Raja Naga	나가라자	Persona
+Naga	나가	Persona
+Garuda	가루다	Persona
+Moloch	몰록	Persona
+Norn	노른	Persona
+Belphegor	벨페고르	Persona
+Berith	베리스	Persona
+Choronzon	코론존	Persona
+Nigi Mitama	니기미타마	Persona
+Kushi Mitama	쿠시미타마	Persona
+Ara Mitama	아라미타마	Persona
+Saki Mitama	사키미타마	Persona
+Shiva	시바	Persona
+Michael	미카엘	Persona
+Asura	아수라왕	Persona
+Mada	마다	Persona
+Mother Harlot	마더 할롯	Persona
+Clotho	클로토	Persona
+Lachesis	라케시스	Persona
+Atropos	아트로포스	Persona
+Ardha	아르다	Persona
+Vishnu	비슈누	Persona
+Hariti	하리티	Persona
+Yurlungur	유룽	Persona
+Hecatoncheires	헤카톤케일	Persona
+Satanael	사타나엘	Persona
+Orpheus	오르페우스	Persona
+Thanatos	타나토스	Persona
+Izanagi	이자나기	Persona
+Magatsu-Izanagi	마가츠 이자나기	Persona
+Kaguya	카구야	Persona
+Ariadne	아리아드네	Persona
+Asterius	아스테리오스	Persona
+Tsukiyomi	츠키요미	Persona
+Messiah	메사이어	Persona
+Messiah Picaro	메사이어 피카로	Persona
+Orpheus Picaro	오르페우스 피카로	Persona
+Thanatos Picaro	타나토스 피카로	Persona
+Izanagi Picaro	이자나기 피카로	Persona
+M. Izanagi Picaro	마가츠 이자나기 피카로	Persona
+Kaguya Picaro	카구야 피카로	Persona
+Ariadne Picaro	아리아드네 피카로	Persona
+Asterius Picaro	아스테리오스 피카로	Persona
+Tsukiyomi Picaro	츠키요미 피카로	Persona
+???	???	Persona
+Arsène	아르센	Persona
+Captain Kidd	캡틴 키드	Persona
+Zorro	조로	Persona
+Carmen	카르멘	Persona
+Goemon	고에몬	Persona
+Johanna	요한나	Persona
+Milady	밀라디	Persona
+Necronomicon	네크로노미콘	Persona
+Robin Hood	로빈 후드	Persona
+Loki	로키	Persona
+Seiten Taisei	제천대성	Persona
+Mercurius	메르쿠리우스	Persona
+Hecate	헤카테	Persona
+Kamu Susano-o	카무스사노오	Persona
+Anat	아나트	Persona
+Astarte	아스타르테	Persona
+Prometheus	프로메테우스	Persona
+Lucifer	루시퍼	Persona
+Cendrillon	상드리용	Persona
+Vanadis	바나디스	Persona
+William	윌리엄	Persona
+Diego	디에고	Persona
+Célestine	셀레스틴	Persona
+Gorokichi	고로키치	Persona
+Agnes	아그네스	Persona
+Lucy	루시	Persona
+Al Azif	알 아지프	Persona
+Hereward	헤리워드	Persona
+Ella	엘라	Persona
+Satan	사탄	Persona
+Kohryu	황룡	Persona
+Okuninushi	오오쿠니누시	Persona
+Futsunushi	후츠누시	Persona
+Seth	세트	Persona
+Ishtar	이슈타르	Persona
+Surt	수르트	Persona
+元ジークフリード	구 지크프리트	Persona
+Lakshmi	락슈미	Persona
+Ex-Belphegor	구 벨페고르	Persona
+Fortuna	포르투나	Persona
+Suzaku	주작	Persona
+Seiryu	청룡	Persona
+Genbu	현무	Persona
+Byakko	백호	Persona
+Bishamonten	비사문천	Persona
+Koumokuten	광목천	Persona
+Jikokuten	지국천	Persona
+Zouchouten	증장천	Persona
+Hell Biker	헬즈 엔젤	Persona
+Daisoujou	대승정	Persona
+Trumpeter	트럼페터	Persona
+White Rider	화이트 라이더	Persona
+Matador	마타도르	Persona
+Pale Rider	페일 라이더	Persona
+Horus	호루스	Persona
+Attis	아티스	Persona
+Sraosha	스라오샤	Persona
+Mitra	미트라	Persona
+Phoenix	봉황	Persona
+Principality	프린시펄리티	Persona
+Neko Shogun	네코쇼군	Persona
+Vasuki	바스키	Persona
+Ananta	아난타	Persona
+Throne	트론	Persona
+Quetzalcoatl	케찰코아틀	Persona
+Red Rider	레드 라이더	Persona
+Black Rider	블랙 라이더	Persona
+Ex-Moloch	구 몰록	Persona
+Pazuzu	파즈스	Persona
+タイマン用シンデレラ	결투용 신데렐라	Persona
+Asmodeus	아스모데우스	Persona
+Azazel	아자젤	Persona
+Tithoes	티토에스	Persona
+Mammon	마몬	Persona
+Leviathan	레비아탄	Persona
+Samael	사마엘	Persona
+Maria	마리아	Persona
+Vohu Manah	보후 마나흐	Persona
+Cait Sith	카트시	Persona
+Mishaguji	미샤쿠지사마	Persona
+チャレンジ用フロスト	챌린지 프로스트	Persona
+チャレンジ用エンジェル	챌린지 엔젤	Persona
+P5 Unused	P5 미사용	Persona
+P6 Unused	P6 미사용	Persona
+Izanagi-no-Okami	이자나기오오카미	Persona
+Psyche	프쉬케	Persona
+Athena	아테나	Persona
+Raoul	라울	Persona
+Orpheus Telos	진 오르페우스	Persona
+Izanagi-no-Okami Pic.	이자나기오오카미 피카로	Persona
+Psyche Picaro	프쉬케 피카로	Persona
+Athena Picaro	아테나 피카로	Persona
+Neo Arsène Picaro	아르센 모던 피카로	Persona
+Orpheus Telos Picaro	진 오르페우스 피카로	Persona
+Macabre	마카브르	Persona
+Alilat	알릴라트	Persona
+Thunderbird	선더버드	Persona
+Fafnir	파프니르	Persona
+Byakhee	비야키	Persona
+Hastur	하스터	Persona
+Tam Lin	탐린	Persona
+Loa	로아	Persona
+Chimera	키마이라	Persona
+Atavaka	아타바크	Persona
+Siegfried	지크프리트	Persona
+ラヴェ専用ケルピー	라베전용켈피	Persona
+ラヴェ専用ベリス	라베전용베리스	Persona
+ラヴェ専用イヌガミ	라베전용이누가미	Persona
+ラヴェ専用ヌエ	라베전용누에	Persona
+ラヴェ専用オニ	라베전용오니	Persona
+ラヴェ専用アヌビス	라베전용아누비스	Persona
+ラヴェ専用ミトラス	라베전용미트라스	Persona
+ラヴェ専用オセ	라베전용오세	Persona
+ラヴェ専用アタバク	라베전용아타바크	Persona
+ラヴェ専用トール	라베전용토르	Persona
+ラヴェ専用ルシファー	라베전용루시퍼	Persona
+P3専用オルフェウ	P3용오르페우스	Persona
+P4専用イザナギ	P4용이자나기	Persona
+P3用タナトス	P3용타나토스	Persona
+P3用メサイア	P3용메사이어	Persona
+P3用アティス	P3용아티스	Persona
+P3用ジークフリード	P3용지크프리트	Persona
+P4用コウリュウ	P4용황룡	Persona
+P4用カグヤ	P4용카구야	Persona
+P4用スラオシャ	P4용스라오샤	Persona
+P4用ヨシツネ	P4용요시츠네	Persona
+P4用イザナギノオオカミ	P4용이자나기오오	Persona
+RESERVE	RESERVE	trait
+Relentless	몰아붙이는 기질	trait
+Savior Bloodline	구원자의 혈통	trait
+Grace of Mother	모신의 은총	trait
+Relief Bloodline	지원의 혈통	trait
+Ave Maria	아베 마리아	trait
+Foul Stench	힘을 잃은 오라	trait
+Static Electricity	추가 전도체	trait
+Ghost Nest	타락한 영혼의 소굴	trait
+Cold-Blooded	뒤따르는 냉혈	trait
+Allure of Wisdom	지혜의 유혹	trait
+Frenzied Bull	격노한 수소	trait
+Intense Focus	각개 집중의 눈	trait
+Mighty Gaze	일기당천의 눈	trait
+Striking Weight	남다른 중량	trait
+Undying Fury	궁극 불멸의 노기충천	trait
+Retaliating Body	보복하는 육체	trait
+Inviolable Beauty	불가침의 미모	trait
+Pagan Allure	이단의 매력	trait
+Rare Antibody	뛰어난 항체	trait
+Immunity	철벽의 항체	trait
+Skillful Combo	연쇄 속임수	trait
+Linked Bloodline	계승되는 혈맥	trait
+Foul Odor	전염되는 악취	trait
+Thermal Conduct	손끝으로 전해지는 열	trait
+Pinch Anchor	배수의 닻	trait
+Vitality of the Tree	소나무의 생명력	trait
+Gloomy Child	악천후를 부르는 아이	trait
+Skillful Technique	교묘한 속임수	trait
+Universal Law	삼라만상의 이치	trait
+Ailment Hunter	팬더믹의 눈동자	trait
+Hollow Jester	허무의 어릿광대	trait
+Deathly Illness	죽음에 이르는 병	trait
+Omen	단죄의 선고자	trait
+Explosive Scheme	꽃피운 연산력	trait
+Infinite Scheme	경이로운 연산력	trait
+Raging Temper	거친 성질	trait
+Eccentric Temper	파천황의 성질	trait
+Proud Presence	고상한 풍격	trait
+Majestic Presence	위풍당당한 풍격	trait
+Mastery of Magic	마성의 극의	trait
+Pinnacle of Magic	마성의 극치	trait
+Scoundrel Eyes	무뢰한의 안력	trait
+Unparalleled Eyes	국사무쌍의 안력	trait
+Gaia Pact	만물의 배려	trait
+Gaia Blessing	만물의 은총	trait
+Icy Glare	냉철한 기질	trait
+Cool Customer	태연자약한 기질	trait
+Tactical Spirit	책사의 기개	trait
+Ingenious Spirit	모략의 기개	trait
+Flawless Spirit	넘치는 기략의 기개	trait
+Veil of Midnight	깊은 밤의 장막	trait
+Veil of Sunrise	새벽의 장막	trait
+Heated Bloodline	배화교의 혈통	trait
+Drunken Passion	도취되는 정열	trait
+Frigid Bloodline	빙결의 혈통	trait
+Cocytus	코퀴토스	trait
+Electric Bloodline	천둥지기의 혈통	trait
+Bargain Bolts	사냥철의 예감	trait
+Wind Bloodline	풍려의 혈통	trait
+Vahana's Wings	바하나의 날갯짓	trait
+Psychic Bloodline	염술사의 혈통	trait
+Chi You's Blessing	군신의 이능	trait
+Atomic Bloodline	열병의 혈통	trait
+Atomic Hellscape	작열의 수라도	trait
+Blessed Bloodline	축복받은 혈통	trait
+Martyr's Gift	대리인의 은혜	trait
+Cursed Bloodline	저주받은 혈통	trait
+Mother's Lament	풍양 신의 원한	trait
+Gluttonmouth	탐식의 입	trait
+Demon's Bite	귀신의 식탐	trait
+Mouth of Savoring	맛을 아는 입	trait
+Naranari	나라나리	trait
+Hallowed Spirit	축복받은 귀신	trait
+Potent Hypnosis	탁월한 암시력	trait
+Wealth of Lotus	연꽃이 가져온 부	trait
+Internal Hypnosis	월등한 자기 암시력	trait
+Positive Thoughts	선한 사고	trait
+Draining Mouth	빨아들이는 입	trait
+Tag Team	묘수의 유혹	trait
+Iron Heart	철의 심장	trait
+Crisis Control	타고난 위기관리	trait
+Bloodstained Eyes	피투성이 눈동자	trait
+Will of the Sword	검 신의 염원	trait
+Circle of Sadness	슬픔의 굴레	trait
+Bolstering Force	계수나무의 유래	trait
+God Maker	신을 낳은 업	trait
+Hazy Presence	무형의 존재감	trait
+Country Maker	나라를 낳은 업	trait
+Grace of the Olive	올리브의 가호	trait
+Just Die	얼른 죽어	trait
+Blessed Spirit	축복받은 귀신	trait
+Ultimate Vessel	지극의 대기	trait
+Hip Glasses	패션 글라스	accessory
+Suspenders	멜빵	accessory
+Fanny Pack	웨스트 파우치	accessory
+Hairpin	헤어핀	accessory
+Silver Key Ring	은제 열쇠고리	accessory
+Black Tights	블랙 타이즈	accessory
+Dotted Tights	도트 타이즈	accessory
+Headphones	헤드폰	accessory
+Black Necktie	포멀 타이	accessory
+RESERVE	RESERVE	accessory
+Breath Ring	숨결의 반지	accessory
+Energy Ring	끈기의 반지	accessory
+Ring of Vitality	생기의 반지	accessory
+Chakra Choker	차크라 초커	accessory
+Mind Choker	마인드 초커	accessory
+Soul Choker	소울 초커	accessory
+Red Band	홍색 브레이슬릿	accessory
+Blue Band	청색 브레이슬릿	accessory
+Green Band	녹색 브레이슬릿	accessory
+Yellow Band	황색 브레이슬릿	accessory
+Lantern Necklace	랜턴의 목걸이	accessory
+Star Bracelet	별형 브레이슬릿	accessory
+Circular Band	원형 브레이슬릿	accessory
+White Band	순백 브레이슬릿	accessory
+Black Band	칠흑 브레이슬릿	accessory
+Raging Wristband	분노의 손목 보호대	accessory
+Eccentric Belt	파천황 벨트	accessory
+Magnetic Necklace	휴식 자기장 목걸이	accessory
+Pick-Me-Up Tie	칠전팔기 넥타이	accessory
+Sturdy Suspenders	부동의 멜빵	accessory
+Strength Belt	튼튼한 벨트	accessory
+Wood Clappers	딱따기	accessory
+Hot Water Pouch	목도리 탕파	accessory
+Rubber Gloves	고무 장갑	accessory
+Shield Goggles	자외선 차단 고글	accessory
+Calming Mask	진정 마스크	accessory
+Wooden Clogs	조잡한 나막신	accessory
+Notebook	비망록	accessory
+Well-Fed Cape	공복 방지 망토	accessory
+Sleepless Gem	안졸리지스트	accessory
+Calming Cape	격노 방지 망토	accessory
+Cape of Hope	희망의 망토	accessory
+Brain Guard	브레인 가드	accessory
+Burn Charm	화상 방지 부적	accessory
+Freeze Charm	추위 방지 부적	accessory
+Grand Slam Charm	강타자 부적	accessory
+Shockproof Charm	감전 방지 부적	accessory
+Fearless Cape	공포 방지 망토	accessory
+Despair Charm	희망 부적	accessory
+Revenge Mirror	앙갚음의 거울	accessory
+Reprisal Mirror	보복의 거울	accessory
+Retribution Mirror	천벌의 거울	accessory
+Caffeine Patch	카페인 패치	accessory
+Peaceful Potpourri	라벤더 포푸리	accessory
+Positivity Calendar	포지티브 캘린더	accessory
+Designer Shades	고급 선글라스	accessory
+Clarity Cape	혼란 방지 망토	accessory
+Oil Pack	화상 오일 팩	accessory
+Cooling Pack	보냉 팩	accessory
+Portable Battery	전지 팩	accessory
+Dizzy Mask	현기증 마스크	accessory
+Mysterious Mask	흐트러진 마스크	accessory
+Sinister Mask	호러 마스크	accessory
+Forgetful Mask	망각 마스크	accessory
+Drowsy Mask	최면 마스크	accessory
+Clown Mask	광대 마스크	accessory
+Corrupting Mask	세기말 마스크	accessory
+Occult Mask	교주 마스크	accessory
+Ring of Lust	색욕의 반지	accessory
+Ring of Vanity	허식의 반지	accessory
+Ring of Gluttony	폭식의 반지	accessory
+Ring of Wrath	분노의 반지	accessory
+Ring of Greed	탐욕의 반지	accessory
+Ring of Envy	질투의 반지	accessory
+Ring of Pride	오만의 반지	accessory
+Ring of Sorrow	비탄의 반지	accessory
+Crystal of Lust	색욕의 결정	accessory
+Crystal of Vanity	허식의 결정	accessory
+Crystal of Gluttony	폭식의 결정	accessory
+Crystal of Wrath	분노의 결정	accessory
+Crystal of Greed	탐욕의 결정	accessory
+Crystal of Envy	질투의 결정	accessory
+Crystal of Pride	오만의 결정	accessory
+Crystal of Sorrow	비탄의 결정	accessory
+Rakshasa Belt	나찰의 띠	accessory
+Vajra Belt	금강의 띠	accessory
+Skanda Belt	위타천의 띠	accessory
+Ace Cap	에이스의 모자	accessory
+Willful Belt	튼튼한 복대	accessory
+Lure Keychain	루어 열쇠고리	accessory
+Bravery Sash	용맹의 머리띠	accessory
+Magic Misanga	마도의 팔찌	accessory
+Hades Harp	명부의 하프	accessory
+Hades Harp R	명부의 하프 R	accessory
+Darkness Ring	검은 암륜	accessory
+Darkness Ring R	검은 암륜 R	accessory
+White Headband	순백의 머리띠	accessory
+White Headband R	순백의 머리띠 R	accessory
+Black Headband	칠흑의 머리띠	accessory
+Black Headband R	칠흑의 머리띠 R	accessory
+Red String	붉은 털뭉치	accessory
+Red String R	붉은 털뭉치 R	accessory
+Blazing Horns	뇌광의 뿔	accessory
+Inferno Horns	뇌광의 뿔 R	accessory
+Black Moon	검은 달	accessory
+Black Moon R	검은 달 R	accessory
+Graceful Harp	우아한 하프	accessory
+Graceful Harp R	우아한 하프 R	accessory
+Kugelbein	쿠겔바인	accessory
+Kugelbein R	쿠겔바인 R	accessory
+Shiny Belt	광명의 머리띠	accessory
+Shiny Belt R	광명의 머리띠 R	accessory
+Picaresque Hat	괴도 신사 모자	accessory
+Picaresque Crown	대괴도 모자	accessory
+Bold Eyepatch	무사의 안대	accessory
+Compression Socks	고급 압박 양말	accessory
+Fireproof Choker	화염 방어 초커	accessory
+Fireproof Bracelet	폭염 방어 팔찌	accessory
+Iceproof Choker	얼음 방어 초커	accessory
+Iceproof Bracelet	빙설 방어 팔찌	accessory
+Elecproof Choker	뇌신의 호부	accessory
+Elecproof Bracelet	자전 방어 팔찌	accessory
+Windproof Choker	풍신의 호부	accessory
+Windproof Bracelet	강풍 방어 팔찌	accessory
+Nukeproof Choker	핵열 방어 초커	accessory
+Nukeproof Bracelet	열파 방어 팔찌	accessory
+Psyproof Choker	사념 방어 초커	accessory
+Psyproof Bracelet	염력 방어 팔찌	accessory
+Blessproof Choker	광휘 방어 초커	accessory
+Blessproof Bracelet	위광 방어 팔찌	accessory
+Curseproof Choker	저주 방어 초커	accessory
+Apotropaic Hairpin	액막이 비녀	accessory
+Angel Badge	대천사 휘장	accessory
+Expedite Ring	시간 단축 반지	accessory
+Regent	리젠트	accessory
+Queen's Necklace	여왕의 목걸이	accessory
+Stone of Scone	스콘의 돌	accessory
+Koh-i-Noor	코이누르	accessory
+Orlov	오를로프	accessory
+Emperor's Charm	대제의 호부	accessory
+Hope Diamond	호프 다이아몬드	accessory
+Crystal Skull	수정 해골	accessory
+Cross-Shaped Charm	십자가 호신부	accessory
+Umi Sachihiko's Belt	우미사치히코 벨트	accessory
+Idaten's Belt	위타천 벨트	accessory
+Hall of Fame Belt	챔피언 벨트	accessory
+Thief Mask	괴도 마스크	accessory
+Black Rock	검은 돌	accessory
+Skull Charm	해골 호신부	accessory
+Crimson Necklace	홍련의 목걸이	accessory
+Silver Ice Necklace	은빙의 목걸이	accessory
+Jade Wind Necklace	녹풍의 목걸이	accessory
+Purple Bolt Necklace	자전의 목걸이	accessory
+Atom Necklace	원자의 목걸이	accessory
+Psy Necklace	염파의 목걸이	accessory
+Heavenly Necklace	성천의 목걸이	accessory
+Night Necklace	암야의 목걸이	accessory
+Menehune Dolls	메네후네 체인	accessory
+Hawaiian Ring	하와이안 레이 반지	accessory
+Forneus Badge	포르네우스 배지	accessory
+Train Badge	아카철도 배지	accessory
+PI Badge	호혈사 배지	accessory
+Punch Badge	펀치ro 배지	accessory
+Gambla Badge	일해라 배지	accessory
+Golfer Badge	골프 배지	accessory
+Tough Belt	터프 가이의 벨트	accessory
+Dandy Mirror	멋쟁이 남자의 손거울	accessory
+Leblanc Charm	르블랑 부적	accessory
+Boss Undies	마스터 팬츠	accessory
+2nd Mate Badge	2등 항해사 배지	accessory
+1st Mate Badge	1등 항해사 배지	accessory
+Captain Badge	캡틴 배지	accessory
+Regen Patch 1	치유 촉진 패치 소	accessory
+Regen Patch 2	치유 촉진 패치 중	accessory
+Regen Patch 3	치유 촉진 패치 대	accessory
+SP Adhesive 1	붙이는 기공 소	accessory
+SP Adhesive 2	붙이는 기공 중	accessory
+SP Adhesive 3	붙이는 기공 대	accessory
+The Victory Cup	승리의 축배	accessory
+Fish God's Badge	용왕 배지	accessory
+Omnipotent Orb	전능의 구체	accessory
+Divine Pillar	완전 신주	accessory
+Invisible Veil	보이지 않는 장막	accessory
+Attachment Pearl	집착 진주	accessory
+Nuisance Belt	성가신 허리띠	accessory
+Holy Stone	홀리 스톤	accessory
+Team Glasses	자칭 특별수사대 안경	accessory
+S.E.E.S. Armband	특별과외 활동부 완장	accessory
+Sevens Emblem	세븐스 엠블럼	accessory
+St. Hermelin Badge	성 에르민 학교 휘장	accessory
+ARM PC	소형 CPU	accessory
+Midnight Bandana	심야의 반다나	accessory
+Evoker	휴대용 소환총	accessory
+Honu Charm	호누 호신부	accessory
+Tiki Keychain	티키 열쇠고리	accessory
+Beast Headphones	beast 헤드폰	accessory
+Babel Headphones	바벨 레코드 헤드폰	accessory
+Lambs' Pillow	어린양들의 베개	accessory
+Gauntlet	의식의 건틀릿	accessory
+Kuzunoha Tubes	쿠즈노하의 봉마관	accessory
+Featherman Badge	페더맨 배지	accessory
+Fire Augite	불꽃 문양 휘석	accessory
+Ice Augite	얼음 문양 휘석	accessory
+Lightning Augite	번개 문양 휘석	accessory
+Wind Augite	바람 문양 휘석	accessory
+Psy Augite	사념 문양 휘석	accessory
+Nuclear Augite	원자핵 문양 휘석	accessory
+Cross Augite	십자가 문양 휘석	accessory
+Skeleton Augite	해골 문양 휘석	accessory
+Healing Augite	치료의 휘석	accessory
+Ultimate Augite	궁극의 휘석	accessory
+Wing Ring	깃털 반지	accessory
+Engraved Dog Tag	명사수의 인식표	accessory
+Red Ribbon	빨간 리본	accessory
+Ember Ring	화염의 반지	accessory
+Flame Ring	홍련의 반지	accessory
+Inferno Ring	대홍련의 반지	accessory
+Spiral Ember Ring	화염의 나선 반지	accessory
+Spiral Flame Ring	홍련의 나선 반지	accessory
+Spiral Inferno Ring	대홍련의 나선 반지	accessory
+Frost Ring	분설의 반지	accessory
+Snow Ring	빙점의 반지	accessory
+Blizzard Ring	절대영도의 반지	accessory
+Spiral Frost Ring	분설의 나선 반지	accessory
+Spiral Snow Ring	빙점의 나선 반지	accessory
+Spiral Blizzard Ring	절대영도의 나선 반지	accessory
+Breeze Ring	미풍의 반지	accessory
+Wind Ring	폭풍의 반지	accessory
+Gale Ring	태풍의 반지	accessory
+Spiral Breeze Ring	미풍의 나선 반지	accessory
+Spiral Wind Ring	폭풍의 나선 반지	accessory
+Spiral Gale Ring	태풍의 나선 반지	accessory
+Static Ring	하전의 반지	accessory
+Spark Ring	벼락의 반지	accessory
+Thunder Ring	뇌신의 반지	accessory
+Spiral Static Ring	하전의 나선 반지	accessory
+Spiral Spark Ring	벼락의 나선 반지	accessory
+Spiral Thunder Ring	뇌신의 나선 반지	accessory
+Holy Ring	승천의 반지	accessory
+Hallowed Ring	초 승천의 반지	accessory
+Spiral Holy Ring	승천의 나선 반지	accessory
+Spiral Hallowed Ring	초 승천의 나선 반지	accessory
+Prayer Ring	축하의 반지	accessory
+Blessing Ring	축복의 반지	accessory
+Divine Ring	대축복의 반지	accessory
+Spiral Prayer Ring	축하의 나선 반지	accessory
+Spiral Blessing Ring	축복의 나선 반지	accessory
+Spiral Divine Ring	대축복의 나선 반지	accessory
+Death Ring	주살의 반지	accessory
+Hell Ring	대주살의 반지	accessory
+Spiral Death Ring	주살의 나선 반지	accessory
+Spiral Hell Ring	대주살의 나선 반지	accessory
+Grudge Ring	저주의 반지	accessory
+Curse Ring	주박의 반지	accessory
+Hex Ring	대주박의 반지	accessory
+Spiral Grudge Ring	저주의 나선 반지	accessory
+Spiral Curse Ring	주박의 나선 반지	accessory
+Spiral Hex Ring	대주박의 나선 반지	accessory
+Mighty Ring	만능 반지	accessory
+Almighty Ring	대 만능 반지	accessory
+Supreme Ring	극대 만능 반지	accessory
+Atom Ring	핵열의 반지	accessory
+Nuclear Ring	극열의 반지	accessory
+Reactor Ring	대극열의 반지	accessory
+Spiral Atom Ring	핵열의 나선 반지	accessory
+Spiral Nuclear Ring	극열의 나선 반지	accessory
+Spiral Reactor Ring	대극열의 나선 반지	accessory
+Dizzy Bangle	현기증의 뱅글	accessory
+Spiral Dizzy Bangle	현기증의 나선 뱅글	accessory
+Addle Bangle	혼란의 뱅글	accessory
+Spiral Addle Bangle	혼란의 나선 뱅글	accessory
+Fear Bangle	공포의 뱅글	accessory
+Retail Smile Mask	영업용 스마일 마스크	accessory
+Forget Bangle	망각의 뱅글	accessory
+Spiral Forget Bangle	망각의 나선 뱅글	accessory
+Sleep Bangle	수면의 뱅글	accessory
+Spiral Sleep Bangle	수면의 나선 뱅글	accessory
+Rage Bangle	격노의 뱅글	accessory
+Spiral Rage Bangle	격노의 나선 뱅글	accessory
+Gloom Bangle	절망의 뱅글	accessory
+Spiral Gloom Bangle	절망의 나선 뱅글	accessory
+Brainwash Bangle	세뇌의 뱅글	accessory
+Agitation Crown	선동의 관	accessory
+Life Sapping Mask	흡혈 마스크	accessory
+Spirit Sapping Mask	흡마 마스크	accessory
+Spirit Sense Mirror	영감의 손거울	accessory
+Dark Spirit Mirror	사령의 손거울	accessory
+Spirit Camera	심령 카메라	accessory
+Dark Flame Band	인페르노 링	accessory
+Ardhanari Band	아르다나 밴드	accessory
+Diamond Dust Lily	세빙으로 된 백합	accessory
+Frozen Crown	빙하의 관	accessory
+Storm Sculpture	폭풍의 재앙신상	accessory
+Vacuum Crown	진공파의 관	accessory
+Goddess Horn	여신의 커다란 번개뿔	accessory
+Thunder Charm	뇌신의 맹세	accessory
+Judgment Cross	심판의 십자가	accessory
+Spinning Crown	회전설법의 관	accessory
+Cursed Ribbon	저주받은 하얀 리본	accessory
+Crown of Death	죽어 줄래?의 관	accessory
+Fire Dragon Horn	작열하는 용뿔	accessory
+Atomic Crown	코즈믹 플레어의 관	accessory
+Black Viper Crown	검은 뱀의 관	accessory
+Astral Crown	샛별의 관	accessory
+Psy Ring	염력의 반지	accessory
+Karma Ring	업념의 반지	accessory
+Mystic Ring	대업념의 반지	accessory
+Spiral Psy Ring	염력의 나선 반지	accessory
+Spiral Karma Ring	업념의 나선 반지	accessory
+Spiral Mystic Ring	대업념의 나선 반지	accessory
+Dragon's Heart	용신의 염동석	accessory
+Psycho Blast Crown	사이코 포스의 관	accessory
+Lunge Belt	돌격 벨트	accessory
+Assault Belt	어설트 벨트	accessory
+Megaton Belt	메가톤 벨트	accessory
+God's Hand Belt	신의 손 벨트	accessory
+Lucky Belt	럭키 벨트	accessory
+Miracle Belt	미라클 벨트	accessory
+Rush Belt	러시 벨트	accessory
+Gatling Belt	개틀링 벨트	accessory
+Cleave Belt	슬래시 벨트	accessory
+Giant Slice Belt	대절단 벨트	accessory
+Brave Belt	브레이브 벨트	accessory
+Sword Dance Belt	검무 벨트	accessory
+Hassou Tobi Belt	팔척뛰기 벨트	accessory
+Ayamur Belt	마이무르 벨트	accessory
+Cornered Belt	궁서 벨트	accessory
+Rising Slash Belt	레이즈 벨트	accessory
+Deadly Fury Belt	사망유희 벨트	accessory
+Snap Belt	지탄 벨트	accessory
+Triple Shot Belt	트리플 샷 벨트	accessory
+Special Shot Belt	필살탄 벨트	accessory
+Magic Bullet Belt	마탄 벨트	accessory
+Double Shot Belt	더블 샷 벨트	accessory
+Vajra Blast Belt	금강발파 벨트	accessory
+Vorpal Blade Belt	공간살법 벨트	accessory
+Vicious Strike Belt	열풍 벨트	accessory
+Heat Wave Belt	히트 벨트	accessory
+Gigantomachia Belt	기간토 벨트	accessory
+Brawler Belt	난동꾼 벨트	accessory
+Swift Strike Belt	전광석화 벨트	accessory
+Deathbound Belt	바운드 벨트	accessory
+Agneyastra Belt	아그니 벨트	accessory
+Double Fangs Belt	이연아 벨트	accessory
+Power Slash Belt	파워 벨트	accessory
+Tempest Slash Belt	장대비 벨트	accessory
+Myriad Slash Belt	찰나 장대비 벨트	accessory
+Sledgehammer Belt	해머 벨트	accessory
+Skull Cracker Belt	정수리 벨트	accessory
+Terror Claw Belt	테라 벨트	accessory
+Headbutt Belt	박치기 벨트	accessory
+Dream Needle Belt	몽견 벨트	accessory
+Hysterical Slap Belt	히스테리 벨트	accessory
+Negative Pile Belt	네거티브 벨트	accessory
+Brain Shaker Belt	브레인 벨트	accessory
+Flash Bomb Belt	플래시 벨트	accessory
+Mind Slice Belt	슬라이스 벨트	accessory
+Bloodbath Belt	피의 축제 벨트	accessory
+Memory Blow Belt	망살 벨트	accessory
+Dormin Rush Belt	도르민 벨트	accessory
+Oni-Kagura Belt	귀신 벨트	accessory
+Bad Beat Belt	배드 비트 벨트	accessory
+Brain Buster Belt	빅 브레인 벨트	accessory
+Aid Charm	치료 호신부	accessory
+Cure Charm	치유 호신부	accessory
+Heal Charm	완치 호신부	accessory
+Spiral Aid Charm	치료의 나선 호신부	accessory
+Spiral Cure Charm	치유의 나선 호신부	accessory
+Spiral Heal Charm	완치의 나선 호신부	accessory
+Revival Charm	소생 호신부	accessory
+Rejuvenate Charm	부활 호신부	accessory
+Rosary of Purity	순수의 묵주	accessory
+Amrita Charm	암리타 호신부	accessory
+Spiral Amrita Charm	암리타 나선 호신부	accessory
+Salvation Crown	구세의 관	accessory
+Alluring Belt	경련 반지	accessory
+Hidden Ring	잠복 반지	accessory
+Alarm Charm	각성 호신부	accessory
+Spiral Energy Charm	에너지 나선 호신부	accessory
+Energy Charm	에너지 호신부	accessory
+Baisudi Charm	암일도 호신부	accessory
+Spiral Alarm Charm	각성의 나선 호신부	accessory
+Spiral Baisudi Charm	암일도 나선 호신부	accessory
+Rasetsu Anklet	나찰 앵클릿	accessory
+Vajra Anklet	금강 앵클릿	accessory
+Cat Brooch	캣 브로치	accessory
+Heat Riser Anklet	라이저 앵클릿	accessory
+Spiral Rasetsu Anklet	나찰의 나선 앵클릿	accessory
+Spiral Vajra Anklet	금강의 나선 앵클릿	accessory
+Spiral Idaten Anklet	위타천의 나선 앵클릿	accessory
+Savior Brooch	절체절명 브로치	accessory
+Weak Anklet	무력 앵클릿	accessory
+Feeble Anklet	허약 앵클릿	accessory
+Stalling Anklet	감속 앵클릿	accessory
+Debilitate Anklet	난수화 앵클릿	accessory
+Spiral Weak Anklet	무력의 나선 앵클릿	accessory
+Spiral Feeble Anklet	허약의 나선 앵클릿	accessory
+Spiral Stalling Anklet	감속의 나선 앵클릿	accessory
+Dekunda Anklet	제령 앵클릿	accessory
+Calming Anklet	세례 앵클릿	accessory
+Empowering Anklet	순간 강화 앵클릿	accessory
+Concentration Anklet	정신 집중 앵클릿	accessory
+Rebellion Anklet	리벨리온 앵클릿	accessory
+Revolution Anklet	대혁명 앵클릿	accessory
+Magic Mirror Charm	마반경의 호부	accessory
+Phys Mirror Charm	물반경의 호부	accessory
+Immortal Charm	불멸의 호부	accessory
+Wall Break Charm	철벽 파괴의 호부	accessory
+Barrier Break Charm	마반경 파괴의 호부	accessory
+Anti-Fire Choker	방염의 방패 장식	accessory
+Anti-Ice Choker	방빙의 방패 장식	accessory
+Anti-Elec Choker	방전의 방패 장식	accessory
+Anti-Wind Choker	방람의 방패 장식	accessory
+Fire Breaker Bell	불을 부르는 차임벨	accessory
+Ice Breaker Bell	얼음을 부르는 차임벨	accessory
+Wind Breaker Bell	바람을 부르는 차임벨	accessory
+Elec Breaker Bell	번개를 부르는 차임벨	accessory
+Anti-Nuke Choker	방핵의 방패 장식	accessory
+Anti-Psy Choker	방념의 방패 장식	accessory
+Nuke Breaker Bell	핵열을 부르는 차임벨	accessory
+Psy Breaker Bell	염력을 부르는 차임벨	accessory
+0x1E2	0x1E2	accessory
+Regent R	리젠트 R	accessory
+Queen's Necklace R	여왕의 목걸이 R	accessory
+Stone of Scone R	스콘의 돌 R	accessory
+Koh-i-Noor R	코이누르 R	accessory
+Orlov R	오를로프 R	accessory
+Emperor's Charm R	대제의 호부 R	accessory
+Hope Diamond R	호프 다이아몬드 R	accessory
+Crystal Skull R	수정 해골 R	accessory
+Orichalcum	오리할콘	accessory
+Orichalcum R	오리할콘 R	accessory
+Gambler's Ring	승부의 반지	accessory
+Dazzling Netsuke	현기증 주머니	accessory
+Nuke Brooch	원자핵 브로치	accessory
+Starlight Glove	스타 나이트 글러브	accessory
+Moonlight Phones	문 나이트 기어	accessory
+Warden's Baton	간수의 진압봉	accessory
+Feather Cape	페더 망토	accessory
+Demonica Device	데모니카 디바이스	accessory
+Camera Strap	시네마 스트랩	accessory
+Unused Item	인계 스킬 액세서리	accessory
+0x1F7	0x1F7	accessory
+0x1F8	0x1F8	accessory
+0x1F9	0x1F9	accessory
+0x1FA	0x1FA	accessory
+0x1FB	0x1FB	accessory
+0x1FC	0x1FC	accessory
+0x1FD	0x1FD	accessory
+0x1FE	0x1FE	accessory
+0x1FF	0x1FF	accessory
+BLANK (Unusable)	蜜冥滅磨(※※※※)	armor
+RESERVE	빈 칸	armor
+Dark Undershirt	다크 이너	armor
+Print T-Shirt	프린트 티셔츠	armor
+Neckerchief	네커치프	armor
+Baseball Jacket	스타디움 파카	armor
+Dress Shirt	드레스 셔츠	armor
+Turtleneck	슬림 하이넥	armor
+Pink Top	핑크색 상의	armor
+Loose Cutsew	헐렁한 컷앤소 니트	armor
+Formal Shirt	포멀 셔츠	armor
+Light Undershirt	라이트 이너	armor
+Chaos Undershirt	카오스 이너	armor
+Sooty Ghastly Gear	더러운 정귀 방어구	armor
+Shoulder Pads	숄더 패드	armor
+Confident Camisole	지적인 캐미솔	armor
+Lynx Camo Vest	살쾡이 위장 조끼	armor
+Memorial Collar	메모리얼 칼라	armor
+Old Cat Collar	낡은 고양이 기사 목걸이	armor
+Cat Knight's Collar	고양이 기사 목걸이	armor
+Old Duke's Coat	공작의 낡은 외투	armor
+Duke's Coat	공작의 외투	armor
+Cat Sweater	고양이 니트 블루종	armor
+Old Angels' Cape	천사의 낡은 케이프	armor
+Angel's Cape	천사의 케이프	armor
+Old Pajamas	악마의 낡은 파자마	armor
+Succubus Pajamas	악마의 파자마	armor
+Saint's Tunic	성인의 투니카	armor
+Robust Apron	다기능 앞치마	armor
+Amulet Shirt	호부 셔츠	armor
+Breeze Scarf	산들바람 스카프	armor
+Silk Dress	실크 드레스	armor
+Fine Silk Dress	최고급 실크 드레스	armor
+Frost Hood	프로스트 두건	armor
+Frost Ace Hood	특급 프로스트 두건	armor
+Survival Vest	서바이벌 조끼	armor
+Lady's Dress	숙녀의 드레스	armor
+Zen Outfit	무심의 사무에	armor
+Cone Collar	엘리자베스 칼라	armor
+Old Ghastly Dress	낡은 시키가미 복장	armor
+Shikigami Dress	시키가미 복장	armor
+Old Cheongsam	낡은 차이나드레스	armor
+Fairy Cheongsam	요정 차이나드레스	armor
+Old Mythical Scarf	낡은 카무이 스카프	armor
+Mythical Scarf	카무이 스카프	armor
+Cosmic Undies	코스모스 이너	armor
+Lightning Blouse	라이트닝 블라우스	armor
+Night Shift Haori	야근 겉옷	armor
+Rubber Scarf	러버 머플러	armor
+Heavensent Dress	영험한 드레스	armor
+Godsent Dress	고급 영험한 드레스	armor
+Athletic Shirt	육상 선수 셔츠	armor
+Power Camisole	파워드 캐미솔	armor
+Hard Scarf	하드 스카프	armor
+Old Haori	의리없는 낡은 겉옷	armor
+Dishonored Haori	의리없는 겉옷	armor
+Old Coat	낡은 네코마타 갑주	armor
+Nekomata Coat	네코마타 갑주	armor
+Old Fiery Apron	낡은 악처 앞치마	armor
+Fiery Apron	귀신 악처 앞치마	armor
+Blood Red Capote	적혈의 카포테	armor
+Bloodied Capote	선혈의 카포테	armor
+Mandala Vest	만다라 조끼	armor
+Elysian Robe	엘뤼시온 로브	armor
+Papal Robes	교황의 내의	armor
+Id Collar	이드의 목걸이	armor
+Army Vest	군용 조끼	armor
+Hard Corset	하드 코르셋	armor
+Sparkly Collar	일루미나 칼라	armor
+Old Shroud	낡은 왕가의 성의	armor
+Royal Holy Shroud	왕가의 성의	armor
+Old Robe	낡은 비밀 의식용 로브	armor
+Arcane Robe	비밀 의식용 로브	armor
+Old Snakeskin Scarf	낡은 뱀가죽 스카프	armor
+Snakeskin Scarf	뱀가죽 스카프	armor
+Fairy Knight Armor	요정 기사의 가슴 보호대	armor
+Fairy Hero Armor	환마의 가슴 보호대	armor
+Cool Vest	시원한 조끼	armor
+Titanium Corset	티타늄 코르셋	armor
+Hope Shirt	희망의 셔츠	armor
+Morose Collar	소침의 목걸이	armor
+Tapsuan	탑수안	armor
+Fine Tapsuan	최고급 탑수안	armor
+Gigas Vest	기간트 조끼	armor
+Maillot	하이레그 이너	armor
+Armada Collar	아르마다 칼라	armor
+Old Undershirt	낡은 악마 이너	armor
+Lil Devil Undershirt	하급 악마 이너	armor
+Old Shocking Scarf	낡은 하전 스카프	armor
+Shocking Scarf	하전 스카프	armor
+Old Ghillie Vest	낡은 길리 조끼	armor
+Ghillie Vest	길리 조끼	armor
+Austere Haori	가을 풍경 겉옷	armor
+Yama Dress	야마의 드레스	armor
+Rune Vest	룬 조끼	armor
+Brave Scarf	용기 스카프	armor
+Lucky Robe	행운의 로브	armor
+Super Lucky Robe	특급 행운의 로브	armor
+Fluted Guard	플루티드 가드	armor
+Panzer Dress	판처 드레스	armor
+Measure Collar	노반척 목걸이	armor
+Old Vest	낡은 표범 조끼	armor
+Leopard Print Vest	표범 조끼	armor
+Old Pure Collar	낡은 순수의 목걸이	armor
+Pure Collar	순수의 목걸이	armor
+Old Tights	낡은 검정 타이츠	armor
+Divine Black Tights	지모신 검정 타이츠	armor
+Fireman Happi	소방수의 겉옷	armor
+Glaring Cape	찬란한 케이프	armor
+Egoist Shirt	에고이스트 셔츠	armor
+Water Crown	워터 크라운	armor
+King Frost Cape	K프로스트 망토	armor
+King Frost Cape EX	초 K프로스트 망토	armor
+Kaiser Vest	카이저 조끼	armor
+Tomoe's Doumaru	토모에의 갑옷	armor
+Kampff Collar	캄프 칼라	armor
+Old Wild Lion Scarf	낡은 라이온 스카프	armor
+Wild Lion Scarf	라이온 스카프	armor
+Old Khamrai Tao	낡은 캄라이타오	armor
+Khamrai Tao	캄라이타오	armor
+Old Primate Vest	낡은 영장류 조끼	armor
+Primate Vest	영장류 조끼	armor
+Demon's Jacket	데몬스 재킷	armor
+Cozy Dress	반 드레스	armor
+Akashic Shirt	아카식 셔츠	armor
+Lyrical Scarf	리리컬 스카프	armor
+Karna's Robe	카르나의 황금 갑옷	armor
+Haten Robe	파천의 얇은 옷	armor
+Sublime Collar	글로리어스 칼라	armor
+Old Sinful Bikini	낡은 죄악의 비키니	armor
+Sinful Bikini	죄악의 비키니	armor
+Old Underwear	낡은 파괴신 승부 속옷	armor
+Lucky Underwear	파괴신 승부 속옷	armor
+Old Infinity Scarf	낡은 심오한 스카프	armor
+Bottomless Scarf	심오한 스카프	armor
+Scarf of Mercy	자비의 스카프	armor
+Immortal Vest	이모틀 조끼	armor
+Old Black Tights	낡은 흑사병 타이츠	armor
+Death's Black Tights	흑사병 타이츠	armor
+Old Witch's Robe	낡은 미마녀의 흑의	armor
+Lovely Witch's Robe	미마녀의 흑의	armor
+Old Scale Scarf	낡은 용비늘 스카프	armor
+Dragon Scale Scarf	용비늘 스카프	armor
+Tantric Oath	홍서의 갑옷	armor
+Black Jacket	블랙 재킷	armor
+Official's Robe	코쿠조의 옷	armor
+Tantric Oath R	홍서의 갑옷 R	armor
+Archangel Bra	대천사의 브라	armor
+High Archangel Bra	초천사의 브라	armor
+Black Wing Robe	검은 깃털옷	armor
+Black Wing Robe R	검은 깃털옷 R	armor
+Dark Jacket	다크 재킷	armor
+Official's Robe R	코쿠조의 옷 R	armor
+Black Robe	검은 천	armor
+Moonlight Robe R	월광의 옷 R	armor
+Weird Wrap	서투른 붕대	armor
+Moonlight Robe	월광의 옷	armor
+Sirius Armor	명성의 갑옷	armor
+Sirius Armor EX	극 명성의 갑옷	armor
+Sooty Ladies' Armor	더러운 사도 방어구	armor
+Sooty Boots	더러운 장화 고양이 방어구	armor
+Sooty Heavy Armor	더러운 중기사 방어구	armor
+Sooty Yorishiro	더러운 신내림 방어구	armor
+Sooty Elder's Armor	더러운 장로의 방어구	armor
+Sooty Cheongsam	더러운 꽃소녀의 방어구	armor
+Sooty Man's Armor	더러운 도망자 방어구	armor
+Sooty Cat's Armor	더러운 늙은 고양이 방어구	armor
+Sooty Ogress' Gear	더러운 여귀 방어구	armor
+Sooty Wolf's Coat	더러운 인랑 방어구	armor
+Sooty Divine Armor	더러운 여신 방어구	armor
+Sooty Snakeskin	더러운 뱀 남자 방어구	armor
+Sooty Astro Armor	더러운 악녀 방어구	armor
+Sooty Feather Coat	더러운 뇌조 방어구	armor
+Sooty Black Armor	더러운 검은 코끼리 방어구	armor
+Sooty Spotted Fur	더러운 수표범 방어구	armor
+Sooty Horn	더러운 일각수 방어구	armor
+Sooty Grifter's Garb	더러운 그림자녀 방어구	armor
+Sooty Lion's Mane	더러운 사자 방어구	armor
+Sooty Monkey Fur	더러운 원숭이 왕자 방어구	armor
+Sooty Regalia	더러운 검은 여왕 방어구	armor
+Sooty Rogue's Garb	더러운 대탕녀 방어구	armor
+Sooty Bolt Armor	더러운 뇌제 방어구	armor
+Sooty Gilded Collar	더러운 탐욕의 왕 방어구	armor
+Sooty Dancer's Garb	더러운 무용수 방어구	armor
+Sooty Dark Armor	더러운 주술사 방어구	armor
+Sooty Scale Armor	더러운 사룡 방어구	armor
+Shining Vest	광명 조끼	armor
+Tao Robe	타오의 로브	armor
+Philosophical Scarf	이데아 스카프	armor
+Bodhi Haori	보리의 겉옷	armor
+Divine Guard	디바인 가드	armor
+Unio Dress	우니오 드레스	armor
+Pleroma Collar	플레로마 칼라	armor
+Gambler's Shirt	승부사의 와이셔츠	armor
+Immovable Shirt	부동의 셔츠	armor
+Vest of Life	생명의 조끼	armor
+Nightwatch Armor	야간 경비대의 가슴 보호대	armor
+Golden Vest	금색 플레이트 캐리어	armor
+Robe of Hatred	원념의 로브	armor
+Space Suit	우주복 프로텍터	armor
+Golden Dress	황색 드레스	armor
+Starry Wisdom Vest	별의 지혜 조끼	armor
+0x120	0x120	armor
+0x121	0x121	armor
+0x122	0x122	armor
+0x123	0x123	armor
+0x124	0x124	armor
+0x125	0x125	armor
+0x126	0x126	armor
+0x127	0x127	armor
+0x128	0x128	armor
+0x129	0x129	armor
+0x12A	0x12A	armor
+0x12B	0x12B	armor
+0x12C	0x12C	armor
+Devil Fruit	악마의 과실	item
+Recov-R: 50 mg	아물리정 50mg	item
+Recov-R: 100 mg	아물리정 100mg	item
+Takemedic	타케미엘	item
+Life Stone	마석	item
+Bead	보옥	item
+Takemedic-All	타케미나이엘	item
+Takemedic-All V	타케미나이엘 V	item
+Takemedic-All Z	타케미나이엘 Z	item
+Bead Chain	보옥륜	item
+Soul Drop	소울 드롭	item
+Snuff Soul	스너프 소울	item
+Chewing Soul	츄잉 소울	item
+Soul Food	소울 푸드	item
+Revival Bead	소생옥	item
+Balm of Life	반혼향	item
+RESERVE	RESERVE	item
+Nohar-M	암일도	item
+Relax Gel	릴랙스 겔	item
+Alert Capsule	산뜻 캡슐	item
+Vanish Ball	잠적 구슬	item
+Soma	소마	item
+Amrita Soda	암리타 소다	item
+Hiranya	히란야	item
+Muscle Drink	머슬 드링크	item
+Odd Morsel	미스터리 푸드	item
+Rancid Gravy	스멜 그레이비	item
+Magic Ointment	매직 연고	item
+Physical Ointment	피지컬 연고	item
+Rasetsu Ofuda	나찰의 패	item
+Idaten Ofuda	위타천의 패	item
+Kongou Ofuda	금강의 패	item
+Kajaclear-R	카쟈킬	item
+Kundaclear-R	쿤다킬	item
+Molotov Cocktail	화염병	item
+Blowtorch	화염 버너	item
+Freeze Spray	동결 스프레이	item
+Dry Ice	드라이아이스	item
+Air Cannon	공기포	item
+Vacuum Cutter	진공 커터	item
+Stun Gun	스턴 건	item
+Magneto Coil	발전 코일	item
+Megido Bomb	메기도 봄	item
+Sacramental Bread	성체 빵	item
+Straw Doll	짚인형	item
+Hell Magatama	업화의 곡옥	item
+Cyclone Magatama	광풍의 곡옥	item
+Frost Magatama	열한의 곡옥	item
+Arc Magatama	자전의 곡옥	item
+Psycho Bomb	사이코 봄	item
+Psy-Wheel	사이 휠	item
+Atom Match	아톰 성냥	item
+Nuke Cracker	핵열 폭죽	item
+Happy Bomb	해피 봄	item
+Segaki Rice	공양미	item
+Curse Bomb	저주 봄	item
+Five-inch Nail	대못	item
+Revivadrin	사라나	item
+Medicine	치료약	item
+Life Ointment	반혼 연고	item
+Homunculus	호문쿨루스	item
+Reviv-All	타케미나 웨이크	item
+Renew-All	타케미나 어웨이크	item
+Recover Oil	한정 리커버 오일	item
+DVD Player	DVD 플레이어	item
+Garden Energy	가든 에너지	item
+Bio Nutrients	식물 영양제	item
+Mega Fertilizer	천연·식물 영양제	item
+Godly Magatama	신통의 곡옥	item
+Blast Magatama	폭열의 곡옥	item
+Holy Magatama	성천의 곡옥	item
+Grudge Magatama	원념의 곡옥	item
+PC Tool Set	PC용 공구 세트	item
+Glass Vase	비드로 꽃병	item
+Star Mirror	별 모양 손거울	item
+Snack Pack	대용량 뫄이쪄봉	item
+Musty Pages	고서점을 걷다	item
+Homemaker Hero	가전·극비 쇼핑 기술	item
+Heart Ring	하트 링	item
+Heart Necklace	하트 네클리스	item
+Designer Perfume	명품 향수	item
+Luxury Aroma Set	고급 아로마 세트	item
+Mini Cactus	탁상용 미니 선인장	item
+Flower Basket	꽃바구니	item
+Bath of Roses	장미꽃 목욕 세트	item
+Black Mug	흑칠 머그컵	item
+Sakura Fan	벚꽃 부채	item
+Fountain Pen	복각판 만년필	item
+Robot Vacuum	최신 로봇 청소기	item
+Motorbike Figure	바이크 피규어	item
+Local Mascot Set	지역 캐릭터 상품	item
+Spotlight	스포트라이트	item
+Goho-M	도라가	item
+Smokescreen	연막	item
+Hypno Mist	최면 미스트	item
+Calming Aroma	진정 아로마	item
+Covertizer	존재 제거제	item
+Silk Yarn	생명주실 다발	item
+Thick Parchment	두툼한 양피지	item
+Tin Clasp	양철 잠금쇠	item
+Plant Balm	식물의 향유	item
+Cork Bark	코르크 나무껍질	item
+Iron Sand	사철	item
+Condenser Lens	집광 렌즈	item
+Aluminum Sheet	알루미늄 판	item
+Tanned Leather	무두질한 가죽	item
+Red Phosphorus	적린 가루	item
+Liquid Mercury	수은	item
+Wise Men's Words	초월 번역·현인들의 말	item
+Ghost Encounters	소문의 심령 체험	item
+Tidying the Heart	마음이 차분해지는 정리법	item
+Buchiko's Story	부치 이야기	item
+Punch Ouch	펀치ro아우치	item
+Starvicks	미니멈 커피	item
+Udagawa Water	우타가와의 명수	item
+CRT Television	브라운관 TV	item
+Master Swordsman	검호 무용담	item
+Flowerpedia	꽃 지식 대전	item
+Heroic Revelations	위인 이문록	item
+Call Me Chief	두목이라 불렸노라	item
+The Art of Automata	기계 장치 해석 신서	item
+Reckless Casanova	호색한 만용록	item
+Rubbish	쓰레기	item
+Money Distributor	돈 뿌리기	item
+Item Distributor	아이템 뿌리기	item
+Jagariko	쟈가리코	item
+Broken Rock Salt	부서진 암염	item
+Movie Ticket	영화 티켓	item
+Movie 02 Ticket	영화 02의 티켓	item
+Movie 03 Ticket	영화 03의 티켓	item
+Movie 04 Ticket	영화 04의 티켓	item
+Summer Lotto S	여름 연번 복권 10장	item
+Autumn Bread	명물·슈찐빵	item
+Element Set	화빙풍전 공격 세트	item
+Forces Set	염핵축주 공격 세트	item
+Shitamachi Reborn	거듭나는 변두리	item
+Star Forneus	스타 포르네우스	item
+Weekend Parks	주말 공원 방문	item
+Train of Life	아카타로 철도	item
+Power Intuition	호혈사 일미	item
+Bonehead	본 애널라이즈	item
+Crime Lab Squad	과학 수사대	item
+Not-so-hot Betsy	헝그리 베티	item
+Bubbly Hills, 90210	버블리 힐스 아이들	item
+ICU	구급 닥터	item
+Drizzled Natto	명과·조청 낫토	item
+Squid Tri-Pack	오징어 삼매경	item
+Idol Pins	아이돌 캔 배지	item
+Tokyo Shrines	TOKYO 신사 정보통	item
+Fishpond Spotter	추천 낚시터	item
+Yoncha Walker 04	욘겐자야 워커 4월호	item
+Night Skies	밤하늘 뮤지엄	item
+Jack Frost Doll	잭 프로스트 인형	item
+Burger-kun Doll	버거 군 인형	item
+Wanna-kun Doll	오들오들 군 인형	item
+Lexy Doll	레키시 인형	item
+Uji Matcha Flan	우지 말차 푸딩	item
+Truffles	트뤼프 초콜릿	item
+Limelight	스포트 하이라이트	item
+Amateur Coffee	아마추어의 커피	item
+Harsh Coffee	너무 쓴 커피	item
+Baptismal Water	세례수	item
+Exorcism Water	제령수	item
+Wine of Grace	은총의 술	item
+Repentance Ashes	회개의 재	item
+Dipped Katsu Sando	명물 눅눅 돈까스 샌드위치	item
+Book Cover	일본풍 북 커버	item
+Castella	카스텔라	item
+Crimson Lipstick	붉은색 립스틱	item
+Tetra Hammer	테트라 해머	item
+Makara Hammer	마카라 해머	item
+Casual Rod	캐주얼 로드	item
+Powerful Rod	파워풀 로드	item
+Miracle Rod	미라클 로드	item
+Arginade	아르기니 드링크	item
+Dr. Salt NEO	후추 박사 NEO	item
+Joylent	칼로리 멤버	item
+MRE Ration	군용 식량 MRE	item
+Oatmeal Ration	군용 식량 오트밀	item
+Torimeshi Ration	군용 식량 치킨 라이스	item
+Fruit Ration	군용 식량 과일	item
+Seafood Aojiru	해산물 녹즙	item
+Beauty Aojiru	피부 미인 녹즙	item
+Vitality Aojiru	활성 녹즙	item
+Nasty Aojiru	쓰디쓴 녹즙	item
+Onsen Aojiru	온천 녹즙	item
+Fulfiller	충실 칼로리즘	item
+Summer Lotto R	여름 랜덤 복권 10장	item
+Happy Pop	해피 춥스	item
+Thaw Stone	해빙석	item
+Douse Orb	정화옥	item
+Discharge Crystal	제전정	item
+Second Maid	봉 주스	item
+Sandwich	샌드위치	item
+Fruit Danish	과일 데니시	item
+Yakisoba Pan	야키소바 빵	item
+Creature	크리처	item
+Earl Green	246차	item
+Raw Punch	모로나민 G	item
+Muscle Tea	강건미 차	item
+Manta	몬타	item
+Nastea	후광의 홍차	item
+1UP	1UP	item
+Gambla Goemon	일해라 고에몬	item
+Golfer Sarutahiko	프로 골퍼 사루타히코	item
+Calling Postcard	예고장 엽서	item
+Refresh Aroma	한정 프레시 아로마	item
+Protein	프로테인	item
+Moist Protein	눅눅한 프로테인	item
+Fried Bread	쇼와 튀김빵	item
+Expert	최상급 코스	item
+Insane	파천황 코스	item
+Beginner	초급 코스	item
+Intermediate	중급 코스	item
+Advanced	상급 코스	item
+Surprise Sando	깜짝 샌드	item
+Nostalgic Steak	그랜드마더 햄버그	item
+Frui-Tea	탱글탱글 프루트 티	item
+Totem Pole	토템 폴	item
+Relaxing Coffee	따끈따끈 커피	item
+Oo-hot Tea	앗뜨 티	item
+Love★Pancake	주입★팬케이크	item
+Sincere Omelette	끄적끄적 오믈렛	item
+Small Boilie	작은 떡밥	item
+Medium Boilie	중간 크기 떡밥	item
+Large Boilie	커다란 떡밥	item
+Top-class Boilie	최고급 떡밥	item
+Guardian Boilie	수호신용 떡밥	item
+Big Bang Burger	빅뱅 버거	item
+Saturn Fries	새턴 포테이토	item
+Earth Burger	한정 어스 버거	item
+Moon Burger	한정 문 버거	item
+Supernova Burger	슈퍼노바 버거	item
+Karaage King	카라아게 씨	item
+Spring Fruit Pack	봄 과일 바구니	item
+Foreign Nikuman	이국의 고기만두	item
+Phantom Wafers	괴도 초코 웨하스	item
+Soothing Soba	여름 한정 중국약면	item
+Agodashi Oden	겨울 한정 날치 국물 어묵	item
+Party in a Can	파티 통조림 세트	item
+Digital Camera	최신 디지털 카메라	item
+Face Beautifier	최신 미용 기구	item
+Laptop	노트북	item
+Mini Dominion	미니 도미니온	item
+Die-soujou	대승정(대)	item
+Decked Decarabia	메가 데카라비아	item
+Gear Girimehkala	아슬아슬 기리메칼라	item
+Kinky Kin-Ki	번쩍번쩍 킨키	item
+Mossy Mothman	복실복실 모스맨	item
+Movie 16 Ticket	영화 16의 티켓	item
+Lockpick	키 픽	item
+Perma-Pick	영구 키 픽	item
+Reserve Ammo	예비 탄환	item
+Treasure Trap	보마 나와나와	item
+Red Fish	홍어	item
+Rough Carp	꺼끌 붕어	item
+Tokyo Bitterling	우아 망성어	item
+Seven-Color Trout	일곱 빛깔 송어	item
+White Carp	백잉어	item
+Treasure Trout	보물 송어	item
+Delish Bitterling	딜리셔스 망성어	item
+Peerless Carp	무쌍 붕어	item
+Ichigaya Guardian	이치가야의 수호신	item
+Adhesive Bandage	반창고	item
+Rejuvenating IV	완쾌 수액팩	item
+Leblanc Coffee	르블랑 커피	item
+Master Coffee	극상 르블랑 커피	item
+Decent Curry	애매한 카레	item
+Leblanc Curry	르블랑 카레	item
+Master Curry	극상 르블랑 카레	item
+Shooting Card	연사 게임의 응모 엽서	item
+Healing IV	수액팩	item
+Railroad Card	철도 게임의 응모 엽서	item
+Fighting Card	격투 게임의 응모 엽서	item
+Boxing Card	권투 게임의 응모 엽서	item
+Gambling Card	도박 게임의 응모 엽서	item
+Golf Card	골프 게임의 응모 엽서	item
+Social Thought	현대 사회 사상 논고	item
+Batting Science	배팅의 진수	item
+Essence of Fishing	낚시의 에센스	item
+Speed Reader	속독술의 구조와 이해	item
+The Craft of Cinema	영혼을 울리는 영상기법	item
+Chinese Sweets	중화 간식 내비	item
+Theme Park Escort	놀이공원 에스코트	item
+The Great Thief	대괴도 아르센	item
+Pirate Legend	해적 전설	item
+Zorro, the Outlaw	대도 조로	item
+The Alluring Dancer	요염한 무희	item
+The Gallant Rogue	전승의 의적	item
+The Illusory Popess	환상의 여교황	item
+Cry of Cthulhu	크툴루의 탄식	item
+Woman in the Dark	어둠 속을 달리는 여자	item
+The Hero with a Bow	활을 가진 자	item
+Medjed Menace	메졔드의 위협	item
+The Art of Charm	매혹적인 회화술	item
+Game Secrets	게임 기술의 샘	item
+Lotto R	랜덤 복권 10장	item
+Lotto S	연번 복권 10장	item
+Scratch Lottery	스크래치 복권	item
+Rakugo Collection	욘자테이 켄스케의 만담 전집	item
+Classical Hits	클래식 전집 호화판	item
+Best of KGB49	KGB49 베스트	item
+Wraith	WITH 고스트	item
+Jail Break	감옥 브레이크	item
+Guy McVer	맥 다이버	item
+The Running Dead	러닝 데드	item
+The X Folders	X폴더	item
+Vague	가위 바위 GIRL	item
+Nightlife Hotspots	어른의 납득 데이트	item
+Nofeever Sheet	아이차 시트	item
+Hand Warmalizer	따끈팩	item
+Venus Salad	비너스 샐러드	item
+Sikkenine	힘나그라	item
+Sikkenine A	힘나그라 貰	item
+Sikkenine EX	힘나그라 EX	item
+Wide Eye Drops	반짝 안약	item
+Donut-Worry	안도넛	item
+Mental Floss	기억의 치실	item
+Hot and Sour Tea	으라 차	item
+Balloons	풍선	item
+Kommissbrot	군용 식량 호밀빵	item
+Beef Patty Ration	군용 식량 비프 패티	item
+D Ration	군용 식량 D레이션	item
+Veg. Stew Ration	군용 식량 채소 스튜	item
+Durian Au Lait	두리안 오레	item
+Oh! Shiruko	팟! 죽	item
+Chunky Potage	걸쭉 포타주	item
+Ultimate Amazake	극 아마자케	item
+Udagawa Soda	우타가와의 명수·탄산	item
+Water of Rebirth	태반수	item
+Strawberry Curry	딸기 카레 통조림	item
+Mayo Locust	마요메뚜기 통조림	item
+Miso Starfish	불가사리 된장찜 통조림	item
+Mystery Stew	잡탕찌개 통조림	item
+Bitter Coffee	르블랑 커피 쓴맛	item
+Acidic Coffee	르블랑 커피 아주 쓴맛	item
+Fire Curry	애매한 카레 아주 매운맛	item
+Blaze Curry	르블랑 카레 매운맛	item
+Inferno Curry	르블랑 카레 아주 매운맛	item
+Ramen Bowl	라멘 샘플	item
+Night Pennant	야경 페넌트	item
+Nude Statue	벌거벗은 여인의 조각상	item
+Swan Boat	백조 보트	item
+Skytree Lamp	스카이트리 라이트	item
+Giant Spatula	거대 뒤집개	item
+Idol Poster	아이돌 포스터	item
+Star Stickers	별자리 스티커	item
+King Piece	장기말 장식	item
+Hero Figure	히어로 피규어	item
+Hamaya	파마살	item
+I <3 Tokyo Shirt	I LOVE 도쿄 셔츠	item
+Non-Static Gum	느긋 껌	item
+Kawakami's Chocolate	카와카미의 진심 초콜릿	item
+Takemi's Chocolate	타케미의 진심 초콜릿	item
+Chihaya's Chocolate	치하야의 진심 초콜릿	item
+Ohya's Chocolate	오야의 진심 초콜릿	item
+Hifumi's Chocolate	히후미의 진심 초콜릿	item
+Makoto's Chocolate	마코토의 진심 초콜릿	item
+Haru's Chocolate	하루의 진심 초콜릿	item
+Ann's Chocolate	안의 진심 초콜릿	item
+Futaba's Chocolate	후타바의 진심 초콜릿	item
+Ryuji's Chocolate	류지의 우정 초콜릿	item
+Sojiro's Chocolate	소지로의 자비 초콜릿	item
+Kumade	갈퀴 부적	item
+Shumai Cushion	슈마이 쿠션	item
+Gi-Nyant Doll	자이냥 군 인형	item
+Sushi Teacup	초밥집 찻잔	item
+Choco Fountain	초콜릿 분수	item
+Famidrive	패밀리 드라이브	item
+Sheep Man Doll	길 잃은 양 사나이 인형	item
+Jam Bread	잼빵	item
+Melon Pan	한정 멜론빵	item
+Angel Tart	명물·천사 타르트	item
+Moon Dango	명물·보름달 경단	item
+Mixed Nuts	믹스 너츠	item
+Beni-Azuma	호박밤 고구마	item
+Legendary Yaki-Imo	소문난 돌 군고구마	item
+Moonlight Carrot	달빛 당근	item
+Sun Tomato	태양의 토마토	item
+Earth Beans	대지 빈즈	item
+Star Onion	성신 어니언	item
+Ann Cream Puffs	안의 수제 프티 슈	item
+Makoto Donuts	마코토의 수제 도넛	item
+Sakura Amezaiku	벚꽃 사탕 공예	item
+Sadayo Taiyaki	카와카미의 수제 붕어빵	item
+Ryuji Dog	류지 도그	item
+Amateur Curry	아마추어의 카레	item
+Broken Laptop	망가진 노트북	item
+Imported Protein	해외산 프로테인	item
+Aquarium-a-Day	매일매일이 수족관	item
+Nakano Walker	산책하는 더·나카노	item
+Incense ST	힘의 말향	item
+Incense MA	마력의 말향	item
+Incense EN	내구의 말향	item
+Incense AG	속도의 말향	item
+Incense LU	운의 말향	item
+Ambergris ST	힘의 용연향	item
+Ambergris MA	마력의 용연향	item
+Ambergris EN	내구의 용연향	item
+Ambergris AG	속도의 용연향	item
+Ambergris LU	운의 용연향	item
+Nirvana ST	힘의 니르바나향	item
+Nirvana MA	마력의 니르바나향	item
+Nirvana EN	내구의 니르바나향	item
+Nirvana AG	속도의 니르바나향	item
+Nirvana LU	운의 니르바나향	item
+Chunky Katsu	데굴데굴 고로케	item
+Stronger Lift S	공격의 서플리먼트	item
+Harder Core S	방어의 서플리먼트	item
+Accu-Speed S	속도의 서플리먼트	item
+Sakura Mochi	장인 특제 벚꽃떡	item
+Oil Painting Set	유채화 세트	item
+Watercolor Postcard	수채화 엽서	item
+Leather Pen Case	소가죽 펜 케이스	item
+Cup Noodle Set	본고장 컵라멘 세트	item
+Omni-Vitamin	만능 비타민제	item
+Silver Bangle	실버 뱅글	item
+Wrist Weights	웨이트 리스트	item
+Sports Sunglasses	스포츠 선글라스	item
+Kitchen Tools Set	주방 도구 세트	item
+48-Sided 3D Puzzle	48면 입방체 퍼즐	item
+Dizzy Vial S	현기증의 작은 병	item
+Dizzy Vial L	현기증의 큰 병	item
+Confuse Vial S	혼란의 작은 병	item
+Confuse Vial L	혼란의 큰 병	item
+Fear Vial S	공포의 작은 병	item
+Fear Vial L	공포의 큰 병	item
+Forget Vial S	망각의 작은 병	item
+Forget Vial L	망각의 큰 병	item
+Sleep Vial S	수면의 작은 병	item
+Sleep Vial L	수면의 큰 병	item
+Rage Vial S	격노의 작은 병	item
+Rage Vial L	격노의 큰 병	item
+Despair Vial S	절망의 작은 병	item
+Despair Vial L	절망의 큰 병	item
+Brainwash Vial S	세뇌의 작은 병	item
+Brainwash Vial L	세뇌의 큰 병	item
+Musk ST-MA	힘과 마력의 사향	item
+Musk ST-EN	힘과 내구의 사향	item
+Musk ST-AG	힘과 속도의 사향	item
+Musk ST-LU	힘과 운의 사향	item
+Musk MA-EN	마력과 내구의 사향	item
+Musk MA-AG	마력과 속도의 사향	item
+Musk MA-LU	마력과 운의 사향	item
+Musk EN-AG	내구와 속도의 사향	item
+Musk EN-LU	내구와 운의 사향	item
+Rasta Sandalwood	래스터의 백단향	item
+Featherman Seeker	페더맨 시커	item
+Feather Card	불사조 전대의 응모 엽서	item
+Batting Coupon	배팅 센터 무료권	item
+Salvation S	라이저 서플리먼트	item
+Ichigaya Kingpin	이치가야의 숨은 보스	item
+Black Frost Doll	사악한 프로스트 인형	item
+Buchimaru Doll	부치마루 군 인형	item
+Jagao Doll	쟈가 인형	item
+Suspicious Boilie	정체불명의 떡밥	item
+Hi-Tech Rod	하이테크 낚싯대	item
+Sea Slug Doll	바다소 인형	item
+Feathermen Dolls	페더맨 인형	item
+Sumire's Chocolate	스미레의 진심 초콜릿	item
+Ann's Giri-Choco	안의 의리 초콜릿	item
+Makoto's Giri-Choco	마코토의 의리 초콜릿	item
+Haru's Giri-Choco	하루의 의리 초콜릿	item
+Futaba's Giri-Choco	후타바의 의리 초콜릿	item
+Takemi's Giri-Choco	타케미의 의리 초콜릿	item
+Chihaya's Giri-Choco	치하야의 의리 초콜릿	item
+Kawakami's Giri-Choco	카와카미의 의리 초콜릿	item
+Ohya's Giri-Choco	오야의 의리 초콜릿	item
+Hifumi's Giri-Choco	히후미의 의리 초콜릿	item
+Sumire's Giri-Choco	스미레의 의리 초콜릿	item
+Sae's Giri-Choco	사에의 의리 초콜릿	item
+Makoto's Candy	마코토와 함께 고른 과자	item
+Haru's Candy	하루와 함께 고른 과자	item
+Ann's Candy	안과 함께 고른 과자	item
+Futaba's Candy	후타바와 함께 고른 과자	item
+Chihaya's Candy	치하야와 함께 고른 과자	item
+Takemi's Candy	타케미와 함께 고른 과자	item
+Kawakami's Candy	카와카미와 함께 고른 과자	item
+Ohya's Candy	오야와 함께 고른 과자	item
+Hifumi's Candy	히후미와 함께 고른 과자	item
+Sumire's Candy	스미레와 함께 고른 과자	item
+Scarlet Rose	진홍색 장미	item
+Yellow Gerbera	샛노란 거베라	item
+Blue Hyacinth	푸른 히야신스	item
+Stamina Kit S	기력 보급 키트 S	item
+Stamina Kit L	기력 보급 키트 L	item
+Dart Set	마이 다트	item
+Jump Cue	점프 큐	item
+Royal Jelly R	반혼 로열 젤리	item
+Strawberry Daifuku	특제 딸기 찹쌀떡	item
+Learn Pro Darts	프로에게 배우는 다트 테크닉	item
+Expert Billiards	개안 당구 테크닉	item
+D. Housewives	인기의 주부들	item
+Mouse M.D.	닥터 마우스	item
+Tee	그린	item
+Stamp Card	스탬프 카드	item
+Photo of Clara	클라라의 특별한 사진	item
+Bland Cheese	연한 맛 치즈	item
+Sharp Cheese	진한 맛 치즈	item
+Rich Cheese	매우 진한 맛 치즈	item
+Pumpkin Soup	호박 수프 팩	item
+Puzzle Rings	어른용 지혜의 고리	item
+Mochi Cushion	쫄깃 쿠션	item
+Electric Toothbrush	고성능 전동 칫솔	item
+Blaring Alarm Clock	초소음 자명종 시계	item
+Aroma Machine	탁상용 아로마 머신	item
+Katana Keychain	용검 키홀더	item
+Factorization Guide	인수 분해적 공부법	item
+Hustle S	허슬 서플리먼트	item
+Viennese Jelly	비엔나 젤리	item
+Weakener Spray	허약성·소독 스프레이	item
+Cleaning Spray	유연성·소독 스프레이	item
+Quick Spray	속효성·소독 스프레이	item
+Ultimate Spray	궁극의 소독 스프레이	item
+Awake Incense	각성용 방향제	item
+Awakening Incense	초 각성용 방향제	item
+Unused	미사용	item
+Dressed in Ashes	재에 뒤덮인 소녀	item
+Hogyoku Apple	보옥 사과	item
+Band-Ace	치가 ACE	item
+Holy Shroud	성해포	item
+Ouija Board	위자 판	item
+Empowering Ofuda	순간 증강의 부적	item
+Debilitator Ofuda	장렬한 약체의 부적	item
+Fire Magatama	업화의 곡옥	item
+Gale Magatama	광풍의 곡옥	item
+Shock Magatama	만뢰의 곡옥	item
+Ice Magatama	얼음의 곡옥	item
+Nuke Magatama	핵열의 곡옥	item
+Psy Magatama	염동의 곡옥	item
+Bless Magatama	축복의 곡옥	item
+Curse Magatama	주원의 곡옥	item
+Invincible Ofuda	불멸의 부적	item
+Strength Up Ofuda	힘 향상의 부적	item
+Magic Up Ofuda	정신 향상의 부적	item
+Seeker's Tools	구도자의 공구	item
+ABCs of Crafting	물건 만들기의 첫걸음	item
+Juicy Nikuman	육즙이 넘치는 고기만두	item
+Napolitan Nikuman	나폴리탄 만두	item
+Peppery Nikuman	산초 고기만두	item
+Corned Beef Special	콘 비프 스페셜	item
+Cereal Multi-Pack	시리얼 믹스	item
+Popcorn Bomb	봄버 팝콘	item
+Clothing Grab Bag	랜덤 빈티지 세트	item
+Osechi Ration	군용 식량 명절 요리	item
+Mont Blanc Ration	군용 식량 몽블랑 케이크	item
+Kebab Ration	군용 식량 케밥	item
+Special Chimaki	한정 포장 영양밥	item
+Osechi Chocolate	봄철 한정 명절 초콜릿	item
+Knowing the Heart	해심신서·란	item
+The Fader	사라지는 마구 코스	item
+Old Man's Elixir	아버지의 영약	item
+Billiards Magician	당구대의 마술사	item
+Musk AG-LU	속도와 운의 사향	item
+RESERVE	RESERVE	key item
+Unused	미사용	key item
+Key to Leblanc	카페 르블랑의 열쇠	key item
+Paper Bag	모델건이 든 봉투	key item
+Old Key	오래된 열쇠	key item
+Evil Snow Crystal	사악한 눈의 결정	key item
+Sticky Hairball	점착 털뭉치	key item
+Double Bookmark	이중 세공 책갈피	key item
+Pen Case	카와카미가 준 펜 케이스	key item
+Muffler	타케미가 준 머플러	key item
+Cologne	치하야가 준 향수	key item
+Camera	오야가 준 카메라	key item
+Gloves	히후미가 준 장갑	key item
+Wristwatch	마코토가 준 손목시계	key item
+Hat	하루가 준 모자	key item
+Earmuffs	안이 준 귀마개	key item
+Headphones	후타바가 준 헤드폰	key item
+Buchi Calculator	부치마루 계산기	key item
+Dyed Handkerchief	커피 염색 손수건	key item
+Fashion Magazine	안이 표지 모델인 잡지	key item
+Promise List	약속 노트	key item
+Unlimited Service	영구 지명권	key item
+Dog Tag	인식표	key item
+Fortune Tarot Card	운명의 타로 카드	key item
+Interview Notes	극비 취재 메모	key item
+Kosha Piece	향차 장기말	key item
+Sports Watch	스포츠 워치	key item
+Morgana's Scarf	모르가나의 스카프	key item
+Recipe Notes	레시피 노트	key item
+Documentary Plans	르포 책의 개요	key item
+Gecko Pin	도마뱀붙이 핀	key item
+Cell Key	수감실의 열쇠	key item
+Desire and Hope	욕망과 희망의 그림	key item
+Fountain Pen	고급 만년필	key item
+Gun Controller	총 모양 컨트롤러	key item
+Business Card	변호사 명함	key item
+Leather Gloves	검은 가죽 장갑	key item
+Gymnastics Baton	리듬 체조용 곤봉	key item
+Research Notebook	연구용 수첩	key item
+Castle Map	고성의 지도	key item
+Tower Map	탑의 지도	key item
+Kamoshida's Medal	카모시다 금메달	key item
+The King Book	왕의 서	key item
+The Queen Book	왕비의 서	key item
+The Slave Book	노예의 서	key item
+Green Key	초록색 가동 키	key item
+Red Key	빨간색 가동 키	key item
+Randy Right Eye	색욕의 오른눈	key item
+Lustful Left Eye	정욕의 왼눈	key item
+Right Key	기동 키(우)	key item
+Left Key	기동 키(좌)	key item
+Kaneshiro's Journal	섀도 카네시로의 수첩?	key item
+Torn Page 1	찢겨진 페이지 1	key item
+Torn Page 2	찢겨진 페이지 2	key item
+Torn Page 3	찢겨진 페이지 3	key item
+Torn Page 4	찢겨진 페이지 4	key item
+Torn Page 5	찢겨진 페이지 5	key item
+Torn Page 6	찢겨진 페이지 6	key item
+Abyss Gem	나락의 보옥	key item
+Rejection Gem	거절의 보옥	key item
+Guilt Gem	자책의 보옥	key item
+Sanctuary Gem	비호의 보옥	key item
+Member's Card	멤버스 카드	key item
+Stolen Papyrus	도둑맞은 파피루스	key item
+Pyramid Sketch	피라미드 내부도	key item
+Members Floor Map	멤버스용 안내도	key item
+High Limit Floor Map	하이레이트용 안내도	key item
+Basement Blueprint	은행 지하 설계도	key item
+High Limit Card	하이레이트 카드	key item
+Spaceport Map	우주기지 지도	key item
+Chief Clerk ID	계장 사원증	key item
+Section Chief ID	과장 사원증	key item
+Chief Director ID	부장 사원증	key item
+Museum Brochure 1	미술관 내부도·상	key item
+Museum Brochure 2	미술관 내부도·하	key item
+Bank Blueprint	은행 내부 설계도	key item
+Bank Keycard	은행용 카드키	key item
+Casino Map	카지노 안내도	key item
+Security Keycard	보안 키	key item
+Cruise Ship Map	여객선 내부 안내도	key item
+Membership Card	레스토랑 회원증	key item
+VIP Invitation	VIP 소개장	key item
+Vermilion Disk	주홍색 원반	key item
+Grappling Hook	와이어 훅	key item
+Building Blueprint	건물 청사진	key item
+Lab Blueprint	연구소 설계도	key item
+Personnel ID	관계자용 ID	key item
+Old Videotape	오래된 비디오테이프	key item
+The Beefcake Book	근대 근육 단련술	key item
+Stamp Book	스탬프 시트	key item
+Star Lilina's New CD	묘죠 리리나의 신곡 CD	key item
+Small Key	작은 열쇠	key item
+Jose's Star	조제의 별	key item
+Intricate Bookmark	나무세공 책갈피	key item
+Star Water Tray	별 모양 꽃꽂이 수반	key item
+Letter from Royalty	귀인이 보낸 편지	key item
+Free Darts Ticket	다트 무료권	key item
+Red Lust Seed	색욕의 붉은 응어리	key item
+Green Lust Seed	색욕의 초록 응어리	key item
+Blue Lust Seed	색욕의 푸른 응어리	key item
+Red Vanity Seed	허식의 붉은 응어리	key item
+Green Vanity Seed	허식의 초록 응어리	key item
+Blue Vanity Seed	허식의 푸른 응어리	key item
+Red Gluttony Seed	폭식의 붉은 응어리	key item
+Green Gluttony Seed	폭식의 초록 응어리	key item
+Blue Gluttony Seed	폭식의 푸른 응어리	key item
+Red Wrath Seed	분노의 붉은 응어리	key item
+Green Wrath Seed	분노의 초록 응어리	key item
+Blue Wrath Seed	분노의 푸른 응어리	key item
+Red Greed Seed	탐욕의 붉은 응어리	key item
+Green Greed Seed	탐욕의 초록 응어리	key item
+Blue Greed Seed	탐욕의 푸른 응어리	key item
+Red Jealousy Seed	질투의 붉은 응어리	key item
+Green Jealousy Seed	질투의 초록 응어리	key item
+Blue Jealousy Seed	질투의 푸른 응어리	key item
+Red Pride Seed	오만의 붉은 응어리	key item
+Green Pride Seed	오만의 초록 응어리	key item
+Blue Pride Seed	오만의 푸른 응어리	key item
+Red Sorrow Seed	비탄의 붉은 응어리	key item
+Green Sorrow Seed	비탄의 초록 응어리	key item
+Blue Sorrow Seed	비탄의 푸른 응어리	key item
+RESERVE	RESERVE	treasure
+Glory Staff	영광스러운 왕의 지팡이	treasure
+Blessed Trumpet	축복의 나팔	treasure
+Victor Laurel	승자의 월계관	treasure
+Porcelain Teacup	자기 찻잔	treasure
+Silver Cutlery	은색 커틀러리	treasure
+Strange Lantern	괴화의 랜턴	treasure
+Nude Candle Stand	나부의 촛대	treasure
+Shackles	철구 달린 족쇄	treasure
+Locked Collar	자물쇠 달린 목걸이	treasure
+Dull Sword	이 빠진 검	treasure
+Holey Helmet	구멍난 투구	treasure
+Crushed Shield	찌그러진 방패	treasure
+Rusted Handcuffs	녹슨 사슬 수갑	treasure
+Chipped Glass	이 빠진 와인 잔	treasure
+Ukiyo-e	우키요에 미인도	treasure
+Ink Wash Art	수묵 산수화	treasure
+Hanging Scroll	화조화 족자	treasure
+Picture Scroll	희화 두루마리	treasure
+Hannya Mask	한냐 노멘	treasure
+Animal Brush	짐승의 털로 만든 붓	treasure
+Fine Washi	질 좋은 전통지	treasure
+Loose Sash	실밥 풀린 허리띠	treasure
+Cracked Vase	금이 간 꽃병	treasure
+Sooty Kettle	그을린 쇠 주전자	treasure
+Unsigned Mug	무명의 밥공기	treasure
+Plastic Frame	플라스틱 액자	treasure
+Crappy Portrait	어설픈 자화상	treasure
+Bad Sculpture	비뚤어진 자각상	treasure
+Gold Coin	금으로 된 기념주화	treasure
+Stock Certificate	대기업 주식	treasure
+Amber Stamp	호박 인감	treasure
+Precious Bill	귀한 옛날 지폐	treasure
+Rare Coin	희귀한 옛날 동전	treasure
+Old Coin	오래된 동전	treasure
+Leather Case	가죽 인감 케이스	treasure
+Safe Dial	금고 다이얼	treasure
+Money Counter	지폐 계수기	treasure
+Office Calculator	실무용 계산기	treasure
+Inkless Pen	잉크 없는 만년필	treasure
+Unopenable Lock	열리지 않는 자물쇠	treasure
+Worn Stamp	다 닳은 고무 도장	treasure
+Tattered Wallet	너덜너덜한 지갑	treasure
+Jewel Mummy	보옥을 두른 미라	treasure
+Gold Uraeus	황금 우라에우스	treasure
+Canopic Jar	왕족의 카노푸스 단지	treasure
+Bastet Statue	자그마한 바스테트상	treasure
+Scarab Charm	풍뎅이 부적	treasure
+Mummy Mask	미라 마스크	treasure
+Scratched Sword	흠집 난 보검	treasure
+Rusted Ankh	녹슨 앙크	treasure
+Torn Papyrus	조각난 파피루스 문서	treasure
+Ra Mural	부서진 라 벽화	treasure
+Sekhmet Mural	부서진 세크메트 벽화	treasure
+Sarcophagus Bit	썩은 관 조각	treasure
+Bent Staff	구부러진 지팡이	treasure
+Pillar Piece	무너진 기둥 파편	treasure
+Moon Stone	빛나는 월석	treasure
+Rare Metal	미지의 레어 메탈	treasure
+Sage Astrolabe	현자의 아스트롤라베	treasure
+UFO Drone	UFO형 드론	treasure
+Blade Flashlight	블레이드형 라이트	treasure
+Rainbow Diode	무지갯빛 발광 다이오드	treasure
+Spaceship Stick	우주선 핸들	treasure
+Robot Arm	로봇 팔	treasure
+Radar Antenna	레이더 안테나	treasure
+Broken Telescope	부서진 장착형 망원경	treasure
+Space Food	냉동 우주 식량	treasure
+Punctured PCB	구멍난 기판	treasure
+Dead Solar Panel	부서진 태양 전지판	treasure
+Warped Wheel	찌그러진 휠	treasure
+Luxury Watch	명품 손목시계	treasure
+Gold Earrings	금 피어스	treasure
+Damascene Cane	상감 세공 지팡이	treasure
+Silver Monocle	은테 모노클	treasure
+Ivory Dice	상아 주사위	treasure
+Dealer Ring	딜러의 반지	treasure
+Magician Bowtie	마술사의 나비넥타이	treasure
+Pro Dart	프로용 다트	treasure
+Card Shuffler	카드 셔플러	treasure
+Dice Shaker	주사위 셰이커	treasure
+Gray Cufflinks	회색 커프스 버튼	treasure
+Faded Silk Hat	변색된 실크해트	treasure
+Smoked Cigar	피우다 만 시가	treasure
+Incomplete Deck	짝이 안 맞는 트럼프	treasure
+Coral Pendant	산호 보석 펜던트	treasure
+Pearl Necklace	흑진주 목걸이	treasure
+Ebony Box	흑단 화장품 케이스	treasure
+Marble Chessboard	대리석 체스판	treasure
+Tortoise Hairpin	대모갑 비녀	treasure
+Cameo Brooch	카메오 브로치	treasure
+Raden Plate	나전 세공 접시	treasure
+Peacock Fan	공작 부채	treasure
+Bronze Compass	청동 나침반	treasure
+Brass Pocket Watch	놋쇠 회중시계	treasure
+Music Box	태엽 오르골	treasure
+Old Kaleidoscope	고풍스러운 만화경	treasure
+Mirror Ball	미러 볼	treasure
+Masquerade Mask	가장용 가면	treasure
+Huge Gold Lump	특대형 금괴	treasure
+Large Gold Lump	대형 금괴	treasure
+Small Gold Lump	작은 금괴	treasure
+Grooved Silver	까끌까끌한 은전	treasure
+Hole Silver	구멍 뚫린 은전	treasure
+Thin Silver	얄따란 은전	treasure
+Grooved Copper	까끌까끌한 동전	treasure
+Hole Copper	구멍 뚫린 동전	treasure
+Thin Copper	얄따란 동전	treasure
+Onyx	오닉스	treasure
+Pearl	진주	treasure
+Amethyst	아메지스트	treasure
+Turquoise	터코이즈	treasure
+Opal	오팔	treasure
+Topaz	토파즈	treasure
+Garnet	가넷	treasure
+Aquamarine	아쿠아마린	treasure
+Ruby	루비	treasure
+Emerald	에메랄드	treasure
+Sapphire	사파이어	treasure
+Diamond	다이아몬드	treasure
+Jade	비취	treasure
+Platinum	플라티나	treasure
+Dead Surgical Light	켜지지 않는 무영등	treasure
+Loose Magnetic Tape	삐져나온 자기 테이프	treasure
+Tangled USB Cord	얽힌 USB 코드	treasure
+Misprinted Poster	인쇄 미스 포스터	treasure
+Voice Recorder	텅 빈 보이스레코더	treasure
+Laser Pointer	레이저 포인터	treasure
+Voltage Converter	구식 변압기	treasure
+Broken Meter Panel	어긋난 속도계	treasure
+Distorted Lens	일그러진 볼록 렌즈	treasure
+Old Projector	구형 프로젝터	treasure
+Mini Sound Sensor	소형 음향 감지 센서	treasure
+Broken Thermostat	고장난 서모스탯	treasure
+Silent Horn	울리지 않는 경적	treasure
+Ripped Uniform Cap	구멍난 제복 모자	treasure
+Broken Baton	꺾인 경찰봉	treasure
+Broken Handcuffs	부서진 수갑	treasure
+Lustrous Iron Ball	윤기 나는 쇠사슬	treasure
+Tidy Prison Uniform	잘 정돈된 죄수복	treasure
+Prison Officer Badge	교도관의 핀 배치	treasure
+Hi-Fi Megaphone	고음질 메가폰	treasure
+Sharp Barbed Wire	날카로운 가시 철사	treasure
+Gold Emblem	금으로 된 휘장	treasure
+Golden Cap Badge	황금 모장	treasure
+Silver Arm Band	은으로 된 완장	treasure
+Copper Lump	구리 덩어리	treasure
+Copper Chain	구리 사슬	treasure
+Copper Hand	구리 통행증	treasure
+Copper Heart	브론즈 하트	treasure
+Copper Star	구리로 만든 별	treasure
+Copper Moon	구리로 만든 달	treasure
+Copper Mist	카퍼 더스트	treasure
+Silver Lump	은 덩어리	treasure
+Silver Chain	은 사슬	treasure
+Silver Hand	은 통행증	treasure
+Silver Heart	실버 하트	treasure
+Silver Star	은으로 만든 별	treasure
+Silver Moon	은으로 만든 달	treasure
+Silver Mist	실버 더스트	treasure
+Gold Lump	금 덩어리	treasure
+Gold Chain	금 사슬	treasure
+Gold Hand	금 통행증	treasure
+Gold Heart	골든 하트	treasure
+Gold Star	금으로 만든 별	treasure
+Gold Moon	금으로 만든 달	treasure
+Gold Mist	골든 더스트	treasure
+Platinum Lump	플라티나 덩어리	treasure
+Diamond Lump	다이아몬드 덩어리	treasure
+Unused	미사용	melee weapon
+Rebel Knife	어택 나이프	melee weapon
+Kukri	쿠쿠리 나이프	melee weapon
+Arsène's Cane	괴도신사 지팡이	melee weapon
+Blizz Dagger	브리즈 대거	melee weapon
+Athame	아데임 나이프	melee weapon
+RESERVE	RESERVE	melee weapon
+Skinning Knife	스키너 나이프	melee weapon
+Stun Dagger	스턴 대거	melee weapon
+Killing Scalpel	킬링 메스	melee weapon
+Helper Knife	하르페 나이프	melee weapon
+Pro Skinning Knife	프로용 스키너 나이프	melee weapon
+Mega Knife	메가 나이프	melee weapon
+Royal Dagger	루아얄 대거	melee weapon
+Machete	마체테 나이프	melee weapon
+Baselard	바제랄드 나이프	melee weapon
+Frenzy Dagger	격분 대거	melee weapon
+Pro Parrying Dagger	명인의 패링 대거	melee weapon
+Misericorde	미세리코르데	melee weapon
+Parrying Dagger	패링 대거	melee weapon
+Kopis	코피스 나이프	melee weapon
+Igniter	이그나이터	melee weapon
+Paradise Lost	파라다이스 로스트	melee weapon
+Normal Rod	노멀 로드	melee weapon
+Hell Slugger	헬 슬러거	melee weapon
+Judge Mace	저지 메이스	melee weapon
+Heavy Steel Pipe	묵직한 강관	melee weapon
+Battle Hammer	배틀 해머	melee weapon
+Wicked Iron Pipe	고급 쇠파이프	melee weapon
+Heavy Mace	헤비 메이스	melee weapon
+Spike Rod	스파이크 로드	melee weapon
+Bush Hammer	쇠메	melee weapon
+Demon Pipe	도깨비 파이프	melee weapon
+Boss Bush Hammer	감독용 쇠메	melee weapon
+Gaea Presser	가이아 프레서	melee weapon
+Big Sleep Stick	영원의 혼수봉	melee weapon
+Stun Baton	스턴 배턴	melee weapon
+Dragon God Pole	용신봉	melee weapon
+Grand Presser	그랜드 프레서	melee weapon
+Armageddon Rod	아마겟돈 로드	melee weapon
+Super Megido Rod	초 메가톤 로드	melee weapon
+Fervent Bat	열혈 배트	melee weapon
+Ruyi Jingu Bang	여의봉	melee weapon
+Sleep Stick	혼수봉	melee weapon
+Gang Star	갱·스타	melee weapon
+Mjolnir	묠니르	melee weapon
+Bandit Sword	밴디트 소드	melee weapon
+Headhunter Ladle	참수 주걱	melee weapon
+Lunar Cutlass	우월의 곡검	melee weapon
+Sonic Blade	소닉 블레이드	melee weapon
+Scimitar	시미터	melee weapon
+Talwar	탈와르	melee weapon
+Sleeper Blade	슬리퍼 블레이드	melee weapon
+Shamshir	샴시르	melee weapon
+Blood Scimitar	피의 시미터	melee weapon
+Resting Sword	안식의 검	melee weapon
+Chief's Cutlass	두령의 곡검	melee weapon
+Cosmic Sword	코스모 플라스마 소드	melee weapon
+Damascus Sword	다마스쿠스 소드	melee weapon
+Hot-Blooded Sword	뜨거운 핏줄기의 검	melee weapon
+Heavy Saber	헤비 사벨	melee weapon
+Panic Sword	패닉 소드	melee weapon
+Bright Sword	브라이트 소드	melee weapon
+Answerer	앤서러	melee weapon
+Claiomh Solais	클레이브 솔리쉬	melee weapon
+God Saber	갓 세이버	melee weapon
+Leather Whip	레더 윕	melee weapon
+Skin Ripper	스킨 리퍼	melee weapon
+Heat Whip	히트 윕	melee weapon
+Warrior Whip	전사의 채찍	melee weapon
+Decorative Whip	선물용 장식 채찍	melee weapon
+Burn Whip	번 윕	melee weapon
+Hero Whip	여걸의 채찍	melee weapon
+Whip Sword	사복검	melee weapon
+Electromag Whip	전자 윕	melee weapon
+Mirage Whip	미라지 윕	melee weapon
+Strike Tail	스트라이크 테일	melee weapon
+Great Whip Sword	대 사복검	melee weapon
+Chain Whip	체인 윕	melee weapon
+Fear of Pain	피어 오브 페인	melee weapon
+Spike Whip	스파이크 윕	melee weapon
+Hard Branch	하드 브랜치	melee weapon
+Guilty Whip	길티 윕	melee weapon
+Goat Leather Whip	산양 가죽 윕	melee weapon
+Snow Queen's Whip	눈의 여왕의 채찍	melee weapon
+Naraka Whip	나락의 채찍	melee weapon
+Katana	일본도	melee weapon
+Gunto	군도	melee weapon
+Zandouto	참동도	melee weapon
+Yuibitachi	탐미의 칼	melee weapon
+Murasame	무라사메	melee weapon
+Antique Gunto	앤티크 군도	melee weapon
+Seishiki Sword	제식도	melee weapon
+Koedo Sword	코에도의 도	melee weapon
+Jagato	사아도	melee weapon
+Gekkou	월광	melee weapon
+Iai Katana	거합도	melee weapon
+Orochito	이무기도	melee weapon
+Wakizashi	오와키자시	melee weapon
+Masamune	몽상 마사무네	melee weapon
+Master's Iai Katana	달인의 거합도	melee weapon
+Red Demon Blade	피를 흩뿌리는 마도	melee weapon
+Kaito Ranma	쾌도·난마	melee weapon
+Usumidori	우스미도리	melee weapon
+Shikomi Kiseru	곰방대칼	melee weapon
+Senryou Yakusha	호도 “천냥배우”	melee weapon
+Brass Knuckles	브라스 너클	melee weapon
+Hell Knuckles	헬 너클	melee weapon
+Metal Duster	메탈 더스터	melee weapon
+Old Man's Fist	아버지의 주먹	melee weapon
+Iron Fist	철권	melee weapon
+Mach Punch	마하 펀치	melee weapon
+Demon Fist	도깨비의 주먹	melee weapon
+Flash Punch	플래시 펀치	melee weapon
+Omega Knuckle	오메가 너클	melee weapon
+Bout Gloves	바우트 글러브	melee weapon
+Sanction	생크션	melee weapon
+Bear Gloves	베어 글러브	melee weapon
+Clenched Fist	주먹	melee weapon
+Sabazios	사바지오스	melee weapon
+Vajra	바즈라	melee weapon
+Disciplinary Whip	통제의 채찍	melee weapon
+Iron Pipe	쇠파이프	melee weapon
+Axe	액스	melee weapon
+Mega Axe	메가 액스	melee weapon
+Crescent Axe	크레센트 액스	melee weapon
+Ice Axe	아이스드 액스	melee weapon
+Celtis	셀티스	melee weapon
+Kintaro Axe	킨타로 인장 도끼	melee weapon
+Amazon Axe	아마조네스 액스	melee weapon
+Big Bang Axe	빅뱅 액스	melee weapon
+Gilgamesh Axe	길가메스 액스	melee weapon
+Fleurs du Mal	플뢰르 뒤 말	melee weapon
+Knuckle Duster	너클 더스터	melee weapon
+Delta Knuckle	델타 너클	melee weapon
+Heavy Grip	헤비 그립	melee weapon
+Lumina Saber	루미나 사벨	melee weapon
+Hinokagutsuchi	히노카구즈치	melee weapon
+Quasar Saber	퀘이사 사벨	melee weapon
+Hinokagutsuchi II	히노카구즈치 EX	melee weapon
+Falchion	펄션	melee weapon
+Masquerade Ribbon	마스커레이드 리본	melee weapon
+Fundo-Kusari	쇄분동	melee weapon
+Death Axe	단말마의 도끼	melee weapon
+Bardiche	바르디쉬	melee weapon
+Death Contract	데스 콘트랙트	melee weapon
+Black Kogatana	검은 소도	melee weapon
+Envy Chain	질투 체인	melee weapon
+Prophet's Hand	교주의 손	melee weapon
+Venture Saber	요행수 사벨	melee weapon
+Silver Dagger	실버 대거	melee weapon
+Saw Saber	톱날 사벨	melee weapon
+Kasumi Awaken Rapier	각성 시 카스미 검	melee weapon
+Kasumi Aid Rapier	구조 시 카스미 검	melee weapon
+Rapier	레이피어	melee weapon
+Sword of Sinai	시나이의 신검	melee weapon
+Sword of Sinai II	시나이의 신검 EX	melee weapon
+The Great Thief Stick	대 괴도 스틱	melee weapon
+Paradise Lost R	파라다이스 로스트 R	melee weapon
+Imprisoned Mjolnir	압살의 묠니르	melee weapon
+Fine Ruyi Jingu Bang	파천의 여의봉	melee weapon
+Headhunter Ladle EX	참수 대주걱	melee weapon
+Claiomh Solais R	클레이브 솔리쉬 R	melee weapon
+Masquerade Ribbon R	마스커레이드 리본 R	melee weapon
+Snow Queen's Whip II	눈의 여왕의 채찍 EX	melee weapon
+Dainaraka Whip	나락의 대채찍	melee weapon
+Senryou Yakusha R	“천냥배우”·진타	melee weapon
+Usumidori R	우스미도리·진타	melee weapon
+Big Bear Gloves	빅 베어 글러브	melee weapon
+Gordios	고르디오스	melee weapon
+Unparalleled Vajra	신성한 바즈라	melee weapon
+Death Promise	데스 프로미스	melee weapon
+Fleurs du Mal R	플뢰르 뒤 말 R	melee weapon
+Plasma Knife	플라즈마 나이프	melee weapon
+Arc Mace	아크 메이스	melee weapon
+Megistos Sword	메기스토스 소드	melee weapon
+Barog Whip	발록 윕	melee weapon
+Kaketsushinto	화결심도	melee weapon
+Meteor Knuckle	유성 너클	melee weapon
+Taiji Axe	대극의 도끼	melee weapon
+Dread Saber	드레드 사벨	melee weapon
+White Snow Rapier	백설의 레이피어	melee weapon
+Punish Dagger	퍼니시 대거	melee weapon
+Last Hammer	라스트 해머	melee weapon
+Vertical Edge	버티컬 엣지	melee weapon
+Grapnel	그라우프닐	melee weapon
+Ten Ichimonji	천일문자	melee weapon
+Champion	챔피언	melee weapon
+Crusader	크루세이더	melee weapon
+Guillotine Saber	기요틴 사벨	melee weapon
+Zirah Bouk	질라 하보크	melee weapon
+Dark Cutlass	암흑의 곡검	melee weapon
+Mut Cutlass	무토의 곡검	melee weapon
+Baccarat Knuckle	바카라 너클	melee weapon
+Victory Beam	빅토리 빔	melee weapon
+Decisive Rapier	결의의 레이피어	melee weapon
+Infini-saber	안피니 사벨	melee weapon
+Starter Clothes	의상 없음	outfit
+Shujin Uniform	슈진 고교 교복·동복	outfit
+Dark Suit	다크 슈트	outfit
+Phantom Suit	팬텀 슈트	outfit
+Pirate Armor	파이러츠 아머	outfit
+Morgana Classic	모르가나 세트	outfit
+Red Latex Suit	레드 러버 슈트	outfit
+Outlaw's Attire	도둑 복장	outfit
+Metal Rider	메탈 라이더스	outfit
+Musketeer Suit	총사 정장	outfit
+Cyber Gear	사이버 슈트	outfit
+Prince Suit	프린스 슈트	outfit
+Black Leotard	블랙 레오타드	outfit
+Summer Uniform	반역의 교복·하복	outfit
+Winter Uniform	반역의 교복·동복	outfit
+Summer Clothes	반역의 사복·하복	outfit
+Winter Clothes	반역의 사복·동복	outfit
+Tracksuit	반역의 트레이닝복	outfit
+Swimsuit	반역의 수영복	outfit
+Loungewear	반역의 실내복	outfit
+Gekkoukan High	월광관 고등학교 교복	outfit
+Aigis Costume	아이기스 의상	outfit
+Yasogami High	야소가미고 교복	outfit
+Teddie Costume	곰 의상	outfit
+St. Hermelin High	성 에르민 학교 교복	outfit
+Trish Costume v1	트리쉬 의상 1	outfit
+Seven Sisters High	칠자매 학교 교복	outfit
+Trish Costume v2	트리쉬 의상 2	outfit
+Kasugayama High	카스가야마고 교복	outfit
+Vincent's Outfit	빈센트의 평상복	outfit
+Orlando's Fashion	올랜도의 패션복	outfit
+Stray Sheep Suit	새끼 양 인형옷	outfit
+Catherine's Cami	캐서린의 흰 캐미솔	outfit
+Johnny's Coat	죠니의 코트	outfit
+Katherine's Outfit	캐서린의 평상복	outfit
+Erica's Uniform	에리카의 웨이트리스복	outfit
+Toby's Overalls	토비의 작업복	outfit
+Boss's Suit	바 마스터의 슈트	outfit
+Rin's One Piece	린의 원피스	outfit
+Karukozaka High	카루코자카고 교복	outfit
+Hazama's Uniform	마신황의 정장	outfit
+Butler Suit	집사복	outfit
+Maid Uniform	메이드복	outfit
+Christmas Outfit	크리스마스 웨어	outfit
+Dancewear	댄싱 웨어	outfit
+Shadow Ops Uniform	섀도 워커 제복	outfit
+Samurai Garb	사무라이 의상	outfit
+Burroughs Costume	버로우즈 의상	outfit
+Yumizuki High	고등사범학교 교복	outfit
+Gouto Costume	고토 동자 의상	outfit
+Ouran High	오우란 여학교 교복	outfit
+Imperial Uniform	육군 군복	outfit
+Starlight Outfit	스타 나이트 웨어	outfit
+Moonlight Outfit	문 나이트 웨어	outfit
+Ultramarine Outfit	군청색 의상	outfit
+Long Nose Outfit	긴 코 의상	outfit
+Featherman Suit	페더맨 슈트	outfit
+Demonica Head	머리 포함 데모니카	outfit
+Demonica Suit	머리 미포함 데모니카	outfit
+New Cinema Outfit	뉴 시네마 웨어	outfit
+Unused	미사용	ranged weapon
+Tkachev	토카체프	ranged weapon
+Governance	거버넌스	ranged weapon
+RESERVE	RESERVE	ranged weapon
+Riot Police	매드 폴리스	ranged weapon
+Makaronov	마카로노프	ranged weapon
+Nataraja EX	극·파괴신황	ranged weapon
+Jig 227	지그·227	ranged weapon
+Tyrant Pistol EX	극·만마의 총	ranged weapon
+Model Gun	검은 모의 총	ranged weapon
+Levinson M31	레빈슨 M31	ranged weapon
+Granelli M3	그라넬리 M3	ranged weapon
+Bianchi SBAS	블랑코 사바스	ranged weapon
+Fireworks	파이어 웍스	ranged weapon
+Pumpkin Buster	펌킨 버스터	ranged weapon
+Megido Blaster	메기도 블래스터	ranged weapon
+Pumpkin Bomb	펌킨 봄	ranged weapon
+Masterkey	마스터 키	ranged weapon
+Reversion	리버전	ranged weapon
+Hellfire	헬파이어	ranged weapon
+Slingshot	새총	ranged weapon
+Shrike	쉬라이크	ranged weapon
+Cat Buster	캣 버스터	ranged weapon
+Comet 3	코멧 3	ranged weapon
+Sudarshana EX	극·수다르사나	ranged weapon
+Dreamstone	야몽암노	ranged weapon
+Falcon	팔콘	ranged weapon
+Catnap	캣냅	ranged weapon
+Northern Light	노던 라이트	ranged weapon
+Shooting Star	유성	ranged weapon
+Star Slayer	거성낙포	ranged weapon
+Replica SMG	머신 건 레플리카	ranged weapon
+Trooper	트루퍼	ranged weapon
+Blitz MG	블리츠 MG	ranged weapon
+No Mercy	노 머시	ranged weapon
+Western SMG	웨스턴 SMG	ranged weapon
+H. Renhappou	비연 연발포	ranged weapon
+Balalaika	발랄라이카	ranged weapon
+Sterlidge	스터리지	ranged weapon
+Brain Shot	핑크 샷	ranged weapon
+Pink Buster	핑크 버스터	ranged weapon
+Gungnir	궁니르	ranged weapon
+Tarantula	타란툴라	ranged weapon
+Replica AR	돌격총 레플리카	ranged weapon
+Black Assault	블랙 어설트	ranged weapon
+Heavy Assault	헤비 어설트	ranged weapon
+Annihilator	어나이얼레이터	ranged weapon
+AR-X	AR-X	ranged weapon
+Hizutsu	화통	ranged weapon
+K. Gouhou EX	구두룡의 대호포	ranged weapon
+Providence	프로비던스	ranged weapon
+K. Gouhou	구두룡의 호포	ranged weapon
+Rebel Rifle	반역의 라이플	ranged weapon
+Star-H	STAR-H	ranged weapon
+Ryuraihou	용뢰포	ranged weapon
+Heaven's Gate	헤븐즈 게이트	ranged weapon
+Replica Revolver	리볼버 레플리카	ranged weapon
+Peacemaker	피스 메이커	ranged weapon
+Ling Xing	영성 회전 권총	ranged weapon
+Mirrirmina EX	극·밀리아나	ranged weapon
+Judge End	저지 엔드	ranged weapon
+Unlimited	논 리미티드	ranged weapon
+Mirrirmina	밀리아나	ranged weapon
+Wildborn	와일드 본	ranged weapon
+Baptism	뱁티스트	ranged weapon
+Orochi	오로치	ranged weapon
+Twilight	트와일라잇	ranged weapon
+Judge of Hell	저지 오브 헬	ranged weapon
+Fury	노기충천	ranged weapon
+Calamity Gun	컬래머티 건	ranged weapon
+Kiraihou	귀뢰포	ranged weapon
+Megido Fire	메기도 파이어	ranged weapon
+GL Replica	GL 레플리카	ranged weapon
+Pawzooka	고양이 펀치 바주카	ranged weapon
+Scorcher	스코처	ranged weapon
+Paw-omber	고양이 펀치 봄버	ranged weapon
+Eraser	이레이즈 건	ranged weapon
+Milkor	밀코	ranged weapon
+Yagrush EX	극·야그루시	ranged weapon
+Town Burner	타운 버너	ranged weapon
+Pandemonium	판데모니움	ranged weapon
+Yagrush	야그루시	ranged weapon
+Phantom Killer	팬텀 킬러	ranged weapon
+Wild Hunt	와일드 헌트	ranged weapon
+Moebius	뫼비우스	ranged weapon
+Sirius	시리우스	ranged weapon
+Red Five	레드 파이브	ranged weapon
+Slingbow	슬링 보우	ranged weapon
+Utopia	유토피아	ranged weapon
+Sudarshana	수다르사나	ranged weapon
+From Heaven	프롬 헤븐	ranged weapon
+Doomsday	둠스데이	ranged weapon
+Ancient Day	에인션트 데이	ranged weapon
+R.I.Pistol	R. I. 피스톨	ranged weapon
+Casino Start	카지노 앞부분용	ranged weapon
+Sahasrara	사하스라라	ranged weapon
+Sahasrara EX	극·사하스라라	ranged weapon
+Nataraja	파괴신황	ranged weapon
+Sand Hawk	샌드 호크	ranged weapon
+Eliminator	엘리미네이터	ranged weapon
+Crimson Gun	심홍색 총	ranged weapon
+Mauser	마우저	ranged weapon
+Yellow Girl	옐로 걸	ranged weapon
+Cocytus	코사이터스	ranged weapon
+Tyrant Pistol	만마의 총	ranged weapon
+W Rifle Replica	W라이플 레플리카	ranged weapon
+Casino Battle Gun	카스미 카지노전 총	ranged weapon
+Roosevelt	루즈벨트	ranged weapon

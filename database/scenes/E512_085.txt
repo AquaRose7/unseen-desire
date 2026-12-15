@@ -1,0 +1,7 @@
+# E512_085 - Mementos' depths in the third semester: the central data hub; Futaba suspends the data stream and the cables pull
+# back (in-engine, ~29 s of its own time; 46 lines; FHIT_195_011). Recorded 2026-10-22 night (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:01.0 A room of glass and teal light: a tall glass column with glowing cables streaming up inside it, panels of screens all around. The thieves walk in.
+@what's that on the screen => The screens show glimpses of places in Mementos. Thick black cables veined in teal coil across the floor around the thieves.
+@I'm the one who has to do the actual hacking => The thieves line up before a long console under a row of screens; Oracle works the keys.
+@I like the way you think => Inside the tall glass column, the cables slide back down and away, until it stands empty, a grid of hexagons at its base.

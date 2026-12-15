@@ -1,0 +1,4 @@
+# E760_901 - Leblanc's attic: Kawakami, as the maid, gives him a massage (in-engine, ~3 s of its own time; 9 lines and a
+# choice; FSCR3120 SUB_KAWAKAMI_MASSAGE; the base message file is still Japanese, the English lines come from the game's text).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.4 The attic: [{player}|the boy] lies face down on his bed; Kawakami, in her maid outfit, kneels over his back, working the massage.

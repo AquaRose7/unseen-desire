@@ -1,0 +1,3 @@
+# E278_001 - the hideout balcony: "Futaba Sakura" — Sakura is Boss's family name (in-engine, ~12 s of its own time; ~20 lines;
+# July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^We're gonna get reported => On the sunny balcony high over the street, the five stand at the railing, their bags at their feet.

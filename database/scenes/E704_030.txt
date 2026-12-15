@@ -1,0 +1,12 @@
+# E704_030 - the art exhibition: visitors pass Yusuke's "Desire" by; an old gentleman praises the technique but calls the
+# painting empty; Yusuke collapses in despair, then resolves to keep painting (in-engine, ~38 s of its own time; 61 lines and
+# choices; CORP004, Emperor rank 3). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^In addition to the exhibition aspect => A gallery of warm yellow walls, visitors browsing along them. Yusuke and [{player}|the boy] stand before Yusuke's big black-and-red spiral painting.
+^What is this supposed to be => A middle-aged couple has stopped beside them to look at it.
+^This is... Hm => An old gentleman in a gray jacket walks up to the painting.
+^How could I have fooled myself => Yusuke drops to his hands and knees on the floor.
+^...A slump, hm? => The two have left; the old gentleman stands alone before the painting.
+@...A slump, hm? => A gray picture of a crowded train car.
+0:25.3 Yusuke, kneeling on the floor, gets back to his feet.
+0:33.2 Yusuke and [{player}|the boy] walk away.

@@ -1,0 +1,6 @@
+# E729_220 - the Shibuya department store with the twin wardens during the holiday rush: a couple fights over a ring (in-engine,
+# ~30 s of its own time; 69 lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Welcome! We've got plenty of new stock => A crowded fashion floor of pink displays and heart-shaped signs: the twin wardens stand among the shoppers with [{player}|the boy].
+^Ohmygosh, this is so cute => At a jewelry counter of glass cases under a "Diamond" sign, a young couple looks at rings while the three watch.
+^The rumors about this chaotic battlefield => In the underground mall's souvenir arcade, the three stand among the crowds.

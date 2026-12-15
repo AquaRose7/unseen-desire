@@ -1,0 +1,5 @@
+# E262_001 - Leblanc: the police come for the boy, a drugged girl named him (in-engine, ~15 s of its own time; 10 lines and a
+# choice; the calendar's "if" of July 9 when Kaneshiro's Palace was not cleared in time: a game over). Recorded 2026-10-22
+# night (frida\scene_capture.py). The man in the suit stays unnamed. "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 Leblanc, hazy: [{player}|the boy] sits slumped at the counter; Sojiro works behind it.
+^That is your name, yes => A man in a dark suit and a uniformed policeman stand inside the door behind him.

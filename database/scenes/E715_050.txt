@@ -1,0 +1,5 @@
+# E715_050 - Crossroads: Ohya admits she dug up his criminal record; pressed by Lala Escargot, she tells of her missing partner
+# Kayo, blamed for a bureaucrat's death in a love hotel, and her own inquiry to clear her (in-engine, ~21 s of its own time; 67
+# lines and choices; CORP015, Devil rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+^So that ace detective is serious => The pink-lit bar Crossroads: Ohya sits at the counter beside [{player}|the boy]; behind the bar stands Lala Escargot.

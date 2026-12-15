@@ -1,0 +1,8 @@
+# B02DC - Shadow Fuwa in Mementos (encounter 732): event script 0x2DC. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\02DC_<n>). Named as the battle's own lines name him.
+
+== BTL_02DC_BTLSTART
+^The only person that can complain about my hobbies is my wife => In a pale tunnel strung with dark cables, Shadow Fuwa rears up: a white unicorn with a flowing mane and a long golden horn, its legs streaked dark red.
+
+== BTL_02DC_TALK_EXE
+^Even me...? => The unicorn stands still on the tracks, its head lowered, dark wisps curling about its hooves.

@@ -1,0 +1,5 @@
+# E795_001 - studying together with a friend (here Makoto) in a booth (in-engine, ~13 s of its own time; 9 lines and a choice; a
+# Confidant's "study together" hangout, CORP002 / 003 / 006 / 007, bit 95; who studies with him depends on the invitation).
+# Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@Well, I think this is a good place to stop fo => A gray picture of a crowded train car.
+0:00.6 In a dim booth of dark wood and warm orange lamps, [{player}|the boy] bends over an open notebook, a cup of coffee beside it.

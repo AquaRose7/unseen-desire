@@ -1,0 +1,5 @@
+# E338_001 - the Okumura home: her father tells Haru she will move in with her fiancé; alone, she calls the team (in-engine, ~13 s of
+# its own time; 13 lines; September 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 The glass-walled living room: Okumura lounges in a black egg-shaped armchair, legs crossed; Haru stands before him in her lilac sleeveless top and plaid skirt.
+@Yes, it's fine. Go on => Okumura walks out, his phone at his ear; Haru stands alone in the big room, then lifts her own phone to her ear.

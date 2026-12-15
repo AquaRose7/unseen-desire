@@ -1,0 +1,4 @@
+# E729_200 - the beach with the twin wardens, in their uniforms among the swimmers (in-engine, ~15 s of its own time; 39 lines and
+# choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line.
+^My, this is quite the gathering => A beach of yellow sand under big umbrellas, swimmers playing at the water's edge: the twin wardens, in their blue uniforms, stand by a beach chair beside [{player}|the boy].

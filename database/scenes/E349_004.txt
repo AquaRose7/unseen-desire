@@ -1,0 +1,5 @@
+# E349_004 - Destinyland: the friends on their feet after the broadcast; Haru leaves (in-engine, ~24 s of its own time; 30 lines with a
+# choice; October 11). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+0:01.3 Before the castle, the friends have jumped up from the table, staring at their phones.
+@Feel free to take your time => Haru walks away from the table; the others stand where they are.

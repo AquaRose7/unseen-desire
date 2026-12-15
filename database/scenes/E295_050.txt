@@ -1,0 +1,6 @@
+# E295_050 - Futaba's pyramid: the floor gives way and the thieves fall into a pit of quicksand (in-engine, ~17 s of its own time; 14
+# lines and a choice; FNPC155_002). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it. Cue times: the scene's own clock.
+0:00.5 Looking up a shaft of stone from below, a square of bright light far above as they plunge.
+^Ngh, is this => The thieves flounder in a pit of churning orange sand.
+0:09.2 On a stone ledge beside the sand, the thieves crouch and kneel, Mona among them.

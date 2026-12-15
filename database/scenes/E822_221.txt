@@ -1,0 +1,7 @@
+# E822_221 - Maihama Destinyland with Sumire, the first visit: the parade's dancers amaze her; a day of attractions flies by, she
+# wants to stay for the night parade - and with him - and in the cold they hold hands (in-engine, ~8 s of its own time; 16 lines
+# and two choices; a Confidant hangout spot, CORP022; she is named Sumire here). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^did you see that? Their dance was amazing => Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Sumire and [{player}|the boy] stand in the plaza.
+^How'd it get so late => In the plaza before the castle.
+@Eheh... We're warming up fast, huh...? => A gray picture of a crowded train car.

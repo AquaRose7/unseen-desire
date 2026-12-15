@@ -1,0 +1,4 @@
+# E482_020 - rain at the school entrance: Kasumi without an umbrella (in-engine, 12.7 s of its own time; 15 lines with a choice;
+# June 6, after school — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Ah, => At Shujin's glass entrance, [{player}|the boy] stands under the overhang; Kasumi waits nearby, looking out at the rain.
+0:06.0 He takes a folding umbrella out of his bag.

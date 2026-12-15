@@ -1,0 +1,6 @@
+# E179_003 - the interrogation room, later: Sae on Madarame and the breakdowns (in-engine, 16 s of its own time; 19 lines; it plays
+# after Madarame's case, in June, recorded here by its number). Written 2026-10-19 from the scene's own frames
+# (frida\scene_capture.py). The choices are the game's.
+0:00.6 In the interrogation room, [{player}|the boy] sits at the metal table, his head in his hand.
+^Madarame's pupil by chance => Sae sits across the table from him, a closed file at her elbow.
+@Keep it concise => Sae sits back, arms folded; the room fades to black.

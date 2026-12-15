@@ -1,0 +1,9 @@
+# E257_003 - Kaneshiro's Palace after Makoto's awakening: they know the way in now, but how out? Makoto - "the Fist of the Phantom
+# Star", Ryuji jokes - rides ahead and clears a path; Morgana turns into the van; Kaneshiro, left behind, will wait for them: no
+# escape in reality, no way past his security (in-engine, ~19 s of its own time; 12 lines; after E257_002). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^We know how to get in now => The bank's hall, guards sprawled on the floor: the thieves gather around Makoto, astride her glowing motorcycle.
+@I'm going on ahead, so follow me => She roars off down the hall, scattering the guards; the others run after her.
+^Get in => Morgana, a black van now, pulls up for the others.
+^So you'll stand against me, no matter what => Shadow Kaneshiro stands alone in the empty hall among his fallen guards.
+0:10.0 Pink sparks burst around Morgana.

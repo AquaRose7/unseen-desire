@@ -1,0 +1,6 @@
+# E712_091 - under the waterfront bridge: Masa holds Kaoru hostage, learns Kaoru is not Iwai's son by blood, and Tsuda turns up
+# against him; Hanged Man rank 9 (in-engine, ~28 s of its own time; 104 lines and choices; CORP012). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Masa and Kaoru are named by the game's labels. "^fragment => text" = said BEFORE that line, "@" after it.
+^Let Kaoru go => On a riverside walk under a great suspension bridge and an overpass, Iwai and [{player}|the boy] face Masa, a man in a leopard-print shirt. Beside him stands Kaoru, a boy in a dark school uniform and glasses.
+^You've really fucked up this time => Tsuda, in a dark suit and sunglasses, has walked up behind Masa, a gun in his hand.
+@this is where we say goodbye, Mune => Tsuda and Masa are gone; Iwai, Kaoru and [{player}|the boy] stand together by the railing.

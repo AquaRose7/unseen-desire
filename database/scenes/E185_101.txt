@@ -1,0 +1,7 @@
+# E185_101 - Mementos: Nakanohara's Shadow repents, the bud of a Treasure (in-engine, 21 s of its own time; 30 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). "Got Attachment Pearl." is the game's own banner; the choice is
+# the game's.
+^I'm sorry... Please forgive me => The Shadow kneels on the red-veined platform, head bowed, the four standing over him.
+@Before more people fall victim => He fades into blue light and is gone; a glowing orb floats where he knelt.
+@this will make a perfect reward => [{player}|The boy] reaches up and snatches the orb in a red streak of light.
+^There's somewhere I want to show you => Morgana trots off across the platform.

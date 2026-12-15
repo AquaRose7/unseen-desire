@@ -1,0 +1,4 @@
+# E267_002 - the attic at midnight after Kaneshiro's heart is stolen: Morgana wonders if he is human (in-engine, ~12 s of its
+# own time; 20 lines and choices; Magician rank 5; a calendar "if": sdl_kaneshiro_clear_midnight). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^That Kaneshiro truly was an evil stain => Night in the attic: [{player}|the boy] sits on the edge of his bed in a T-shirt; Morgana sits on the blanket beside him.

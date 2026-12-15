@@ -1,0 +1,3 @@
+# E308_101 - the SIU Director on the phone at his office window (in-engine, ~5 s of its own time; 5 lines; August). Recorded
+# 2026-10-21 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^the incident with Medjed => High in an office tower, the SIU Director stands at the tall window with his back to the room, a phone to his ear, the city spread out below.

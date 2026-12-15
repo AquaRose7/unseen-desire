@@ -1,0 +1,9 @@
+# E117_001 - Morgana's Persona (in-engine, voiced subtitles running by themselves, 29 s of its own time). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py; times = the scene's clock). Zorro is named in Morgana's own line (0:14.2).
+# He is "Sakamoto": the game's label for him until the rooftop, E124_001 (Haru, 2026-10-26).
+0:00.5 A knight bursts through a wooden door and swings at Sakamoto, who stumbles back and falls.
+0:05.6 Morgana leaps in front of him.
+0:09.5 [{player}|The boy], in his black coat again, steps up beside Morgana.
+0:11.5 Morgana tugs at his face as if pulling off a mask.
+0:15 Blue light erupts behind him: a huge, swaggering masked figure with a curled mustache and a rapier, its chest puffed out.
+0:24 Sakamoto gapes up at it from the floor as red light floods the hall.

@@ -1,0 +1,5 @@
+# E511_450 - the next morning on the way to school: Morgana - tell everyone what Lavenza said, meet after school; Sumire waits,
+# apologizes for what she tried to do; she's all mixed up and needs time alone to think (in-engine, ~9 s of its own time; 14
+# lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Um, uh... => By the vending machines, Sumire waits for him, and she looks different: her long red hair falls loose down her back, the big bow gone, and black glasses frame her eyes; a long black coat, a red scarf wrapped at her throat. She stands very still, her head a little bowed.
+0:00.6 A morning street by a station map: students in Shujin uniforms walk past, [{player}|the boy] among them.

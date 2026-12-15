@@ -1,0 +1,4 @@
+# E195_001 - before Madarame's museum: the crowd at the doors (in-engine, 8 s of its own time; 13 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice is the game's.
+0:00.6 Up close, the museum is a wall of glowing gold panels and blue-checkered windows, a huge blue triangle on its corner.
+^It's so extravagant => A long line of pale, faceless visitors files toward the entrance beside the four.

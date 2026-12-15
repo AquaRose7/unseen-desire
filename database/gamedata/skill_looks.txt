@@ -1,0 +1,211 @@
+# SKILL LOOKS: what a boss's own skill looks like, said after its banner ("Suguru Asmodeus Kamoshida used Gold Medal Spike.") under the
+# "Menu and animation descriptions" setting, like the All-Out finishes (Haru, 2026-11-29: "short lines for boss skills is good"; plan
+# database\plans\2026-11-29-battle-moments.md). <skill id><TAB><look>. Only a skill no party member has; a skill whose animation shows
+# nothing to tell has no line.
+# Written from the boss using every skill in turn in a real battle (battle_test_script.py ai + battle_live.py record:
+# database\screenshots\battle_live\0301_skills_record, the banners' times in 0301_skills_record.txt), and from a real fight played
+# through (0301_record_part1: Libido Boost, his heal while the trophy stands - at full health in the test he only swayed).
+
+# Kamoshida (unit 201, encounter 769)
+447	Kamoshida's long tongue lashes out and sweeps across the whole party.
+449	Kamoshida gulps down his glass of red wine, and a fiery red aura flares around him.
+450	Kamoshida reaches into the trophy, stuffs one of the little pale figures inside it into his mouth, and a pink glow heals him.
+451	Kamoshida stabs down at one of you with his golden knife.
+452	Kamoshida's tongue shoots out and slobbers all over one of you.
+453	Kamoshida leaps high into the dark and spikes a blazing volleyball down; it bursts in a blinding white flash over the whole party.
+454	Kamoshida hurls volleyball after volleyball at one of you.
+# his death (after "Kamoshida: defeated."), Royal's unit and the old one's: recorded with the crown still on (0347_record, 290 - 298 s) -
+# the crown is left out until a fight where it was stolen first is seen
+defeat:465	Kamoshida reels back on his throne, his tongue lolling, and slumps; the picture freezes in black and white.
+defeat:201	Kamoshida reels back on his throne, his tongue lolling, and slumps; the picture freezes in black and white.
+377	Kamoshida leaps into the dark, his red cape flying, and smashes a glowing volleyball down; it bursts in a pink blast over the whole party.
+
+# Madarame (units 206 - 210, Royal 468 - 472; his four copies 492 - 495), from his Royal fight recorded whole (battle_live\0348_record).
+# Every one of these is used by his units alone: every enemy script's AI_ACT_SKILL, and every play log ("Painter's Mouth used Bite").
+471	The mouth painting lunges forward, its huge grinning teeth snapping at one of you.
+457	Jagged blue ice crystals burst up around one of you.
+456	A blast of fire bursts over one of you.
+458	A bolt of lightning cracks down onto one of you.
+455	A whirlwind of green blades spins up around one of you.
+472	A destroyed painting appears in the air again, whole.
+473	Black paint splatters across the view and drenches one of you, leaving them a pitch-black silhouette.
+369	Blobs of black paint rain down, the view goes dark, and one of you is left coated in black paint.
+374	Madarame raises a hand, golden paint bursts around him, and four copies of him stand at his side in robes of blue, red, green and pale yellow.
+# Madara-Megido from a test of his AI (battle_test_script.py ai 0210: 0348_record, 25 - 33 s)
+665	Cracks of red light spread across the ground, then glowing violet orbs streak in and burst over the whole party.
+# his death (0348_record_strong, 429 - 441 s; Royal's unit and the old one's)
+defeat:472	A white flash, and his copies are gone; Madarame staggers, flakes of black ink peeling off his gold kimono, clutches his chest and collapses face down on the floor as the picture darkens.
+defeat:210	A white flash, and his copies are gone; Madarame staggers, flakes of black ink peeling off his gold kimono, clutches his chest and collapses face down on the floor as the picture darkens.
+
+# Kaneshiro (213 / Royal 474) and Piggytron (214 / 475), from his Royal fight recorded whole (battle_live\0349_record). Each used by these
+# units alone (every enemy script, every play log); his Zionga, Lullaby and Snap are not (other enemies or Personas have them)
+461	Piggytron's eyes flash with gunfire, and a burst of bullets sprays one of you.
+462	Hatches pop open on Piggytron's body, and missiles rain down in explosions over the whole party.
+464	Jets fire from Piggytron's feet, and it folds itself up into a giant spinning steel ball with a coin slot, Kaneshiro riding on top.
+465	The giant spinning steel ball rolls straight over the whole party.
+368	A flash of light, golden vault doors swing open, and his hired guards in black suits step out, one hiding behind a giant playing-card shield.
+49	Gold flashes burst around one of you, a giant golden piggy bank appears, and coins and banknotes explode everywhere.
+367	Gold flashes burst around one of you, a giant golden piggy bank appears, and coins and banknotes explode everywhere.
+
+# the Sphinx (215 / Royal 477; its second form 218 / 476 uses the same three), from Futaba's first fight (battle_live\034A_record)
+469	The sphinx soars out of sight, then plunges from the sky and crashes headfirst into the party.
+468	The sphinx beats its great white wings and soars straight up, out of reach.
+362	The sphinx folds its wings and dives headfirst at the party.
+# Okumura (Royal 484), from his Royal fight (battle_live\034D_record)
+474	The white capsules drop again and open, and a new squad of robot workers in blue uniforms with yellow trim steps out.
+# Okumura's later phases, from the phase test with Izanagi-no-Okami (battle_live\034D_phases_6)
+475	Okumura gestures from his throne, and a company appointment slip stamped with a red seal flashes up: one of his robots is ordered to blow itself up.
+476	A robot hurls itself at the party and explodes in a burst of fire.
+686	The Executive Director lunges and slams a heavy punch into one of you.
+654	The Executive Director straightens up as a column of blue light rises around it.
+676	The Executive Director flashes red, and the view drops into starry space: a tray of fries, drinks and a grinning burger rides a rainbow across the stars, bursts in a blinding flash, and a cyan blast strikes the whole party.
+# his death (the boss cutscene 999 of encounter 776, played by a test script: battle_live\0308_999)
+defeat:484	Okumura topples out of his throne in his black robot suit and lies sprawled on the floor as the picture darkens.
+defeat:221	Okumura topples out of his throne in his black robot suit and lies sprawled on the floor as the picture darkens.
+# Sae (228 - 229 / Royal 485 - 486), from her Royal fight (battle_live\034F_record) and a test script (030A_999)
+655	The floor spins into a giant roulette wheel, and a board above it lights up: Bet HP.
+477	The lights go dark, and a blast strikes the whole party.
+# her armored second form's own attacks, from the phase test (battle_liveF_phases_3)
+480	Sae swings up her huge gatling gun, and gunfire bursts across the party.
+481	Sae charges through the party, and a great blast of fire and smoke erupts among them.
+479	Sae raises a long, jagged blade and cuts down at one of you.
+defeat:486	Black flakes stream off Sae as she staggers, and the picture darkens.
+defeat:229	Black flakes stream off Sae as she staggers, and the picture darkens.
+# Akechi's first battle (unit 217) and its two Shadows (219, 220): his and their own skills, used in turn by a test of their AI
+# (night_skills.py: battle_live\030B_skills, the banners' times in 030B_skills.txt)
+675	Akechi's eyes flash, blue flames swirl up around him, and bolts of red light strike his two Shadows, which turn dark, their eyes glowing red.
+674	Streaks of red light whirl around the caster, who glows a dark red.
+# Akechi's second battle (unit 232), by the same test (030D_skills)
+673	Akechi's dark, striped Persona rears up in a storm of red and slashes down at one of you with a huge blade of red light.
+# Shido's golden lion (unit 233), by the same test (030E_skills)
+488	The golden lion rears up and rakes its claws through the air, and blazing golden slashes sweep across the whole party.
+490	The golden lion's claws glow violet, and it lunges, tearing violet slashes through the whole party.
+# Shido's Wings (unit 234) and Tomb (235): the phase test (phase_test.py; battle_live\030E_phases_wings, 030E_phases)
+492	The winged lion spreads its golden wings wide, violet light swells at its chest, and crackling violet beams blast down into the party.
+493	A cannon barrel pushes out of the pyramid's side and fires, and a fiery blast bursts on one of you.
+495	White light gathers at a cannon set in the pyramid's face.
+496	The view darkens, the pyramid's cannon swells with violet-white light, and a blinding beam blasts out over the whole party.
+# Shido's last battle (unit 236), by the same test (battle_live\0352_phases)
+239	Shido lunges in a streak of red, and a burst of red light strikes one of you.
+497	Shido drives a fist forward, and a white shockwave bursts over one of you.
+# his true form (unit 237 / Royal 488), from the phase test with Izanagi-no-Okami (battle_live2_phases_2)
+249	Shido leaps high, and a huge golden fist of light slams down on the whole party.
+# the Holy Grail (units 230, 238; 212 the Treasure of Mementos), by the same test of 238 in its second battle (0313_skills)
+611	White light gathers and swirls around the grail.
+683	Streaks of white light swirl down around the grail.
+638	The red lines above the grail flare, a white flash fills the view, and ribbons of golden light wrap the grail as it heals.
+608	A ring of light forms on the grail, and a blast of white light bursts over one of you.
+609	Thin violet beams of light shoot down from the grail across the party.
+610	A blade of white light sweeps low along the floor and slashes through the party.
+612	A cyan beam shoots out from the grail's carved face, and a huge sphere of white light bursts over the whole party.
+# Justine and Caroline in the Velvet Room (units 195, 196; Joker fights them alone), by the same test (0317_skills)
+726	Justine raises her clipboard, and a pillar of fire erupts beneath you, flooding the view red.
+727	An orb of blue light forms, frost sweeps in around it, and a burst of ice crystals erupts about you.
+724	Caroline leaps in and smashes her baton into you in a burst of white streaks.
+725	A streak of golden light shoots at you and bursts in a white flash.
+600	A violet glow rings the floor, and the twins dash in at you.
+# Cendrillon (unit 490), by the same test (0355_skills; its Drain takes from one of its own side, as its AI does)
+115	Cendrillon spreads her arms, and red ribbons of light lash out and draw a glowing red orb of power back into her.
+# Azathoth (unit 497), by the same test (0358_skills; the first runs, 0358_skills_crash*, ended the game after one skill: they
+# replaced Maruki's AI too, whose own turns set what the battle's script reads - with his AI left as the game has it, all four
+# played). Its strengthening goes to the golden figure or to one of the tentacles: the line names neither.
+255	Blue-green sparks flicker over the writhing tentacles, and a swirl of red light wraps the one it strengthens.
+256	Blue-green sparks flicker over the writhing tentacles, and a column of blue light ringed with glowing circles rises around the one it strengthens.
+257	Seeds of light burst from the golden figure and rain down over the party in a storm of blue and violet light.
+223	Blue sparks crackle and gather into glowing orbs, then a blinding beam of white and cyan light blasts through the whole party.
+# Adam Kadmon (units 498, 598), by the same test (0359_skills)
+229	Maruki's eyes flash, the golden giant spreads its arms, its chest rings glowing teal, and a blinding white light swallows the whole party.
+# its end (cutscene 999 of encounter 871, by a test script)
+defeat:598	Blinding white light bursts from the golden giant's chest; it arches back, and shards of light break away from it.
+# the god of control (unit 239), by the same test (0314_skills; the game ended itself right after this first one - the rest not seen)
+635	Red rays burst across the god's face, the sky darkens, and a crackle of red lightning plays over its crown.
+# its attacks, by a second test without the arms (0314_skills; summoning an arm ended the game: its own AI keeps state the event script reads)
+631	Pink and violet light streaks down from the god and bursts in a white flash over one of you.
+619	A golden glint flashes from the god, and a shaft of light strikes one of you.
+639	Crimson streaks sweep through a great dark ring, and the whole view burns white over the party.
+604	A dark orb opens on the god's chest and sends black rays across the sky; crimson light floods the view and everything burns white over the party.
+# its full Rays of Control, with all four arms standing (the phase test, 0314_phases)
+636	Red beams run from the tips of all four arms into a black orb over the god's face; it bursts in swirling red rings, and red and black flood the view over the whole party.
+# its arms woken and broken, from the phase test with the arms' AIs and with Izanagi-no-Okami (battle_live4_phases_3)
+617	Light bursts at both sides of the god, and its broken arms grow back.
+626	The gun arm swings up its golden gun, and streaks of magenta light curve down onto one of you as the view blurs.
+624	The gun arm raises its golden gun, a blinding golden flash floods the view, and a dark burst strikes one of you.
+685	The gun arm aims down at the party, and shots burst across all of you.
+627	The bell arm swings its golden bell, and rings of blue light ripple out over one of you.
+623	The sword arm swings its long blade down through one of you.
+684	The sword arm sweeps its blade across, sending a cutting gust of wind at one of you.
+628	The sky turns blood red, and red streaks lash out from the book onto one of you, filling them with rage.
+# Akechi's first battle (unit 217), his end (cutscene 999 of encounter 780, by a test script)
+defeat:217	Akechi drops to one knee, his glowing blade against the floor, and the picture goes dark.
+# Akechi's second battle (unit 232), his end (cutscene 999 of encounter 781, by a test script)
+defeat:232	Akechi crumples as black flakes burst from him, and the picture goes dark.
+# the Holy Grail's end in its second battle (unit 238; cutscene 999 of encounter 787, by a test script)
+defeat:238	Golden shards burst from the grail, and the picture freezes in black and white.
+# Cendrillon's end in its second phase (unit 490; cutscene 999 of encounter 854, by a test script)
+defeat:490	Cendrillon convulses in a storm of red streaks and lightning, and the picture freezes in black and white.
+# Lavenza's end (unit 464; cutscene 999 of encounter 830, by a test script)
+defeat:464	Lavenza sinks to the floor, her book fallen beside her, and the picture freezes in black and white.
+# Jose's end (unit 611; cutscene 999 of encounter 873, by a test script)
+defeat:611	Gold stars burst over Jose's little car, and the picture freezes in black and white.
+# the Mementos target of encounter 710 (unit 266; cutscene 999 of its folder, by a test script)
+defeat:266	The stooped figure sinks to its knees on the tracks.
+# Shadow Honjo (unit 286; cutscene 999 of encounter 721's folder, by a test script)
+defeat:286	The roped figure doubles over, its head sinking.
+# its death in Futaba's second fight (the boss cutscene 999 of encounter 774, played by a test script: battle_live\0306_999)
+defeat:476	The sphinx bursts apart in black ink, its face sinks away, and a cloud of dust rises against the pyramid's wall as the picture darkens.
+defeat:218	The sphinx bursts apart in black ink, its face sinks away, and a cloud of dust rises against the pyramid's wall as the picture darkens.
+# PERSONA SKILLS (Haru, 2026-11-30: "for each unique skill a one line description"; plan 2026-11-30-skill-looks-list.md): the signatures, every Severe / Colossal skill, the third-awakening skills - from Joker casting each in a real battle (skill_jobs.py, battle_live\0314_phases_*, skill_sheets.py). Said for whoever uses one, so each names no side: "the target", "its targets".
+705	Two blazing slashes of light cut across the target in a cross.
+707	A row of glowing red runes appears over the targets, red streaks slash through them, and a red flash bursts across them.
+713	Rings of light close on the targets, golden beams strike down through them, and they burst in blinding pink and white light.
+704	Green pillars of light rise around each ally inside swirling blue and white rings, with musical staffs and notes floating about them.
+714	Pink pillars of light rise around each ally inside swirling purple rings, with musical staffs and notes floating about them.
+706	Black tendrils snake toward the targets, the view flashes white, and a dark orb with a ghostly face opens on them and bursts into black tendrils.
+712	Shimmering ribbons of light coil around each ally, and rainbow pillars of light rise over them.
+708	Golden arrows of light streak down and burst in bright flashes on the targets.
+711	Huge wings of red light sweep across the targets, shedding black feathers, and a dark red ring bursts over them.
+709	Glowing pink threads swirl and tangle around the target, then a streak of light slashes through it.
+710	Flames burst over the targets, and a jagged tower of red fire and smoke erupts from the ground.
+715	A red circle flares on the ground beneath the targets, and the view lurches as they are struck in a burst of red.
+716	The view flashes red and turns to a starry night under a full moon, a ring of light shines above, and dark smoke billows around the targets.
+181	The view flashes white into a starry night sky, a star glints and falls, and a huge sphere of white light explodes over the targets.
+171	Blue curtains tied with pink bows open on a pink backdrop of hearts and sparkles, and teddy bears explode around the targets.
+161	Glowing golden columns of script rise around the targets, and the view floods white.
+216	A huge white streak of light slashes across the target.
+208	A flurry of punches bursts in golden flashes against the target.
+215	A wall of red light sweeps across the targets as they are slashed again and again.
+217	Purple streaks rake the target, and a dark purple scythe sweeps across it.
+180	A black shadow surges up beneath the target and splatters in dark red and black.
+279	A huge pink blade of light slashes through the target in a blinding flash.
+303	Golden-orange pillars of light and swirling sparks rise around each ally.
+212	A golden streak flashes in and bursts in a blaze of golden light on the target.
+237	The view darkens, and fiery orange slashes tear through the targets before the view flashes white.
+203	A giant golden fist punches into the target and bursts in a blinding golden flash.
+213	A rain of white blades of light strikes down on the target.
+176	A glowing blue-white orb swells on the target, and a flash of cyan light streaks across it.
+121	The view flashes white, and a ring of fire spreads along the ground under the targets, flames bursting up through them.
+177	The view goes dark with blue streaks of light, then a blinding blast of white and cyan light erupts over the targets.
+130	A glowing orb of ice gathers on the target and bursts into a spray of jagged ice shards.
+131	The view flashes white, and huge spikes of ice burst up beneath the targets.
+120	A column of fire bursts up from the target, and the view flashes red, then white.
+72	A blinding flash of pink and white light, then a purple dome of light swells over the targets and black shards burst from it.
+226	A golden bullet streaks in and bursts in a white flash on the target.
+140	Swirling white and yellow-green streaks of wind spiral around the target and burst in a bright gust.
+198	The view twists into a black-and-white spiral, and staring pink and green eyes swirl around the targets.
+197	Jagged pale blue shards of light burst on the target, and yellow streaks fly out.
+227	Golden streaks of gunfire rain down and burst in fiery flashes across the targets.
+150	A bolt of lightning crashes down on the target in a blinding white and violet flash.
+141	The view goes dark, and a huge whirlwind tears across the targets, lightning crackling inside it.
+231	White streaks of light slash across the targets from every side.
+151	The view goes dark, and lightning bursts over the targets in blinding white and violet flashes.
+290	A burning red flower of energy blooms around each ally, and rings of fire swirl about them as they flare red.
+291	Spiked green balls on chains swing across the targets, and a burst of white streaks slashes through them.
+294	A glowing blue flower of energy blooms around each ally, with ribbons of blue light and a ring of light swirling about them.
+293	Red, green and purple pillars of light rise around each ally, and white rings of light spin about them.
+292	A dark purple orb flashes on the targets.
+296	A glowing sphere of white light forms around each ally and settles into a shimmering rainbow bubble.
+295	Rainbow streaks and sparkles swirl around the allies, and rainbow pillars of light rise over them.
+214	Glowing blue vines and leaves curl up from a ring of light around each fallen ally, and blue butterflies flutter up as they rise.
+182	Three dark orbs open in the air, red and purple, and fire beams of pink light down onto the targets.
+297	A streak of light flies at the target, and dark red slashes tear across it.
+298	A white streak of light strikes the target, and a blue blade slashes through it in a flash of white light.

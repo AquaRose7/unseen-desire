@@ -1,0 +1,9 @@
+# E713_040 - Takemi's clinic: a father brings his sick daughter, misdiagnosed at a university hospital; Takemi gives in,
+# examines her, sends him for supplies and treats her; on learning the girl was Oyamada's patient she treats her for free
+# (in-engine, ~43 s of its own time; 71 lines and choices; CORP013, Death rank 4). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^...So, why come here => The clinic's waiting room, red vinyl benches along the wall. A girl in pink sits huddled on a bench; her father, in a dark jacket, faces Takemi, in her white coat; [{player}|the boy] stands by the door.
+^Is your vision blurry => Takemi crouches before the girl on the bench, examining her.
+@Hmmm... => Takemi stands up from the girl, a clipboard in hand.
+^Th-Thank you so much => The exam room: the girl sits on the stool by the desk; Takemi sits beside her, her father and [{player}|the boy] standing by.
+@Okay, good work today => A gray picture of people walking.

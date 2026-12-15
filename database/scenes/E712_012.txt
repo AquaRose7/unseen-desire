@@ -1,0 +1,9 @@
+# E712_012 - the airsoft shop's back room: he asks Iwai for real-looking guns and becomes his errand boy; the Hanged Man Confidant
+# begins, then the interrogation (in-engine, ~36 s of its own time; 44 lines and choices; CORP012). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+# Cue times: the scene's own clock.
+^Who the hell are you => A cluttered back room of shelves and boxes, a ladder to one side: Iwai sits on a crate in his gray cap; [{player}|the boy] stands by the ladder.
+^...Wait a sec. => Iwai gets up and stands facing him.
+0:17.5 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^It seems you had model guns => Sae, in a black suit, sits across the table from him.
+^When I don't got any business goin' on => Back in the shop's back room, Iwai stands before him.

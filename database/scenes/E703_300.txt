@@ -1,0 +1,4 @@
+# E703_300 - outside Leblanc, Haru says goodbye after a hangout (in-engine, ~5 s of its own time; 7 lines and a choice; CORP003:
+# her parting scene when the next rank is not ready yet). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line.
+^Thank you for having me. Your feedback => Outside Leblanc's door under its red awning, among the potted plants, Haru stands facing [{player}|the boy].

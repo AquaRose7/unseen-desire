@@ -1,0 +1,8 @@
+# E751_070 - Christmas Eve on the third-semester path with Ohya, part 1 of 3 (then E751_073, E751_075): she'll treat him to
+# anything - fancy restaurants, takeout - and is thrown when what he wants is to hold her hand; more embarrassing than she expected
+# (in-engine, ~11 s of its own time; 13 lines and two choices; December 24 evening with Ohya as his lover; RE_FINDINGS §94c).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Phew, so cold => Christmas Eve night in Shibuya: Ohya, sunglasses pushed up on her head, meets [{player}|the boy], in a leather jacket, on the station square.
+^Ooh, I know => The square fills with the Christmas Eve crowd around them.
+@Okay, here => She holds out her hand to him.
+@Well, let's go. => A gray picture of people walking.

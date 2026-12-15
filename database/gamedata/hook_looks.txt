@@ -1,0 +1,32 @@
+# The SPECIAL grappling hooks (Describe\HookLookText, Describe\SpecialHooks): those the game plays its own cinematic for - FIELD\FTD\
+# FLDWIREANIMDATA.FTD, each hook's anchor in its field's FBN block 25 (the hook's id at + 0x06; 0 = a normal hook, never described), keyed
+# here on the field and the anchor's id (block 25 + 0x28): the zone Joker stands in names it (block 26 + 0x08; live: Native\HookZones).
+# Written 2026-11-28 night from the game's OWN shots, captured live (database\tools\field_moments\hook_live.py, a picture every 0.85 s:
+# database\screenshots\hooks_live\<id>_sheet.jpg). Haru: "the grappling hook descriptions don't sound as a description at all", and of
+# Kamoshida's roof "he goes in the air with the moon behind". No outfit is named (the player's costume varies), no hazard (CLAUDE.md).
+# NOT SEEN LIVE (written from the offline drawing and the area's place description; RE_FINDINGS §145): 201 (offered behind the gallery
+# wall, shown 0xE1, V did nothing), 902 (fixed camera, never offered), 1001 / 1003 (no zone in this state), 1002 (no zone in the FBN),
+# 1004 / 1005 (a field jump into Mementos crashes the game). 101 is no player's hook: a story scene fires it (151_5, D01_04_e160_086).
+# The PROLOGUE (F150) says "Joker": the hero's name is signed only in the interrogation after it, and the prologue's own text calls
+# him Joker (Haru, 2026-11-29: "the prologue doesn't show the names").
+# id	field	anchor id	text
+102	F151_006	FA6F	{player} fires at a tall flagpole flying a red pennant and is yanked off the roof, a small dark figure swinging across the face of an enormous full moon in a crimson sky. He sails past black spiked rings around a tower and lands crouched on a stone walkway beside the red-brick tower.
+201	F153_002	FA0B	{player} fires his hook high over the gallery wall hung with gold-framed portraits and flies headfirst across, tucks into a somersault and lands crouched on the far side.
+202	F153_009	FA5C	{player} fires from a high steel girder among dark blue trusses and spotlights and swings out over the treasure hall, above a long gallery of hanging golden scrolls brushed with black calligraphy, and lands crouched before a gilded alcove behind a gold-framed doorway.
+203	F153_009	FA5F	{player} fires from the girders and swings back across the treasure hall the other way, over the gallery of golden calligraphy scrolls, and lands crouched below a huge banner of black calligraphy above a row of yellow, blue and green benches.
+301	F154_011	FA2A	{player} fires and rises through a green-lit shaft of glass and steel, office floors stacked behind the glass, sailing over a sunken pit heaped with shredded money. He tucks into a somersault and lands crouched on a ledge printed like a giant banknote, beside a doorway in a wall of bundled cash.
+401	F155_007	FA5B	{player} flings his arm up between towering walls of reddish carved stone and is yanked up out of the narrow corridor; the view follows him over the top of the wall and down the far side, where he lands in a crouch on the sandstone floor, a splash of red ink at his feet.
+402	F155_007	FA5C	{player} flings his arm out and the line drags him low along the corridor, the view looking down on him as he skims past the carved stone wall in a blur, then drops onto the long sandstone floor in a wide-armed crouch.
+403	F155_009	FA2B	{player} fires at a giant upright sarcophagus floating in the vault and is yanked up past a stone pillar. He kicks off a tilted stone block, fires again and the hook strikes the sarcophagus in a burst of sparks, then he swings across the streaming green code and lands crouched on a sandstone ledge among clay jars.
+501	F156_004	FA0B	Under the vast dome, its lattice of triangles lit red at every joint, {player} hooks a hovering ring-shaped drone and is hauled up to it, then flung across the dome past stacks of white cargo containers and saucer-shaped platforms, landing crouched on a round pad striped yellow and black.
+502	F156_010	FA06	{player} hooks a hovering drone at the top of a tall shaft of steel scaffolding and glowing blue panels and rides it up past huge pop-art banners of a cartoon burger shouting "Bang!", then drops onto an orange-paneled ledge and lands crouched.
+601	F150_003	FA02	Joker fires up into the dark from among the wire cages and is pulled up through a black shaft crossed by spotlight beams, landing crouched on a steel grate walkway high above.
+701	F159_011	FA13	{player} leaps off the side deck past the great hull and its rows of lit portholes, out over open sky streaked violet and pink with cloud, then curves back in and lands on his feet on a higher deck behind violet glass railings.
+702	F159_020	FA48	Under a gilded ceiling of swirling curves studded with lights, violet skylights and palm trees below, {player} swings across the atrium past a towering golden statue of a man, over a balcony rail, and lands on a red-carpeted gallery, sliding to a stop with one arm out.
+901	F161_010	FA0D	{player} fires and is pulled onto a huge twisted ridge of red sinew, among walls of glowing red window grids and white crystal shards, then slides down it on his side, pink sparks spraying, a long way down before he drops off its end into the dark.
+902	F160_006	FA01	{player} fires up into the crimson opening high in the shrine's dark stone walls, small barred red windows all around, is pulled up and flips over, then plunges feet first a very long way down.
+1001	F162_003	FA20	{player} fires his hook and flies headfirst over the white roofs, tucks into a flip and lands crouched a little lower down.
+1003	F162_003	FA19	{player} fires his hook and flies headfirst over the white roofs, tucks into a flip and lands crouched a little lower down.
+1002	F162_005	FA00	{player} fires his hook straight up over the dark garden's islands of tangled roots, is carried high above the lawns and lands crouched, then runs forward low.
+1004	F192_062	FA00	{player} fires his hook and flies across the gap, then drops feet first and lands crouched far below.
+1005	F192_062	FA01	{player} fires his hook and flies across the gap, then drops feet first and lands crouched far below.

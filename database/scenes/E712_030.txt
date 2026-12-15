@@ -1,0 +1,7 @@
+# E712_030 - Untouchable, the airsoft shop: Iwai tells him he was once yakuza in the Hashiba clan, and Tsuda his sworn brother;
+# then a boy in a school uniform comes in, Kaoru, whom Iwai sends home to study: his son (in-engine, ~19 s of its own time; 48
+# lines and choices; CORP012, Hanged Man rank 3). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Hurry up and learn this stuff, kid => The dim airsoft shop, racks of boxed guns and glass cases: Iwai, in his gray cap, stands at the counter; [{player}|the boy] stands behind it among the shelves.
+^H-Hello... => By the door stands a boy in a dark school uniform, with short black hair.
+@I guess I'll be going then => The boy leaves.

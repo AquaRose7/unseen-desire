@@ -1,0 +1,4 @@
+# E200_301 - the museum: a door behind a wall of lasers (in-engine, 20 s of its own time; 14 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+^Whoa! The hell => A great door studded with gold discs on red, a fence of red lasers rippling before it; the four stand at their edge, a sign beside them.
+^Guys, let's head back => The four turn away from the door.

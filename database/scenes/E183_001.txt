@@ -1,0 +1,8 @@
+# E183_001 - the hotel buffet: the Phantom Thieves form, a name for the group (in-engine, 48 s of its own time; 70 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py; recorded in two parts around the name screen). The group's name
+# screen and its line are read by the mod's NameEntry / DialogueReader; the choices are the game's.
+^What took you so long => Back at their table, Ann sits alone, scowling; Ryuji and [{player}|the boy] walk up.
+^I wonder if we're out of place => [{player}|The boy] and Ryuji sit down; the table is stacked with empty plates.
+@actually pretty fitting => Ann leans back on the sofa, laughing.
+@you decide for us => Ann and Ryuji turn to [{player}|the boy].
+^official formation of the Phantom Thieves => Morgana pokes his head up from the bag on the seat.

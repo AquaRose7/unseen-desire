@@ -1,0 +1,5 @@
+# E815_221 - Inokashira Park with Kasumi, the first visit: a rowboat on the pond; the view from the water is as amazing as she
+# imagined, and having watched him row, she asks to row them back - her first time (in-engine, ~7 s of its own time; 9 lines and
+# a choice; a Confidant hangout spot, CORP022). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so
+# they are not described. "^fragment => text" = said BEFORE that line.
+^it's just like I imagined... The view from a boat => Inokashira Park: out on the pond in a red rowboat, wooded banks all around, another couple's boat behind them; Kasumi sits facing [{player}|the boy], who holds the oars.

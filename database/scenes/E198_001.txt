@@ -1,0 +1,8 @@
+# E198_001 - Yusuke's studio: the truth half-admitted, his condition (in-engine, 35 s of its own time; 76 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+@It's no good => Yusuke sets down his brush and slumps at the easel.
+^Oh hell no => Ryuji jumps up from his chair.
+@How many hours do you think you made us wait => A question mark pops up over Yusuke at his easel.
+@Don't ever come here again => Yusuke stands, glaring; Ryuji steps toward him.
+@I'm reporting you to the police => Yusuke takes out his phone.
+^Is she done being a model => Morgana has wandered back in at their feet; Yusuke looks over from his easel.

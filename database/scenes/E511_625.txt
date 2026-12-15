@@ -1,0 +1,24 @@
+# E511_625 - the end of the fistfight: Maruki, sobbing, takes the last blow; he's done, he gets it now - thanks to the boy; the
+# glass gives way and he falls - the boy catches his hand; "let go" - they're going back together; Maruki was always afraid
+# they wouldn't wish for the same reality; "So bright..." (in-engine with pre-rendered shots, ~141 s of its own time; 15 lines,
+# voiced, and a choice). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:04.5 On a floating shard of glass, Maruki, in his white coat, stands sobbing; Joker faces him.
+0:13.0 Close on Maruki, bruised, his head lowered; then he stands hunched on the glass.
+0:20.9 Maruki drops to one knee.
+0:22.4 He looks up, his glasses askew, his face bruised.
+0:27.1 Out on the glass, Maruki lies spread-eagled; Joker sprawls beside him.
+0:34.0 Maruki's white-gloved hand reaches up toward the stars.
+0:43.1 Maruki lies on his back on the glass, Joker standing over him.
+0:48.1 Close on Maruki lying on the glass, a faint smile on his bruised face.
+0:51.5 The glass beneath them cracks and shatters.
+0:56.4 Maruki, arms flung wide, amid shards of blue glass.
+1:01.5 Shards scatter into the dark sky.
+1:08.0 Close on Maruki's bruised face, eyes closed.
+1:11.2 Maruki slides over the edge; Joker grabs his hand, hanging on from above.
+1:31.0 Maruki dangles over the void, looking up at him.
+1:55.5 Shards of glass burst apart around them.
+2:01.6 Joker's red-gloved hand grips Maruki's tight.
+2:04.8 Close on Joker's face, looking down.
+2:10.0 A streak of light shoots across the starry dark.
+2:12.5 A white glow spreads around them as Joker pulls.
+2:19.1 Everything fades to white.

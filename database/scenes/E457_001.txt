@@ -1,0 +1,6 @@
+# E457_001 - the real city, merged with Mementos: office workers and passersby finally panic; the thieves: they took long enough
+# to notice - the whole city has stopped working; Morgana: head to the temple (in-engine, ~9 s of its own time; 10 lines;
+# December 24). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What was that => Office workers and passersby stand among them, looking around.
+@going on here => The thieves stand together on a broken ledge above the crowd.
+0:00.6 The city under a red sky: twisted red iron girders and huge screens full of static.

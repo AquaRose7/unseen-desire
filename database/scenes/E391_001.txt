@@ -1,0 +1,7 @@
+# E391_001 - the corridor outside the interrogation room: Akechi arrives; Sae shows him the phone, and leaves (in-engine, ~32 s of its own
+# time; 30 lines; November 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:01.4 In the gray basement corridor, Sae, leaving the room, stops short; Akechi, in his gray-green school blazer, walks toward her.
+^Akechi-kun... Does this phone look => Sae holds out a phone toward him.
+@Good luck in there => Sae walks away down the corridor; Akechi turns, smiling.
+@Foolish woman => An elevator's doors slide open on Akechi, lit from behind; he steps out and strides down the corridor.

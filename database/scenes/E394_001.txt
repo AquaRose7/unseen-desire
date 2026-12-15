@@ -1,0 +1,6 @@
+# E394_001 - Akechi calls Shido from the basement by the elevator; Shido at his office desk (in-engine, ~7 s of its own time; 18 lines;
+# November 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it.
+0:01.0 By the basement elevator, Akechi stands with his phone at his ear.
+@my job is complete => In a dim office high over the city at sunset, Shido sits at a curved desk, a phone to his ear.
+^Things will become quite busy => Back by the elevator, Akechi leans against the wall, smiling, the phone at his ear.

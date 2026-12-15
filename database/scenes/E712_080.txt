@@ -1,0 +1,6 @@
+# E712_080 - a back alley in Shibuya: Tsuda, Iwai's old yakuza brother, threatens him into making a gun (in-engine, ~18 s of its
+# own time; 52 lines and choices; CORP012, the Hanged Man Mementos request). Recorded 2026-10-22 night (frida\scene_capture.py).
+# Tsuda is named by the game's label. "^fragment => text" = said BEFORE that line, "@" after it.
+^So, you know everything => Against a wall of graffiti, a big "PEACE" in yellow and orange: a man in a dark pinstriped suit faces Iwai in his gray cap; [{player}|the boy] stands to the side.
+^You're not the one who gets to make the decisions => Tsuda thrusts a finger at Iwai.
+@Don't make me tell you again => Tsuda walks off; Iwai stands with his arms folded beside [{player}|the boy].

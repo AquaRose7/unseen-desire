@@ -1,0 +1,15 @@
+# E726_200 - the third semester: Akechi and the boy at the Kichijoji jazz club (CORP008, the third semester's Justice scene).
+# Played out of order it STALLED at 1.2 s (2026-10-22 night). Recorded whole 2026-12-04 in a game jumped to January 24 (F9
+# "confidant 35 10|bit 3186|bit 164|date 1 24 3"; E726_200_jan - a first run lost its pictures to a window over the game):
+# his Personas merge into a new one. Its Personas are described, not named. Cue times: the scene's own clock.
+0:00.6 The dim jazz club, a grand piano by the stage: Akechi, in a winter coat, sits at a round table across from [{player}|the boy], a green drink and a red one between them, his white briefcase on the next chair.
+0:03.7 A gray memory: the thieves in their costumes stand together in a dark hall, seen from behind.
+0:05.4 Back at the table in the jazz club.
+0:14.3 A blue glow rises at Akechi's chest.
+0:16.2 Close on Akechi, light streaming past him.
+0:17.8 In a blue void scattered with black, card-like shapes, a Persona striped black and white, trailing red, spins upward amid sparks.
+0:23.1 It faces a gold-and-white Persona; the two fly apart.
+0:26.4 Blue light swirls together and flashes white.
+0:29.5 A new Persona stands in the blue light: a dark armored archer, a red eye glowing in its helmet, a white cape behind it.
+0:33.5 It draws its huge bow.
+0:36.8 The light fades: back at the table, Akechi sits across from [{player}|the boy].

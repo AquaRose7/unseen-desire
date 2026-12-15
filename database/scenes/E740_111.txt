@@ -1,0 +1,5 @@
+# E740_111 - a day off in the park with Ann, Ryuji and Morgana: Morgana loves the fresh air out of the bag; city or nature? Ann wants
+# a trip - the school trip abroad needs passports - and what about Morgana? He basks in the sun (in-engine, ~6 s of its own time;
+# 19 lines and a choice; a friends' day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described.
+# "^fragment => text" = said BEFORE that line.
+^This is heaven => A wooded park path in soft light, a low log fence along it: Ann, Ryuji and [{player}|the boy] stand together, Morgana out on the grass.

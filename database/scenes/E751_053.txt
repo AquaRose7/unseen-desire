@@ -1,0 +1,9 @@
+# E751_053 - Christmas Eve on the third-semester path with Takemi, part 2 of 3: every restaurant booked; she doesn't get her hopes
+# up for a cake, but a clerk offers the one whose order was canceled - "We'll get to enjoy it soon. Just the two of us." (in-engine,
+# ~14 s of its own time; 18 lines and two choices; after E751_050). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^Christmas Eve really clogs this place up => A busy shopping street at night: Takemi and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@Let's go look for one => They head off together through the crowd.
+^I wouldn't get your hopes up => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Takemi and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@We'll get to enjoy it soon. Just the two of u => A gray picture of a crowded train car.

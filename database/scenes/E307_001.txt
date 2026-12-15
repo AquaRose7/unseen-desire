@@ -1,0 +1,8 @@
+# E307_001 - Leblanc on the anniversary of Futaba's mother's death: Sojiro talks; Futaba walks in on her own (in-engine, ~40 s
+# of its own time; 48 lines and a choice; August 21 morning, a calendar "if": bit 7544, Futaba's heart already changed).
+# Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Isn't today our deadline for dealing with Medjed => [{player}|The boy] comes down into Leblanc in a white shirt and jeans, the bag with Morgana on his shoulder; Sojiro works behind the counter.
+@Here, I've got a cup for you too => He sits at the counter; Sojiro sets a cup of coffee before him and stands across from him with his own.
+^Futaba...!? => Futaba stands behind them by the stools: long orange hair down her back, red headphones on, a black sleeveless top and baggy gray cargo pants. [{player}|The boy] and Morgana jolt.
+@Let's take care of it now => A gray picture of people walking.
+0:27.0 Futaba sits down at the counter beside him.

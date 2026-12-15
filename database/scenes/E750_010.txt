@@ -1,0 +1,12 @@
+# E750_010 - Valentine's punishment, the one-visitor version: a girl he stood up comes to Leblanc (in-engine, ~51 s of its own
+# time; 23-31 lines and a choice; February 15, a calendar "if"). Recorded 2026-10-22 night with no lover set (no visitor drawn)
+# and again 2026-10-24 with two lovers set by F9 (Makoto, Ann: Ann came, chocolate in hand, and called him the scum of the earth).
+# The cues name no girl: who comes depends on whom he stood up. "^fragment => text" = said BEFORE that line.
+^Outside the store, is that => Sojiro, in a white shirt, stands by the door, staring out.
+@Excuse me... => Startle marks flash over [{player}|the boy] and Sojiro; then the girl he stood up comes in, a box of chocolate in her hands.
+^Hey kid, say something => [{player}|The boy] stands facing her; Sojiro hovers by the booths.
+0:00.6 In Leblanc, [{player}|the boy] sits on a stool at the counter, Morgana on the next stool.
+0:26.5 Startle marks flash over the girl in the booth.
+0:31.2 [{player}|The boy] lies face down on Leblanc's floor, his phone beside his hand.
+0:41.2 Sojiro walks in and stands over him.
+0:46.0 Sojiro leans over and sets something on the table.

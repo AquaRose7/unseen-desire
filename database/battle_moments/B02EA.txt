@@ -1,0 +1,6 @@
+# B02EA - a Mementos target (encounter 746): event script 0x2EA. Its cutscene numbers are set at run time: played from its cutscene folder
+# (folder_list.py) in the real battle (battle_live\02EA_<n>) and matched to its line through the script (scene_map.py: 100 at the start).
+# Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02EA_BTLSTART
+^The girls you've got with you are pretty fine, too => In a red-lit tunnel, a tall winged figure in white robes trimmed with gold looms over the party.

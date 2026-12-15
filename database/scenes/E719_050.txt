@@ -1,0 +1,8 @@
+# E719_050 - Shibuya, by the old green train car: a TV crew films Yoshida hoping for the old No-Good Tora and gets a sincere
+# speech; he tells why he once wanted power; then Benzo, Kuramoto's grandson, says his ailing grandfather has been speaking of
+# Yoshida (in-engine, ~23 s of its own time; 46 lines and choices; CORP019, Sun rank 5). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Acting not in self-interest => Shibuya Station Square, by the old green train car: Yoshida, in his green sash, speaks from his crate before a green banner; [{player}|the boy] holds his sign beside him.
+^...Okay, all cued up => A TV crew, a director and a cameraman with a shoulder camera, has set up before the crate.
+^It seems like they only wanted to get some footage => The crew gone, Yoshida and [{player}|the boy] stand together by the train car.
+^You've given some good speeches => A young man in glasses and a fine dark suit has walked up to them.

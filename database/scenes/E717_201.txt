@@ -1,0 +1,5 @@
+# E717_201 - the Kanda church, a quiz: Hifumi asks the shogi term for an error of carelessness; a wrong answer and she sends him
+# away, putting the Star Confidant in Doubt (in-engine, ~5 s of its own time; 11 lines and a choice; CORP017, a visit that tests
+# her trust; the game marks the recorded answer wrong even as she names it). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^...You don't seem focused again today => The Kanda church: Hifumi sits in a pew by the stained glass, her shogi board beside her; [{player}|the boy] stands in the aisle before her.

@@ -1,0 +1,9 @@
+# tools\painting_names.py: a painting's walk-in triggers by the painting they stand in (the game's procedure names): stem hit painting x y z
+F153_007_00 0 Desert 591 1440 -874
+F153_007_00 1 Clouds 488 379 -1203
+F153_007_00 2 Clouds 460 128 205
+F153_007_00 3 Clouds 1044 243 -450
+F153_007_00 4 Rock 281 378 482
+F153_007_00 5 Rock 1471 937 1097
+F153_007_00 7 Autumn 502 1995 523
+F153_007_00 14 Ship 490 2756 -508

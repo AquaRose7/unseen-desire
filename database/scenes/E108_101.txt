@@ -1,0 +1,4 @@
+# E108_101 - Shujin's entrance hall on the way out (in-engine, 335 frames = 11.2 s of its own time; 7 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+^giving you the cold shoulder => In Shujin's entrance hall, students whisper as they pass; Sojiro scratches his head beside [{player}|the boy].
+0:10.2 Sojiro heads for the exit.

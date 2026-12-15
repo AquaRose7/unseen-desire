@@ -1,0 +1,7 @@
+# E118_001 - the way out: a ventilation shaft (in-engine, 32 s of its own time; 29 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py).
+# He is "Sakamoto": the game's label for him until the rooftop, E124_001 (Haru, 2026-10-26).
+^It's not openin' => Sakamoto yanks at a big door on a checkered floor; it won't budge.
+@H-Hey, wait up => Morgana leads them into a dark storeroom lined with shelves and red banners.
+@And a one, and a => Sakamoto kicks at a grate high in the wall, and it clangs loose, sending him tumbling.
+0:25.5 Sakamoto climbs up through the vent; [{player}|the boy] follows, and Morgana is left on the checkered floor.

@@ -1,0 +1,5 @@
+# E221_002 - the classroom at lunch: rumors, and the social studies trip (in-engine, 14 s of its own time; 20 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+^Did you see Madarame's press conference => In a classroom at lunch, two boys chat at their desks; at the back, Ryuji stands by [{player}|the boy]'s desk.
+^Have you found our next big target => Ann walks over to them.
+@I'm gonna head back => Ryuji heads out of the classroom.

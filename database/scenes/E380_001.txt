@@ -1,0 +1,10 @@
+# E380_001 - Sae's Palace, the Member's Floor: Shadow Sae's challenge, win your way up; Makoto on why her sister changed (in-engine,
+# ~40 s of its own time; 41 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 A blaze of casino lights: a giant roulette wheel turning in a ceiling of white light, playing cards drifting down, rows of glowing slot machines.
+0:06.5 The team steps out of the elevator under a sign reading "Member's Floor", onto a red checkered carpet strewn with cards.
+^Sis! => Among the slot machines, Shadow Sae stands surrounded by her guards in dark suits.
+@I'll be waiting => She walks away; cards drift down on the team.
+^I've never done anything like this => Panther peers at a row of slot machines.
+0:19.4 Startle marks flash over the team.
+0:24.1 Before a lit elevator, the team gathers.

@@ -1,0 +1,25 @@
+ConfigCategoryMenu appeared, work=0x5ef88780
+samples=181166 over 5.0s
+
+=== derived probes (timeline) ===
+        1 ms  {'tab.cursor': 0}
+
+=== state-like fields: <= 8 changes, all values < 0x10000 ===
+  +0x0184: 1 -(2461ms)-> 2 -(2461ms)-> 1 -(3834ms)-> 2 -(3834ms)-> 1
+  +0x01A4: 1 -(22ms)-> 3 -(22ms)-> 1 -(69ms)-> 3
+  +0x01F8: 0 -(30ms)-> 1 -(38ms)-> 2
+  +0x032C: 0 -(30ms)-> 1
+  +0x0334: 0 -(30ms)-> 1
+  +0x0338: 0 -(30ms)-> 1
+  +0x033C: 0 -(30ms)-> 2 -(1060ms)-> 3 -(1060ms)-> 2 -(1970ms)-> 3 -(1970ms)-> 2 -(2002ms)-> 3 -(2002ms)-> 2
+  +0x035C: 0 -(30ms)-> 7
+  +0x0360: 0 -(30ms)-> 1
+  +0x039C: 0 -(30ms)-> 1
+  +0x03AC: 0 -(30ms)-> 101
+  +0x03C0: 1659 -(30ms)-> 32
+  +0x03EC: 11 -(30ms)-> 0
+  +0x03F4: 1 -(30ms)-> 0 -(38ms)-> 1
+  +0x03FC: 18 -(30ms)-> 0 -(38ms)-> 1
+
+(0 busy/animating fields omitted)
+last change overall at 3834 ms

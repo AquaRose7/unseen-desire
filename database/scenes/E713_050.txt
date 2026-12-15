@@ -1,0 +1,6 @@
+# E713_050 - Takemi's clinic: the girl's father keeps coming back; Takemi tells the story of her medical error, the drug for
+# Crawford-Ende's disease that Oyamada rushed onto a girl named Miwa and blamed on her (in-engine, ~24 s of its own time; 48
+# lines and choices; CORP013, Death rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^...Okay, that's all for today => The exam room: [{player}|the boy] sits on the stool by the desk under the lit X-rays; Takemi, in her white coat, sits beside him with her legs crossed.
+^Hello. Doctor Takemi's Clinic => The phone rings; Takemi answers it.

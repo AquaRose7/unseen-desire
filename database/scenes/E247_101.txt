@@ -1,0 +1,4 @@
+# E247_101 - the attic: Ohya's warning message about Kaneshiro (in-engine, ~7 s of its own time; a phone chat; June 19, night).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I have a new message from Ohya => In the attic, [{player}|the boy] takes out his phone by the bed, then sits down beside Morgana to read.
+0:00.6 In the attic, [{player}|the boy] walks across the floor.

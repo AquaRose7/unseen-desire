@@ -1,0 +1,7 @@
+# E453_105 - the prison of the depths: Joker finds Futaba crouched in a cell; she refuses to run away, and her thief outfit returns
+# (in-engine, ~33 s of its own time; 41 lines and choices; FHIT_160_010, freeing the team). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.7 Through the bars of a blue-lit cell, Futaba crouches in her green fur-collared jacket and headphones; Joker stands outside.
+0:18.6 Futaba stands up in her cell, a fist raised.
+0:22.6 A blaze of white light; she stands in her black bodysuit traced with green, goggles over her eyes.
+0:25.9 The bars fade; Oracle walks out to face Joker.

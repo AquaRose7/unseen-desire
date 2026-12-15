@@ -1,0 +1,5 @@
+# E114_001 - Arsène (in-engine, 395 frames = 13.2 s of its own time; 10 lines). Written 2026-10-19 from the scene's own frames
+# (frida\scene_capture.py). Arsène names himself in his first line; the monsters stay unnamed (the battle names them).
+^pillager of twilight => Wreathed in blue flames, a towering figure with black wings, a crimson coat and a grinning red mask spreads its arms.
+^What the => [{player}|The boy] now wears a long black coat, red gloves and a white mask.
+@Start by killing that one => Two knights twist and swell into pumpkin-headed monsters swinging lanterns.

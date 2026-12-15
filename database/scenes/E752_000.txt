@@ -1,0 +1,11 @@
+# E752_000 - Valentine's Day on the third-semester path with Makoto, at Leblanc: Sojiro leaves them the store; welcome home - she was scared out of her mind when he vanished and then turned himself in; he must stop shouldering everything alone; her chocolate, not homemade; back in the real world; law school and the police commissioner dream; he leaves next month - will he miss her? Once a thief to help the suffering, now she wants one special someone happy, as herself (in-engine, ~52 s of its own time; 40 lines and choices;
+# February 14 evening with Makoto as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Sorry to barge in like this => Makoto comes in through the front door.
+@Sorry to barge in like this => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^He was quite considerate => Makoto and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@can I sit next to you => Makoto sits down beside him on the booth seat.
+^Someone very special. => She leans her head on his shoulder.

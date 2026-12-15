@@ -1,0 +1,7 @@
+# E319_101 - the hotel lobby, the next day: Makoto worn out, and Yusuke turns up in Hawaii (in-engine, ~22 s of its own time;
+# 39 lines with a choice; September 9). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 In the busy hotel lobby, Ryuji in his red T-shirt and Ann, a blue sweater tied around her waist, stand facing [{player}|the boy].
+^I guess it's the same no matter where => Makoto walks up to join them.
+^Wait, what the hell => Yusuke, in a purple shirt, is standing right beside Ryuji.
+@Man, our group's totally the same even outta => A gray picture of people walking.

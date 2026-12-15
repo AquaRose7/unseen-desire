@@ -1,0 +1,4 @@
+# E715_300 - outside Crossroads: Lala Escargot sends him home before Ohya comes looking (in-engine, ~8 s of its own time; 12 lines
+# and a choice; CORP015: the Devil parting scene when the next rank is not ready yet). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^you be careful on your way home => On the street outside Bar Crossroads, its pink sign above, bicycles parked along the shops, Lala Escargot stands facing [{player}|the boy].

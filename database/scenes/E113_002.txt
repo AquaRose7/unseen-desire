@@ -1,0 +1,21 @@
+# E113_002 - the dungeon: the king's sword, the voice, the awakening's start (in-engine, 4,242 frames = 141 s of its own time;
+# voiced subtitles that run by themselves, two choices). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py;
+# times = the scene's clock). The king stays "the king" (his label is "Kamoshida...?"); the blond boy is "Sakamoto" by now.
+# "It might have been..." (the voice's "mistake" question, local 2 = 1) holds the close-up on his face 6 s longer (frames 2096 -
+# 2274: "No need for mere words"), recorded 2026-12-03 (E113_002_b2); the 1:08.6 line covers both answers.
+0:03.0 Sakamoto lies bruised on the stone floor at the king's feet.
+0:08 Knights with pale green masks flank the king; [{player}|the boy] watches from the back of the cell.
+0:17.5 The king glares down at [{player}|the boy], his eyes glowing yellow.
+0:22.2 Close on [{player}|the boy]'s face: steady, unafraid.
+0:30 He lunges forward, but two knights seize his arms and slam him against the wall.
+0:41 Darkness. A glowing blue butterfly flutters around his head.
+0:47.6 It brushes past his face, and light flares white.
+1:05 A gray memory flashes: the woman from that night.
+1:08.6 Close on his face, sweat on his brow, teeth gritted.
+1:26 Pinned against the wall, Sakamoto groans as the king raises his sword.
+1:31.5 [{player}|The boy] strains against the knights' grip, then doubles over, crying out in pain.
+1:39.2 Close on his face: his eyes glow behind his glasses.
+1:43.4 He hangs back, head tipped up, arms spread, the knights' gauntlets gripping him.
+1:48.5 Held between the knights, he throws his head back and screams; his eyes blaze.
+1:59.9 His head drops. When he looks up, his eyes glow with a cold light.
+2:12.8 Close on the king's face, his yellow eyes glaring.

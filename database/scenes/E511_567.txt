@@ -1,0 +1,5 @@
+# E511_567 - no decision by the deadline: Dr. Maruki - demanding a decision only makes him suffer; he will bring him his happiness;
+# "Pleasant dreams" (in-engine, ~10 s of its own time; 7 lines; the way to a bad ending). Recorded 2026-10-24
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line.
+0:00.5 A counseling room: [{player}|the boy], in black-and-white prison stripes, sits slumped on the sofa, his head lolling.
+^Seems like you can't reach a decision => Across from him, Dr. Maruki sits in his white coat.

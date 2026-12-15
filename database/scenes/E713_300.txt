@@ -1,0 +1,4 @@
+# E713_300 - the clinic's waiting room: Takemi sees him out (in-engine, ~5 s of its own time; 7 lines and a choice; CORP013: her
+# parting scene when the next rank is not ready yet). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's
+# own clock.
+0:00.6 In the clinic's small waiting room, by the reception window, a red bench and a potted plant, [{player}|the boy] walks toward the door; Takemi stands by it in her white coat.

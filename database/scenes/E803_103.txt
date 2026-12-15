@@ -1,0 +1,5 @@
+# E803_103 - Jinbocho's used bookstores with Chihaya: she looks for books to help her customers, then spots a shop devoted to
+# fortune telling and drags him off to see it (in-engine, ~7 s of its own time; 12 lines and a choice; a Confidant hangout spot,
+# CORP010). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^The prices at a used bookstore are all so low => A busy Jinbocho street of old bookshops, books stacked out front under a green awning: Chihaya, a shopping bag on her arm, stands by the shelves with [{player}|the boy].

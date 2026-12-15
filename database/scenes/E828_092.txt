@@ -1,0 +1,4 @@
+# E828_092 - the attic, Futaba as his girlfriend: a later visit (in-engine, ~5 s of its own time; 4 lines; CORP009, after
+# E828_091). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 In the attic, Futaba, in her headphones, sits beside [{player}|the boy] on the old sofa with a small smile, her eyes on him, her hands spread.
+^She seems to be blushing => She laughs, her eyes squeezed shut in a grin, then turns a soft smile on him, a faint pink in her cheeks.

@@ -1,0 +1,4 @@
+# E099_050 - Leblanc's attic: Haru's finisher idea with Morgana (in-engine, ~16 s of its own time; 23 lines; FSCR4300
+# SUB_DaytimeInfo_CallField, a Showtime). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Leblanc's attic: [{player}|the boy] sits on the old sofa, Morgana beside him. Haru comes up the stairs.
+@if the Star will grant us our wish => A glow lights up in [{player}|the boy]'s pocket: the star. He takes it out; it shines blue in his hand.

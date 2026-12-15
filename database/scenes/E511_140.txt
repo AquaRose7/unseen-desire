@@ -1,0 +1,6 @@
+# E511_140 - Maruki's Palace: the monitor's memory - Shinichi Yoshizawa alone in a white room by a draped bed (in-engine,
+# ~10 s of its own time; 6 lines; FDOOR162_002 LOCK_EV, between E511_135 and E511_145). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 On the screen: a quiet white room. A bed lies draped in white sheets; on the shelf behind it stand a lit candle, small vases of white flowers and a bowl. A man in an orange coat and teal scarf stands beside it, head bowed.
+^Why... Why => He covers his face with his hand and weeps.
+@Dad? => He lifts his head and looks up.

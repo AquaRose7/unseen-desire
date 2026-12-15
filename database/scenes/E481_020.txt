@@ -1,0 +1,4 @@
+# E481_020 - Ann on the morning platform, feeling watched (in-engine, 6.7 s of its own time; 10 lines with a choice; May 9,
+# morning). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Morning... => On a crowded subway platform, [{player}|the boy] waits by the platform doors with his phone; Ann walks up, her eyes heavy.
+^Ungh... => Ann puts a hand to her face, swaying a little.

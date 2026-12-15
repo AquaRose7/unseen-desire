@@ -1,0 +1,4 @@
+# E829_042 - Shinagawa Aquarium with Yusuke, a later visit (in-engine, ~5 s of its own time; 1 thought; a Confidant hangout spot,
+# CORP004, after E829_041). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by visit, so the cue is timed
+# (the scene's own clock).
+0:00.5 Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside, visitors along the glass; Yusuke and [{player}|the boy] stand at the tank.

@@ -1,0 +1,4 @@
+# E267_003 - Mementos: a new area opens in the depths, with Makoto along (in-engine, ~8 s of its own time; 11 lines;
+# FINI_190_001 D190_01_MEME_OPEN_EV, count 160 = 3000). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:00.6 Mementos' entrance: a red-lit station concourse. The thieves stand among the dark ticket gates.

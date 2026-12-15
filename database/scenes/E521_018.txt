@@ -1,0 +1,10 @@
+# E521_018 - Leblanc: the welcome-back party after his release, Sumire too; Morgana will go with him (in-engine, ~55 s of its own
+# time; 104 lines and choices; February 13 evening, a calendar "if": bits 164 and 165, the third semester's ending). Recorded
+# 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Woo-hoo! Namaste => Leblanc: the friends crowd around [{player}|the boy] at the door in their winter clothes, Sojiro beside them in a white hat and suit.
+^And the best for last: me! => Morgana slips in among their feet.
+@All right, so let's grab a table => They settle in around the booths and the counter.
+@I'm sure you guys have plenty to talk about => Sojiro walks off to the right, past the counter.
+^Sorry I'm late => Sumire, in a black coat and a thick red scarf, hurries in.
+^Man, you guys're loud => Sojiro comes back in, a shopping bag in hand.
+^Sojiro! I want sushi => The café fades to black.

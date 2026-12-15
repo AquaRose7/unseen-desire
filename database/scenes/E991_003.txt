@@ -1,0 +1,3 @@
+# E991_003 - a test-range scene, Japanese text only.
+# Test range (E9xx): no script calls it; the sampled E9xx scenes were copies, test builds, a cut prototype or frame-0
+# stalls (ledger, 2026-10-24). Nothing to describe: this file only marks it as checked.

@@ -1,0 +1,5 @@
+# E828_091 - the attic, Futaba as his girlfriend: her first visit alone (in-engine, ~6 s of its own time; 11 lines and a choice;
+# CORP009, the first time after the romance). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^I'm bored => In the attic, Futaba, in her headphones, sits beside [{player}|the boy] on the old sofa.
+@We don't have to say anything at all => The room fades to black.

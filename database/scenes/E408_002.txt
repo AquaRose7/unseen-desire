@@ -1,0 +1,7 @@
+# E408_002 - a TV studio: Akechi on a variety show, a phone rings in the audience (in-engine, ~25 s of its own time; 38 lines; early
+# December). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it.
+0:01.2 A gaudy TV studio of rainbow stripes and stars: Akechi, in a gray suit, sits on a red couch beside a host in glasses and a young woman announcer; a vote counter glows above them.
+^I will capture the remaining Phantom Thieves => Akechi gets to his feet.
+^My, everyone in the audience agrees => The counter reads 50.
+^None of these people know that I was => From behind Akechi's couch: the studio audience in rows of seats in the dark.

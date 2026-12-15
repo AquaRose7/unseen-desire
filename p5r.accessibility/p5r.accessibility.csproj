@@ -1,0 +1,371 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <OutputPath>$(RELOADEDIIMODS)/p5r.accessibility</OutputPath>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- IL Trimming Support for Framework Dependent Apps. Unofficial.
+         If you set this to true, trimming will be enabled when you publish the mod.
+         Test trimming with: `BuildLinked.ps1` in PowerShell. -->
+    <ReloadedILLink>false</ReloadedILLink>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ReloadedLinkRoots Include="p5r.accessibility" />
+  </ItemGroup>
+
+  <Import Project="Reloaded.Trimming.targets" />
+  <Import Project="Reloaded.Checks.targets" />
+
+  <ItemGroup>
+    <None Remove="ModConfig.json" />
+    <None Remove="BuildLinked.ps1" />
+    <None Remove="Reloaded.Trimming.targets" />
+    <None Remove="Reloaded.Checks.targets" />
+  </ItemGroup>
+
+  <!-- Same convention as P4G: abandoned attempts live in legacy/ folders,
+       preserved as documentation but never compiled. -->
+  <ItemGroup>
+    <Compile Remove="**/legacy/**/*.cs" />
+    <None Include="**/legacy/**/*.cs" />
+  </ItemGroup>
+
+  <!-- Navigation sounds (Haru's own wall / door set from P4G Access), copied flat into the mod folder -->
+  <ItemGroup>
+    <!-- the font tables of the game's languages (Native\GameText, GameLanguage.FontTable; AtlusScriptTools' charsets, as the BMD emulator ships them) -->
+    <Content Include="..\database\charsets\P5R_EFIGS.tsv" Link="P5R_EFIGS.tsv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\charsets\P5R_Japanese.tsv" Link="P5R_Japanese.tsv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\charsets\P5R_CHS.tsv" Link="P5R_CHS.tsv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\charsets\P5R_CHT.tsv" Link="P5R_CHT.tsv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\charsets\P5R_Korean.tsv" Link="P5R_Korean.tsv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the Ultimate ASI Loader (the copy Reloaded II ships, MIT): the installer's "Start the mod when you start the game from Steam" puts it
+         in the game's folder (installer\SteamStart.cs, plans\2026-12-06-installer-options.md) -->
+    <Content Include="..\installer\AsiLoader\ASILoader64.dll" Link="AsiLoader\ASILoader64.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the game's own tables (database\gamedata\*.FTD, MYPTABLE.BIN) are NOT shipped: the installer extracts them into GameData -->
+    <!-- voice mode: the scene lines the game has no voice for (database\tools\voice_cues.py) -->
+    <!-- the Thieves Den music player's track names (sprites, read off music_title_001.spd) -->
+    <!-- the Thieves Den's tables (names, sort orders): EN\INIT\MYPTABLE.BIN, read by Native\MypTables -->
+    <Content Include="..\database\gamedata\den_music_titles.txt" Link="den_music_titles.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\event_unvoiced.txt" Link="event_unvoiced.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\palace_unvoiced.txt" Link="palace_unvoiced.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the Persona looks (PersonaDescriptions): descriptions by model, and which model each Persona / enemy id draws -->
+    <Content Include="..\database\gamedata\hook_looks.txt" Link="hook_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\skill_looks.txt" Link="skill_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\attic_looks.txt" Link="attic_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\object_looks.txt" Link="object_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\piece_looks.txt" Link="piece_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\persona_looks.txt" Link="persona_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\painting_looks.txt" Link="painting_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\painting_names.txt">
+      <Link>navmesh\painting_names.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\look_models.txt" Link="look_models.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\place_looks.txt" Link="place_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\speaker_looks.txt" Link="speaker_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\shadow_looks.txt" Link="shadow_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\outfit_looks.txt" Link="outfit_looks.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\gamedata\scene_weather.txt" Link="scene_weather.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the game's words drawn as pictures, in each language (Components\ScreenWords, RE §153) -->
+    <Content Include="..\database\gamedata\screen_words.txt" Link="screen_words.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the mod's own words in the game's language (Components\ModWords; plan database\plans\2026-12-12-mod-words.md) -->
+    <Content Include="..\database\gamedata\mod_words.txt" Link="mod_words.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the scene cues' message keys (Components\SceneKeys; database\tools\lang\scene_keys.py): the cues in every language -->
+    <Content Include="..\database\gamedata\scene_keys.txt" Link="scene_keys.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the descriptions in the game's language (Components\Describe\DescWords; plan database\plans\2026-12-13-descriptions.md) -->
+    <Content Include="..\database\gamedata\desc_*.txt" Link="%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\scenes\*.txt" Link="%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\field_moments\*.txt" Link="moments_%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\battle_moments\*.txt" Link="moments_%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\database\sounds\*.wav" Link="%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the mod menu's Help section: editable text, read once at startup -->
+    <Content Include="..\database\help_content.json" Link="help_content.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <!-- Walk maps: each field's collision triangles, built by database/tools/build_navmesh.py -->
+  <ItemGroup>
+    <Content Include="navmesh\*.tri">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Palace climbs / jumps / doors from the room models: database/tools/action_hits.py -write -->
+    <Content Include="navmesh\palace_actions.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\hit_actions.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\mementos_gates.txt">
+      <Link>navmesh\mementos_gates.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- a Palace's scripted barriers (Kaneshiro's electric fences), walls while their flag is clear: database/tools/fences.py -->
+    <Content Include="navmesh\fences.txt">
+      <Link>navmesh\fences.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the room models' action quads (Climb / Jump Down / Jump), where the game offers them: database/tools/action_hits.py with its write switch -->
+    <Content Include="navmesh\action_zones.txt">
+      <Link>navmesh\action_zones.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- doorways of models the game never opens as doors: their threshold floor (WalkMap.Thresholds), action_hits.py with its write switch -->
+    <Content Include="navmesh\door_thresholds.txt">
+      <Link>navmesh\door_thresholds.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- walk-in lines whose scene steps Joker back (155_11's gatekeeper), walls as fences: database/tools/turnbacks.py -->
+    <Content Include="navmesh\turnbacks.txt">
+      <Link>navmesh\turnbacks.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the Chamber of Guilt's pedestal rows (the Puzzle category): database/tools/digit_rows.py -->
+    <Content Include="navmesh\digit_rows.txt">
+      <Link>navmesh\digit_rows.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- doors a script keeps shut, walls while they refuse: database/tools/door_locks.py -->
+    <Content Include="navmesh\door_locks.txt">
+      <Link>navmesh\door_locks.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- real-world triggers no arrival reaches, listed nowhere: database/tools/dead_triggers.py -->
+    <Content Include="navmesh\dead_triggers.txt">
+      <Link>navmesh\dead_triggers.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the no-prompt hits that play a story scene as Joker walks in, Bookmarks' "Story spot": database/tools/story_spots.py -->
+    <Content Include="navmesh\story_spots.txt">
+      <Link>navmesh\story_spots.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- a guided story day's refused ways and bookmarks (the first school morning's "Station Square"): database/tools/story_ways.py -->
+    <Content Include="navmesh\story_ways.txt">
+      <Link>navmesh\story_ways.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- what a float switches as Joker floats through (switch puzzles): database/tools/gate_toggles.py -->
+    <Content Include="navmesh\gate_toggles.txt">
+      <Link>navmesh\gate_toggles.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the levers' colours from their own procedure names (switch puzzles): database/tools/lever_colours.py -->
+    <Content Include="navmesh\lever_colours.txt">
+      <Link>navmesh\lever_colours.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- the right pair of a lever puzzle, marked while the Third Eye is held: database/tools/right_levers.py -->
+    <Content Include="navmesh\right_levers.txt">
+      <Link>navmesh\right_levers.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Kick Downs that drop a part into the way they open: database/tools/kick_parts.py -->
+    <Content Include="navmesh\kick_parts.txt">
+      <Link>navmesh\kick_parts.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- a chase's trigger lines by the stop they act at (Futaba's bandit): database/tools/chase_points.py -->
+    <Content Include="navmesh\chase_points.txt">
+      <Link>navmesh\chase_points.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\laser_strips.txt">
+      <Link>navmesh\laser_strips.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\link_doors.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Palace named objects (sofas, pillars, stairs …): database/tools/palace_objects.py -write -->
+    <Content Include="navmesh\palace_objects.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Nameless walk-in ways out of the real world (Shibuya's platform, Shujin's stairs): database/tools/walkin_exits.py -write -->
+    <Content Include="navmesh\palace_door_reach.txt">
+      <Link>navmesh\palace_door_reach.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\palace_links.txt">
+      <Link>navmesh\palace_links.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- A Palace's warps inside one field (Madarame's paintings and Sayuri warps): database/tools/palace_warps.py -write, then walktest -door-reach -->
+    <Content Include="navmesh\palace_warps.txt">
+      <Link>navmesh\palace_warps.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\walkin_exits.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- spinning models turned by the game's live facing (Kaneshiro's vault rings): tools/movable_spin.py, MovingCollision -->
+    <Content Include="navmesh\moving_spin.txt">
+      <Link>navmesh\moving_spin.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- moving models the game leaves as laid out until a flag (Kaneshiro's vault rings): MovingCollision -->
+    <Content Include="navmesh\moving_rests.txt">
+      <Link>navmesh\moving_rests.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="navmesh\moving_nodes.txt">
+      <Link>navmesh\moving_nodes.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Palace fog a walk-in trigger reveals (Kaneshiro's guard room: its encounter), no block of its own: database/tools/fog_triggers.py -write -->
+    <Content Include="navmesh\fog_triggers.txt">
+      <Link>navmesh\fog_triggers.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- The real world's ways THROUGH (ticket gates: the script moves Joker on in the same field): database/tools/through_exits.py -write -->
+    <Content Include="navmesh\through_exits.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Mementos rest areas' nameless escalators, next / prev section: database/tools/mementos_exits.py -write -->
+    <Content Include="navmesh\mementos_exits.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Palace MOVING collision (shortcuts, puzzles) in each pose: database/tools/movable_collision.py -write (RE_FINDINGS §82) -->
+    <Content Include="navmesh\movable.bin">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Palace DOORS' open poses (the leaves out of the doorway; a shut door adds nothing): database/tools/door_leaves.py -write (plan 2026-11-13-door-leaves) -->
+    <Content Include="navmesh\door_leaves.bin">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <!-- 3D sound: the KU100 head (SADIE II D1, Apache 2.0) on a 5-degree grid, built by database/tools/hrtf_prep.py -->
+  <ItemGroup>
+    <Content Include="hrtf\ku100.p5rh;hrtf\SADIE-II-LICENSE.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <!-- Game files the mod adds, for p5rpc.modloader (P5REssentials) and the PAK emulator (FEmulator): the mod's own
+       tutorials (RE_FINDINGS §81), built by database/tutorial/build_tutorial.py; copied with their folders -->
+  <ItemGroup>
+    <Content Include="GameFiles\**\*" Link="%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="ModConfig.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Reloaded.Memory" Version="9.4.1" />
+    <PackageReference Include="Reloaded.Mod.Interfaces" Version="2.3.0" ExcludeAssets="runtime" />
+    <PackageReference Include="Reloaded.SharedLib.Hooks" Version="1.9.0" />
+    <PackageReference Include="Reloaded.Memory.SigScan.ReloadedII.Interfaces" Version="1.2.0" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- CriFsV2Lib (Sewer56, LGPL-3.0): a manual install extracts its game data from the player's CPKs on its first start
+         (Native\GameDataFiles, shared with the installer) -->
+    <Reference Include="CriFsV2Lib"><HintPath>..\installer\lib\CriFsV2Lib.dll</HintPath></Reference>
+    <Reference Include="CriFsV2Lib.Definitions"><HintPath>..\installer\lib\CriFsV2Lib.Definitions.dll</HintPath></Reference>
+    <!-- p5rpc.lib interface. Reference the DLL shipped by the library mod itself
+         (declared as a dependency in ModConfig.json) — same assembly the mod
+         registers its controller under, so type identity matches at runtime.
+         Private=false keeps us from copying it to our output and creating a
+         duplicate load. (Same pattern as P4G's BF.File.Emulator.Interfaces.) -->
+    <Reference Include="p5rpc.lib.interfaces">
+      <HintPath>$(RELOADEDIIMODS)\p5rpc.lib\p5rpc.lib.interfaces.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- the game's language (Native\GameLanguageSetup): the Localisation Framework p5rpc.modloader binds its files by, a dependency -->
+    <Reference Include="Reloaded.Universal.Localisation.Framework.Interfaces">
+      <HintPath>$(RELOADEDIIMODS)\Reloaded.Universal.Localisation.Framework\Reloaded.Universal.Localisation.Framework.Interfaces.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- the tutorials of the game's language (Components\TutorialBinds): CriFs' own bind callback, a dependency -->
+    <Reference Include="CriFs.V2.Hook.Interfaces">
+      <HintPath>$(RELOADEDIIMODS)\crifs.v2.hook\x64\CriFs.V2.Hook.Interfaces.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Speech (2026-10-29): Prism replaced Tolk; prism.dll (v0.18.3, MPL-2.0) is the only native speech DLL (no NVDA client /
+       SAAPI), its licence texts in licenses\ beside it. -->
+  <ItemGroup>
+    <Content Include="..\Submodules\Prism\prism.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\Submodules\Prism\licenses\*" Link="licenses\%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

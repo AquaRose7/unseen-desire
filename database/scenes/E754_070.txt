@@ -1,0 +1,5 @@
+# E754_070 - White Day (March 14, the third-semester path) with Ohya, part 1 of 2 (then E754_073): she once wrote up date spots and never understood the fish - now she does; his White Day date, and a reservation: he leads the charge today (in-engine, ~9 s of its own
+# time; 18 lines and choices; with Ohya as his lover and her own Valentine value in count 352 - another value plays the two-timing
+# variant; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 70"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Ohya at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Ohya and [{player}|the boy] stand at the glass, other visitors along it.

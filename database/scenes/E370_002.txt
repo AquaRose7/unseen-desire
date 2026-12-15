@@ -1,0 +1,11 @@
+# E370_002 - the festival: Ann's class's "Maid Takoyaki" stand; Akechi drops by and eats the "special" one (in-engine, ~47 s of its own
+# time; ~92 lines with choices; October 25). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.3 A gray flash of a crowded hallway. Then a classroom done up as a takoyaki stand: paper lanterns, a pink octopus poster, a girl in a maid outfit at the curtain; Ann leads her friends in.
+@It's like a deserted island here => From above: the empty classroom café, desks pushed together, a giant pink octopus decoration by the table; the friends sit down.
+^Welcome home! => A student in a black maid dress and white apron, her black hair in a bun, comes to their table.
+@we don't know what Ak => A fade; the maid comes back to their table.
+^Uh, one of them's obviously red => On the table: a tray of takoyaki, one of them bright red, beside the menu.
+@Oh, everyone's all here => Akechi, in his school blazer, has walked up to their table; the friends jolt.
+@Mmm, it's quite deli => Akechi chokes and doubles over.
+@t-t-t-tomorrow => Akechi staggers out, stiff-legged.

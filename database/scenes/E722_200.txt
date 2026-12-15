@@ -1,0 +1,11 @@
+# E722_200 - the third semester: in her bedroom, Sumire resolves to be the strongest Sumire she can be; her Persona changes
+# (in-engine, ~43 s of its own time; 33 lines and choices; CORP022, the third semester's Persona change; after the reveal, so she
+# is Sumire). Recorded 2026-10-22 night (frida\scene_capture.py). The Persona is named by the game's own line after it.
+# "^fragment => text" = said BEFORE that line. Cue times: the scene's own clock.
+0:00.6 Sumire's tidy bedroom, a bookcase, a red desk chair, a big painting of pink roses on the wall: Sumire, in her Shujin blazer, stands facing [{player}|the boy], his bag on his shoulder.
+0:15.3 Sumire stands in the middle of the room, eyes closed; light floods everything white.
+0:17.9 In blue space, a figure in red and black with dark feathered wings rises in a shower of blue light.
+0:21.7 Beside her appears a slender figure in blue and white, a white cape billowing, a rapier at her side.
+0:25.7 They burst into two swirls of blue fire, then white.
+0:29.6 A new figure turns in the blue light, gowned in white, a bouquet of white flowers in her hands.
+0:37.6 A white flash; back in her room, Sumire stands before him, eyes closed, a blue glow at her chest.

@@ -1,0 +1,13 @@
+# B033E - Lavenza in the Velvet Room (encounter 830): event script 0x33E (its later turns run procedures named BTL_033B_). Written
+# 2026-11-30 from its cutscenes played by a test script in the real battle (battle_live\033E_<n>). Named as the battle's own lines name
+# her; the twins she splits into are not named in its text.
+
+== BTL_033E_BTLSTART
+^There's no need to hold back with me => On the gold-patterned floor of a blue prison hall stands a small girl with long silver hair and a blue headband, in a deep blue dress, a huge book under her arm.
+^I'm pleased to see that you haven't given up on your rehabilitation => On the gold-patterned floor of a blue prison hall stands a small girl with long silver hair and a blue headband, in a deep blue dress, a huge book under her arm.
+
+== BTL_033E_AISTART
+^I, too, am beginning to warm up => Lavenza flings her huge book open in front of her, its pages fanning.
+
+== BTL_033B_EVENT3
+@The finishing blow... will be dealt by us => Lavenza glows white, and in her place two small girls in blue warden uniforms and caps leap into fighting stances, one swinging a long baton.

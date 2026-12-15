@@ -1,0 +1,5 @@
+# E482_007 - a crêpe café: Kasumi, Akechi and [{player}|the boy] at one table (in-engine, ~15 s of its own time; ~30 lines; July
+# — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^you drink hot beverages even in the summer => In a small café of dark wood and green tables, under a sign reading "Miel et crêpes", Akechi, Kasumi and [{player}|the boy] sit round a table with their drinks.
+@Let's change the subject to something a bit lighter => A fade; then startle marks flash over Akechi and Kasumi at the table.
+@Yes! Thank you! => The café fades to black.

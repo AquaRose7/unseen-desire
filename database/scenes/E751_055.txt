@@ -1,0 +1,8 @@
+# E751_055 - Christmas Eve on the third-semester path with Takemi, part 3 of 3: cake in the attic; her present, a Muffler - "not
+# handmade or anything"; cream on his nose; his other life is not her business, but thanks to the Phantom Thieves she found her
+# calling and she's glad she has him; heroes' weird taste in girlfriends; snow - not the swooning type, she thought - and she
+# shouldn't go home in all that snow (in-engine, ~23 s of its own time; 46 lines and six choices; after E751_053). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Mm, that's good => In the attic, Takemi and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+@Takemi is staring at me => She reaches over and wipes at his face.
+^It's really coming down out there => Kneeling on his bed, they look out the attic window at snow falling in the night.

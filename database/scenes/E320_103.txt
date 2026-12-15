@@ -1,0 +1,6 @@
+# E320_103 - a shady park by the beach: the girl from the courtyard, alone on a bench (in-engine, ~17 s of its own time; 16 lines
+# with a choice; September 9). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it. The girl is labelled "Well-Behaved Girl": still unnamed.
+0:00.5 In a shady park by the beach, Yusuke, Ryuji and [{player}|the boy] walk up to a bench where a girl with short wavy auburn hair sits alone, in a lilac sleeveless dress.
+@See you => She walks away under the palms.
+^Sorry, were you waiting long => Ann, a colorful shopping bag on her arm, and Makoto come back to the boys.

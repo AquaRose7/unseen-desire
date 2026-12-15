@@ -1,0 +1,4 @@
+# E723_082 - the counselor's office: Maruki teases him with "the usual topic", then invites him to a buffet as thanks for his
+# help with the paper (in-engine, ~6 s of its own time; 12 lines and a choice; CORP023, before E723_083). Recorded 2026-10-23
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Thanks for coming. So today => The counselor's office: Dr. Maruki, in his white coat, sits in his armchair; [{player}|the boy] sits on the brown sofa beside the low table.

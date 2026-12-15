@@ -1,0 +1,9 @@
+# E705_010 - Sojiro, Hierophant rank 1: a phone call, a deal over coffee lessons, then the interrogation (in-engine, ~32 s of its
+# own time; 32 lines and choices; CORP005 and several field scripts, his first rank). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line, "@"
+# after it. Cue times: the scene's own clock.
+^Hey, how's school => In Leblanc, Sojiro, in his apron, stands behind the counter, hand on his hip; [{player}|the boy] stands across from him.
+^What's wrong => Sojiro's phone rings; he lifts it to his ear.
+0:16.1 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^You may call yourself a phantom thief => Sae, in a black suit, sits across the table from him.
+^I'll be counting on your help => Back in Leblanc, Sojiro stands behind the counter.

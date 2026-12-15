@@ -1,0 +1,5 @@
+# E737_002 - the first day of the midterm exams (in-engine, 5.9 s of its own time; 8 lines with an exam question; May 11).
+# Recorded 2026-10-20 night (frida\scene_capture.py). Mr. Inui is named by the game's own speaker plate. "^fragment => text" =
+# said BEFORE that line.
+^let the first day of exams begin => In the classroom the students bend over their exam papers; at the front stands Mr. Inui, a slim teacher with slicked-back black hair and a red tie.
+^This looks tough => From above: [{player}|the boy] hunches over his paper at the desk by the window, pencil moving.

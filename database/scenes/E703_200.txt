@@ -1,0 +1,11 @@
+# E703_200 - the third semester: in her bedroom, Haru refuses Dr. Maruki's gift; her Persona changes (in-engine, ~48 s of its own
+# time; 37 lines and choices; CORP003, the third semester's Persona change). Recorded 2026-10-22 night (frida\scene_capture.py).
+# The Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that line. Cue times: the scene's own
+# clock.
+^Sorry to call you over out of the blue => Haru's bedroom, pale blue walls, a china cabinet and a white tea table: [{player}|the boy] sits on a pink chair; Haru, in a winter coat, stands by the bed.
+0:14.9 The room goes dark around Haru.
+0:16.8 In the dark, Haru stands with her eyes closed; sparks of light rise around her, and the room floods white.
+0:21.9 In blue space: a huge round skull of pink light and, beside it, a figure in a flounced pink gown and a red mask, a fan in her hand.
+0:28.4 Blue fire bursts, and everything turns white.
+0:32.8 A new figure rises: a towering gown of purple and white, a slim masked figure riding atop it, a blade in hand.
+0:40.5 A white flash; back in her bedroom, Haru stands by the bed, a blue glow at her chest.

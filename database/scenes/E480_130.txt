@@ -1,0 +1,6 @@
+# E480_130 - on the way to school: a first-year who also just started at Shujin - Yoshizawa - walks with him; she disliked how the
+# man who accosted her behaved, and more how the bystanders mouthed off without helping; then she remembers class duties and runs
+# (in-engine, ~8 s of its own time; 15 lines; April; she is "Girl Wearing Shujin Uniform", then Kasumi). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^so you're a transfer student => A street near the station in the morning: a red-haired girl in Shujin's uniform walks beside [{player}|the boy], other students around them.
+^I forgot I have class duties today => She hurries off ahead.

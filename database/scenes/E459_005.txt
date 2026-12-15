@@ -1,0 +1,10 @@
+# E459_005 - the final battle, the crowd's prayers: people all over the red city cheer the Phantom Thieves on; the Phan-Site's
+# poll "Do the Phantom Thieves really exist?" climbs to 100%, its comments scrolling (in-engine, pre-rendered shots, ~24 s of its
+# own time; no lines - the comments are on-screen text, given here in English). Recorded 2026-10-24 (frida\scene_capture.py).
+# Cue times: the scene's own clock.
+0:00.6 In the red city, a crowd of office workers and students pumps their fists in the air, cheering.
+0:01.4 Over them, the fan site's poll: "Do the Phantom Thieves really exist?" Yes, 62 percent, and a comment: "Do it, Phantom Thieves!"
+0:05.1 More people pump their fists; the bar climbs past 70 percent: "We believe in you", "Praying for your victory".
+0:10.2 Students and salarymen raise their fists; past 90 percent: "Payback time!", "You're all we've got!"
+0:15.8 From above, a vast crowd fills the city; the poll hits 100 percent: "You can't give up now", "We're cheering for you", "Hell yeah".
+0:21.6 Everything fades to white.

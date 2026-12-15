@@ -1,0 +1,6 @@
+# E719_100 - Yoshida, Sun at MAX rank, in Shibuya: a magazine has named Kuramoto the true culprit and the crowd now waits to hear
+# Yoshida; he thanks his "phantom thief", then gives his speech to cheers (in-engine, ~15 s of its own time; 57 lines and
+# choices; CORP019, the last rank). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^A weekly magazine reported that Kuramoto => Shibuya Station Square, by the old green train car: Yoshida, in his green sash, stands with [{player}|the boy]; a crowd is gathering across the square.
+^Yoshida's speech is about to start => A big crowd fills the square; Yoshida speaks from his crate before the green party banners, [{player}|the boy] beside him.

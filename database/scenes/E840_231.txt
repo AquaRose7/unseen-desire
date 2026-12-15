@@ -1,0 +1,5 @@
+# E840_231 - hanging out with Maruki: in his counseling office (in-engine, ~6 s of its own time; 3 lines; CORP023, a Confidant hangout; its own
+@Why don't we head back? => A gray picture of a crowded train car.
+# script picks the thought lines by his rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 Maruki's counseling office at school, papers pinned to the board: Maruki sits in an armchair across from [{player}|the boy] on the sofa.

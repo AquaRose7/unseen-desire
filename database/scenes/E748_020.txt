@@ -1,0 +1,6 @@
+# E748_020 - the school festival's after-party with Ann, part 1 of 2 (then E748_021): worried about Akechi; the MC picks "the girl in the hoodie"; asked if the Phantom Thieves are Shujin students, she freezes - and the boy's shout from the crowd turns it into her love life (in-engine, ~35 s of its own time; 47 lines and
+# choices; October 26, a festival-day invitation, E748_101 / 102). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not
+# described. "^fragment => text" = said BEFORE that line, "@" after it.
+^All right, that was a great performance by the dance club => The school gym during the after-party: the MC on the stage before a banner of the school crest, students in rows of chairs; beside the stage's red-and-white striped curtain, Ann and [{player}|the boy] stand watching.
+^And what is your name => On the stage before a banner of the school crest, Ann stands at the microphone beside the MC.
+@I was wondering that myself => Startle marks flash over the host and the audience.

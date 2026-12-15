@@ -1,0 +1,6 @@
+# E805_091 - Harajuku's Takenoko Street with Futaba, the first visit: the crowd beats her back; she notices people look ahead
+# as they walk, not down, and tries again (in-engine, ~9 s of its own time; 14 lines and a choice; a Confidant hangout spot,
+# CORP009). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^No way... Too many people => Harajuku: the flower-topped arch of Takenoko Street, its colorful shop signs, shoppers streaming beneath; Futaba stands frozen at the entrance, [{player}|the boy] beside her.
+^It's no use. People kept bumping => The street is packed, and Futaba stands stiffly among the shoppers flowing around her.

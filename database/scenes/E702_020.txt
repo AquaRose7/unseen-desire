@@ -1,0 +1,8 @@
+# E702_020 - Shinjuku's red-light district: Makoto investigates whether Shujin students work there; a hostess-club scout nearly
+# drags her off; then she spots a former classmate walking with a man in a suit and a flyer for "The After School Salon"
+# (in-engine, ~38 s of its own time; 45 lines and choices; CORP002, Priestess rank 2). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^There are so many people here => A crowded Shinjuku street of neon signs and billboards: Makoto walks beside [{player}|the boy].
+@Hm...? => A girl with short brown hair walks past them beside a man in a dark suit.
+@Thank you for today => A gray picture of a crowded train car.
+0:07.1 A narrower Shinjuku street of shop fronts: Makoto and [{player}|the boy] stand together in the crowd.

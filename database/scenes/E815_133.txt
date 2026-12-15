@@ -1,0 +1,6 @@
+# E815_133 - Inokashira Park with Takemi: a clinical trial outside the clinic; she jokes about a swim in the pond, then means it
+# about a five-kilometer run, for control data with no medicine taken (in-engine, ~7 s of its own time; 14 lines and a choice; a
+# Confidant hangout spot, CORP013). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not
+# described. "^fragment => text" = said BEFORE that line, "@" after it.
+^Mhm. This place should work => Inokashira Park: a path among tall trees beside the pond, a low log fence along the water; Takemi and [{player}|the boy] stand by the fence.
+@Not kidding this time => Takemi sits down on the fence to wait.

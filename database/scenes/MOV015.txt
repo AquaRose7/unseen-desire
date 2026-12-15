@@ -1,0 +1,19 @@
+# MOV015 - the desert: Morgana's van to the pyramid (78 s; August, the way into Futaba's Palace). Written 2026-10-19 from the
+# movie's own frames (decrypted offline, RE_FINDINGS section 77). Out of story order (viewed while looking for the spring's
+# movies): everyone in it is named long before. No subtitle track: a cue may overlap a voice. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py).
+0:02 A golden scorpion on the cracked desert floor; far behind it a van speeds closer.
+0:05 Morgana, a black bus with a yellow stripe, roars across the sand in a cloud of dust.
+0:09.8 Through a side window: [{player}|the boy], Ryuji and Yusuke slump in the back seat, wilting in the heat.
+0:16.6 Up front, Makoto leans over the dashboard, Ann sprawled against the window, both exhausted and drenched in sweat.
+0:24.8 Ann fans her soaked blouse, eyes closed.
+0:35.7 Makoto stretches; Ann lies across the seat, tugging at her collar.
+0:42.4 Ryuji pops up behind the seat, gaping at her, with [{player}|the boy] and Yusuke beside him.
+0:47.9 Ann glares back at them, then yanks a lever beside her seat.
+0:49.3 The van rocks and bounces across the dunes, its body bending like rubber; its back window cracks.
+0:52.7 In the back, [{player}|the boy] and Yusuke have been thrown in a heap; a bandage is stuck to the window.
+0:58.7 They climb back up behind the seat, dazed.
+1:00.7 All of them stare out through the windshield.
+1:03 Ahead, a giant golden pyramid rises from the sand, light gleaming at its tip.
+1:06 The van drives on across the desert toward it, growing small in the distance.
+1:14 The van passes a sprawling dark town half-buried in the sand; a faint fire burns among its ruins.

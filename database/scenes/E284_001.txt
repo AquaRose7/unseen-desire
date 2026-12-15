@@ -1,0 +1,3 @@
+# E284_001 - Leblanc: asking Alibaba for help; Makoto has an idea (in-engine, ~15 s of its own time; ~25 lines; July). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^We went through all sortsa options => In Leblanc, [{player}|the boy], Yusuke, Ryuji and Makoto stand by the counter; Ann sits in the booth.

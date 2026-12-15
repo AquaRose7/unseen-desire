@@ -1,0 +1,7 @@
+# E315_002 - the school courtyard: Ryuji on the tabloid ad; a girl with a watering can bumps into him (in-engine, ~13 s of its own
+# time; 14 lines with a choice; September 2). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it. The girl is labelled "Girl with Watering Can": her LOOK here,
+# her first time in the courtyard, no name.
+0:00.6 In the school courtyard, by steps lined with flower boxes, a girl tends the red flowers; [{player}|the boy] walks up, and Ryuji joins him.
+^Whoa! => The girl turns from the flower boxes with a green watering can and bumps right into Ryuji.
+@Oh no, I'm fine => She has short wavy auburn hair, a soft pink cardigan over her uniform and a gentle, apologetic face; she walks off with her watering can.

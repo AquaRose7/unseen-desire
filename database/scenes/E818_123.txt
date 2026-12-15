@@ -1,0 +1,5 @@
+# E818_123 - Ikebukuro Planetarium with Iwai: scouting for Kaoru among all the couples; he asks what a good father is like - he
+# never had one - then drops it, hoping Kaoru isn't too old to want to come (in-engine, ~8 s of its own time; 16 lines and a
+# choice; a Confidant hangout spot, CORP012). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so
+# they are not described. "^fragment => text" = said BEFORE that line.
+^A planetarium, huh => Ikebukuro Planetarium: rows of reclining blue seats under the dome, stars and a purple galaxy projected overhead; Iwai sits beside [{player}|the boy], other visitors in the seats around them.

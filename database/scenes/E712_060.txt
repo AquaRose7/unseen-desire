@@ -1,0 +1,6 @@
+# E712_060 - the dim diner with Kaoru: waiting for Iwai, Kaoru worries he weighs his father down, says Iwai took him in after
+# a car crash, and tells of the gecko tattoo Iwai got to match his scar; Iwai drops by on his way to an "errand" (in-engine,
+# ~19 s of its own time; 57 lines and choices; CORP012, Hanged Man rank 6). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^My dad's really late, huh => The diner of dark wood beams and orange booths, the chained motorcycle on display: Kaoru, in his dark school uniform, sits across a booth table from [{player}|the boy].
+^...Yo, sorry for the holdup => Iwai, in his cap, walks up to the booth.

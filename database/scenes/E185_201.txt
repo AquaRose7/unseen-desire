@@ -1,0 +1,6 @@
+# E185_201 - the depths of Mementos: the sealed wall opens (in-engine, 22 s of its own time; 16 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+0:00.6 A dead-end room deep in Mementos: a wall of red, web-like veins between dark pillars; the four walk up to it.
+@If my hunch is correct => Morgana walks up to the wall and puts a paw to it.
+0:11 The veined wall splits down the middle and parts like a curtain: behind it, a dark escalator going down, a yellow sign glowing above it.
+^It opened => The four stand before the opening.

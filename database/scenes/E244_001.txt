@@ -1,0 +1,7 @@
+# E244_001 - a karaoke room: no leads on the boss; the journalist's card (in-engine, ~32 s of its own time; ~35 lines; June 17,
+# after school). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^Aw, for real!? We didn't get anything => A dim karaoke room with leather couches: Yusuke, Ryuji, [{player}|the boy] and Morgana sit round a low table of drinks; Ann perches on a stool, slumped.
+@Okay, let's contact her => Ann gets up from her stool and goes to the phone on the wall.
+@Oh, yes. Thank you... => Ann hangs up the room's wall phone.
+^Happy hour's over => The others get up from the couches.
+@Let us know ASAP when she resp => A gray picture of a crowded train car.

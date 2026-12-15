@@ -1,0 +1,11 @@
+# B02CF - Shadow Amai in Mementos (encounter 719): event script 0x2CF (its later turns run procedures named BTL_0209_). Written
+# 2026-11-30 from its cutscenes played by a test script in the real battle (battle_live\02CF_<n>). Named as the battle's own lines name her.
+
+== BTL_02CF_BTLSTART
+^I'm going to be a billionaire! And if you're trying to get in my way => In a dark tunnel lit red, Shadow Amai flutters in the air, a small fairy-like figure with glowing green wings.
+
+== BTL_02CF_TALK_EXE
+^...I'm sorry. => Shadow Amai sinks to the floor, her green wings drooping.
+
+== BTL_0209_EVENT0
+^Billionaire power! => Shadow Amai rises into the air, her green wings flaring with light.

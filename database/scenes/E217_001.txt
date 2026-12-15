@@ -1,0 +1,4 @@
+# E217_001 - the Shibuya walkway at sunset: the real "Sayuri", and Yusuke stays (in-engine, 27 s of its own time; 50 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^I guess the mission was a success => On the walkway at sunset, Yusuke holds the canvas up before him; Ann leans on the railing, Ryuji sits on it with a can.
+^buuurp => Yusuke has set the painting down by the railing; Ryuji stretches.

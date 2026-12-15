@@ -1,0 +1,6 @@
+# E824_091 - Motomachi Chinatown with Futaba, the first visit: red and yellow everywhere, like an anime; she braves the crowd,
+# smells herbal medicine, remembers it's all about food - walking and eating - and her Chinese-food senses lead to Peking duck and
+# shark fin: her wallet's in danger (in-engine, ~11 s of its own time; 20 lines and two choices; a Confidant hangout spot,
+# CORP009). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^So much red and yellow => Motomachi Chinatown: a narrow street crammed with red signboards and hanging red lanterns, food stalls with steamers out front, crowds passing; Futaba and [{player}|the boy] stand among the shoppers.

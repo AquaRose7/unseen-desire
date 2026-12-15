@@ -1,0 +1,7 @@
+# E522_040 - Valentine's Day at Leblanc (the third semester's ending): all the women he befriended came at once with chocolates -
+# one big mega-gift, the fair way; Sae emcees; they feed him chocolate one after another; he finishes every piece (in-engine,
+# ~20 s of its own time; 60 lines and choices; its crowd cheers are Japanese voice notes). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Welcome back. We've been waiting => Leblanc: Sae greets him at the door; behind her, women crowd the counter, his friends and the women he befriended, with Sojiro.
+^But I'll give it a shot => The women line up along the counter, chocolates in hand; [{player}|the boy] stands at its end, Sojiro beside him.
+@look at him gobblin' it up => Chocolates pile up on the counter before him.

@@ -1,0 +1,7 @@
+# E511_300 - the third semester, Maruki's reality: Futaba shopping in Akihabara with Sojiro and her mother Wakaba, alive;
+# Futaba starts to remember (in-engine, ~21 s of its own time; 42 lines and choices; FHIT_007_001 EX_NPC_0103_FUTABA,
+# January 3). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 An Akihabara street before a game shop, its front crammed with posters and bargain bins. Futaba stands between Sojiro, in a hat and dark coat, and her mother Wakaba, a slim woman with short dark hair in black. [{player}|the boy] walks up.
+^I won't let those distorted lies => The street flickers, then a white flash.
+@see ya => Futaba runs off down the street, and her mother hurries after her.
+@Come by for some grub => Sojiro follows them; [{player}|the boy] is left by the shop.

@@ -1,0 +1,8 @@
+# E275_001 - the station ticket gates: waiting for the girls before the fireworks; two girls in yukata (in-engine, ~20 s of its
+# own time; ~35 lines with choices; July 18). Recorded 2026-10-20 night (frida\scene_capture.py). "Lady in a Black Yukata" and
+# "Lady in a Pink Yukata" stay unnamed. "^fragment => text" = said BEFORE that line.
+^It's so hoooooot => By the station's ticket machines, Ryuji in a yellow tank top and shorts, [{player}|the boy] in a white shirt and jeans, and Yusuke in a dark yukata wait in the heat.
+^Us too! Wanna go together => Two young women in yukata, one black, one pink, have stopped in front of them.
+^That's enough => Yusuke steps between them and Ryuji.
+@You're disgracing your yukata => The two women walk off.
+@Why don't you go after them then => Ann, in a pale blue flowered yukata, and Makoto, in a white one patterned with red flowers, walk up to them.

@@ -1,0 +1,4 @@
+# E830_092 - Nakano Broadway with Futaba, a later visit: she found a life-sized statue of her favorite character (in-engine, ~4 s
+# of its own time; 3 lines; a Confidant hangout spot, CORP009, after E830_091). Recorded 2026-10-24 (frida\scene_capture.py). Its
+# thought lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.5 Nakano Broadway, a corridor of shops. Futaba and [{player}|the boy] stand before a store front crammed with glass cases of figures, shirts on racks and a big red robot statue.

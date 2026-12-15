@@ -1,0 +1,4 @@
+# E131_001 - cornered in the entrance hall (in-engine, 11 s of its own time; 18 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The king's label is "Shadow Kamoshida" from here.
+^You knaves again => In the grand red-carpeted hall, knights surround them; Shadow Kamoshida stands among them in his crown, a gold-armored captain at his side.
+@dispose of them => The knights burst into black ooze and rise as horned, goat-headed beasts.

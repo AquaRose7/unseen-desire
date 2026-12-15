@@ -1,0 +1,10 @@
+# E716_070 - a Shibuya street corner by a vending machine: Shinya's mother turns up, accuses him of corrupting her son and drags
+# Shinya away; Shinya runs back to apologize and asks the Phantom Thieves to change his mother's heart: Hanae Oda (in-engine,
+# ~25 s of its own time; 61 lines and choices; CORP016, Tower rank 7). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^That kid I took the money from => A busy Shibuya shopping street, a vending machine on the corner: Shinya, in his red cap, and [{player}|the boy] stand by it.
+^Shinya, what are you doing => A woman with short reddish hair, in a mustard jacket and a patterned skirt, walks up to them.
+@...Y-Yes. => She leaves with Shinya.
+@please don't hate me => Shinya runs off again.
+@I should discuss this with everyone... => A gray picture of a crowded train car.
+0:16.2 Shinya comes running back down the street.

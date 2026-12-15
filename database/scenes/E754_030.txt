@@ -1,0 +1,5 @@
+# E754_030 - White Day (March 14, the third-semester path) with Futaba, part 1 of 2 (then E754_033): crowds of people stress her out, a school of fish is pretty; an aquarium date means all the couple stuff - never mind; his "payback" for Valentine's, and a dinner reservation (in-engine, ~10 s of its own
+# time; 17 lines and choices; with Futaba as his lover and her own Valentine value in count 352 - another value plays the two-timing
+# variant; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 30"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Futaba at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Futaba and [{player}|the boy] stand at the glass, other visitors along it.

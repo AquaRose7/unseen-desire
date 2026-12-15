@@ -1,0 +1,7 @@
+# E469_002 - the merged world: Sojiro and Mishima find each other in the crowd - both "charmed by the Phantom Thieves"; Sae prays
+# for them; Mishima and Sojiro urge them on - "Don't lose to that thing!" (in-engine, ~13 s of its own time; 7 lines; during the
+# final battle). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Are you someone who's been charmed => In the red-lit street, people stand among the crowd looking up; Sojiro and Mishima beside each other.
+^You are our last hope => Lavenza stands alone in a pool of blue light.
+^It's you guys' fault I don't know when to quit => The crowd faces the giant screen on the building, its picture a flicker of static.
+0:03.8 One after another, his Confidants flash by among the crowd, each calling out to the thieves.

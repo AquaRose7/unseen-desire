@@ -1,0 +1,5 @@
+# E268_001 - the station walkway after Kaneshiro's confession: the news, Makoto's call, plans for a party (in-engine, ~37 s of
+# its own time; 49 lines and a choice; July 9 after school, the calendar's "else" once the Palace is cleared). Recorded
+# 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Hell yeah! Kaneshiro finally confessed => On the walkway above the Shibuya streets, by the railing and the big windows: Yusuke, Ann, [{player}|the boy] and Ryuji, their bags on the floor.
+^My apologies, but I won't be able to join => [{player}|The boy] holds his phone to his ear.

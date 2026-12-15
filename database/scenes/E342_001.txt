@@ -1,0 +1,3 @@
+# E342_001 - Okumura's Palace: the route to the Treasure is secured (in-engine, ~5 s of its own time; 9 lines with a choice; in the
+# Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.6 Deep in the station, the team stands before a towering control column glowing with signs, a hazy light shimmering at its foot.

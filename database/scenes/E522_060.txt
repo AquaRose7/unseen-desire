@@ -1,0 +1,14 @@
+# E522_060 - graduation day at Shujin in Maruki's reality (the ending where it was accepted): congratulations to Makoto and Haru;
+# Futaba starts at Shujin in April; Kasumi came to congratulate them; Akechi, going freelance, will take a group photo - a man in
+# a cap offers to take it instead, then walks away (in-engine, ~84 s of its own time; 41 lines; the game calls her Kasumi here,
+# and the man only "Man Wearing Hat"). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.1 Shujin Academy on a gray day: a graduation-ceremony sign stands at the gate.
+^Congratulations on graduating => The friends gather by the gate in their uniforms, flowers pinned on Makoto and Haru.
+@Now, everyone gather up over there => The friends line up by the ceremony sign; Akechi, in an argyle sweater vest, raises a camera.
+@Would you rather I take that => A man in a cap and a brown coat, wearing glasses, comes up and offers to take the picture.
+@You're all friends, right? => Akechi hands the man his camera and goes to stand with the friends; the man raises the camera, framing them.
+@Say cheese => A camera's flash: the whole group, Akechi among them, smiles for the picture.
+^Thank you! => The man in the cap walks away down the street; Kasumi bows after him, and the others watch him go.
+1:06.4 He lifts his cap high as he goes.
+1:10.6 Kasumi turns away from the street, [{player}|the boy] beside her.

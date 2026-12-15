@@ -1,0 +1,11 @@
+# E355_001 - the interrogation room: Sae believes he is not a murderer; Judgement rank 5; then the calling card addressed to her
+# (in-engine, ~28 s of its own time; 35 lines with a choice; November, the story told back; on the calendar after October 12).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it. The Confidant card is read by the mod's own reader.
+0:01.1 The dark interrogation room: [{player}|the boy], bruised, sits at the table, a hand clutching his head.
+^So basically, your group => Seen low across the room: Sae sits across the table from him under the strip lights.
+@My vision... is starting to get distorted => The picture goes black.
+^Don't scare me like that => Sae has stood up and leans over the table toward him.
+@At last we arrive at your most recent crime => Seen from above, Sae touches her wrist.
+^This calling card was delivered => From above: on the table between them lies a red calling card.
+@Now, explain everything to me => The screen fades to black.

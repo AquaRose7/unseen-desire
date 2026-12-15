@@ -1,0 +1,6 @@
+# B0364 - the bossy Corporobo in Okumura's Palace (encounter 868): event script 0x364. Written 2026-11-30 from its cutscenes played by a
+# test script in the real battle (battle_live\0364_<n>).
+
+== BTL_0364_BTLSTART
+^ARE YOU TRYING TO PICK A FIGHT WITH ME => In a teal factory hall, a tall, thin robot striped in blue and black, with a long pointed head, stands among four small round robot workers in purple and yellow.
+^OH, THE CHIEF... IF YOU CAN EVEN CALL HIM THAT => The tall robot throws up its arms and stamps about as it rants.

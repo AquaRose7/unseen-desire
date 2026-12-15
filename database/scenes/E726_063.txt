@@ -1,0 +1,4 @@
+# E726_063 - the bathhouse changing room with Akechi after the bath; Justice rank 6 (in-engine, ~8 s of its own time; 21 lines and
+# choices; CORP008). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is read by the mod's own reader.
+# "^fragment => text" = said BEFORE that line.
+^Ahh, that's refreshing => In the bathhouse's changing room, by the lockers and the bench, Akechi and [{player}|the boy] stand in white towels, red-faced from the heat, drinks in hand.

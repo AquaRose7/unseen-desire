@@ -1,0 +1,8 @@
+# E110_001 - the rainy morning: meeting the blond boy under an awning (in-engine, 647 frames = 21.6 s of its own time; 22
+# lines). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The game calls him "Vulgar Boy" here: so does
+# this. Kamoshida is named only in his line ("It was Kamoshida"); the man in the car is described, not named, before it.
+^What do you want => Sheltering from the rain under a shop's awning by blooming cherry trees: a scowling boy with spiky bleached-blond hair, a yellow T-shirt under his open Shujin blazer, red plaid trousers rolled up over his sneakers.
+^He does whatever the hell he wants => Back under the awning in the rain.
+0:03.0 A gray memory: a grinning man in a tracksuit leans out of a car window.
+^Nnh... => For an instant the street flickered red; both boys clutch their heads.
+0:19.0 The blond boy staggers off down the street, and [{player}|the boy] follows.

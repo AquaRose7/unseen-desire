@@ -1,0 +1,5 @@
+# E706_070 - the crêpe stand again: an email from Ann's agency, Mika wants her for a shoot at Skytree (in-engine, ~11 s of its
+# own time; 21 lines and a choice; CORP006, before Lovers rank 7; then the game's hangout-spot help). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^*sigh* Looks like they're not doing => The crêpe stand under its purple awning on the busy street: Ann looks over the menu with [{player}|the boy] beside her.
+^Oh, an email => Ann takes out her phone.

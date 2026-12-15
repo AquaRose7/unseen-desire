@@ -1,0 +1,5 @@
+# E482_010 - Shibuya, by the station: Kasumi, lugging a big bag, runs into him - the famous artist's plagiarism confession; is it the
+# Phantom Thieves? She's a gymnast aiming for the international level; she hates how the crowd mocks the man's apology, wishes the
+# thieves would help her get through, then pushes on to practice (in-engine, ~11 s of its own time; 22 lines and choices; after
+# Madarame's change of heart). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Fancy running into you here => Shibuya by the station: Kasumi stops by [{player}|the boy], a big sports bag on her shoulder, people passing.

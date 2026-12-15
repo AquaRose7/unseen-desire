@@ -1,0 +1,5 @@
+# E723_085 - the school's vending-machine nook during the festival: Yusuke seeks out Maruki and gets a session on the bench (in-engine,
+# ~23 s of its own time; 48 lines; October 25). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 By the vending machines and blue benches outside the school building, Maruki in his white coat stands at a machine; Yusuke, in his white uniform, walks up to him; a plastic bag of snacks lies dropped on the ground.
+@there won't be any of that => The two sit side by side on a blue bench by the vending machines, cans of drink beside them.

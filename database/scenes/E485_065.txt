@@ -1,0 +1,7 @@
+# E485_065 - the classroom at lunch: Kawakami reminds him to see Dr. Maruki (in-engine, ~9 s of its own time; 12 lines and a
+# choice; October 11, a calendar "if": bit 7944). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^All right, that's it for today => In class, Kawakami, in her yellow sweater, ends the lesson at the blackboard; [{player}|the boy] sits by the window.
+^Can I speak with you for a moment => Kawakami walks over and stands by his desk.
+@Be sure to visit him so you don't bring => She leaves; Morgana peeks out of the desk.
+@Bring on the bread! => A gray picture of people walking.

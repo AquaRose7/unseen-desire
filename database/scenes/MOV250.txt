@@ -1,0 +1,13 @@
+# MOV250 - an awakening in blue fire: a glowing girl and the thief she becomes (25 s; in-engine, pre-rendered, no lines). No
+# script plays it: most likely the Thieves Den theater's copy of an in-engine awakening (its list has Kasumi's and Sumire's).
+# Nobody is named here. Written 2026-10-22 night from the movie's own frames (tools\movie_sheets.py --shots). Cue times: the
+# movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (no spoken lines).
+0:00.5 Out of white light, a glowing figure of a girl with long hair and yellow eyes gazes ahead.
+0:05 She dives down through the dark, arms spread, streaks of blue light rushing past.
+0:08.5 A flash; blue fire bursts up around her bare feet and climbs, leaving boots and dark stockings behind it.
+0:13 Pale hands rise through the blue flames, and red gloves form over them.
+0:17.7 The glowing girl, a black rose in her long hair, throws her head back, eyes closed.
+0:19.7 A ribbon of light sweeps across her face; her glow fades to red hair, swept into a long ponytail, and a dark coat with gold buttons.
+0:22.7 A slim blade gleams beside long legs in dark stockings.
+0:24.7 The red-haired girl hangs in the blue fire in her thief's outfit, arms open.

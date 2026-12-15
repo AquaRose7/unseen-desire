@@ -1,0 +1,5 @@
+# E229_002 - the attic, late: the boys' resolve, Ann wakes (in-engine, 32 s of its own time; 61 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choices are the game's.
+^Just listenin' to it pisses me off => Around the table in the dim attic, Ryuji and Yusuke sit with [{player}|the boy] and Morgana; Ann sleeps on the sofa.
+^What're you guys getting all excited about => Ann sits up on the sofa, rubbing her eyes.
+@good night, Morgana => Ann picks up her bag and heads for the stairs.

@@ -1,0 +1,5 @@
+# E712_070 - Untouchable's back room: Iwai has found Tsuda's weakness, a Hong Kong arms deal that never delivered and that he
+# hid from the clan; Iwai will confront him, and wants him along as a witness (in-engine, ~13 s of its own time; 44 lines and
+# choices; CORP012, Hanged Man rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^Listen up, kid. I figured out Tsuda's weakness => The cramped back room, shelves of boxes, yellow-and-black tape on the wall: Iwai, in his cap, stands facing [{player}|the boy].

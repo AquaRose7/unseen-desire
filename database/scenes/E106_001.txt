@@ -1,0 +1,6 @@
+# E106_001 - the first night in the attic: the strange app on the phone (in-engine, 728 frames = 24 s of its own time; his
+# thoughts at 0:10.0 and 0:14.9). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+0:00.6 Night in the attic. [{player}|The boy], in a dark T-shirt, lies on the bed with his hands behind his head.
+0:05.8 Seen from above: a bare bed beside stacks of old books. His phone chimes, and he picks it up, puzzled.
+0:15.3 He lowers the phone and stares at the ceiling as his eyes slowly close.
+0:22.3 The picture fades to black.

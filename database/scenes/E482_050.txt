@@ -1,0 +1,2 @@
+# E482_050 - a cut early version of Kasumi asking the boy to meet in Shibuya on Sunday (Japanese text only). Never shipped: its lines are untranslated Japanese (the English game
+# translated every scene it shows) and no script calls it by number. This file only marks it as checked (2026-10-24).

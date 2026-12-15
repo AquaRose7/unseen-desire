@@ -1,0 +1,10 @@
+# E422_002 - Shido's Palace, the engine room, after the first fight with Crow: the team pleads; he reveals he is the black mask (in-engine,
+# ~28 s of its own time; 53 lines and one choice; December, in the Palace; played after its battle). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. The
+# memories are gray flashbacks.
+0:01.1 The engine room of Shido's ship: Crow down on one knee, the team spread out before him.
+^I was extremely particular => Crow staggers to his feet, hunched, glaring at them.
+@Don't give me that => Red light bursts around Crow, swirling.
+^Wh-What about the other one though => A gray memory: Madarame's Palace, Shadow Madarame on the floor before the team.
+^These Palaces could net you => A gray memory: Kaneshiro's Palace, the team standing over Shadow Kaneshiro.
+@Psychotic breakdowns, mental shutdowns => A white flash: the engine room again, Crow facing the team.

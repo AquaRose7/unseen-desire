@@ -1,0 +1,4 @@
+# E729_013 - outside Big Bang Burger, the twins judge the outing and hand over his reward (in-engine, ~12 s of its own time; 22
+# lines and a choice; CORP011, after E729_012). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+^we didn't experience any of the wonders of space => Outside Big Bang Burger, under its bright posters of a grinning sun, the twin wardens stand before [{player}|the boy].

@@ -1,0 +1,6 @@
+# E255_301 - Kaneshiro's bank: Makoto, in her school clothes, demands to see the president; his voice lets them through (in-engine,
+# ~18 s of its own time; 12 lines; FHIT_154_001, the bank's lobby on the visit with Makoto). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01 A grand lobby of green and gold, polished tiles and dark benches: two masked guards stand in the way.
+0:04.3 Makoto, in her school blouse and plaid skirt, strides toward them; Skull, Joker, Panther, Fox and Mona close behind.
+@Let them pass => The guards step aside, and the group walks on through the lobby.

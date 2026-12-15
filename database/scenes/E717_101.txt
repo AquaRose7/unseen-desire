@@ -1,0 +1,7 @@
+# E717_101 - Hifumi, Star at MAX rank, the lover's version: in the church she has quit the ladies' association to start over;
+# then in Leblanc's dark attic she says she knows he is a Phantom Thief, that she may date now, and asks to have him to herself
+# (in-engine, ~25 s of its own time; 43 lines and choices; CORP017, the last rank; E717_100 is the friendship version). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^I quit the Ladies Professional Shogi => The Kanda church: Hifumi and [{player}|the boy] sit at either end of a pew by the stained glass, a shogi board between them.
+^I truly hope that you... No => Leblanc's attic at night, lit only by the moon: Hifumi stands facing [{player}|the boy] by the bed.
+@please let me have you all to myself => She steps into his arms; they embrace.

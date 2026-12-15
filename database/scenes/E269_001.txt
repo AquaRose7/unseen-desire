@@ -1,0 +1,4 @@
+# E269_001 - the Niijimas' living room after Kaneshiro's confession: Sae and her promotion (in-engine, ~10 s of its own time; ~20
+# lines; late June). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^...I'm home => In the dark living room, Makoto sits on the curved sofa; Kaneshiro's face is on the TV. Sae comes in, her bag on her shoulder.
+@...Not that a child would understand => Sae walks out of the room; Makoto stays on the sofa.

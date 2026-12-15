@@ -1,0 +1,7 @@
+# E434_001 - election night at Leblanc: the celebration party, Sojiro's toast, Sae leaves for the hospital (in-engine, ~20 s of its own
+# time; 38 lines; December 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^Cheeeeeers => Everyone raises a glass.
+0:01.2 Leblanc, crowded for a party, the booth's table laid with food. The team sits round it; Sojiro, in his apron, holds a glass; Yusuke and Sae stand by the counter, [{player}|the boy] at the back, Morgana on a stool.
+@I need to go. It seems Shido => Sae turns from the counter toward the door, past Sojiro and Yusuke.
+@take your education => Round the table, everyone freezes, sweat drops over their heads.

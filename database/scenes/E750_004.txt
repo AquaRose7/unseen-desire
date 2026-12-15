@@ -1,0 +1,10 @@
+# E750_004 - Valentine's Day on the old path (no third semester) with Chihaya, at Leblanc: it was all in the cards - his imprisonment and his return; her chocolate in his lucky color and number, bought after a long line; she still tells fortunes but has cut ties with the chairman, and a fortune teller may be happy too; he tells her he's going home - she'll wait for him, and wishes the moment would last forever (in-engine, ~62 s of its own time; 46 lines and
+# choices; February 14 evening after the phone E750_101, "Spend time with Chihaya."; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Excuse me... => Chihaya comes in through the front door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+@I'd like to sit next to you => Chihaya sits down beside him on the booth seat.
+@I'm here with you. => She leans her head on his shoulder.
+0:23.3 Chihaya and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.

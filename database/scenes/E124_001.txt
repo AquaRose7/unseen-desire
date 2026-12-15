@@ -1,0 +1,5 @@
+# E124_001 - the rooftop with Ryuji (in-engine, 26 s of its own time; 29 lines). Written 2026-10-19 from the scene's own frames
+# (frida\scene_capture.py). He gives his full name here ("I'm Ryuji Sakamoto"): the speaker label is "Sakamoto" up to it and
+# "Ryuji" from the next line (the BMD's speakers: Sakamoto, Ryuji; Haru heard "Ryuji lounges" too early, 2026-10-27).
+^There you are => On the school rooftop, among old desks and potted plants, Sakamoto lounges on a chair with his feet up.
+@Seeya => Ryuji gets up, waves, and heads for the stairs.

@@ -1,0 +1,7 @@
+# E366_001 - Leblanc: Akechi waiting at the counter; Shido on TV; a flash of the hotel elevator (in-engine, ~29 s of its own time; 47 lines
+# with choices; October 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it. Shido is named by the TV host's line and his speaker plate.
+0:01.5 Leblanc in the evening: Akechi sits at the counter with a cup of coffee; Sojiro, in his pink shirt, works behind it; a man sits in a booth; [{player}|the boy] comes in, Morgana in his bag.
+^It doesn't surprise me that people say => On the TV over the counter: Shido, a bald man with tinted orange glasses and a goatee.
+@I assure the people of this noble => A white flash, and a gray memory: a hotel lobby by the elevators, the bald man in his suit among his aides, students passing.
+^I feel I've met that man somewhere before => Another flash, and back in Leblanc, [{player}|the boy] stands in the café, facing the counter.

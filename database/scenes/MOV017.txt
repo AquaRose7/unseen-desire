@@ -1,0 +1,27 @@
+# MOV017 - the fireworks festival, rained out (78 s; July 18, evening). Written 2026-10-20 night from the movie's own frames
+# (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). VOICED with no subtitle stream, so the
+# voices' times are not known: short lines at the shot changes. The girl in the pink kimono at the end stays unnamed; her LOOK
+# here, her first appearance. [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame
+# clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py).
+0:02 Night over the river: fireworks burst above the city, lit boats drifting under a glowing bridge.
+0:03 From above, a huge crowd packs the riverside streets.
+0:05.4 Squeezed in the crowd: Ann and Makoto in summer kimonos, Yusuke, Ryuji and [{player}|the boy], craning to see.
+0:10 Fireworks flash red behind dark buildings and streetlights.
+0:13 Ann gazes up, then frowns.
+0:19.6 Morgana peeks out of [{player}|the boy]'s bag.
+0:21 The five look up at the sky.
+0:25 Makoto winces as the first raindrops fall.
+0:26 Rain pours over the street; the last fireworks glow through it, and the crowd scatters under umbrellas as a police officer in a reflective vest guides them.
+0:29.5 Outside a convenience store, people shelter under the awning; the five stand there, soaked.
+0:32 [{player}|The boy] pushes back his wet hair; Yusuke, in a dark kimono, fans himself.
+0:37.8 Makoto presses a white handkerchief to her wet hair.
+0:40.5 Ann, drenched, wrings out the hem of her blue kimono.
+0:46 Makoto smiles at Ann, who leans on her shoulder.
+0:52 The five stand in a row under the awning, staring out at the rain.
+0:56 Ann snaps at Ryuji; he winces.
+0:59.3 Makoto rubs her brow.
+1:01.3 Seen through the store's window past the magazine rack, they wait outside.
+1:10.8 A long black car pulls up at the curb in the rain.
+1:12.8 Two men in dark suits, one in a driver's cap, see a girl in a pink kimono into the car under an umbrella; the five watch from the awning.
+1:14.5 Through the car window: the girl, with short wavy auburn hair and a gentle face, settles into her seat as the door closes.

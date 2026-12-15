@@ -1,0 +1,10 @@
+# E750_007 - Valentine's Day on the old path (no third semester) with Ohya, at Leblanc: he went to the reformatory without telling her and didn't call after; her pricey limited-edition chocolate; visits were for fiancées only; he tells her he's going home - she's used to waiting, and he's still in high school (in-engine, ~60 s of its own time; 43 lines and
+# choices; February 14 evening after the phone E750_101, "Spend time with Ohya."; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Sorry. Are you busy => Ohya comes in through the front door.
+@Sorry. Are you busy => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^So you go to the reformatory without telling me => Ohya and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@Can I sit next to you => Ohya sits down beside him on the booth seat.

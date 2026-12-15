@@ -1,0 +1,3 @@
+# E383_005 - Sae's Palace: Shadow Sae, on a screen, calls the trick clever; a guard blocks the way (in-engine, ~7 s of its own time;
+# 7 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 On the casino floor, the team faces a guard in a dark suit before the slot machines; above them glow screens and cards drift down.

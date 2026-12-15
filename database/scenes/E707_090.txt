@@ -1,0 +1,4 @@
+# E707_090 - the monja restaurant again: the track team will ditch Yamauchi; they asked Ryuji back and he said no, his place is
+# with his friends now (in-engine, ~16 s of its own time; 44 lines and choices; CORP007, Chariot rank 9). Recorded 2026-10-23
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Man, I'm stuffed => The monja restaurant, paper menus on its wooden walls: Ryuji and [{player}|the boy] sit across a griddle table from each other, the meal finished.

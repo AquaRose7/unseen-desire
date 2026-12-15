@@ -1,0 +1,6 @@
+# E811_133 - the Skytree's observation deck with Takemi: the thin air at this altitude is ideal for a trial of her medicine on
+# her "little guinea pig"; she teases "clothes off", then takes his pulse (in-engine, ~10 s of its own time; 13 lines and a
+# choice; a Confidant hangout spot, CORP013). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so
+# they are not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^The buildings look like specks from here => The Skytree's observation deck: tall windows over all of Tokyo, the red Tokyo Tower among the buildings. Takemi and [{player}|the boy] stand at the railing, other visitors beside them.
+@take your pulse, and then => They stand at the windows again.

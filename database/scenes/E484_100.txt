@@ -1,0 +1,21 @@
+# E484_100 - Kasumi's awakening in Mementos (in-engine, voiced subtitles that run by themselves, ~114 s of its own time; 19 lines;
+# after E484_090). Written 2026-10-24 from the scene's own frames (frida\scene_capture.py; times = the scene's clock). Her Persona
+# is named only in her last line ("Cendrillon!"), so the cues describe it. Cues sit in the gaps between the voices.
+0:01 Kasumi lies on the white floor, then pushes herself up, head bowed.
+0:13.2 Close on Kasumi, her head bowed.
+0:16.5 She rises to her feet, her red shoes planted on the cracked floor.
+0:22.5 Joker and Morgana look on.
+0:31 She stands tall, eyes closed.
+0:37.5 She clutches her head as a voice speaks inside it.
+0:52 A glass-like shard cracks open before her.
+0:55.7 Blue fire flares; a red mask has appeared over her eyes.
+1:02.7 She grips the mask.
+1:04.2 She tears it off; blue light bursts out.
+1:08 Out of the light a glowing pink figure takes form, a ballerina spinning through blue flame.
+1:14.8 Blue flames swirl up around the glowing legs.
+1:19.9 A burst of white light.
+1:22 The dancer reaches out and crosses a rapier with her.
+1:25.6 Close on the dancer's face, eyes closed, light streaming past.
+1:32 Kasumi spins out of the flame in a black outfit with a red ribbon, a rapier in her hand.
+1:37 Behind her rises a Persona in a flowing white gown, a crowned glass mask over its face.
+1:49 Kasumi raises her rapier, ready, the Persona looming at her back.

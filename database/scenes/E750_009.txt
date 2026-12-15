@@ -1,0 +1,12 @@
+# E750_009 - Valentine's Day on the old path (no third semester), alone: Ryuji turns up chocolate-less too; Sojiro treats them and
+# leaves them the store; Morgana wants no part of this "losers' meeting"; Ryuji rages - even Yusuke got some, and Mishima must have
+# betrayed them; their teammates could have given "teammate chocolate"; then he hands over a convenience-store gift: friend
+# chocolate, and swears off girls (in-engine, ~45 s of its own time; 38 lines and choices; February 14 evening with no lover;
+# RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). Out of order the models wore the recording save's season
+# clothes: not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Yooo => Ryuji comes in through the front door.
+@Yeah, don't remind me => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy => Sojiro walks off toward the back of the store.
+@losers' meeting => Morgana trots off across the floor; after a fade, Ryuji walks in toward the counter.
+@Here... Let's sit => Ryuji and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.

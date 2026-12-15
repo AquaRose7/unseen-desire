@@ -1,0 +1,22 @@
+# MOV041 - the casino, the night of the heist: Joker over the crowd with the treasure (51 s; November, when the story catches
+# up with the opening; where it plays is not pinned: no script calls it by its number). Written 2026-10-21 night from the
+# movie's own frames (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream:
+# short lines at the shot changes. The guards and the gamblers stay unnamed. Cue times: the movie's frame clock (frame / 29.97).
+0:01.3 At a card table, a hand pushes stacks of chips across the green felt.
+0:03.5 A man and a woman in the crowd look up, uneasy.
+0:04.5 Gamblers crowd the tables beside the glowing slot machines; a man turns to look.
+0:06.2 Under a dazzling golden chandelier, people stand and stare upward.
+0:07.8 From above, the casino floor is packed with people between rows of machines.
+0:09.8 A dark figure in a long coat flies through the air above them.
+0:10.2 By a stained-glass window, a woman turns and looks up.
+0:13.2 A bald man stares up into the neon lights.
+0:16.9 At the back, a door opens on three guards in dark suits and sunglasses.
+0:21.4 The figure leaps across the crowd, coat flaring.
+0:24 It lands high above, on the great glowing chandelier.
+0:31.6 A figure stands on the chandelier's rim in the shadows.
+0:35.6 Against a full moon in a glass dome: Joker, masked, a red glove raised, a briefcase in his other hand, grinning down.
+0:39.5 Far below, the crowd looks up.
+0:41.4 One guard speaks into his phone; another points.
+0:44.2 Joker smiles behind his mask.
+0:47.1 He crouches against the moon, and leaps.
+0:49.1 The glass dome and the moon, empty.

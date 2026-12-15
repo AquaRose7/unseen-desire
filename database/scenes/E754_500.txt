@@ -1,0 +1,7 @@
+# E754_500 - March 13 on the third-semester path, no lover: Sojiro reminds him White Day is tomorrow; Morgana teases, then turns
+# defensive; Sojiro says it's a day to show someone they're appreciated, love or not, and leaves - so Morgana plans flowers for
+# Sojiro, from the florist after school tomorrow (in-engine, ~16 s of its own time; 30 lines and choices; the calendar's March 13
+# without bit 3819; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^You ready for tomorrow => Leblanc in the evening: [{player}|the boy], in his apron, works behind the counter, Morgana on a stool; Sojiro, in his white jacket, stands by the door.
+@The place is yours => Sojiro leaves; Morgana and [{player}|the boy] are alone in the café.

@@ -1,0 +1,5 @@
+# E703_205 - the third semester, a station platform: Haru meets him while he waits for the train and asks him to come to the
+# roof after school to talk (in-engine, ~6 s of its own time; 9 lines and a choice; CORP003, before E703_200). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Ah, good morning => A subway platform, signs in Japanese on the pillar: [{player}|the boy], in a black coat and a blue scarf, waits by the platform edge; Haru, in a lilac coat and white earmuffs, comes up beside him.
+@Let's line up => The crowded train carries them off.

@@ -1,0 +1,5 @@
+# E414_001 - Leblanc: how to send the calling card; Futaba's "Futaba Cannon" (in-engine, ~12 s of its own time; 19 lines with a choice;
+# December). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it. MOV025 (the calling card on every screen) follows in the story.
+0:01.4 Leblanc: the friends gather in a booth and at the counter; Futaba sits in the corner of the booth behind her laptop.
+@Now, if I do this => Futaba taps at her laptop and turns it to show them.

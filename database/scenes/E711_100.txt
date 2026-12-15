@@ -1,0 +1,6 @@
+# E711_100 - the Velvet Room, Strength at MAX rank: every task is done; Justine remembers in pain that she, or they, wrote the
+# list; the wardens grant VIP Treatment and call him by his name (in-engine, ~25 s of its own time; 55 lines and choices;
+# CORP011, the last rank). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Oh, that's it! That's the Persona we asked for => The Velvet Room: [{player}|the boy], in his striped prison clothes, sits on his cell's floor; the twin wardens stand outside the bars.
+^Urgh! These memories => Justine doubles over, holding her head.
+^Don't worry. This has happened => Justine straightens up again beside her sister.

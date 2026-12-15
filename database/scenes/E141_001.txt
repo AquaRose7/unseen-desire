@@ -1,0 +1,8 @@
+# E141_001 - Ann and Shiho on the bench; Ann's phone call; the rumors (in-engine, 23 s of its own time; 21 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The two boys are labelled "Bored Male Student" and
+# "Rumor-Loving Student".
+^Shouldn't you be heading to => After school, in a shelter by the vending machines, Ann and Shiho sit side by side on a blue bench.
+^Shouldn't you take that => Ann's phone is ringing.
+0:07.2 Shiho gets up and walks off, head down; Ann watches her go.
+@Sorry... Bye => Ann lowers her phone and walks away from the vending machines.
+^wasn't that Takamaki => Two boys by the vending machines watch her go.

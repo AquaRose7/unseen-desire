@@ -1,0 +1,12 @@
+# B02F7 - Shadow Chiyo in Mementos (encounter 759): event script 0x2F7 (its later turns run procedures named BTL_0209_). Its cutscene
+# numbers are set at run time: played from its cutscene folder (folder_list.py) in the real battle (battle_live\02F7_<n>) and matched to
+# their lines through the script (scene_map.py). Named as the battle's own lines name her.
+
+== BTL_02F7_BTLSTART
+^Stop talking about plagiarism => In a red-lit tunnel, Shadow Chiyo floats in a long robe of grey and black, a fan in each hand, a tall crest of a hat on her head.
+
+== BTL_0209_EVENT0
+^A quick retouching and I'll be fine => Shadow Chiyo spreads both fans wide as a red glow rises around her.
+
+== BTL_02F7_TALK_EXE
+^Comic books... That's what's most important to me => Shadow Chiyo kneels low on the floor, her fans lowered.

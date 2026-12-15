@@ -1,0 +1,5 @@
+# E405_001 - the attic: Akechi brings the police; "this game is over" (in-engine, ~10 s of its own time; 10 lines with a choice; the scene
+# the calendar plays on December 18 if Shido's Treasure was not stolen in time: a game over). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.4 The attic: [{player}|the boy] sits on the edge of his bed; Morgana stops short on the floor.
+^What a surprise => Detectives in suits and uniformed police have come up the stairs, Akechi with them, Sojiro behind.

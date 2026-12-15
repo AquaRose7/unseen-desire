@@ -1,0 +1,5 @@
+# E824_071 - Motomachi Chinatown with Ryuji, the first visit: stuffed with all-you-can-eat soup dumplings (and a burnt mouth), he
+# drags him to a 90-percent-off ancient Chinese massage by a "Taoist hermit" - who turns out brutal (in-engine, ~9 s of its own
+# time; 14 lines and two choices; a Confidant hangout spot, CORP007). Recorded 2026-10-24 (frida\scene_capture.py). Clothes
+# change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^we sure had a ton of food => Motomachi Chinatown: a narrow street crammed with red signboards and hanging red lanterns, food stalls with steamers out front, crowds passing; Ryuji and [{player}|the boy] stand among the shoppers.

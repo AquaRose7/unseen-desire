@@ -1,0 +1,4 @@
+# E108_002 - two teachers talk about the transfer student (in-engine, 324 frames = 10.8 s of its own time; 8 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The game calls him only "PE Teacher" here: so does this.
+^What a troublesome situation => On a covered walkway under cherry trees, a tall, broad-shouldered man talks with Kawakami. He has curly black hair and a square jaw, and wears a white T-shirt, black track pants and a whistle on a cord.
+0:08.2 He walks off, and Kawakami is left standing alone.

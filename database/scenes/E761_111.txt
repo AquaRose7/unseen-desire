@@ -1,0 +1,4 @@
+# E761_111 - the bathhouse with Yusuke (in-engine, ~5 s of its own time; 10 lines; a free evening when the bath with Yusuke
+# is chosen: a calendar "if", bit 5002). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+^It has been quite some time => At the bathhouse: [{player}|the boy] and Yusuke soak side by side in the big tiled bath beside a bald old man; yellow wash basins are stacked by the tub.

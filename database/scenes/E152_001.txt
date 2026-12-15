@@ -1,0 +1,5 @@
+# E152_001 - by the vending machines: Ann wants in (in-engine, 23 s of its own time; 30 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice is the game's.
+^We can't waste any time => In the shelter by the vending machines at dusk, Ryuji and [{player}|the boy] stand with Morgana on the floor beside the bench.
+^Is it true that you're getting expelled => Ann has come up behind them, beneath the cherry trees.
+@...... => Ann turns and runs off.

@@ -1,0 +1,6 @@
+# E135_002 - the beef bowl shop: Ryuji hears his story (in-engine, 23 s of its own time; 26 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py; re-recorded tonight: the first recording stopped 6 s in). The choices and the
+# chat-app notice are read by the game's own readers.
+^WHAT => A busy beef bowl shop: Ryuji and [{player}|the boy] sit side by side at the counter among men in suits, bowls in front of them.
+^You barely touched your food => Ryuji reaches over with his chopsticks and heaps red pickled ginger onto [{player}|the boy]'s bowl.
+@tons of ginger here => [{player}|The boy] stares down at the pile of ginger, a bead of sweat on his brow.

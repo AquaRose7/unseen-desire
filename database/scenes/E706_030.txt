@@ -1,0 +1,5 @@
+# E706_030 - a park by a pond: Ann's "training" to toughen her heart, then an odd notice from her agency about models missing
+# shoots, and her parents abroad (in-engine, ~26 s of its own time; 64 lines and choices; CORP006, Lovers rank 3). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Man, big open places like this => A wooded park by a pond, a rough log fence along the water: Ann stands under a leaning tree; [{player}|the boy] sits on the fence.
+@Huh, something's not right => Ann takes out her phone and frowns at it.

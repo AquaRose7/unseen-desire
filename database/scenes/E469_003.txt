@@ -1,0 +1,13 @@
+# E469_003 - the merged world: Mishima shouts the crowd awake - "Take it down, Phantom Thieves!" - why do you think they risked
+# their lives? Stop running from the truth! - and the crowd joins in; the static on the giant screen gathers into the thieves'
+# red calling-card logo and blazes white (in-engine, voiced lines that run by themselves, ~53 s of its own time; 5 lines). Written
+# 2026-10-24 from the scene's own frames (frida\scene_capture.py; times = the scene's clock). Cues sit in the gaps between the
+# voices.
+0:01.3 The giant screen on a building under the blood-red sky, its picture a flicker of static.
+0:04 A fist raised toward the screen: Mishima, in the crowd, shouting.
+0:09 He thrusts his arm up; people around him turn to look.
+0:14 Mishima climbs onto the hood of a car and yells at the crowd.
+0:28.5 Head bowed, he catches his breath; behind him, people raise their fists one by one.
+0:37.3 In the crowd before the screen, more people raise their fists toward it.
+0:46 The camera rushes in toward the screen.
+0:48 On the screen, the static gathers into the thieves' red top-hatted calling-card logo, glowing brighter and brighter until all is white.

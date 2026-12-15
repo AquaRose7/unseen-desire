@@ -1,0 +1,5 @@
+# E723_101 - the school entrance hall in the morning: Dr. Maruki invites him to lunch on his last day (in-engine, ~8 s of its own
+# time; 10 lines and a choice; November 18, a calendar "if": Councillor rank 9). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Good morning. I know this is last-minute => In the school hall by the notice boards, Dr. Maruki in his white coat walks up to [{player}|the boy].
+@Well, I'll see you later => Maruki walks off down the hall. A gray picture of people walking.

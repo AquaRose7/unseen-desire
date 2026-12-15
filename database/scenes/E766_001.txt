@@ -1,0 +1,7 @@
+# E766_001 - the church in Kichijoji: bringing a friend to the confessional (in-engine, ~8 s of its own time; the friend's
+# lines, here Ryuji's; FHIT_010_004 SUB_ConfessRoom_Start, an evening hangout; out of order the model shown did not match the
+# speaker, so the friend is not described). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock. The clock jumps 4 -> 80 over the gray picture (or 4 -> 95, past it): its line at 2.0 is said after the first
+# jump (0.7 s late) and passed after the second (1.2 s late; SceneScript.Due), never said at 0.4 (2026-12-03).
+0:02.0 A gray picture of a crowded train car.
+0:03.0 Inside the church, stained glass glowing behind the altar: [{player}|the boy] stands by the dark wooden confessional with his friend.

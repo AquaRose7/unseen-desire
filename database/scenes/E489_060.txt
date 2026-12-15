@@ -1,0 +1,7 @@
+# E489_060 - Shibuya: Madarame's tearful apology on the big screens; passers-by talk of the Phantom Thieves (in-engine, ~16 s
+# of its own time; 27 lines; June 5, after school, once Madarame's heart is stolen: the calendar's "else" branch, the story
+# itself). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 The Shibuya crossing; on the big screen of a round tower, an old man's face.
+^have committed crimes that are unbecoming => On the screen: Madarame, gray hair tied back, in a pale kimono jacket, sits alone behind a table bristling with microphones.
+^Phantom Thieves, huh => On the brick pavement below the screens, a boy with light brown hair in a gray-green blazer stands among the listening crowd.
+^Phantom Thieves again => Nearby, among men in suits, stands a girl with a short dark bob and a brown shoulder bag.

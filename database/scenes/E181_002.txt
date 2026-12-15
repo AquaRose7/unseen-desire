@@ -1,0 +1,8 @@
+# E181_002 - the hotel buffet: too much food, sneering guests (in-engine, 28 s of its own time; 33 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The guests are labelled "Elegant Woman" and "Wealthy Man"; the choices are the
+# game's.
+^you brought a ton back => The table is crowded with heaped plates: meat, sandwiches, pizza, cakes.
+@Let's deal with this ourselves => After a fade, plates still crowd the table; sweat drops appear over [{player}|the boy] and Ryuji.
+^What was that => Ryuji twists around in his seat toward them.
+0:16.1 The table is cleared to a stack of empty plates; Ryuji slumps in his seat.
+0:20.7 A well-dressed couple stands by the table and its stacks of plates.

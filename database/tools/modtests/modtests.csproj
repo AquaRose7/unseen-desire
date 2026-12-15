@@ -1,0 +1,115 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline tests for the mod's pure parts (3D sound, bearings, wall quarters, compass words): they compile the mod's own
+       source files, like walktest. Run: "C:\Program Files\dotnet\dotnet.exe" test database\tools\modtests -->
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>modtests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <Reference Include="CriFsV2Lib"><HintPath>..\..\..\installer\lib\CriFsV2Lib.dll</HintPath></Reference>
+    <Reference Include="CriFsV2Lib.Definitions"><HintPath>..\..\..\installer\lib\CriFsV2Lib.Definitions.dll</HintPath></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\..\p5r.accessibility\Audio\Hrtf.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\ScreenWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\ModWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\HiddenNames.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\PlaceKinds.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\PartyTalk.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\NameLetters.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\KeyPositions.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\KeyWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\SampleLayouts.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\GameLanguage.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\GameDataFiles.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\GameText.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\TutorialFiles.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\SceneKeys.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\GameTutorialPages.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\SwitchPuzzle.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Audio\Spatializer.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Audio\BeaconVoice.cs" LinkBase="mod" />
+    <!-- BeaconVoice reads a releases locked sounds through it (2026-10-29) -->
+    <Compile Include="..\..\..\p5r.accessibility\Audio\SoundPack.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Audio\SoundPackKey.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Audio\NavAudio.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\Bearing.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\LookText.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\DescWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\SpeakerLookRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\ConfidantArt.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\ShadowLookText.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\OutfitLookText.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\FieldMomentText.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Describe\HookLookText.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\DayPanelWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\CompassWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\ButtonGlyphs.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\WielderRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\PersonaLooks.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\BumpRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\ShadowFacing.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\EyeColours.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\RoomRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\CoverParse.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\PalaceGraph.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\Compass.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\NavNames.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\DoorLine.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\BeamLine.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MovingLine.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\DoorMatch.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\DriveSteer.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\StickWalkerRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\Drawbridges.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\ActionMerge.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\PicturePuzzleRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\CustomPartRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\DigitRows.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\DoorLocks.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\DeadTriggers.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\StoryWays.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\KickParts.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\StickFeed.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\VirtualPad.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\PlayerMove.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MementosGates.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\Fences.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\PromptZone.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\CursorWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\CursorCompass.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\StreetWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\WallSectors.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\OpeningRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MapDrawing.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MarkRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MapGrid.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\SameNames.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\WarpRows.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\RailRoute.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\ButtonEdges.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\UpdateWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\SceneScript.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\MessageVoice.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Battle\UnitStates.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Battle\DamageWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Battle\Showtimes.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Battle\TacticsLists.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Battle\AllOutFinish.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\DartsBoard.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\TycoonCards.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\GamePadBits.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Input\PadWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MovingPose.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\AffinityWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\ShadowSight.cs" LinkBase="mod" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+# E357_001 - Leblanc: Sojiro holds up Futaba's calling card; she tells him the Phantom Thieves saved her; he learns the boy is one
+# (in-engine, ~67 s of its own time; ~119 lines with choices; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The closed café in the evening: Sojiro sits alone on a stool at the counter; Futaba and [{player}|the boy] come in through the door.
+^This is a calling card, right => Sojiro holds up a small red card.
+@I can at least listen => They sit in a booth: Sojiro across the table from Futaba and [{player}|the boy], the red card on the table between them.
+@They changed... my cognition => Sojiro sits hunched over the table; Futaba sits close beside [{player}|the boy], her head lowered.
+@Then they're not someone that kids like you can deal with => Sojiro spreads his arms, then rests his hands on the table.
+@time to eat. All that yelling => Sojiro gets up and goes behind the counter.
+^...I'm tired => Futaba slumps face-down on the table.

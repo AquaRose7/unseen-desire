@@ -1,0 +1,6 @@
+# E437_001 - Mementos' entrance on the day of the last job: the door to the depths is open; Morgana rushes ahead (in-engine, ~26 s of its
+# own time; 16 lines; December 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+0:01.4 Mementos' red-lit station entrance: the thieves stand among the ticket gates, Morgana at their feet.
+@let's go, you guys => Morgana dashes off through the gates.
+@Mona sure seems hyped up => The others run after him, leaving Noir and Panther behind.

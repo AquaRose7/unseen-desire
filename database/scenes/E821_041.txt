@@ -1,0 +1,5 @@
+# E821_041 - Ueno Museum with Yusuke, the first visit: the crowd's white noise helps him melt into the world; something in his
+# attitude toward art has shifted; he shows a favorite work and gives him a replica statue of it, a Nude Statue (in-engine, ~8 s
+# of its own time; 16 lines and a choice; a Confidant hangout spot, CORP004). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^There are twice as many people here => Ueno Museum: an upper gallery's railing above a warm-lit hall hung with gold-framed paintings, visitors on the walkways; Yusuke and [{player}|the boy] stand at the railing.

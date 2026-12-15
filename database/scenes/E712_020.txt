@@ -1,0 +1,7 @@
+# E712_020 - the dim diner: Iwai meets Masa, an old gang acquaintance, asking after Tsuda, while he sits in the next booth;
+# at Iwai's cough he phones him so Iwai can leave, then keeps the line open as Masa calls Tsuda about "a deal" (in-engine, ~23 s
+# of its own time; 52 lines and choices; CORP012, Hanged Man rank 2). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^A diner, huh? I thought only old farts => The diner of dark wood beams and orange booths. [{player}|The boy] sits alone in a booth; in the booth behind him, Iwai, in a gray cap with yellow goggles, faces a gray-haired man in a leopard-print shirt.
+@Mm, seeya. => Iwai leaves; the man in the leopard print stays in his booth behind [{player}|the boy].
+^The hell're you lookin' at => The man turns and glares over the booth at him.

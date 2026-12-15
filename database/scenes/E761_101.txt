@@ -1,0 +1,5 @@
+# E761_101 - the bathhouse in Yongen-Jaya: a long soak (in-engine, ~11 s of its own time; 4 lines and a social-stat banner;
+# FHIT_009_002 MAIN_sentou / Leblanc's exit to the bathhouse). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times:
+# the scene's own clock.
+0:03.4 The bathhouse: green stools and yellow wash buckets by the tiled bath, a painted mountain on the wall; men soak in the steaming water, [{player}|the boy] among them.
+0:08.0 The changing room: [{player}|the boy], a towel around his waist, stands by the lockers; Morgana sits on the counter.

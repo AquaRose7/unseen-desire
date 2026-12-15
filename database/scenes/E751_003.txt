@@ -1,0 +1,8 @@
+# E751_003 - Christmas Eve on the third-semester path with Makoto, part 2 of 3: every restaurant is full; even the cakes are sold
+# out - until a clerk offers one whose order was canceled at the last minute (in-engine, ~15 s of its own time; 19 lines and two
+# choices; after E751_000). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^I can't believe we couldn't find a single table => A busy shopping street at night: Makoto and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@Let's get going => They head off together through the crowd.
+^It doesn't look like they have anything => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Makoto and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@Sure. We'll go with that. => A gray picture of a crowded train car.

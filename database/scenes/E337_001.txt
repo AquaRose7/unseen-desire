@@ -1,0 +1,4 @@
+# E337_001 - Leblanc, breakfast: Haru, Futaba and the boy at a table of curry, Sojiro teasing (in-engine, ~14 s of its own time;
+# 18 lines with a choice; September 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+@Make sure you go home today before it gets too late => After a fade, Sojiro leans over the counter, his head down.
+0:00.6 Leblanc in the morning: Futaba, [{player}|the boy] and Haru, in a lilac sleeveless top and a plaid skirt, sit round a table with plates of food; Sojiro stands behind them in his apron; Morgana sits on the counter.

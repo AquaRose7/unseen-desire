@@ -1,0 +1,6 @@
+# B02E1 - Shadow Asakura in Mementos (encounter 737): event script 0x2E1. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02E1_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02E1_BTLSTART
+^If you want to make your dreams come true, but don't have the talent => In a red-lit tunnel, a green creature with a gaping mouth and writhing tentacles rides a wooden cart lined with spikes.

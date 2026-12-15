@@ -1,0 +1,5 @@
+# E482_003 - Shibuya station: Kasumi, then Akechi, who knows her (in-engine, ~8 s of its own time; ~20 lines with a choice; July
+# — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^-senpai. => In Shibuya station's concourse, Kasumi walks up to [{player}|the boy].
+^Huh? => Akechi walks up through the crowd, a briefcase in hand.
+@Of course! Lead the way => A gray picture of a crowded train car.

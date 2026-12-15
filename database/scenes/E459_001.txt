@@ -1,0 +1,9 @@
+# E459_001 - the voices of the masses: Morgana - those are the people the god mocked, and no one wants him to rule; the thieves
+# get back up one by one, cheered on; Morgana will see his justice through - don't compromise to the very end; Ryuji gives the
+# god the people's answer (in-engine, ~30 s of its own time; 19 lines and a choice; December 24). Recorded 2026-10-24
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 A white glow over the clouds: Yaldabaoth, the giant silver god, hovers above floating stone ruins, its golden wings spread.
+^Why do they gotta word it => Beneath Yaldabaoth, [{player}|the boy] pushes himself up off the ground and stands; around him the others stir.
+@We're going all out => On their feet again, the thieves face Yaldabaoth together.
+^I've made up my mind => Morgana steps out in front of the thieves standing in a row.
+0:13.1 One by one, the others push themselves up from the ground.

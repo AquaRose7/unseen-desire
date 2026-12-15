@@ -1,0 +1,4 @@
+# E146_101 - Leblanc, late: Sojiro waiting up (in-engine, 12 s of its own time; 11 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py). The choices are the game's.
+^...You're late. Where have => Café Leblanc at night: Sojiro sits on a stool at the counter, one leg crossed, as [{player}|the boy] comes in.
+^Look at the time => Sojiro gets up from his stool, stretching.

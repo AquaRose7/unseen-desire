@@ -1,0 +1,5 @@
+# E412_201 - Shido's Palace, the control room after the fight: the cleaner hands over the fifth letter and leaves; planning the calling
+# card (in-engine, ~17 s of its own time; 30 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 On the control room floor, the cleaner, now in a pinstriped suit, faces the team.
+@See ya later, kiddos => He walks off; the team gathers on the floor.

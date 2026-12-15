@@ -1,0 +1,42 @@
+# E101_001 - the interrogation room, after the capture (prologue). It waits for input (choices, the difficulty, the name), so
+# its lines follow the game's own lines ("@fragment => text"). Written 2026-10-18 night from burst frames and screenshots.
+# [named|unnamed] = once the player has named the protagonist | before (in the prologue he signs his name in this very scene).
+# Anchor on lines the game SPEAKS (mode 1): a choice's options arrive together, so only the last option would be seen.
+# The start (waking him, the beating) added 2026-10-19 from the scene's own frames, timed by its own clock (Haru: "when they
+# wake the MC and hit him" was not described). The game's lines there: 0:09.5, 0:13.3, 0:25.7, 0:30.5, 0:33.3, 0:37.5, 0:45.9.
+# 2026-10-20 (Haru: the signature was described before the name was written; refusing changes the scene): "Sign here" is a
+# CHOICE ("I understand..." / "......") and "<name>. That is my name." one too ("I'm finished." / "Let me rewrite that."), so
+# the signing is timed by the scene's own clock (re-recorded): accepting JUMPS the clock from 1:54 to 2:08; refusing plays
+# 1:54-2:08 ("I see...", "I need your hand to sign this, but...", "Urgh!", "I don't care if you end up losing a leg.", lines
+# described 2026-10-20 night from screenshots\scenes\E101_001_refuse: those lines exist only there, its timed cues lie in the range accepting jumps over). The name
+# entry stops the clock at about 2:31 in the story (skipped when the scene is played out of order).
+0:01.3 A used syringe lies on a cold tiled floor; nearby [{player}|a boy] in a school uniform lies sprawled, a man's shadow over him.
+0:10.6 He slumps in a chair, head hanging, his hands cuffed behind his back.
+0:14.3 A splash of cold water hits him in the face.
+0:15.8 Water drips from his bruised face as he stirs.
+0:20.9 A dim gray room: a camera with a blinking red light high on the wall; two detectives in dark suits stand by the door.
+^Give it up => The detective swings at him, and he topples from the chair to the floor.
+0:38.7 He lies on the tiles, his bruised cheek against the floor, eyes half open.
+0:46.3 The detective glances up at the camera's red light.
+^video evidence => A detective in a dark suit leans over [{player}|the boy], his fist pressed down on the boy's head.
+^take as much time as we NEED => He shoves the boy's head down. [{player}|The boy] curls up on the floor, coughing.
+^Obstruction of justice => The first detective reads the charges from a black folder.
+^a punk like this => He slaps it shut and pulls out a sheet of paper.
+^Everything's hazy => [{player}|The boy] lies on the cold floor, his bruised face half in shadow, eyes unfocused.
+^...You should know your place => At the door stands a man in a dark suit, a clipboard in his hand.
+^Sign here => He sits up on the cold floor, cradling his bruised hand.
+^confession under your name => A gloved hand holds a clipboard before his face: the confession, a pen clipped to it.
+^I need your hand to sign this => The detective crouches down over him.
+^Urgh! => He stamps down hard on the boy's leg.
+1:02.5 A second detective in glasses stands by the door, a clipboard in hand.
+1:15.7 Close on the detective, waving a black folder.
+1:36.4 Seen from the floor: two men in dark suits stand over him.
+^Don't expect to walk out => He leans in close to the boy's face, glaring.
+1:40.4 Close on his cuffed, bruised hands; a man's hand reaches for them.
+1:44.2 His bruised face lifts from the floor.
+2:03.7 Doubled over on the floor, the boy grits his teeth in pain.
+2:07 He takes the clipboard again.
+2:08.6 The detective pulls a pen from his jacket and holds it out to [{player}|the boy].
+2:22.4 He presses the pen into the boy's hand.
+2:30 He hands him the clipboard; [{player}|the boy] takes it and bends over the confession.
+2:36 He signs and hands the confession back.

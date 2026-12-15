@@ -1,0 +1,4 @@
+# E106_002 - lying awake, the memory of the arrest (in-engine, 281 frames = 9.4 s of its own time; his thoughts at 0:01.0 and
+# 0:07.9). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The man in the memory stays unnamed.
+@Criminal record => In gray flashes he remembers: a car's glaring headlights, a man's cold eye, two police officers seizing him by the arms.
+^Still, I couldn't just let that go => A white flash, and back in the attic: he lies on his bed.

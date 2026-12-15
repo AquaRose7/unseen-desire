@@ -1,0 +1,8 @@
+# E256_001 - Kaneshiro's Palace: in a room piled with cash the thieves face Shadow Kaneshiro on a screen - the three million yen,
+# a "loan" at ten percent a day; he knows Makoto is the prosecutor Sae Niijima's sister, calls young women assets to be devoured,
+# laughs off their threat - his citadel has the highest security - and sends his guards (in-engine, ~13 s of its own time; 27 lines;
+# June, before Makoto's awakening). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^How many beef bowls could I eat with this => A room in Kaneshiro's Palace, a long table stacked with bricks of banknotes: the thieves stand around it in their outfits, Makoto among them in her school uniform; Shadow Kaneshiro's face fills a monitor on the wall.
+@My citadel has the highest security => Guards shimmer into being around them in bursts of pink light.
+@...Get them => The guards burst open in red into demons: horned oni and a hulking gray brute.

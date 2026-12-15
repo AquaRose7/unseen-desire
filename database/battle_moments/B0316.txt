@@ -1,0 +1,6 @@
+# B0316 - Caroline and Justine's examination in the Velvet Room (encounter 790): event script 0x316. Written 2026-11-30 from its
+# cutscenes played by a test script in the real battle (battle_live\0316_<n>); the rest are camera shots of the twins under their talk.
+# Their end (999: both collapse) is left out: a defeat line is per unit, and either may fall first.
+
+== BTL_0316_BTLSTART
+^Now... let's get started, Inmate => The twin wardens stand side by side on the gold-patterned floor of the blue hall, in blue uniforms and caps, each with a black eye-patch marked with a gold V; Caroline swings her long baton up onto her shoulder.

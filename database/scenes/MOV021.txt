@@ -1,0 +1,43 @@
+# MOV021 - the news spreads: the suspect is dead (4 min; November 20). Written 2026-10-21 night from the movie's own frames
+# (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the
+# shot changes; the on-screen headlines are in Japanese and are given in English ("Phantom Thief arrested! The suspect a boy?",
+# "The suspect, a boy, dead"). The man at Makoto's desk, the woman with Ryuji and the art teacher stay unnamed. Cue times: the
+# movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 1 s (the close-ups at full size), beside its spoken lines (tools\movie_subs.py): the
+# grin at the end is Ryuji's - the same plant and collar as the shot before - with his "We got 'em...".
+0:02 A giant screen above a crossing: a newscaster under the headline "Phantom Thief arrested! The suspect a boy?"
+0:09.8 Ann lowers her red sunglasses, the news reflected in them.
+0:14.8 At a photo shoot outside a clothing shop, Ann stands by a red bicycle while a photographer kneels; she lowers her red sunglasses and looks off to the side, then turns back to the camera.
+0:25.7 The crew packs up around her; a woman speaks to her as the news plays on a screen above.
+0:33.1 A shopping street at sunset.
+0:37.1 Behind a shop window, a blue sneaker on sale; Ryuji's reflection gazes at it.
+0:46.2 Outside the shop, a woman with a box speaks to Ryuji; he looks away.
+0:50.2 Ryuji answers her with a polite smile; she bows her head.
+0:59.5 Ryuji turns and stares at the sneaker behind the wire.
+1:03.5 An art room at sunset: a plaster bust, easels, girls whispering over a phone showing the news.
+1:09.5 The girls hold up a phone playing the news and glance over at Yusuke, whispering.
+1:17.9 At a blank canvas, Yusuke sits alone, his shadow on it; a man in glasses stands behind him.
+1:31.3 Yusuke looks back at him, then lowers his eyes.
+1:38.4 In a dim room against a red sky, Futaba sits hugging her knees, headphones on, a phone in her hand.
+1:43.2 On her phone: the team's group chat, the names Joker, Skull, Queen, Panther, Inari, Noir.
+1:49.9 Her monitors fill with an online board, posts scrolling past about the arrest.
+1:59 Futaba stares at the screen, its light in her glasses.
+2:03.9 In an office at sunset, a man at a desk rests a fist on it; Makoto stands before him, hands clasped, eyes lowered.
+2:13.9 Close on Makoto, her hands clasped before her; she opens her eyes and looks at him.
+2:26.1 The man speaks without looking up; Makoto turns her head away.
+2:33 The sun sinks between dark buildings.
+2:36.5 Cars crawl along an expressway in the evening light.
+2:40.4 In the back of a car, Haru gazes out of the window.
+2:46.6 The car's screen shows the news.
+2:50.6 Beside her a man in a light suit smirks, a hand at his chin, and talks; Haru looks down.
+3:08.6 He leans toward her, a hand held open.
+3:10.6 The screen: "The suspect, a boy, dead."
+3:18.3 Haru leans forward, mouth open, staring at the screen; beside her the man sits back, still.
+3:23.9 Ann, her sunglasses on, the headline glowing in their lenses.
+3:30.2 Futaba types fast, her glasses lit blue by the screen.
+3:36.2 Pages scattered on a red floor; in an empty library, Makoto stands by the shelves, a hand to her chest.
+3:42.1 A green train pulls out of a station.
+3:43.3 On the platform, Yusuke stands alone, looking at his phone.
+3:48.8 On a neon-lit night street, Ryuji stops before a shop's screen showing the news.
+3:51.8 Ryuji stares at the screen, eyes wide and mouth open, as people walk past.
+3:58 Closer still on Ryuji, only his mouth in view: it closes, then slowly curls into a wide grin.

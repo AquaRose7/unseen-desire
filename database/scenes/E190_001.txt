@@ -1,0 +1,8 @@
+# E190_001 - outside the station: the boy in white asks Ann to model (in-engine, 24 s of its own time; 35 lines; right after the
+# movie MOV012, which has his first look). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). He is
+# "Unforeseen Boy" until he names himself ("My name is Yusuke Kitagawa", 0:06.5); Madarame is named by Ryuji's line.
+^I saw you from the car => In a plaza, the boy in the white high-collared uniform faces Ann, Ryuji and [{player}|the boy].
+@Be the model for my next art piece => He thrusts a finger out at Ann.
+^Yusuke! => A black car waits at the curb; the old man with the gray ponytail calls from its window.
+@hope to see you there tomorrow => Yusuke hurries off to the car.
+@Look at the time => Ann rushes off across the plaza.

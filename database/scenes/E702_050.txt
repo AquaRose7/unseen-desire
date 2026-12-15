@@ -1,0 +1,4 @@
+# E702_050 - the vending-machine corner at school: Eiko is dating a host; Makoto, worried he is deceiving her, has arranged to
+# meet the two at a diner and asks him to play her boyfriend (in-engine, ~19 s of its own time; 31 lines and choices; CORP002,
+# Priestess rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Apparently Eiko has started dating a host => A school corner of blue vending machines and a blue bench: Makoto, in her uniform, stands facing [{player}|the boy].

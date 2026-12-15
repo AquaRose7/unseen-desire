@@ -1,0 +1,5 @@
+# E806_031 - Meiji Shrine with Haru, the first visit: she loves its scent of trees, dreams of a Shinto wedding there with all
+# the Phantom Thieves attending, since she owes them her life back (in-engine, ~7 s of its own time; 11 lines and a choice; a
+# Confidant hangout spot, CORP003). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are
+# not described. "^fragment => text" = said BEFORE that line.
+^Ahhh, what a lovely smell => Meiji Shrine: a wooden shrine hall under a green copper roof, tall trees around it, visitors crossing the courtyard. Haru and [{player}|the boy] stand facing the hall.

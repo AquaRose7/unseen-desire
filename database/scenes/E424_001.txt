@@ -1,0 +1,6 @@
+# E424_001 - Shido's Palace, the assembly hall: Shadow Shido at the speaker's podium; Akechi was his son; the offer refused (in-engine,
+# ~28 s of its own time; 48 lines with a choice; the heist, before the boss). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.6 The assembly hall's pink glass ceiling, a great golden ship's wheel set in it; below, the daruma's huge face over the empty seats.
+0:07.1 The team climbs onto the speaker's floor; above them, at a podium on a high red-curtained dais, stands Shadow Shido in a dark suit.
+^A cruel person like you has no right => Seen from the back of the hall: the team stands on the floor below the dais, the empty rows of seats around them.

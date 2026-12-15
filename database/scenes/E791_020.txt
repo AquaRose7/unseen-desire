@@ -1,0 +1,4 @@
+# E791_020 - the Velvet Room: Igor rewards him with Persona Traits (in-engine, ~6 s of its own time; 14 lines and a tutorial read
+# by the mod; FHIT_153_001, entering the Velvet Room after Madarame's Palace opens). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 In his striped prison clothes, [{player}|the boy] walks up to the bars of his cell; beyond them, the twin wardens and Igor at his desk in the blue room.

@@ -1,0 +1,5 @@
+# E829_041 - Shinagawa Aquarium with Yusuke, the first visit: a bizarre-looking creature fascinates him; the fish make him hungry
+# - not that uncivilized, though the giant crab looks delicious - then the sea lion show, and the walk home, his savings spent
+# on the ticket (in-engine, ~8 s of its own time; 12 lines and two choices; a Confidant hangout spot, CORP004). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^That creature has such an unusual form => Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside, visitors along the glass; Yusuke and [{player}|the boy] stand at the tank.

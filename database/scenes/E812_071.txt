@@ -1,0 +1,6 @@
+# E812_071 - Tsukishima Monja with Ryuji, the first visit: an eating contest, cooking included; it ends in a tie, he thanks him
+# for the invite and wants a quick run before home (in-engine, ~11 s of its own time; 14 lines and a choice; a Confidant hangout
+# spot, CORP007). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^I hope our order comes out soon => Tsukishima: a small monja restaurant, its wooden walls covered with handwritten menu slips; Ryuji sits across a griddle table from [{player}|the boy], other diners at the next table.
+^I can't eat any more => They sit at the table.

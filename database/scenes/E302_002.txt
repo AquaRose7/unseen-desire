@@ -1,0 +1,11 @@
+# E302_002 - Futaba's awakening in her Palace (in-engine, voiced lines that run by themselves, ~46 s of its own time; 10 lines; after
+# her mother's voice, E302_001). Written 2026-10-24 from the scene's own frames (frida\scene_capture.py; times = the scene's
+# clock). Her Persona is not named in this scene; the cues describe it. Cues sit in the gaps between the voices.
+0:01 Futaba floats in a column of white light, her arms spread.
+0:06.5 A white flash.
+0:07.5 A huge metal shape takes form: a hovering machine like a flying saucer, a giant alien head atop it.
+0:16 Inside its glass dome, Futaba spins among glowing screens and cables.
+0:18.5 She now wears a black bodysuit striped in green, orange goggles on her head.
+0:24 Close on her face behind her glasses, green code reflected in them.
+0:32.5 The saucer hovers over the pyramid, Futaba inside its dome.
+0:43 The thieves look up at her, ready to fight.

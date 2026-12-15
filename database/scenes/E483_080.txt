@@ -1,0 +1,6 @@
+# E483_080 - the summer festival in the heat, a TV crew (in-engine, ~25 s of its own time; ~30 lines with choices; July — Royal).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It's soooo hot => On a crowded festival lawn lined with food stalls, Ryuji, [{player}|the boy] and Yusuke stand among the crowd.
+^...and just look at that crowd => A TV crew with a camera films nearby.
+^Hello! It sure is hot today => The host, a microphone in hand, has come up to them with her cameraman.
+@Oh, right! My kebab => After a fade, the three stand eating kebabs on sticks.

@@ -1,0 +1,11 @@
+# E319_001 - the hotel room at night: Ryuji and Ann end up sleeping in Mishima's room, cards decide the floor, Mishima's stomach
+# (in-engine, ~40 s of its own time; ~72 lines with choices; September 9). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 The hotel room at night, the floor lamp lit: [{player}|the boy] stands at the window; Mishima, in a green-sleeved T-shirt, sits in an armchair looking at his phone.
+0:05.7 There's a knock; Mishima gets up and goes to the door.
+^Yo. => Ryuji, in a yellow tank top, has come in and plops down on a bed.
+@Coming! => Mishima goes to the door again.
+^The girl I was sharing a room with => Ann, in a striped top and denim shorts, stands in the room.
+0:25.5 The four sit on the beds playing cards; Mishima throws his arms up.
+0:30.1 Lights out: Ann asleep on one bed, Ryuji on a blanket on the floor; Mishima's bed is empty.
+@Hrgh...! => Ann sits up on the bed; Ryuji sits up on the floor.

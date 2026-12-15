@@ -1,0 +1,6 @@
+# E740_051 - a day off in Jinbocho with Makoto: hunting old journals on cognitive psience, Futaba's mother's field; they run into
+# Hifumi - his "shogi master" - and Makoto asks for strategy: sacrifice pieces, use bait; she loses track of time, and they find
+# nothing (in-engine, ~19 s of its own time; 36 lines and choices; a friends' day-off outing). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^I'm interested in cognitive psience => Jinbocho's book town: a used bookstore's open front, books piled on carts and shelves; Makoto and [{player}|the boy], his bag on his shoulder, stand browsing.
+^Excuse me, please wait => Hifumi has passed them; Makoto calls after her.

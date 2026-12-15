@@ -1,0 +1,4 @@
+# E707_051 - Ryuji takes him to the Protein Lovers gym in Shibuya, their new training spot (in-engine, ~8 s of its own time;
+# 12 lines and choices; CORP007, after Chariot rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line.
+0:00.6 A neon-lit back street: Ryuji and [{player}|the boy], bags on their shoulders, walk up to a narrow doorway with an elevator, green-and-white Protein Lovers banners beside it.

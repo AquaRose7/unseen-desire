@@ -1,0 +1,9 @@
+# E207_001 - the museum: Ann tumbles in, with Yusuke (in-engine, 32 s of its own time; 39 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice is the game's.
+^I hope those two managed to get away => Ryuji stands with him by the open door.
+^Noooooo => Ann, in her red catsuit, falls out of a swirl of red light, clinging to someone.
+^Ngh... => Ann lands on top of Yusuke on the stone floor; Morgana tumbles down beside them.
+@I didn't mean to push him so hard => Ann bends over Yusuke on the floor; a wider view shows him propped on one elbow, the others standing round.
+^What is this place => Yusuke sits up and looks around at the glittering gold walls.
+^security level's gone through the roof => Yusuke kneels on the floor, breathing hard; Ann crouches beside him.
+0:00.6 In the Palace, [{player}|the boy] walks into a lamplit courtyard.

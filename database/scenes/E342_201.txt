@@ -1,0 +1,6 @@
+# E342_201 - the Okumura home: he reads the calling card and calls the police; his Shadow stirs (in-engine, ~8 s of its own time;
+# 10 lines; the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py); played out of order it hangs after its last
+# line (the run was restarted). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 In the glass-walled living room, Okumura lounges on the black sofa, a red calling card in his hand; Haru watches from the stairs behind him.
+@I must take care of this => He gets up and lifts his phone to his ear.
+@law-abiding citizens => A white flash, then darkness: Shadow Okumura in his space suit stands in the gloom, a small figure before him.

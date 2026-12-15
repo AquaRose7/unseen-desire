@@ -1,0 +1,7 @@
+# E707_030 - the training spot again: three of the old track team, Nakaoka and Takeishi among them, come to drive Ryuji off
+# (in-engine, ~20 s of its own time; 47 lines and choices; CORP007, Chariot rank 3). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Ugh, dammit! I wanna move => The yard behind the school: Ryuji, in gym clothes, bends over catching his breath; [{player}|the boy] stands by.
+^Nakaoka... Takeishi => Three boys in red school tracksuits have come up and face them, one in a blue headband.
+^...That's all I have to say => Nakaoka, the boy in front, turns his back on Ryuji; the three walk off.
+^...I nearly smacked him => Ryuji and [{player}|the boy] stand alone in the yard again.

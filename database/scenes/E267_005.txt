@@ -1,0 +1,3 @@
+# E267_005 - Akechi alone in the subway station, reading the news on his phone (in-engine, ~5 s of its own time; 2 lines; July
+# 9 morning, a calendar "if": bit 7144). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 In a corner of the subway concourse, by a station office door, Akechi stands in his school uniform, frowning at his phone, a white briefcase at his feet.

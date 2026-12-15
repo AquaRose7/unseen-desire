@@ -1,0 +1,6 @@
+# E485_330 - New Year's Eve, the strange dream at school: at the entrance, a voice over the intercom lets him go (in-engine,
+# ~8 s of its own time; 8 lines and a choice; FINI_002_003 MAIN_65110100_MidnightSchool_Play, after E485_310). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The school's entrance hall, dim and blue, the picture flickering with colored fringes. [{player}|the boy], in striped prison clothes, walks toward the glass doors.
+^Let's meet again => The glass doors swing open onto darkness.
+0:06.0 He walks out, and everything fades to white.

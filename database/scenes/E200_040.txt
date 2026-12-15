@@ -1,0 +1,5 @@
+# E200_040 - the museum: the golden vase and the laser trap (in-engine, 13 s of its own time; 13 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice is the game's.
+^ignore that golden sheen => In a blue-carpeted gallery, a glittering golden vase stands on a pedestal; Morgana trots up to it.
+^you're steppin' on something => Morgana's paw has pressed a plate on the floor beside the pedestal.
+^I tripped the security => A grid of red lasers flashes up across the room, trapping Ann, Ryuji and Morgana; [{player}|the boy] stands outside it.

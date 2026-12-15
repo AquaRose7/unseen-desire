@@ -1,0 +1,4 @@
+# E522_050 - Leblanc, March 13: White Day is tomorrow - he has to return the favor; Sojiro lends a hand with his old special
+# gameplan, over the top; Morgana and Sojiro will go for sushi (in-engine, ~12 s of its own time; 19 lines and 3 choices).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Oh yeah—you ready for tomorrow => Leblanc at night: Sojiro stands by the counter; [{player}|the boy] sits at it.

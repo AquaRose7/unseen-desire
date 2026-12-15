@@ -1,0 +1,29 @@
+# MOV010 - the volleyball rally: Kamoshida's spike (96 s; April, the day of the rally, before E138_001). Written 2026-10-19
+# from the movie's own frames (decrypted offline, RE_FINDINGS section 77). The boy who is hit is not named yet: he stays "a
+# dark-haired boy" (his name first comes up as a choice in E138_001). Its voices have no subtitle track: a cue may overlap one.
+# [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the hit at 6 frames a second: his eyes do go wide), beside its spoken lines (tools\movie_subs.py).
+0:02 In the gym, under a banner for the class tournament, a player leaps and spikes the ball over the net.
+0:02.5 A thin dark-haired boy in a white gym shirt braces for it, then sprawls on the floor.
+0:04.7 Students in red tracksuits line the court, watching.
+0:08.7 Across the net, the teachers' team: Kamoshida in a white T-shirt beside a bald man in a green headband and a man in glasses.
+0:10 Kamoshida grins and stretches an arm over his head, joking with the others.
+0:15.4 The students' team gathers on the court.
+0:21.3 Girls in red tracksuits cheer from the side, hands clasped.
+0:31.3 At the end of their row sits Ann.
+0:34 Across the gym, Ryuji and [{player}|the boy] sit on the floor against the wall.
+0:42 Ryuji yawns and stretches; [{player}|the boy] beside him in his tracksuit, watching.
+0:48 Ryuji rests his chin on his hand, bored.
+0:52 [{player}|The boy] looks across the court.
+0:58 Kamoshida leaps high at the net and spikes.
+1:00.8 Close on Kamoshida's grin.
+1:02.8 The ball blasts past a blocker's arms.
+1:04.4 The dark-haired boy's eyes go wide as the ball flies at him.
+1:06 It smashes into his face and flips him backward.
+1:08.7 Kamoshida stares through the net, his face blank, then scratches his head, eyes lowered.
+1:12.6 The girls stare, hands over their mouths; Kamoshida jogs over.
+1:14.3 The boy lies sprawled face-down on the floorboards.
+1:16.3 Kamoshida kneels and pats his shoulder, then hauls him up by the arm.
+1:24.5 Ryuji and [{player}|the boy] watch from the wall; Ryuji, glaring, lifts a ball in his hand.
+1:28 Kamoshida turns to the girls with a broad smile.
+1:31.8 Behind him, Ann watches, her face cold.

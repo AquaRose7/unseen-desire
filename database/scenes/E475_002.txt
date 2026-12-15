@@ -1,0 +1,4 @@
+# E475_002 - the bad ending: the boy lies dead on the interrogation room floor (in-engine, ~16 s of its own time; no lines). Plays when
+# he gave his friends up in the interrogation. Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 From above: [{player}|the boy] lies still on the gray floor tiles, his arms flung out, a pool of blood spreading under his head.
+0:12.8 The picture fades to black.

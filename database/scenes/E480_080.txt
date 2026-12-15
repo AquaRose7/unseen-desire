@@ -1,0 +1,6 @@
+# E480_080 - the drive home from Shujin in Sojiro's car (in-engine, 10.0 s of its own time; 22 lines; April 10). Recorded
+# 2026-10-20 (frida\scene_capture.py). Two of his questions are CHOICES whose replies differ ("It seems fun" / "It'll be
+# tough" …, "Why did you take me in?" / "……"): anchored only on lines every branch shows. "^fragment => text" = said BEFORE
+# that line.
+^Traffic's not moving => In Sojiro's car, seen from the back seat: he drives in his white hat, [{player}|the boy] beside him; ahead, a jam of red brake lights.
+^back to today's top stories => The news comes on over the car radio.

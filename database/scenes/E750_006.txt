@@ -1,0 +1,11 @@
+# E750_006 - Valentine's Day on the old path (no third semester) with Kawakami, at Leblanc: Sojiro is surprised - a teacher and her student; maid outfit next time; her chocolate, made with a microwave she bought for it; "Welcome back, Master"; she cried when she heard he turned himself in - does he regret them? He doesn't; next month he leaves school and town, but she's the adult and waited for his release - nothing deters her now (in-engine, ~57 s of its own time; 40 lines and
+# choices; February 14 evening after the phone E750_101, "Spend time with Kawakami."; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Good evening... => Kawakami comes in through the front door.
+@Ms. Kawakami...? => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+@Can I sit next to you => Kawakami sits down beside him on the booth seat.
+@I waited all this time for you to get discharged => She leans her head on his shoulder.
+0:23.4 Kawakami and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.

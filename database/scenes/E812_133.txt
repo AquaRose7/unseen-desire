@@ -1,0 +1,6 @@
+# E812_133 - Tsukishima Monja with Takemi: monja is the perfect food to mix things into; she cooks for him, as thanks for his help
+# with her research (in-engine, ~11 s of its own time; 11 lines and a choice; a Confidant hangout spot, CORP013). Recorded
+# 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said
+# BEFORE that line.
+^This is the best type of food for mixing => Tsukishima: a small monja restaurant, its wooden walls covered with handwritten menu slips; Takemi sits across a griddle table from [{player}|the boy], other diners at the next table.
+^I only tried the condiments => The monja eaten, they sit at the table.

@@ -1,0 +1,4 @@
+# E474_103 - Leblanc, the last night before he leaves Tokyo: Sojiro and Futaba see him off (in-engine, ~19 s of its own time;
+# 19 lines and choices; FHIT_009_002 GOTO_RUBURAN, coming home on the final day). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Leblanc: [{player}|the boy] stands at the counter, his bag on his back with Morgana in it. Sojiro, in his apron, stands behind the counter; Futaba, in a big green jacket, stands by the stools.

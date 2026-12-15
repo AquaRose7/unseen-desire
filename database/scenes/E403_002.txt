@@ -1,0 +1,8 @@
+# E403_002 - before the National Diet Building, November 22: the keyword hunt fails, Ann questions a legislator (in-engine,
+# ~47 s of its own time; 32 lines and a choice; FSCR4300 SUB_DaytimeInfo_CallField, November 22, after school). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Under a cloudy sky, the thieves stand in a group before the National Diet Building, its tall gray tower behind iron railings and trees. Police officers stand by the gate.
+^That man over there's probably a legislator => A man in a dark suit walks along the railing.
+@May I speak with you => Ann talks with the man in the suit.
+^Look over there! He's on a walkie-talkie => By the gate, a police officer speaks into his radio, looking their way.
+@We should all think about this tonight... => A gray picture of a crowded train car.

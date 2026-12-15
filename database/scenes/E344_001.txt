@@ -1,0 +1,9 @@
+# E344_001 - Okumura's Palace, the launch pad: Shadow Okumura begs, then traps the team in a cage of light (in-engine, ~37 s of its own
+# time; ~48 lines; the calling card day, before the boss). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.3 A vast circular hangar under a domed ceiling of lights; a ring-shaped machine hangs from it, a glowing orb inside.
+^Hey, wait up => The team runs in across the hangar floor.
+^Welp, looks like we caught up => Across the floor, Shadow Okumura in his cape kneels, his head bowed.
+^I'm sorry! I've had a change of heart => Close on Shadow Okumura: a blue face behind the glass of a round helmet, round glasses, a red-collared cape.
+^Let's... Let's end it here => Noir walks slowly across the floor toward her kneeling father.
+^What!? => Behind the team, a glowing blue cylinder of light drops around them, trapping them; only Noir and Mona are outside it.

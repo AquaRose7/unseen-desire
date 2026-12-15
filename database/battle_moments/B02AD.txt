@@ -1,0 +1,6 @@
+# B02AD - Akechi's first fight beside the party, in Sae's Palace (encounter 685): event script 0x2AD. Its cutscene numbers are set at run
+# time: played from its cutscene folder (folder_list.py) in the real battle (battle_live\02AD_<n>) and matched to their lines through the
+# script (scene_map.py: 101 under Robin Hood's name). Named as the battle's own lines name them.
+
+== BTL_02AD_BTLSTART
+^Take them down, Robin Hood => Blue flames swirl up around Akechi in his white suit, and Robin Hood rises behind him, a pale, masked figure in white.

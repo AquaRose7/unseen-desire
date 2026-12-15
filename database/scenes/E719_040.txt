@@ -1,0 +1,8 @@
+# E719_040 - Shibuya, by the old green train car: a heckler calls Yoshida an ex-convict stealing Shido's ideas; he talks back,
+# and Yoshida answers with passion; afterwards the heckler admits a failure deserves a second chance (in-engine, ~23 s of its
+# own time; 47 lines and choices; CORP019, Sun rank 4). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line, "@" after it.
+^The conviction of a government is often tested => Shibuya Station Square, by the old green train car: Yoshida, in his green sash, speaks from his crate; [{player}|the boy] holds his sign beside him; a few people stand listening.
+^So first you stole party funds => A young man in a brown jacket and yellow scarf shouts from the crowd.
+@Okay, that is all for today => The speech over, Yoshida and [{player}|the boy] stand together by the train car.
+^You two are amazing => The heckler has come up to them.

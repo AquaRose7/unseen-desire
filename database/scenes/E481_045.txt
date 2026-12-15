@@ -1,0 +1,5 @@
+# E481_045 - homeroom: counseling with Maruki made mandatory for some students, then the group chat (in-engine, 4.6 s of its own
+# time; Kawakami's lines, then the phone chat; May 13 — Royal). Recorded 2026-10-20 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^All right, settle down => In the classroom, Kawakami stands at the front by the blackboard; [{player}|the boy] sits by the window.
+^Yo, you guys gonna go for it => Under his desk, he checks his phone: the group chat.

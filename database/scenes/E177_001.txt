@@ -1,0 +1,17 @@
+# E177_001 - the morning assembly: Kamoshida confesses (in-engine, 81 s of its own time; 73 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The students are labelled by the game ("Brown-Haired Student", "Flashy Student",
+# "Tall Student" ...); the choices are the game's.
+^What's with the sudden morning assembly => The gym is packed with students in rows, murmuring; Ann stands among them.
+^Let's begin this school-wide => On the stage, the principal stands at a wooden lectern before red curtains.
+^Mr. Kamoshida, what's the => By the gym doors stands Kamoshida in a white T-shirt, his head hanging.
+@That is why I will confess => He walks slowly up through the crowd toward the stage.
+@...Huh? => He stops before the rows of students, facing them.
+@I am the reason why Shiho => On the stage, Kamoshida sinks to his knees before the lectern.
+^I will take responsibility => He presses his forehead to the floor, bowing.
+^Please get off the stage => The principal hurries out from behind the lectern.
+^Don't run, you bastard => Ann pushes forward through the crowd toward the stage.
+^Wow... => In the crowd, Ryuji and [{player}|the boy] look at each other.
+@one sick bastard => Murmurs spread through the crowd around them.
+^His heart really did change => The gym has emptied; Ann, Ryuji and [{player}|the boy] stand together on the wooden floor.
+^Takamaki-san... I'm sorry => Mishima and two girls have come over; Mishima bows deeply to Ann.
+@make it up to you someday => Mishima walks away, head down.

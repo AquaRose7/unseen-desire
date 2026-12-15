@@ -1,0 +1,6 @@
+# E111_001 - not the school: a castle, and its armored guards (in-engine, 904 frames = 30 s of its own time; 24 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). "Vulgar Boy" stays unnamed.
+0:01.4 Instead of the school: a dark castle hall of chandeliers and candles, a red carpet running up a grand staircase.
+0:12.1 A knight in black armor and a pale blue mask clanks toward them, sword and shield in hand.
+^The hell you think you're => A shield knocks the blond boy flat, [{player}|the boy] is seized, and everything goes black.
+0:24.2 They turn to run, but more armored knights close in from every side.

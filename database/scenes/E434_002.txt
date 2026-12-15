@@ -1,0 +1,5 @@
+# E434_002 - election night in the attic: Morgana talks of ending their deal (in-engine, ~10 s of its own time; 11 lines and one choice;
+# December 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.4 The attic at night: [{player}|the boy] sits on the edge of his bed, hands between his knees; Morgana stands on the bed beside him.
+@You must be tired => Morgana curls up on the bed.

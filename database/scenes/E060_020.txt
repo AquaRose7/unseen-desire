@@ -1,0 +1,4 @@
+# E060_020 - the Velvet Room: the twin wardens announce the Challenge Battles (in-engine, ~5 s of its own time; 10 lines;
+# FINI_010_003 SUB_Velvet_CombineEvent, the version before Lavenza; E060_010 is hers). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The Velvet Room: inside his cell, [{player}|the boy] in his striped prison clothes stands at the bars, his cot behind him. Outside wait the twin wardens.

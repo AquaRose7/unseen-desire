@@ -1,0 +1,9 @@
+# F155_003 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Futaba's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D04_03_e296_214
+@Aha! Look! => Down in a sunken hall, rows of small dark coffins lie on the floor, and glowing globes etched with symbols rise above them one after another.
+
+== D04_03_e296_211
+^Wait, this shaking => Down a sand-strewn corridor, a huge stone ball etched with glowing green code comes rolling toward the group, and they back away from it.

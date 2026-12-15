@@ -1,0 +1,9 @@
+# E723_065 - Leblanc while the boy is away: Maruki drops by, Futaba sees his cognitive psience book (in-engine, ~30 s of its own
+# time; ~58 lines; September 10). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Leblanc: Futaba sits at the counter, Morgana on the stool beside her; Sojiro stands behind the counter.
+^Excuse me... => In the doorway stands Maruki, in a tan coat and glasses.
+^Sorry about the cold shoulder => Maruki sits at the counter; Futaba hunches in a booth behind him, clutching Morgana.
+@Just take the cat upstairs => Morgana walks along the back of the booth and sits, watching Maruki.
+@Off to a menless room => Futaba hurries off up the stairs, Morgana after her.
+0:14.9 Futaba stops beside Maruki's stool; a mark flashes over her head.

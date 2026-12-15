@@ -1,0 +1,5 @@
+# E383_002 - Sae's Palace, a lounge: the winnings; Skull drags in a huge sack of coins (in-engine, ~7 s of its own time; 7 lines; in the
+# Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it.
+0:01.0 In a red-velvet casino lounge, the team rests on the sofas, Mona perched on the back of one.
+@Sorry about the wait => Crow has walked in; behind him Skull hauls a huge sack overflowing with coins.

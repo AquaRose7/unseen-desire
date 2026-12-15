@@ -1,0 +1,6 @@
+# E174_002 - after the battle: the king cornered at the window (in-engine, 17 s of its own time; 15 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). In the story it comes BEFORE E174_001 (the defeat). The choice is the game's.
+0:00.6 The demon bursts apart in a blaze of light; the crown tumbles across the red carpet.
+0:05 The king, human again in his robe, scrambles to the crown on the carpet, grabs it and runs.
+^Ah! => He flees to a window at the end of the room, and they follow.
+@Will you jump => The king stands at the open window, his back to them.

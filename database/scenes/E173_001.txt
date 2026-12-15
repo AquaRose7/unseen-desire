@@ -1,0 +1,13 @@
+# E173_001 - the throne room: the king takes back the crown and becomes a demon (in-engine, 32 s of its own time; 34 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The demon stays unnamed (the battle names it); the choice
+# is the game's.
+^Go, go! Let's go => Ryuji and Ann carry the glowing crown down a red carpet, Morgana beside them.
+@Uwa— => A volleyball streaks in and knocks them flat; the crown flies from their hands.
+0:07.2 The king, in his heart-patterned robe, catches the crown in his outstretched arms.
+^I won't let anyone take this => Under flashing lights he stands on his throne with the crown, the bikini-clad double of Ann at his side.
+^That's how he sees me => The four stand at the foot of the throne, facing him.
+^I'll dispose of you myself => The double clings to the king, the crown in his arm.
+@I am a demon who rules this world => The king's eyes blaze as red light swallows him and the crown.
+@Wh-What the hell => The four brace themselves as a huge shadow rises over them.
+^Graaaaaaaagh => A grotesque pink demon with bulging eyes and a crown on its head lolls out a long tongue, a golden fork and knife in its many hands.
+0:25.0 In a red glow, the four stand on the red carpet.

@@ -1,0 +1,4 @@
+# E356_001 - the attic after midterms: Futaba's finding: the fake Medjed and the tampered Phan-Site were one hand (in-engine, ~20 s of
+# its own time; ~62 lines with a choice; October, after the exams). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:01.0 The attic: the friends gather round the table, some on the sofa, Haru on a chair; Futaba stands facing them, her back to the room's light; Morgana sits on the table.

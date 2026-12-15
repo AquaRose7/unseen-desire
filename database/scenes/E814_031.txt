@@ -1,0 +1,6 @@
+# E814_031 - the electronics store with Haru, the first visit: she is amazed by a talking refrigerator and cheap coffee makers,
+# the power of enterprise; she wants to find the gardening corner and fears getting lost (in-engine, ~10 s of its own time; 10
+# lines and a choice; a Confidant hangout spot, CORP003; no district is named in the scene - Akihabara most likely, so the cue
+# names none). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^Wow, this place is so lively => A huge electronics store: an aisle lined floor to ceiling with air conditioners and washing machines under bright price signs, a sign pointing to the cashier; Haru and [{player}|the boy] stand among the shoppers.

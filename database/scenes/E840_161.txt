@@ -1,0 +1,6 @@
+# E840_161 - hanging out with Shinya: Gun About at the arcade (in-engine, ~8 s of its own time; 3 lines; CORP016, a Confidant hangout; its own
+# script picks the thought lines by his rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 The arcade: Shinya and [{player}|the boy] aim the Gun About light guns side by side, a little crowd watching behind them.
+@Hanging out with you is never => A gray picture of a crowded train car.
+0:04.0 The picture cuts away and returns: the crowd has gone; Shinya and [{player}|the boy] stand alone.

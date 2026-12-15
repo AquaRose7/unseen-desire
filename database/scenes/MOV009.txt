@@ -1,0 +1,29 @@
+# MOV009 - the awakening: the mask torn off, the blue fire, the winged figure (85 s; April 11, between E113_002 and E114_001).
+# Written 2026-10-19 from the movie's own frames (decrypted offline, RE_FINDINGS section 77; its fast cuts sampled every 1.5 s).
+# Names as the game has shown them: "the king" (his label is "Kamoshida...?"), "Sakamoto"; the winged figure names himself
+# only in E114_001's first line. Its voice has no subtitle track: a cue may overlap it.
+# [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock.
+# Rechecked 2026-12-04 with Haru, every 0.5 s (1:12 - 1:15 every 0.1 s: the black feather is there); its two spoken lines
+# (tools\movie_subs.py): Kamoshida's "Hmph..." (0:10) and Ryuji's "Wha... What the...?" (1:19.6).
+0:01.5 Two knights' crossed spears pin [{player}|the boy] against the dungeon wall.
+0:05.5 Sakamoto slumps against the wall below the king, bruised.
+0:10 The king smirks down, his eyes glowing yellow, and flings out an arm.
+0:12.4 A knight with a pale green mask raises its sword; the blade glints.
+0:15 The boy's eyes snap open, and a blast of wind hurls the knights back across the floor.
+0:18.5 The gale tears at the king, who throws up an arm against it, grimacing.
+0:24 The knights hold [{player}|the boy] against the wall at spearpoint; he stands, head down.
+0:28 A white mask has appeared over his eyes; he claws at it with both hands, straining.
+0:33 He grips its edges and tears it off in a spray of blood.
+0:36.5 His head snaps back, mouth wide open; then, blood running down his face, he lowers his head.
+0:42 He looks up with glowing yellow eyes and a wild grin; blue flames roar up around him.
+0:45.5 The blue fire wraps his face like a mask.
+0:49 Fire races over his clothes and hands.
+0:52 The king and his knights shrink back as blue fire floods the dungeon.
+0:55 A jagged red streak of fire cuts through the blaze.
+0:59.5 Within the flames he grins, chains swinging around him.
+1:03 Close on his face, fierce and smiling.
+1:07 Behind him towers a tall red figure with a white, mask-like face under a tall hat, black wings and chains; [{player}|the boy] stands before it in a long black coat.
+1:13 A blast of blue light hurls the knights away; a black feather drifts down.
+1:16 The king cowers on the floor beside a fallen knight.
+1:19 Sakamoto stares up, open-mouthed.
+1:22 [{player}|The boy], in a long black coat and red gloves, grins in the blue fire, the winged figure behind him.

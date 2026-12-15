@@ -1,0 +1,6 @@
+# E456_001 - the heart of Mementos: the man in Igor's guise calls them rebels against the Prison of Regression; the Holy Grail
+# shows itself - humanity wished for a god to rule them; the thieves refuse, and it brings down its judgment (in-engine, ~9 s of
+# its own time; 18 lines; a boss battle follows). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^Rebels who choose to deny => A round hall walled with glowing red cells, deep in Mementos: a man in a dark suit stands on a glowing circle in the middle, the thieves facing him.
+@Do you still not understand => Light pours down from the high dome; in a white flash a giant golden chalice appears, woven of golden bands, towering over the thieves at its foot.

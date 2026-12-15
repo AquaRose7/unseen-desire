@@ -1,0 +1,7 @@
+# E748_041 - the school festival's after-party with Kawakami, part 2 of 2: in the students' association room - if Akechi's talk of
+# the Phantom Thieves' identity brings trouble, she'll help; she always depends on him, so he should depend on her; no massage at
+# school, but Sadayo Taiyaki - and about his request, she's okay with it, as long as they're not at school (in-engine, ~19 s of its
+# own time; 20 lines and choices; after E748_040). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described.
+# "^fragment => text" = said BEFORE that line.
+^That was quick => The students' association room, a yellow door and an old sofa: Kawakami sits on the sofa as [{player}|the boy] comes in and sits beside her.
+@Get home safely => A gray picture of a crowded train car.

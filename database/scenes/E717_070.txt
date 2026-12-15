@@ -1,0 +1,4 @@
+# E717_070 - the Kanda church: after a match she wins, Hifumi tells him her exhibition match against a famous professional is set;
+# she is scared but means to show her true skill (in-engine, ~12 s of its own time; 35 lines and choices; CORP017, Star rank 7).
+# Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hahaha... you have been defeated => The Kanda church: Hifumi and [{player}|the boy] sit at either end of a pew by the stained glass, a shogi board between them.

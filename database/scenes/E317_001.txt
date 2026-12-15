@@ -1,0 +1,7 @@
+# E317_001 - Futaba's room: the copied data, the school trips, the cases connected (in-engine, ~26 s of its own time; ~41 lines with
+# a choice; September 3). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+0:00.6 Futaba's cluttered room: manga and snacks heaped everywhere, a starry curtain, a giant plush toy. Futaba sits at her desk of monitors, Morgana beside her; the others crowd in around her, Ryuji sprawled on the bed with travel brochures.
+@Ooh, here comes some interesting data => The friends lean in behind Futaba's chair as green text streams across her screens.
+0:15.4 Flashes in black and white: a train driver at his controls, a newscaster over a subway derailment, a wall of tabloid headlines.
+@I can't wait to see how much => A gray picture of people walking.

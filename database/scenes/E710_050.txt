@@ -1,0 +1,6 @@
+# E710_050 - Chihaya's table: she studies advice books now and reads for free, until Yokoda, a man sent by "the chairman",
+# drops by to check on the "Maiden"; she won't say who he is (in-engine, ~12 s of its own time; 43 lines and choices; CORP010,
+# Fortune rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^I have a lot to show you today => The dim back street: Chihaya, in her black headband, sits at her purple-draped table, books piled on it; [{player}|the boy] sits on the stool across from her.
+^Yokoda-san!? => A man in glasses and a gray jacket stands by the street, looking at them.
+@Thank you for stopping by => Yokoda walks off.

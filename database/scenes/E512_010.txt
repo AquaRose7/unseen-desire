@@ -1,0 +1,4 @@
+# E512_010 - the attic, the night Sumire joins: the group chat welcomes her - drop the formalities, "Sumire"; tomorrow, maybe
+# Mementos; Morgana: their target is far stronger - get ready (in-engine, ~6 s of its own time; 18 lines and a choice). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 The attic at night: [{player}|the boy] sits on the edge of his bed, Morgana beside him.

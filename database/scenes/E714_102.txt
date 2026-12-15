@@ -1,0 +1,7 @@
+# E714_102 - Kawakami, Temperance at MAX rank, the lover's version: in his attic, no longer a maid, she first says they can't
+# date as teacher and student, then gives in; he lies with his head in her lap (in-engine, ~26 s of its own time; 60 lines and
+# choices; CORP014, the last rank; E714_101 is the friendship version). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^It feels weird being here dressed => Leblanc's attic: Kawakami, in her own clothes, not the maid outfit, stands by the old table; [{player}|the boy] sits on the old sofa.
+@Oh, fiiine. => She sits down close beside him on the sofa.
+^Here... by all means => He lays his head in her lap.

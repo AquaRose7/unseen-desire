@@ -1,0 +1,7 @@
+# E318_001 - the airport, before the flight: Ryuji runs in late, a group selfie, Futaba watching through the phone (in-engine,
+# ~20 s of its own time; ~37 lines with choices and a phone chat; September 7). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 The airport departure lounge, rows of orange seats under tall windows: Makoto, [{player}|the boy] and Ann, in summer uniforms, stand by their suitcases.
+@...Oh! => Ryuji comes running up in a red T-shirt, a big blue-and-red backpack on his back.
+^Huh? Where am I supposed to look => The four squeeze together; [{player}|the boy] holds his phone up high for a selfie.
+^Lemme see, lemme see => On the phone's screen: the four of them, smiling.

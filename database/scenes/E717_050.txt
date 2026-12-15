@@ -1,0 +1,7 @@
+# E717_050 - the Kanda church: Hifumi's mother has set her a match against a professional, warns him off her daughter and leaves
+# for work; Hifumi tells of her ill father, her mother's lost dreams, and her wish to be seen as a shogi player, not an idol
+# (in-engine, ~17 s of its own time; 51 lines and choices; CORP017, Star rank 5). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^That's right. Your next opponent => The Kanda church by the altar: a woman with brown hair, in a teal dress, stands talking with Hifumi; [{player}|the boy] walks up the aisle toward them.
+@I understand. => Her mother leaves; Hifumi and [{player}|the boy] sit down at either end of a pew by the stained glass.
+@Now... To a fair match => A sweat drop appears over [{player}|the boy].

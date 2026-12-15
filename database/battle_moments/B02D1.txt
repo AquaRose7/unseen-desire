@@ -1,0 +1,6 @@
+# B02D1 - Shadow Honjo in Mementos (encounter 721): event script 0x2D1. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02D1_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02D1_BTLSTART
+^I'll teach you how society really operates, you brats => In a green-lit tunnel, a pale figure bound in coils of rope stands before the party, its face a grimacing mask.

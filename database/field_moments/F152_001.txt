@@ -1,0 +1,30 @@
+# F152_001 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Kamoshida's castle and its prison: written 2026-11-28 late night from the game's own shots, each scene replayed live
+# (scene_live.py: database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D01_01_e116_011
+^What're you doin'? => In the dark prison a heavy wooden drawbridge hangs raised on its chains beside a carved stone face set in the wall, a purple light glowing at its mouth.
+
+== D01_02_e129_031
+^they were here before => Ryuji crouches at the iron bars of an empty cell, {player} at his side; there is no one inside.
+^I can hear footsteps => Far down the prison passage, past barrels and crates, a guard's figure comes into view.
+^let's head into that room => The three slip over to an arched wooden door beneath a carved stone head in the wall.
+
+== D01_02_e129_050
+^I thought I just heard => Down the stone passage, among barrels and wooden cell doors under a purple torch, two armored soldiers stand talking.
+@Stay on your guard => The two soldiers march off down the passage, leaving it empty.
+^They said trainin' hall => {player}, Ryuji and Morgana step out into the passage.
+
+== General_0152_001_020
+# THE EAST DRAWBRIDGE (bridge 1611; its Pull Jaw 1662 on the far bank, FHIT_152_001_00 G152_001_B_02 -> FSCR0152_001_020). Its jaw moves
+# first, ~1.2 s, then the bridge: the rule takes the jaw while the bridge still rests - a story scene that sets both at once is no pull (the
+# Hold Up lesson, D01_02 miniEV03, raises it: not said; Haru, 2026-12-15: "I don't remember an animation for it"). Lowering plays
+# 0 -> 1 -> 2, raising 2 -> 3 -> 0, -1 = as laid out (down). Both bridges are two halves, one hinged on each bank; the lowering shakes the
+# view as they land (CAMERA_QUAKE). Written 2026-12-15 from the game's own pictures of Haru's pulls (database\screenshots\bridge_live).
+pose 1662 -> 1 if pose 1611 = 0 => {player} pulls down the jaw of a crowned stone bust of Kamoshida hanging from a chain, and its eyes flare yellow. Over the glowing blue water the drawbridge's two wooden halves swing down on their chains and meet in the middle, and the view shakes as they land.
+pose 1662 -> 3 if pose 1611 = 2 => {player} pulls down the jaw of a crowned stone bust of Kamoshida hanging from a chain, and its eyes flare yellow. The drawbridge's two wooden halves part in the middle and tilt up on their chains until they stand almost upright on either bank, the glowing blue water open between them.
+
+== General_0152_001_010
+# THE WEST DRAWBRIDGE (bridge 11; its Pull Jaws 63 and 64, one on each bank, FSCR0152_001_010): the same motion, the same words.
+pose 63 -> 1 if pose 11 = 0 => {player} pulls down the jaw of a crowned stone bust of Kamoshida hanging from a chain, and its eyes flare yellow. Over the glowing blue water the drawbridge's two wooden halves swing down on their chains and meet in the middle, and the view shakes as they land.
+pose 63 -> 3 if pose 11 = 2 => {player} pulls down the jaw of a crowned stone bust of Kamoshida hanging from a chain, and its eyes flare yellow. The drawbridge's two wooden halves part in the middle and tilt up on their chains until they stand almost upright on either bank, the glowing blue water open between them.

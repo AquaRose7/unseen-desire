@@ -1,0 +1,8 @@
+# E305_001 - after Futaba's Palace: Futaba lies collapsed in the street, unresponsive; Takemi makes a house call - normal vitals, a
+# light stupor, too little muscle for her age; they tell Sojiro, who says she "ran out of batteries" - it happens - and goes to
+# close the store; Futaba murmurs "Medjed..." then "Tired. Gonna sleep for a bit." - and they can only wait (in-engine, ~25 s of
+# its own time; 57 lines; August). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^Can you hear me? Please, say something => In a dark alley by a wall, Futaba sits slumped on the ground; Makoto and [{player}|the boy] crouch beside her.
+^A house call is going to cost you => Futaba's room: she lies on her bed, Takemi in a white coat beside her, Makoto and [{player}|the boy] by the door.
+^Hey, Futaba? Heyyy => The thieves and Sojiro crowd around her bed in the cluttered room, Morgana at its foot.

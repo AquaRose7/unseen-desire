@@ -1,0 +1,6 @@
+# E317_201 - the attic, the morning of the trip: Sojiro sees him off (in-engine, ~17 s of its own time; 6 lines with a choice;
+# September 7). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:00.5 In the attic, [{player}|the boy], in a short-sleeved white shirt, stands up from the sofa; a silver suitcase waits on the floor.
+^Don't go cutting loose => Sojiro has come up the stairs and stands by the shelves, hands on his hips.
+@You owe me one => Sojiro heads back down; the attic fades, and Morgana sits on the sofa as [{player}|the boy] picks up his suitcase.

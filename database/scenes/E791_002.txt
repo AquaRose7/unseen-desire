@@ -1,0 +1,5 @@
+# E791_002 - the Velvet Room: Igor reveals the door in the real world (in-engine, ~10 s of its own time; 5 lines; FHIT_001_003
+# CHK_CallOfVelvetRoom, after E791_001). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.3 Black chains sweep across a blue screen.
+0:01.5 Inside his cell, [{player}|the boy] in his striped prison clothes stands at the bars; the twin wardens stand outside it.
+^Our master has arranged an access point => In the round room beyond, mist curls over the blue carpet; Igor sits at his desk.

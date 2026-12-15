@@ -1,0 +1,174 @@
+# Spanish (ES) - the tutorial pages, translated from game_pages.txt and the mod's four tutorials (2026-12-10). Rules: ..\README.md.
+TITLE 15 Navegación
+TITLE 16 Habitaciones
+TITLE 17 Cursor del mapa
+TITLE 18 Sonidos y paseo automático
+
+MOD 15
+- Para caminar, pulsa <W>, <A>, <S> y <D>, y mantén Shift mientras caminas para correr. <I>, <J>, <K> y <L> giran la cámara.
+  pad: Para caminar, usa el joystick izquierdo, y mantén RT mientras caminas para correr. El joystick derecho gira la cámara.
+- Shift e <I> giran la cámara hacia el norte; Shift y <J> o Shift y <L> la giran 90 grados hacia la siguiente dirección.
+  pad: LT y el joystick derecho hacia arriba giran la cámara hacia el norte; LT y el joystick derecho a la izquierda o a la derecha la giran 90 grados hacia la siguiente dirección.
+- Pulsa dos veces Shift e <I> para fijar la cámara mirando al norte: se queda ahí mientras caminas. Shift y <K> la liberan.
+  pad: Empuja dos veces LT y el joystick derecho hacia arriba para fijar la cámara mirando al norte: se queda ahí mientras caminas. LT y el joystick derecho hacia abajo la liberan.
+- En algunos lugares el juego coloca la cámara por sí mismo, y no puedes girarla ni fijarla. Oirás cuándo es fija y hacia dónde mira cada vez que cambia.
+- También tienes los sonidos de las paredes (Shift y <period> los activan y desactivan), y otros sonidos que te ayudan mientras juegas.
+  pad: También tienes los sonidos de las paredes (RT y B los activan y desactivan), y otros sonidos que te ayudan mientras juegas.
+- Ahora tienes que saltar y trepar. Cada acción a tu alcance emite el sonido de acción desde donde está: camina hacia ella.
+- También tienes el escáner: <minus> e <equals> cambian la categoría, y <brackets> la recorren. <P> en una acción emite una baliza que te guía hasta allí.
+  pad: También tienes el escáner: mantén LT, y la cruceta a izquierda y derecha cambia la categoría, arriba y abajo la recorre. LT y el botón Y en una acción emiten una baliza que te guía hasta allí.
+- Al llegar, oirás su nombre, como «Saltar»; pulsa {Confirm} para hacerla.
+
+MOD 16
+- Mientras caminas, oyes los lugares en los que entras. Pulsa <slash> para oír la descripción del lugar, con sus salidas y sus acciones.
+  pad: Mientras caminas, oyes los lugares en los que entras. Mantén LT y pulsa B para oír la descripción del lugar, con sus salidas y sus acciones.
+
+MOD 17
+- <G> abre el cursor del mapa, con el norte arriba. Joker se queda quieto, e <I>, <J>, <K> y <L> mueven el cursor un metro al norte, oeste, sur o este.
+  pad: Mantén RT y pulsa el joystick derecho para abrir el cursor del mapa, con el norte arriba. Joker se queda quieto, y el joystick derecho mueve el cursor un metro al norte, oeste, sur o este.
+- Lo oyes todo desde donde está el cursor, como si estuvieras allí. Las paredes y las puertas cerradas lo detienen, y oirás lo que alcanza.
+- El escáner funciona dentro de él. Home trae el cursor de vuelta a ti, y <G> lo cierra.
+  pad: El escáner funciona dentro de él, con LT y la cruceta. LT y el botón A traen el cursor de vuelta a ti, y B lo cierra.
+
+MOD 18
+- Mientras caminas, oyes sonidos de las cosas a tu alrededor, como puertas y cosas que puedes examinar. Síguelos para encontrar el camino.
+- Pulsa F1 en cualquier momento para abrir el menú del mod, con todos sus ajustes y su ayuda.
+  pad: Mantén LT y RT y pulsa Start en cualquier momento para abrir el menú del mod, con todos sus ajustes y su ayuda.
+- Backspace te hace caminar tú mismo hasta la entrada elegida, hasta 20 metros; el menú del mod puede quitar este límite, en «General».
+  pad: Mantén LT y pulsa el joystick izquierdo para caminar tú mismo hasta la entrada elegida, hasta 20 metros; el menú del mod puede quitar este límite, en «General».
+
+DUNGEON 2
+- Cada acción a tu alcance, como trepar o saltar, emite el sonido de acción desde donde está: camina hacia ella. Al llegar, oirás su nombre, como «Saltar».
+
+DUNGEON 8
+- <O> elige la sombra más cercana, y dos veces la marca como objetivo: oirás cuándo se gira, cuándo te ve, y «Detrás de ella» cuando un ataque sería una emboscada.
+  pad: LT y RB eligen la sombra más cercana, y dos veces la marcan como objetivo: oirás cuándo se gira, cuándo te ve, y «Detrás de ella» cuando un ataque sería una emboscada.
+- Cuando el juego ofrece una emboscada, suena el sonido de emboscada: pulsa {Confirm} enseguida.
+
+DUNGEON 10
+- Mantener el Tercer ojo también te deja oír más al caminar: las sombras y los tesoros cercanos, desde donde están, y el camino hasta el próximo giro.
+
+DUNGEON 11
+- A cubierto, oirás adónde puedes saltar, como «Salto: escondite, suroeste, 6 metros». Izquierda y Derecha eligen otro; {Confirm} salta.
+
+DUNGEON 12
+- Mientras mantienes el Tercer ojo, el escáner dice primero el color de cada sombra.
+
+DUNGEON 25
+- Mientras apuntas a una sombra, oirás «No corras» cuando esprintar te delataría.
+
+DUNGEON 14
+- En el mapa, un cursor empieza en ti: <I>, <J>, <K> y <L> lo mueven una casilla, y oyes lo que hay en cada una. Shift y una tecla cruzan la puerta más cercana hacia ese lado.
+  pad: En el mapa, un cursor empieza en ti: el joystick derecho lo mueve una casilla, y oyes lo que hay en cada una. LT y el joystick derecho cruzan la puerta más cercana hacia ese lado.
+- Tab acerca el zoom a pasos de un metro. Backspace deja tu marcador donde está el cursor.
+  pad: El botón Y acerca el zoom a pasos de un metro. LT y pulsar el joystick izquierdo dejan tu marcador donde está el cursor.
+
+DUNGEON 7
+- Cuando el mapa muestra una habitación segura, el escáner la incluye en «Salidas».
+
+DUNGEON 16
+- Los láseres están en la lista «Peligros» del escáner, así sabes dónde están antes de llegar a ellos.
+
+DUNGEON 28
+- Cuando puedas usar el Arpeo, oirás su tecla y dónde está su objetivo, como «Arpeo: V. Noreste, 14 metros, 13 metros más arriba».
+- El objetivo debe estar en pantalla: gira la cámara hacia él y pulsa la tecla.
+
+DUNGEON 17
+- Un Demonio del tesoro tiene su propio sonido, así lo distingues de las demás sombras.
+
+DUNGEON 34
+- Las Semillas de deseo que faltan por recoger están en la lista «Tesoros» del escáner, con los cofres.
+
+DUNGEON 26
+- Mementos es una vía hecha de tramos. En cada tramo oyes su forma y lo que hay, como «Curva: norte, este. Flor, Sombra». <Slash> lo repite.
+  pad: Mementos es una vía hecha de tramos. En cada tramo oyes su forma y lo que hay, como «Curva: norte, este. Flor, Sombra». Mantén LT y pulsa B para oírlo de nuevo.
+- El escáner muestra los objetos, los cofres, las sombras y la bajada. En el mapa, el cursor avanza una casilla de vía cada vez.
+- Al conducir, fija la cámara al norte: Shift e <I> dos veces. El norte queda delante y las direcciones no cambian cuando el coche gira.
+  pad: Al conducir, fija la cámara al norte: mantén LT y empuja dos veces el joystick derecho hacia arriba. El norte queda delante y las direcciones no cambian cuando el coche gira.
+- <U> te dice adónde ir: una parte sin explorar o la bajada, con una baliza que te lleva. Pulsa de nuevo para la siguiente.
+  pad: Mantén LT y pulsa el joystick derecho para saber adónde ir: una parte sin explorar o la bajada, con una baliza que te lleva. De nuevo para la siguiente.
+
+DUNGEON 22
+- Cuando el mapa marca un objetivo, el escáner lo incluye en «Marcadores».
+
+DUNGEON 23
+- El segador tarda el doble en llegar, para darte tiempo a encontrar el camino.
+
+BATTLE 2
+- Al apuntar a un objetivo, <I> y <K> cambian de fila: nombre, HP y la marca del juego; luego «derribado» y sus estados alterados; luego sus mejoras. <J> y <L> leen una fila paso a paso.
+  pad: Al apuntar a un objetivo, el joystick derecho arriba y abajo cambia de fila: nombre, HP y la marca del juego; luego «derribado» y sus estados alterados; luego sus mejoras. Izquierda y derecha leen una fila paso a paso.
+- Pulsa F2 para oír las teclas del combate, y <O> para saber de quién es el turno.
+  pad: Pulsa los dos joysticks a la vez para oír las teclas del combate, y el joystick derecho para saber de quién es el turno.
+- Del 1 al 4 te hablan de cada miembro del grupo. <Semicolon> y <apostrophe> eligen qué: todo, HP, SP, o mejoras y penalizaciones.
+  pad: Mantén LT y pulsa la cruceta, derecha, abajo, izquierda o arriba, para oír a cada miembro del grupo. LT y X o B eligen qué: todo, HP, SP, o mejoras y penalizaciones.
+
+BATTLE 3
+- Al preparar el arma, oyes cuánta munición queda, como «Disparar, 8 munición», y tras cada disparo lo que queda.
+
+BATTLE 45
+- Aquí un objetivo tiene una cuarta fila: la puntuación, la siguiente recompensa y las acciones que quedan para el bonus. Cada acción que puntúa dice sus puntos, como «Más 156 puntos».
+
+SYSTEM 2
+- Al abrirse una pantalla, oyes sus teclas, tal como el juego las muestra abajo. Pulsa F2 para oírlas de nuevo.
+  pad: Al abrirse una pantalla, oyes sus teclas, tal como el juego las muestra abajo. Mantén RT y pulsa el joystick izquierdo para oírlas de nuevo.
+- En una pantalla larga, <I> y <K> cambian de fila, y <J> y <L> leen una fila paso a paso: las estadísticas de un miembro, los detalles de un objeto, la página de una Persona.
+  pad: En una pantalla larga, el joystick derecho arriba y abajo cambia de fila, e izquierda y derecha leen una fila paso a paso.
+
+SYSTEM 3
+- En un chat, <I> retrocede por los mensajes de uno en uno, y <K> vuelve a avanzar. <J> y <L> leen el remitente y luego el mensaje.
+  pad: En un chat, el joystick derecho hacia arriba retrocede por los mensajes de uno en uno, y hacia abajo vuelve a avanzar. Izquierda y derecha leen el remitente y luego el mensaje.
+
+SYSTEM 10
+- Mantén el Tercer ojo mientras caminas y oirás varias pistas.
+
+DAILY 64
+- Oyes cada categoría con su porcentaje. <I> y <K> recorren las categorías, <J> y <L> las actividades de una categoría.
+  pad: Oyes cada categoría con su porcentaje. El joystick derecho arriba y abajo recorre las categorías, izquierda y derecha las actividades de una categoría.
+
+DAILY 100
+- Al girar, se dice cada dirección por la que pasas, como «Nornoreste». Shift e <I> giran la cámara al norte; Shift y <J> o <L> a la siguiente dirección.
+  pad: Al girar, se dice cada dirección por la que pasas, como «Nornoreste». LT y el joystick derecho arriba giran la cámara al norte; LT e izquierda o derecha a la siguiente dirección.
+
+DAILY 79
+- La gente cerca de ti hace un breve sonido desde donde está, y la lista «Personajes» del escáner la incluye.
+
+DAILY 6
+- Junto a la lista de lugares, un cursor empieza en ti sobre el dibujo del sitio: <I>, <J>, <K> y <L> lo mueven, y nombra las puertas y salidas de allí.
+  pad: Junto a la lista de lugares, un cursor empieza en ti sobre el dibujo del sitio: el joystick derecho lo mueve, y nombra las puertas y salidas de allí.
+- En el mapa de estaciones, <minus> e <equals> eligen «Lugares de la ciudad» o «Lugares de quedada», <brackets> una estación y su camino, como «2 arriba, 1 a la derecha». <P> inicia la ruta.
+  pad: En el mapa de estaciones, LT y la cruceta eligen «Lugares de la ciudad» o «Lugares de quedada» y una estación: oyes el camino, como «2 arriba, 1 a la derecha». LT y el botón Y inician una ruta.
+
+DAILY 25
+- <I> y <K> recorren las filas de una herramienta: cuántas tienes, sus materiales con lo que necesita y lo que tienes, y las fabricaciones que quedan.
+  pad: El joystick derecho arriba y abajo recorre las filas de una herramienta: cuántas tienes, sus materiales con lo que necesita y lo que tienes, y las fabricaciones que quedan.
+
+DAILY 32
+- En cada lanzamiento oyes por dónde viene la bola: «Bola baja, bate abajo»; «Bola alta, bate arriba»; o «Al medio». Mueve el bate hasta que su tono se estabilice.
+- Cuando sea el momento de batear, oirás un tic: batea con él.
+
+DAILY 34
+- Cuando la flecha apunta a un pez, lo oyes, como «Pez pequeño, 4 metros». <I> y <K> recorren todos los peces que ves.
+  pad: Cuando la flecha apunta a un pez, lo oyes, como «Pez pequeño, 4 metros». El joystick derecho arriba y abajo recorre todos los peces que ves.
+- En el medidor de potencia oirás un tic: pulsa con él, y el cebo cae junto a ese pez.
+
+DAILY 81
+- Cuando un pez pica, oirás un tic: pulsa enseguida. Mientras recoges, un tono sigue al flotador: grave y estable en la zona roja, más agudo hacia los bordes.
+
+DAILY 42
+- Oyes la pregunta y su número de letras. <I> y <K> recorren las palabras del crucigrama con sus pistas y letras, y luego las letras que quedan.
+  pad: Oyes la pregunta y su número de letras. El joystick derecho arriba y abajo recorre las palabras del crucigrama con sus pistas y letras, y luego las letras que quedan.
+
+DAILY 94
+- Elige tu objetivo: <minus> e <equals> cambian el anillo, <brackets> el número. Oyes dónde está respecto al óvalo: mueve el óvalo hasta oír «en el objetivo».
+  pad: Elige tu objetivo: mantén LT, y la cruceta a izquierda y derecha cambia el anillo, arriba y abajo el número. Oyes dónde está respecto al óvalo: mueve el óvalo hasta oír «en el objetivo».
+- Mantén {Dash} para apuntar: el punto recorre el óvalo. Cuando esté en tu objetivo, oirás un tic: lanza con él.
+
+DAILY 40
+- Oyes cada desafío: la tecla que hay que machacar y cuántas veces, o las teclas que pulsar en orden. En el momento justo oirás un tic, y un fallo emite un sonido.
+
+MYPALACE 4
+- Oyes las jugadas de los demás al momento, como «Ann juega una pareja de 4» o «Morgana pasa», y luego «Tu turno», con la carta en la que estás.
+
+COMBINE 1
+- <I> y <K> leen la Persona elegida fila a fila, y <J> y <L> paso a paso. La página de una Persona termina con su aspecto.
+  pad: El joystick derecho arriba y abajo lee la Persona elegida fila a fila, e izquierda y derecha paso a paso. La página de una Persona termina con su aspecto.

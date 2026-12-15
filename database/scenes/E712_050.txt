@@ -1,0 +1,5 @@
+# E712_050 - Untouchable's back room: Iwai tells how a woman left a baby, Kaoru, at the clan's office, why he left the yakuza
+# for the boy's sake, and how Tsuda forces him to make custom guns by threatening to tell Kaoru (in-engine, ~17 s of its own
+# time; 57 lines and choices; CORP012, Hanged Man rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line.
+^All right, that's good for today => The cramped back room of the shop, shelves of boxes and parts along the walls: Iwai, in his gray cap, sits on a stool; [{player}|the boy] stands facing him.

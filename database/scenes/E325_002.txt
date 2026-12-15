@@ -1,0 +1,7 @@
+# E325_002 - a gleaming, high-tech corridor: robot guards hunt two intruders (in-engine, ~10 s of its own time; 5 lines;
+# September 14). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it. The intruders are only legs and shadows here: no names.
+0:00.5 A sleek, pale blue corridor like a space station's; red, boxy robot guards with stern little faces stomp past.
+@WHERE DID THEY GO => Legs in black tights and a pink skirt dash past and away.
+^ANOTHER ONE HAS BEEN LOCATED => Morgana, from behind, braces in a swirl of pink light as more robots appear down the hall.
+^INTRUDERS DISCOVERED => A slender shadow stands in the corridor as the robots close in.

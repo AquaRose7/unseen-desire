@@ -1,0 +1,7 @@
+# E244_103 - the attic: the journalist's message, a meeting at the Crossroads Bar in Shinjuku (in-engine, ~13 s of its own time;
+# ~25 lines with a choice and a group chat; June 18, evening). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line.
+^This is from that journalist => He sits on the edge of the bed, Morgana beside him.
+@save money for situations like this => A red card flashes up; then the attic: [{player}|the boy] gets up from the bed; Morgana stays on it.
+@It would be bad for you to stand out. You sho => A gray picture of a crowded train car.
+0:02.3 In the attic, [{player}|the boy] checks his phone.

@@ -1,0 +1,6 @@
+# E767_301 - the temple in Kichijoji: zazen meditation on the veranda (in-engine, ~18 s of its own time; 13 lines; FNPC005_001
+# SUB_talk_temple_master_02). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 The temple: a raked gravel garden beside a long wooden veranda with paper screens. [{player}|the boy] sits still on the veranda's edge, Morgana beside him.
+^Morgana's voice is slowly getting further away => Darkness all around; only he remains, sitting alone, and then he fades too.
+^What're you freaking out for => Back on the veranda, he starts; Morgana sits by him.
+@I'm getting kinda cold now. We should head back => A gray picture of a crowded train car.

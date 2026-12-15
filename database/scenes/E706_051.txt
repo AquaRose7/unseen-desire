@@ -1,0 +1,5 @@
+# E706_051 - Ann's photo shoot in Shibuya: the junior model Mika fakes tears and gets her dropped; Lovers rank 5 (in-engine, ~30 s
+# of its own time; 74 lines and choices; CORP006). Recorded 2026-10-22 night (frida\scene_capture.py). Mika keeps the game's label
+# ("Pretty Girl") until she is named. "^fragment => text" = said BEFORE that line, "@" after it.
+^We arrived at the meeting spot => On a busy Shibuya street before a discount store plastered with red signs, Ann stands beside [{player}|the boy]; nearby, a long-haired girl in a blue dress waits with the magazine crew.
+@The magazine staff left for the photoshoot => Ann and [{player}|the boy] are left standing alone on the street.

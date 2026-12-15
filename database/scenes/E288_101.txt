@@ -1,0 +1,4 @@
+# E288_101 - the girl's room: she listens in as they find her Palace (in-engine, ~4 s of its own time; ~12 lines; July). Recorded
+# 2026-10-20 night (frida\scene_capture.py). The girl stays unnamed on screen (her look: E271_101). "^fragment => text" = said
+# BEFORE that line.
+^No way in hell he's abusin' her => In her dark room among the screens, the orange-haired girl types at her desk; the team's voices come through her headphones.

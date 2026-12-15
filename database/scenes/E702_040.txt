@@ -1,0 +1,8 @@
+# E702_040 - the student council room: Makoto's practice-exam score dropped; she questions the point of her studies, talks of
+# her new friendship with Eiko, and remembers her childhood dream of being a police officer like her father (in-engine, ~26 s
+# of its own time; 56 lines and choices; CORP002, Priestess rank 4). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^So, my class had a practice entrance exam => The student council room: Makoto, in her uniform, sits on the black sofa by the wall; [{player}|the boy] sits on a chair facing her.
+^I've realized now there are more important => Makoto has stood up from the sofa.
+@but I know better now => Her phone buzzes; she takes it out to read a message.
+@Thank you again for today. See you later => A gray picture of a crowded train car.

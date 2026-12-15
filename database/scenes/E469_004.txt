@@ -1,0 +1,7 @@
+# E469_004 - the merged world: young men who had forgotten the Phantom Thieves remember them - "They inspired me too!" - stop
+# running away, and shout their name; the logo on the giant screen blazes white (in-engine, ~31 s of its own time; 7 lines).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Those Phantom Thieves => In the red-lit street, two young men drop to their knees, looking up at the giant screen.
+^Phantom Thieves! => The crowd raises its fists toward the screen, one after another; the two young men leap up, punching the air. The thieves' red calling-card logo on the screen glows brighter and brighter until all is white.
+0:01.0 A giant screen on the tower shows static with a red mark, over a red-lit street.
+0:27.9 On the screen, the static gathers into the thieves' red top-hat logo, glowing until all is white.

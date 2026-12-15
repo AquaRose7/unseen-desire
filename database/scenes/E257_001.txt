@@ -1,0 +1,11 @@
+# E257_001 - Kaneshiro's Palace, the bank's hall: the Shadows keep coming; Shadow Kaneshiro arrives, his guards beat the thieves down
+# and pin Ryuji; he'll spare Makoto as an asset, threatens to make her sister his slave, and tells her to start "taking customers"
+# tomorrow; "Endure it... do as I'm told..." - then she lifts her head: "Shut your damn mouth, you money-grubbing asshole!"
+# (in-engine, ~20 s of its own time; 26 lines; then E257_002, her awakening). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^There's no end to them => The bank's great hall in Kaneshiro's Palace, rows of waiting benches under green windows: the thieves fight off Shadows in bursts of pink, Makoto in her school uniform among them.
+^You seem to be in quite a pickle => Shadow Kaneshiro, short and round in a white suit, strolls in, his guards fanning out with batons around the thieves.
+@It's time you disappear => Pink and black ooze bursts up beside Morgana; guards close in around the thieves.
+^Managing a bank is tough as it is => The guards beat the thieves down; one stands over Ryuji with his baton raised.
+^All you gotta do is endure it => Makoto stands alone before Kaneshiro, head bowed, her fists clenched.
+@I've been listening to you go on and on => She raises her head, eyes burning.

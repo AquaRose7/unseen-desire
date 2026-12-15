@@ -1,0 +1,4 @@
+# E711_030 - the Velvet Room: the wardens find that neither of them wrote their task list; they grant Lockdown (in-engine,
+# ~17 s of its own time; 39 lines and choices; CORP011, Strength rank 3). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^You're better than I thought, Inmate => The Velvet Room: [{player}|the boy], in his striped prison clothes, sits on his cell's floor; the twin wardens stand outside the bars.

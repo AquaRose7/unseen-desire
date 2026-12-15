@@ -1,0 +1,5 @@
+# E826_221 - the Ferris wheel in Odaiba with Kasumi: nostalgic - a swaying gondola used to terrify her as a child, but now it's fun,
+# maybe because she's with him; she wishes the last rotation were slower (in-engine, ~7 s of its own time; 10 lines and a choice;
+# a Confidant hangout spot, CORP022). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are
+# not described. "^fragment => text" = said BEFORE that line.
+^Wow! We're so high up => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Kasumi sits beside [{player}|the boy].

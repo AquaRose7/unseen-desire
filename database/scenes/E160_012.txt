@@ -1,0 +1,4 @@
+# E160_012 - the Velvet Room: Arsène is executed for fusion (in-engine, 8 s of its own time; 3 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). Plays only when Arsène is the Persona sent to the guillotine.
+0:00.5 Above the cell, Arsène rises, wreathed in blue light; [{player}|the boy] and the twin wardens watch from below.
+^at your side => Arsène folds his wings around himself as blue fire eats him away.

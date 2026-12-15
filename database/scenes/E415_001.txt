@@ -1,0 +1,5 @@
+# E415_001 - Shido's office after the calling card: he rages at his aides; his Shadow stirs (in-engine, ~19 s of its own time; 4 lines;
+# the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py); played out of order it hangs after its last line (the run
+# was restarted). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Shido's office: he stands behind his desk, shouting at two aides in dark suits.
+0:13.0 The aides hurry out; Shido slumps over his desk, his hands on it, in a reddening light; a white flash, then darkness: a hulking figure glowing red.

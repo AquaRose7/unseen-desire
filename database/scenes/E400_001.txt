@@ -1,0 +1,5 @@
+# E400_001 - Shido's office: he reads the death certificate; Akechi reports (in-engine, ~11 s of its own time; 14 lines; November 21).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.3 In a dim office high over the city, Shido sits at his curved desk reading a document by a lamp.
+@Enter. => Akechi, in his gray-green school blazer, walks in and stands before the desk.

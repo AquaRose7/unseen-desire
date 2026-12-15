@@ -1,0 +1,4 @@
+# E697_011 - the packed holiday train, the train news: the fireworks festival tonight (in-engine, ~5 s of its own time; 7 lines;
+# July 18). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Damn, it's so hot => A train car packed shoulder to shoulder, some passengers already in summer kimonos, rattling along.
+@Huh... This should be fun... => A gray picture of a crowded train car.

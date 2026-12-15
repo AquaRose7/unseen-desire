@@ -1,0 +1,9 @@
+# E511_590 - Maruki's Palace, the drive up: the Mona-bus races along a road curling through the sky past a vast machine; the road
+# gives way - "Hang on!" - "We're falling!" (in-engine with pre-rendered shots, ~33 s of its own time; 2 English lines and voice
+# notes, no Enter). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Night: a vast machine of brass gears and glowing blue lenses towers among the skyscrapers, the Palace's road twisting through it.
+0:14.0 Morgana, as the bus, races along a narrow road curling through the sky.
+0:16.9 Inside, the thieves cling on, Joker at the front.
+0:19.8 The bus skids sideways on the crumbling road.
+0:22.6 The road breaks away under its wheels.
+0:25.8 The bus tumbles off the edge and falls between the towers.

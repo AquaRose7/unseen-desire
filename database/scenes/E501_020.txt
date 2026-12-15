@@ -1,0 +1,6 @@
+# E501_020 - Mementos, Lavenza's challenge: she feels unusual - nervous, perhaps, as he does; as "one who rules over power" she is
+# delighted to fight him - his comrades may assist, so she can show her full strength; here she comes (in-engine, ~10 s of its
+# own time; 11 lines and a choice; a battle follows). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Before we begin, there's something => On a dim Mementos platform, Lavenza, small in her blue dress, faces Joker; the thieves stand behind him.
+@And now—here I come => Lavenza turns and walks into a swirl of blue mist.

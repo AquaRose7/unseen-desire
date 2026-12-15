@@ -1,0 +1,8 @@
+# E705_090 - Leblanc at closing: two investigators from the family court come about the uncle's report; Sojiro, Futaba and he
+# answer them, and Futaba calls Sojiro her dad; they leave satisfied and Sojiro wipes his eyes (in-engine, ~25 s of its own
+# time; 58 lines and choices; CORP005, Hierophant rank 9). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^Sorry, we're closed for => Leblanc at closing: Futaba sits at the counter; Sojiro and [{player}|the boy], in aprons, stand behind it as a stern woman and a mild-looking man in suits walk in.
+^You're saying the report was falsified => The investigators sit in a booth facing Sojiro; Futaba and [{player}|the boy] stand by.
+@We'll see ourselves out => The investigators leave.
+^Don't be stupid... I-I'm just sweating => Sojiro turns away to the counter, wiping his eyes.

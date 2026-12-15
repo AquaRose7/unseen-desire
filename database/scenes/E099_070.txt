@@ -1,0 +1,5 @@
+# E099_070 - Leblanc: Sumire's finisher idea with him (in-engine, ~17 s of its own time; 20 lines; FSCR4300
+# SUB_DaytimeInfo_CallField, a Showtime). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 Leblanc's café: [{player}|the boy] sits in a booth sipping coffee, Morgana beside him.
+^Hello, Senpai => Sumire comes in, in her Shujin uniform, and stands by the counter.
+^Oh...! => The star glows blue in [{player}|the boy]'s hands.

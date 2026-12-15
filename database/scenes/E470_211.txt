@@ -1,0 +1,4 @@
+# E470_211 - while he is held: Takemi asks a physician to help prove his good character (in-engine, ~8 s of its own time; 7 lines;
+# January 7). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it. The physician keeps the game's label.
+0:01.5 Takemi's clinic: she sits in her white coat by the desk, legs crossed; a man in a brown jacket sits on a stool facing the computer.

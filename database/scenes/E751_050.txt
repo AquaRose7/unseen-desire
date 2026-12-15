@@ -1,0 +1,7 @@
+# E751_050 - Christmas Eve on the third-semester path with Takemi, part 1 of 3 (then E751_053, E751_055): "Were you hoping to see
+# me?"; dinner, no experiments today; not her style, but it's Christmas - would he like to hold hands? (in-engine, ~11 s of its
+# own time; 10 lines and a choice; December 24 evening with Takemi as his lover; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What a crowd => Christmas Eve night in Shibuya: Takemi, in her leather jacket and blue dress, meets [{player}|the boy], in a leather jacket, on the station square.
+^So what happens after this => The square fills with the Christmas Eve crowd around them.
+@Would you like to hold hands => They stand hand in hand in the crowd.

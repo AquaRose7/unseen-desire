@@ -1,0 +1,5 @@
+# E761_301 - the coin laundry in Yongen-Jaya: washing clothes (in-engine, ~16 s of its own time; 5 lines; FHIT_009_002
+# CHK_WASHING_MACHINE). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A small coin laundry, rows of washers and big yellow dryers: [{player}|the boy] sits on a stool, waiting; Morgana sits on a washer that rumbles and shakes.
+^Oh, it looks like it's done => He stands at the open washer, pulling out his clothes; Morgana watches from the next machine.
+@Finally! Let's head home! => A gray picture of people walking.

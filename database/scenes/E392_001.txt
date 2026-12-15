@@ -1,0 +1,7 @@
+# E392_001 - the interrogation room: Akechi comes in with a guard, takes the guard's gun and points it (in-engine, ~14 s of its own time;
+# 8 lines; November 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it. MOV037 follows.
+0:01.0 At the door of the interrogation room, Akechi stops beside a uniformed guard.
+0:04.4 Inside, [{player}|the boy] sits at the table with his back to the door; the guard and Akechi walk in.
+^Ah! => Akechi has the guard's pistol in his gloved hand; the guard spins around, raising his hands.
+0:10.0 Across the room, Akechi stands with the gun leveled; [{player}|the boy] sits at the table, not turning.

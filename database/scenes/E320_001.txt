@@ -1,0 +1,5 @@
+# E320_001 - Futaba's room, back in Tokyo: she digs through the data, Morgana feels useless (in-engine, ~12 s of its own time;
+# 23 lines; September 9). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:00.6 Futaba's cluttered room: she sits cross-legged in her red gaming chair at her monitors, typing; Morgana sits on the desk beside the keyboard.
+^What were you saying => Futaba reaches over and grabs Morgana, hugging him to her.

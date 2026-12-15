@@ -1,0 +1,5 @@
+# E780_005 - in class: Morgana is bored (his first line is untranslated Japanese even in English: "this teacher's class is
+# boring"); a message invites him somewhere after school; Mr. Hiruta catches him on his phone (in-engine, ~6 s of its own time;
+# 6 lines; its script picks the inviting friend and the teacher by flags). Recorded 2026-10-24 (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:00.6 Class at Shujin, seen from behind the boy's desk by the window: Ann sits in front of [{player}|the boy], the teacher at the blackboard.

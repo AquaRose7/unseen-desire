@@ -1,0 +1,7 @@
+# E216_001 - after the boss: Madarame's Shadow begs, a black mask mentioned (in-engine, 27 s of its own time; 26 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^Eek! => On the gold-tiled floor, Madarame's Shadow sits slumped in his gold robe, clutching the real "Sayuri" to his chest; Yusuke stands over him.
+^A fiend like you => Yusuke strides up; Madarame cowers on hands and knees as the others watch.
+@There's no time => The room fills with smoke; Morgana leaps into the air and turns into the van.
+^What should I do => Yusuke holds the painting now; Madarame kneels on the floor beside him.
+^Yusukeee => Yusuke walks away with the painting, leaving Madarame on the floor.

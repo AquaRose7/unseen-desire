@@ -1,0 +1,6 @@
+# E309_603 - the backstreet outside Leblanc: Futaba has bought fireworks by herself (in-engine, ~10 s of its own time; ~10 lines
+# with a choice; August). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" =
+# after it.
+@I'll go get Sojiro => Futaba runs off past him toward the café.
+0:00.6 In the narrow backstreet at night, Futaba stands with a shopping bag and a box of fireworks at her feet, Morgana on the ground.
+0:01.5 [{player}|The boy] walks out to her.

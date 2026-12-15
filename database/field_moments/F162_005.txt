@@ -1,0 +1,6 @@
+# F162_005 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Maruki's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== StairAppear
+@I see you made it => Golden light begins to pour from a great tree in the sunlit garden, and a glowing staircase spirals up around its trunk, purple fruits hanging from its branches.

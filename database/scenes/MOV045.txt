@@ -1,0 +1,43 @@
+# MOV045 - the ending: the friends' road trip, then the credits (10 min 35 s; the last day, the original ending; where it plays
+# is not pinned: no script calls it by its number). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py
+# --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the shot changes. The credits
+# (2:24 - 5:20, then black until the drive by the sea at 9:16) are summed up, not described shot by shot. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 1 s (the black stretch every 4 s), beside its spoken lines (tools\movie_subs.py): the drive by the sea after the credits was missing.
+0:02 A busy street on a bright spring day: a truck, a bus, people waiting at the crossing.
+0:04.9 Under an overpass, {player} walks through the crowd, a bag on his shoulder.
+0:08.1 He stops and looks up, the sun on his face.
+0:16 Blue sky and white clouds over the city.
+0:22 A busy intersection; a pale blue van pulls up.
+0:23.6 Ryuji, in a purple hoodie, leans out of the van's side door waving both arms; Ann waves from the front window.
+0:27 In the crowd, {player} smiles.
+0:32 Beside him, Yusuke, in a striped jacket, smiles too.
+0:35.3 Ryuji leans on the van with his arms crossed, grinning; Ann and Makoto look out of the window.
+0:39.3 {player} and Yusuke walk over to them.
+0:44.3 Under the van's open hood, Morgana, a wrench in his mouth, tinkers with the engine.
+0:50.5 Inside the van, Haru, Yusuke and Makoto on the red seats; {player} climbs in.
+0:59.3 Futaba and {player} sit side by side at the back, smiling.
+1:03.3 Ryuji leans in and talks to them.
+1:13.2 Through the van's window, a woman waits on the pavement.
+1:15.6 In a black car behind them, two men in suits; one with glasses talks on his phone.
+1:18.1 The friends turn and look back out of the rear window, smiling.
+1:22 Makoto at the wheel, Ann beside her; behind them, everyone on the back seats, Morgana on {player}'s lap.
+1:33 Morgana pops his head out of {player}'s jacket.
+1:44.5 {player}, between Futaba and Haru, smiles.
+1:48 The van pulls out into the traffic.
+1:58 It drives up onto an elevated expressway.
+2:02.8 The pale blue van rolls along the expressway.
+2:13.8 It drives off down the long road under a bright sky.
+2:24 The credits: each of the friends in turn in red, black and white, with moments from their year: Ryuji, Morgana, Ann, Yusuke, Makoto, Futaba, Haru, and last {player}.
+5:20 The screen goes black while the rest of the credits roll.
+9:16 The pale blue van drives along a road between green hills.
+9:20 Inside, Makoto drives with Ann beside her; behind them sit {player}, Ryuji, Futaba, Haru and Yusuke.
+9:24 Through the windshield, the road runs along the sea.
+9:28 Ann, Ryuji and Makoto look out, smiling.
+9:40 Ryuji grins; beside him Yusuke rests a hand at his chin.
+9:44 At the back, Futaba and Haru, with Morgana sitting between them.
+9:56 {player} smiles, Futaba and Haru beside him.
+10:04 From behind, the van drives on, {player}'s head and shoulders out of its roof hatch.
+10:08 The wind in his hair, he smiles up at the sky.
+10:12 He leans on the roof, looking back with a smile.
+10:24 The van grows small down the long seaside road.
+10:29 On black: "Fin."

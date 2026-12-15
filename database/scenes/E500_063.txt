@@ -1,0 +1,4 @@
+# E500_063 - the Velvet Room after the twin wardens' battle: no verdict, he lost too quickly (in-engine, ~4 s of its own time; 5 lines;
+# FNPC190_001, the version for 5 or fewer turns). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:00.5 On the Velvet Room's blue carpet, Joker kneels, worn out; the twin wardens stand before him.

@@ -1,0 +1,4 @@
+# E465_002 - the merged world: in the red-lit street a man can't find the friend who stood beside him; a woman saw a person
+# vanish; "Someone! Anyone!" (in-engine, ~4 s of its own time; 3 lines). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^Does anyone know where my friend is => A street under a blood-red sky: people scatter as black fog swirls where others vanished.

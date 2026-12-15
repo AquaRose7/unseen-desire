@@ -1,0 +1,5 @@
+# dead_triggers.py --write: a real-world hit whose trigger no arrival reaches (file stem, hit index); the mod lists it nowhere
+F001_001_00 8
+F003_002_01 1
+F005_001_00 76
+F009_002_00 9

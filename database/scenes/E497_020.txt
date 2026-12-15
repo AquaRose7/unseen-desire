@@ -1,0 +1,8 @@
+# E497_020 - Maruki's Palace, a memory: his counseling room, where a grieving Sumire tells him she wants to become Kasumi - and
+# leaves as "Kasumi" (in-engine, ~32 s of its own time; 79 lines; FHIT_162_015, the third semester, after the reveal). Recorded
+# 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the scene's own
+# clock.
+0:00.5 Static in the shape of a head; then a small counseling room of warm wood, a tall plant and a window with blinds.
+^So, you're Sumire Yoshizawa => Dr. Maruki, in his white coat, sits at a round table across from Sumire: long dark-red hair, glasses, a black-and-yellow tracksuit, a basket of snacks between them.
+^How about it? Are you feeling any better => Sumire sits slumped in her chair, eyes closed; Maruki watches her from his desk.
+0:24.0 She sits up and ties her hair back with a red ribbon.

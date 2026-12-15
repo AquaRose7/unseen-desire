@@ -1,0 +1,4 @@
+# E705_081 - the attic: Futaba's chat asks for help with her uncle in Mementos (in-engine, ~5 s of its own time; a phone chat
+# read by the mod; CORP005, Hierophant's Mementos request). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:00.6 In the attic, [{player}|the boy], still in his green Leblanc apron, walks in and takes out his phone.

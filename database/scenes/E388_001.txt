@@ -1,0 +1,3 @@
+# E388_001 - Sae's Palace, the manager's floor: Shadow Sae on a giant screen, her father's death, "we battle" (in-engine, ~12 s of its own
+# time; 14 lines; the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 The team steps out of a golden elevator into a neon hall. On a huge screen in a golden frame appears Shadow Sae, in a black dress of mesh and leather, a gold flower on her wide black hat.

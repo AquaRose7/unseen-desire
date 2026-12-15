@@ -1,0 +1,5 @@
+# E521_021 - Valentine's morning at Leblanc: Sae drops by with giri-choco - thanks for all his help; Sojiro teases; she owes him
+# more than chocolate (in-engine, ~13 s of its own time; 18 lines and 2 choices; its script reads the lover bits - F8 showed the
+# version with none). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Perfect timing. You've got a guest => Leblanc in the morning: he comes down the stairs; Sae, in her long tan coat, stands by the door, and Sojiro is behind the counter.
+@See you around => The café fades to black.

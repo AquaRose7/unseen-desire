@@ -1,0 +1,5 @@
+# E480_110 - a crowded train on the way to school: the girl with the red ribbon gives up her seat (in-engine, ~10 s of its own
+# time; 14 lines and a choice; FINI_009_002 MAIN_12710100_GotoSchool_Play, after E480_090). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 A packed train car rattling along. By the door, a girl in a Shujin uniform, a red ribbon in her hair, stands up from her seat beside an old woman. [{player}|The boy] stands a little way off.
+^Oh wow, what speed => Before the old woman can sit, a man in a suit slips into the empty seat and shuts his eyes; the girl starts.

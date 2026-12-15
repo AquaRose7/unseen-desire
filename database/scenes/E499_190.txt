@@ -1,0 +1,6 @@
+# E499_190 - three Will Seeds fuse into one crystal (in-engine, ~13 s of its own time; no lines; FINI_191_001
+# EVENT_SEMI_AWAKENING, when all three of a Palace's Will Seeds are gathered). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Three brown, skull-faced Will Seeds topped with leaves float in a pink haze, their eyes glowing green, red and blue.
+0:05.5 Ribbons of colored light spin around them, faster and faster, until they merge.
+0:08.1 In a burst of blue light, a single dark, glossy skull-shaped crystal turns slowly.

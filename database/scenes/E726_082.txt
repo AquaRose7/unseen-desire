@@ -1,0 +1,7 @@
+# E726_082 - Mementos: Akechi brings Joker deep into the tunnels to keep his promise — beaten at pool by his right hand, he
+# wants a real duel with everything he has (in-engine, ~12 s of its own time; 13 lines and choices; CORP008, Justice rank 8,
+# its start: the end of the duel is E726_083). Recorded 2026-10-23 (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Well, this place should do nicely => Mementos' red-veined darkness: Akechi, in his white princely suit and red beaked mask, stands a few steps from Joker in his black coat.
+@This. => Akechi raises his pistol and points it at Joker.
+@Let's go! => Akechi flings out his arm; the duel begins.

@@ -1,0 +1,12 @@
+# B02F9 - Shadow Saburi in Mementos (encounter 761): event script 0x2F9. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02F9_<n>) and matched to their lines through the script (scene_map.py).
+# Named as the battle's own lines name him.
+
+== BTL_02F9_BTLSTART
+^I am the miracle merchant! The savior of those who are ill => In a red-lit tunnel, Shadow Saburi sits heavy and round: an elephant-headed figure with great pink ears, in gold and orange robes, a tall golden crown on his head.
+
+== BTL_02F9_EVENT0
+^Time for a miracle! Miracle X => Shadow Saburi heaves himself up and lurches forward, red streaks flaring around him.
+
+== BTL_02F9_TALK_EXE
+^I'm... sorry. => Shadow Saburi sits slumped on the floor, his head bowed.

@@ -1,0 +1,24 @@
+# MOV007 - the rainy morning: the girl under the awning, the man in the white car, the angry blond boy (94 s; April 11, just
+# before E110_001). Written 2026-10-19 from the movie's own frames (decrypted offline, RE_FINDINGS section 77). Her REAL first
+# appearance, so her look is here. Nobody is named yet: the girl's label "Ann" comes later (E127_301), Kamoshida is named in
+# E110_001's line, and the blond boy is "Vulgar Boy" there. Its voices have no subtitle track: the cues sit between them.
+# [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py): no change.
+0:02.5 Rain falls on cherry petals by a subway exit; students hurry past under umbrellas, one holding his bag over his head.
+0:07 Under a shop's red awning, [{player}|the boy] waits out the rain alone.
+0:10 He checks his phone: on the map sits the red eye in its black starburst.
+0:15 Someone in a white hood ducks in under the awning beside him.
+0:18.5 Red tights, a striped white hoodie under a Shujin blazer; she shakes the rain off her hands.
+0:23 She pushes back her hood, and long blonde hair tumbles out.
+0:26 Close beside him stands a girl with wavy blonde pigtails, pale blue eyes and a gold clip in her hair, gazing out at the rain.
+0:34.5 She turns and meets his eyes; he looks back.
+0:40 A faint smile, then she looks away.
+0:44 The two stand a few steps apart under the awning, by the shop's glass doors.
+0:51.5 A white car pulls up at the curb; inside, a broad-shouldered man in a blue tracksuit leans across the seat, smiling up at her.
+0:59 She smiles and answers him.
+1:03 As she gets in, the man calls to [{player}|the boy] too; he raises a hand: no thanks.
+1:08.5 She sits beside the man, her eyes lowered.
+1:13 The car pulls away; [{player}|the boy] watches it go.
+1:21 A blond boy in an open blazer stalks up the wet sidewalk, glaring after the car.
+1:24 He scowls, cursing; on [{player}|the boy]'s phone the red-eye app is listening, a voice wave rippling across it.
+1:29 The blond boy turns and faces [{player}|the boy].

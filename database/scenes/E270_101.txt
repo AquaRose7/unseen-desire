@@ -1,0 +1,6 @@
+# E270_101 - the SIU Director on the phone in his office: a plan against the Phantom Thieves (in-engine, ~11 s of its own time; ~12
+# lines; late June). Recorded 2026-10-20 night (frida\scene_capture.py). His look was given in MOV005 (Sae's chief). "^fragment =>
+# text" = said BEFORE that line.
+^I've received the reports on Kaneshiro's case => A wood-paneled office lined with books: the bald SIU Director sits at his big desk, his phone at his ear.
+@It involves having the Phantom Thieves => He gets up from his desk.
+^We'll set things up => Before the tall window over the city, he walks across the room, the phone still at his ear.

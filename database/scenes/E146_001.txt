@@ -1,0 +1,6 @@
+# E146_001 - the school hallway: Mishima sends Shiho to Kamoshida (in-engine, 17 s of its own time; 10 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py).
+^Suzui => A school hallway lined with red lockers, cherry blossoms in the window: Shiho walks toward the stairs, Mishima behind her.
+@I have to go => Mishima hurries off down the hall; Shiho stands alone by the lockers.
+@...... => Her phone buzzes; she takes it out and reads it.
+@Ann... => She puts the phone away and walks slowly off down the hallway.

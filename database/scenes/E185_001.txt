@@ -1,0 +1,11 @@
+# E185_001 - Mementos: everyone's Palace, and Morgana becomes a bus (in-engine, 50 s of its own time; 56 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^The hell is this place => A dark station concourse stained red, black veins crawling over the walls and floor; the four stand in their thief outfits.
+@But this place looks pretty huge => Morgana flips down off the ledge and lands out in the open.
+@It seems the time has finally come => Morgana trots farther out; question marks pop up over the three of them.
+^transfoooooorm => He leaps high into the air.
+^Panther! Please be gentle => Ann bundles Ryuji toward the van.
+^All aboard => Inside, the three sit squeezed side by side on the red back seat, the steering wheel empty in front of them.
+^That tickles => [{player}|The boy] sits behind the wheel, Ryuji and Ann beside him, as the van purrs.
+0:18.7 Smoke puffs around a glowing blue headlight.
+0:19.9 The smoke clears: a black-and-brown van with glowing blue headlight eyes and a yellow stripe.

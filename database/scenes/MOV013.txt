@@ -1,0 +1,25 @@
+# MOV013 - Principal Kobayakawa's breakdown at a crossing (74 s; a "mental shutdown"; September 11, after school: scene_order.py).
+# Written 2026-10-19 from the movie's own frames (decrypted offline, RE_FINDINGS section 77). The principal is named (Haru,
+# 2026-12-13): his face, his build and his red bow tie are the portrait's (B204), and the player has known him since April 10
+# (E489_030); his suit is the portrait's mustard yellow, browned by the sunset. Nobody else in it is named. No
+# subtitle track: a cue may overlap a sound. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the flowers and the handkerchief at full size).
+0:02 Sunset over a city street; at the top of a flight of steps, two officers stand guard at a building's glass doors.
+0:05 People wait at a crossing; among them Principal Kobayakawa, heavyset and bald, in his mustard-yellow suit and red bow tie.
+0:07.4 He talks on his phone, then lowers it, his face troubled.
+0:10.4 The pedestrian light glows red, then turns green.
+0:11.8 He waits among the others, staring ahead.
+0:20.4 His feet shuffle on the pavement, beside a bunch of wilted flowers wrapped in cellophane at the foot of a pole.
+0:24.4 Seen from behind, he watches people cross toward the building.
+0:27.4 He stands alone under an overpass, his eyes fixed on something.
+0:33.3 His feet stay planted; a white handkerchief drops beside his shoe. The green light blinks out.
+0:40.3 His hand clutches his chest.
+0:42.8 His eyes bulge, his mouth hangs open.
+0:47.3 Close on one bloodshot eye.
+0:50.5 He staggers forward into the road.
+0:54.2 The officers by the doors look on, unaware.
+0:58.4 A big truck rolls down the street toward the building.
+1:03 Inside a truck's cab, a bulky figure grips the wheel; the road rushes ahead.
+1:07.3 Kobayakawa's shape looms before the truck's grille.
+1:10.8 Drool runs from his slack mouth; his eyes have gone blank.
+1:12 Close on a blurred eye, then a white flash, and black.

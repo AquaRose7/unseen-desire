@@ -1,0 +1,15 @@
+# E722_062 - the school rooftop, now as Sumire: she apologizes for living as Kasumi, tells of their childhood, of resenting her
+# sister's kindness and wishing herself gone, and resolves to do gymnastics as Sumire (in-engine, ~27 s of its own time; 85
+# lines and choices; CORP022, Faith rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it. Expressions added 2026-12-02 from the recording's frames (Haru: "give her all the love").
+^Um, => The school rooftop by its fence: Sumire, her long red hair down now, in glasses, bows deeply before [{player}|the boy].
+^Kasumi started gymnastics really early => The two sit on folding chairs among the rooftop's old desks and planters, facing each other.
+^We ate our favorite ice cream together => Sumire smiles, her eyes closing at the memory.
+^I'm not Kasumi... and no matter what I do => She winces, one eye squeezed shut.
+^Why did she have to protect an idiot like me => Her eyes squeeze shut.
+^Yes. I'm done running away => She lifts her head and looks straight at him.
+^Please... will you keep going out with me => Sumire has stood up from her chair.
+^But for now... I'm Sumire Yoshizawa => She bows to him once more.
+^We'll be training even harder than before => She smiles brightly, her eyes closed.
+0:04.2 She presses a hand to her chest.
+0:22.4 A startle mark flashes over her head; her eyes go wide, her lips parted.

@@ -1,0 +1,9 @@
+# E133_001 - after Ryuji's first battle: the king's Ann (in-engine, 20 s of its own time; 31 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). She is "Ann" by her label since E127_301; Ryuji calls her Takamaki here.
+# The two choices ("Something seems off." / "I'm so jealous...", "We can't die here." / "Just shut up and go.") are the game's.
+^bout that => The gold captain's armor lies empty on the carpet; Ryuji, in his skull mask, bends over panting beside [{player}|the boy] and Morgana.
+@why is she even here => She clings to the king, who wraps an arm around her.
+^Let go of her => Under his open robe she leans against his bare chest.
+^We're outnumbered => Knights with shields have burst out of a red splash and close in around them.
+@Ignore him => Morgana flares with a red glow, and the three dash off between the knights.
+0:04.2 At the king's side stands Ann, or her double: blonde pigtails, cat ears, a purple bikini and pink heels.

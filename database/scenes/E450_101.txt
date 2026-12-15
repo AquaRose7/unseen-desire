@@ -1,0 +1,21 @@
+# E450_101 - the merged world, December 24: under a blood-red sky, rusted spires and red crystals over the city, people walk by as if
+# nothing were wrong, and his Confidants see it (in-engine, ~39 s of its own time). The scene is a chain of blocks, one per Confidant
+# at rank 10 (its script E450_101_01_COOP_RANK_CHK; the blocks are skipped by the scene's own frame jumps, FrJ_): Ohya and Iwai under
+# the big screens, Hifumi, Yoshida and Ohya by a statue, Kawakami at a stairway, Chihaya at a shop front, Takemi and Sojiro outside
+# Leblanc, then Sae at Yongen-Jaya station (it played on a May save too), then Shinya in a crowd. So a person's line is anchored on
+# THEIR OWN first line (said only when their part plays), and a block's setting is timed just after the block starts (a skipped block
+# is jumped over, and the mod passes its line unsaid). Recorded 2026-10-24 (Sae only) and 2026-12-03 with every checked Confidant
+# set to rank 10 for that launch only (F9 "confidant N 10", nothing saved). Cue times: the scene's own clock.
+^What is this, a dream => Under a blood-red sky, twisted red girders arch over a street of big screens gone to static; Ohya, in a black top, stands below them, seen from behind.
+^Tch, the hell is this => Beneath the red girders and the big screens, the crowd walks on.
+0:09.9 By a statue on a tall pedestal, jagged red crystals jut from the pavement among the passers-by.
+^Is this scenery => Hifumi, in a checkered dress, stands among them.
+^What on earth => Yoshida, in a dark suit, stands at one side.
+^Damn, looks like I should take this => Ohya walks by.
+0:16.2 At the foot of a stone stairway, red crystals jutting beside it, Kawakami, in a yellow top, stands alone.
+0:22.4 Before a shop's menu board of dishes, red crystals beside the shop, Chihaya stands still while passers-by walk past.
+0:27.6 Outside Leblanc in the red light.
+^...Huh? => Takemi, in her white coat, stands by the stairs.
+^Wh-What the hell is happening => Sojiro, in his apron, stands at the door.
+0:32 Outside Yongen-Jaya station under a blood-red sky: huge rusted spires rise over the city; passers-by walk on, and Sae stands among them.
+0:35.3 A crowded street lined with red crystals: Shinya, a backpack on his back, stands among the passers-by.

@@ -1,0 +1,4 @@
+# E245_001 - Shibuya station square: guessing the keywords for Kaneshiro's Palace (in-engine, ~21 s of its own time; ~45 lines
+# with a choice; June 19). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I can't believe you guys ditched me => By the round planter in Shibuya's station square, among the crowds and the big screens: Ann, [{player}|the boy], Yusuke with his phone, and Ryuji.
+^In that case... let's go => Yusuke taps his phone; the square darkens, bathed in red and purple.

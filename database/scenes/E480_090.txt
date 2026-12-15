@@ -1,0 +1,5 @@
+# E480_090 - the station platform on the way to school: two students gossip about a girl in the crowd (in-engine, ~7 s of
+# its own time; 6 lines; FINI_009_002 MAIN_12710100_GotoSchool_Play, with E480_110 and E480_120). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A subway platform in the morning: a crowd of students in uniform waits at the platform's edge. Among them stands a girl with a red ribbon in her ponytail.
+@being thin => A yellow train pulls in; its doors open on a packed car, and commuters push forward.

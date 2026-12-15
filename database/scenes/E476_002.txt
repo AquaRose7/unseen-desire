@@ -1,0 +1,8 @@
+# E476_002 - Shibuya at dusk: the giant screen reports the police withdrawing the Phantom Thieves' arrest warrant and apologizing;
+# over a hundred change-of-heart reports, crime and suicides falling; the crowd is sure the thieves will handle everything - and
+# among them the boy, his glasses glinting (in-engine, ~26 s of its own time; 14 lines). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^On to other news => Shibuya under an orange sky: a crowd looks up at the giant screen on the round tower.
+^Don't worry. I'm sure they'll do something about all that => In the crowd, [{player}|the boy] looks up at the screen.
+0:11.4 Close on his face: his glasses flash red; he pushes them up, a faint smile on his lips.
+0:18.0 From above, the crowd moves off across the square, [{player}|the boy] among them.

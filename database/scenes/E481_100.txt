@@ -1,0 +1,9 @@
+# E481_100 - the first counseling session with Dr. Maruki: life with Sojiro, a month at a new school with his record spread around -
+# has he found a place where he belongs? A memory answers - Morgana declaring the Phantom Thieves' formation - "I do now."; Maruki
+# doubts he'd assault a stranger; the Councillor Confidant begins; Maruki asks him to check on Yoshizawa, who seems to be skipping
+# everyday school life for a big goal (in-engine, ~16 s of its own time; 54 lines and choices; its first line is a Japanese
+# placeholder note, not shown to players). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^Thank you for stopping by => The school counseling room: Dr. Maruki, in his white coat, sits in an armchair across a low table from [{player}|the boy] on the sofa.
+@Somewhere I belong => A white flash: a gray memory of the thieves around a hotel buffet's dinner table.
+0:07.0 Back in the counseling room.

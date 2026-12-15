@@ -1,0 +1,6 @@
+# E881_101 - class in session: the frame for a group chat read during a lesson (in-engine, ~4 s of its own time; no lines of its
+# own - the chat that follows is the game's phone screen; its script calls the chat named in count 94, so F8 stood still on an
+# empty phone; its message file holds only a Japanese label, so the cues are timed). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:00.5 Class in session, seen from the back of the room: [{player}|the boy] at his desk by the window, Ann at the desk in front of him, the teacher at the blackboard.
+0:02.6 Under his desk, he slips out his phone and looks at it.

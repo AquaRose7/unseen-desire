@@ -1,0 +1,5 @@
+# E229_001 - the attic after the hot pot: Ryuji's story (in-engine, 30 s of its own time; 35 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+^I can't eat another bite => Around the table in the attic, a big pot and empty plates between them, the four sit stuffed; Morgana watches from the bed.
+@borrow the sofa => Ann curls up on the old sofa and closes her eyes.
+^She's asleep already => Ann lies asleep on the sofa; the boys sit around the table, the lamp low.

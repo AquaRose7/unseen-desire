@@ -1,0 +1,8 @@
+# E740_031 - a day off at the Ichigaya fishing pond with Ryuji: plans as leader and right-hand man feel like shady business; no
+# bites, until Ms. Kawakami shows up on her day off, scolds them for sitting around like old men, and hooks fish after fish - "clear
+# your mind"; Ryuji names her "Master" Kawakami, to her irritation (in-engine, ~17 s of its own time; 31 lines and choices; a
+# friends' day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said
+# BEFORE that line.
+^So I was thinkin' about the future => The Ichigaya fishing pond: anglers on crates along the concrete edge, a train passing on the bridge beyond; Ryuji and [{player}|the boy] sit on crates with their rods.
+^Two boys at the fishing pond on a Sunday => Ms. Kawakami stands over them.
+^She's hookin' fish like crazy => Ms. Kawakami sits on a crate beside them, fishing.

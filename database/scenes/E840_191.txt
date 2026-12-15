@@ -1,0 +1,4 @@
+# E840_191 - hanging out with Yoshida: after his speech (in-engine, ~6 s of its own time; 3 lines; CORP019, a Confidant hangout; its own
+# script picks the thought lines by his rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 The station square: Yoshida in his campaign sash stands with [{player}|the boy] by a green railcar.

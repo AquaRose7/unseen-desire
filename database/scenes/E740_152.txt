@@ -1,0 +1,5 @@
+# E740_152 - the Shinjuku outing goes on in Lala Escargot's bar, Crossroads (in-engine, ~12 s of its own time; 27 lines and a
+# choice; a calendar "if", after E740_151). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+^I wish I had a good answer for you => In the bar, dim and pink with neon, Yusuke, Haru, Ryuji and [{player}|the boy] sit along the counter with glasses of juice; Lala stands behind it.
+^Lala-chaaaan => A man in a dark suit sways in at the door.

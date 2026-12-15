@@ -1,0 +1,14 @@
+# E762_600 - the flower shop in the Shibuya underground mall: the first shift with the owner, Megumi Hanasaki (in-engine, ~20 s
+# of its own time; 11 lines and a social-stat banner; FHIT_001_004 CHK_FLOWERSHOP). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+# A bouquet order (frames 130 - 364) plays when flag 4716 is off (the clock jumps 130 -> 364 when it is on): recorded 2026-12-03
+# (E762_600_f1, F9 "bit 4307|bitoff 4716"); the outcome is the owner's line, so the lines are the same for both. The main path
+# lands at 12.1 s: its lines stop at 9.0.
+0:01.0 The flower shop, crowded with buckets of flowers and potted plants in bright crates: the owner, a young woman in a cream blouse and brown apron, greets [{player}|the boy].
+@Well, let's begin => She serves a customer while he watches, in a green apron of his own.
+0:04.6 A customer stands in the shop while the owner speaks to [{player}|the boy].
+0:06.6 At the flower buckets, he looks the flowers over, a hand to his chin.
+0:09.0 The owner and he stand side by side among the flowers, heads bowed, as the customer goes.
+^here's your pay for today => The day is done; they stand side by side among the flowers.
+^we should head home => Outside the shop, by its pink banners, he stands with Morgana in his bag.
+@All right, we should head home. => A gray picture of a crowded train car.

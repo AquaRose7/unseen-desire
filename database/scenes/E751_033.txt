@@ -1,0 +1,9 @@
+# E751_033 - Christmas Eve on the third-semester path with Futaba, part 2 of 3: no roast chicken anywhere - "Christmas is
+# canceled!" - so a quest for cake; at a sold-out stand a clerk offers the one cake whose order was canceled: Christmas is
+# uncanceled (in-engine, ~15 s of its own time; 17 lines and two choices; after E751_030). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Christmas is canceled => A busy shopping street at night: Futaba and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@Onward => They head off together through the crowd.
+^looks like they're out too => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Futaba and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@And we even got it from a super fancy cake sh => A gray picture of a crowded train car.

@@ -1,0 +1,7 @@
+# MOV299 - Madarame's Shadow bares its true self (9 s; in-engine, pre-rendered; its one line a Japanese subtitle burned into
+# the picture). No script plays it: most likely the Thieves Den theater's copy of the battle's opening
+# cutscene (its list: "With his true nature exposed, Madarame lashes out against the Phantom Thieves."). Written 2026-10-22
+# night from the movie's own frames (tools\movie_sheets.py --shots). Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.25 s: the clip ends at 8.8 s on the framed nose; its burned-in line is not typed.
+0:00 In his golden gallery, Madarame's Shadow grins wide, his yellow eyes glowing; his face fills the screen, then red ink splatters across it.
+0:06.3 Out of the red ink, a huge painted eye in a gold frame opens, blinks and stares; more framed eyes hang beside it, then a framed painting of a nose.

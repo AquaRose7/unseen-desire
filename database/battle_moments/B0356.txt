@@ -1,0 +1,8 @@
+# B0356 - Cendrillon's second phase (encounter 854): event script 0x356. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\0356_<n>). Named as the battle's own lines name them.
+
+== BTL_0356_BTLSTART
+^Unbelievable... Why did they come here => Maruki stands in his white coat before Cendrillon, red sigils glowing in the air around it.
+
+== BTL_0356_BTLEND
+^The bells of midnight are tolling => Cendrillon writhes in the air as red streaks and sparks of lightning tear around it.

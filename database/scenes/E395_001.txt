@@ -1,0 +1,6 @@
+# E395_001 - Leblanc, closed: Sae arrives; Sojiro brings the boy down, alive; the trick explained (in-engine, ~28 s of its own time;
+# 60 lines with choices; November 21). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The empty café: Sojiro stands behind the counter as the news plays on the TV; Sae walks in.
+@I'm gonna fetch him => The friends stand at the counter with Sae, waiting.
+@Look who's here => [{player}|The boy], bruised, comes down the stairs with Sojiro; Ann runs to him, and the friends crowd round.

@@ -1,0 +1,6 @@
+# E522_020 - the ending where Maruki's reality was accepted: February 3 at Leblanc, the boy comes to - "Where am I?" - a party he
+# planned; Futaba tells Kasumi to drop the "senpai"; Ryuji's ehomaki roll, Akechi pointing the lucky direction; Ann: they'll
+# always be together; Kasumi hopes so (in-engine, ~38 s of its own time; 50 lines and a choice; the game calls her Kasumi here).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:01.0 Leblanc, full of friends: they crowd the booths and the counter: Kasumi, Futaba, Haru, Ann, Ryuji, Yusuke, Makoto, Akechi. Sojiro stands behind the counter.
+0:36.6 Startle marks flash over the friends; the café fades to black.

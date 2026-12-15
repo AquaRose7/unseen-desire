@@ -1,0 +1,6 @@
+# E715_100 - Ohya, Devil at MAX rank, at Crossroads: the chief now backs her exposé on the Phantom Thieves; with Lala Escargot
+# sent for champagne, she thanks "Mister Phantom Thief", whose identity she has guessed, and vows to keep his secret (in-engine,
+# ~25 s of its own time; 55 lines and choices; CORP015, the last rank; E715_101 is the other version). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Yep, replace the previous article => The pink-lit bar Crossroads: Ohya sits at the counter beside [{player}|the boy], talking on her phone; behind the bar stands Lala Escargot.
+@Sheesh. Okay, I'll go get it for you => Lala Escargot leaves; the two sit alone at the counter's far end, a disco ball glinting overhead.

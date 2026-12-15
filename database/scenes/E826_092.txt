@@ -1,0 +1,5 @@
+# E826_092 - the Ferris wheel in Odaiba with Futaba, a later visit (in-engine, ~4 s of its own time; 3 lines; a Confidant hangout
+@I'm so calm when I'm next to you... Anyway, t => A gray picture of a crowded train car.
+# spot, CORP009, after E826_091). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by visit, so the cue is
+# timed (the scene's own clock).
+0:00.5 Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Futaba sits beside [{player}|the boy].

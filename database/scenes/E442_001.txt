@@ -1,0 +1,7 @@
+# E442_001 - Mementos' depths: the Quarantine Cell; Morgana was born here; the guards find them (in-engine, ~14 s of its own time; 22
+# lines; December 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.5 The thieves run into a red-lit chamber and stop before a huge round cage of red bars.
+^This place smells familiar => The thieves stand on the glowing red patterns of the floor, looking down at Morgana.
+^We found them! The escapees => Guards in black come running up behind the thieves.
+@Capture them at once => Red flames burst over the guards as they change form.

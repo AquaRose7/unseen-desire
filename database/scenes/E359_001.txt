@@ -1,0 +1,6 @@
+# E359_001 - Leblanc at night: the news of the reward for the Phantom Thieves; Sojiro promises shelter (in-engine, ~13 s of its own time;
+# 24 lines with choices; October 27). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment
+# => text" = said BEFORE that line, "@" after it.
+0:01.0 The dim café: Sojiro sits hunched on a stool at the counter, watching the news on the TV.
+^Look. => [{player}|The boy] has come down and stands by the counter.
+^Reward money will be supplied => On the TV: the Phantom Thieves' red logo.

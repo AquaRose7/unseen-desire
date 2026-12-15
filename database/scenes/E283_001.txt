@@ -1,0 +1,5 @@
+# E283_001 - a station's ticket gates: Akechi runs into Makoto and the others (in-engine, ~25 s of its own time; ~40 lines; July).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Niijima-san! What are you doing here => A gray picture of a crowded train car. Then by the ticket gates, Ann, Ryuji, [{player}|the boy], Yusuke and Makoto stop; Akechi walks up with a briefcase.
+@valuable point of reference for me => Akechi walks off past the ticket gates, leaving the friends standing together.
+@it's too damn hot out here => A gray picture of a crowded train car.

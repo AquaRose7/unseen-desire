@@ -1,0 +1,7 @@
+# E767_311 - Shinmyoji, the temple: the priest welcomes him - not knowing why he came is enlightenment; the noise of the city doesn't
+# reach here, a place to find out who you truly are; Morgana naps while he meditates, and he sees his true self - a card, something
+# Persona-related, so the temple can be used from now on (in-engine, ~18 s of its own time; 22 lines and a choice; the first visit
+# to the temple). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Welcome to Shinmyoji => A temple veranda beside a raked-gravel garden, paper screens behind: a priest in robes stands by [{player}|the boy], Morgana at his side.
+^Let's start by clearing my mind => He sits on the edge of the veranda, eyes closed, Morgana curled up beside him.
+@I can see my true self => A flash of white light.

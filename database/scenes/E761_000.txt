@@ -1,0 +1,4 @@
+# E761_000 - meeting a friend outside a building for an outing they planned (in-engine, ~6 s of its own time; 1-2 lines; its
+# script and messages vary by who comes - F8 played Futaba's "Oh, you actually showed? Not bad!"; the cue names no one).
+# Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A quiet street corner before a building's glass doors, a bicycle rack out front.

@@ -1,0 +1,17 @@
+# B0304 - Kaneshiro's boss battle: event script 0x304, played by Royal's encounter 841 (0x349; Haru's own fight) and the old 772.
+# Written 2026-11-29 from Royal's fight recorded whole (battle_live.py record 841 from slot 9: battle_live\0349_record, its lines in
+# 0349_record.txt, cut by record_moments.py).
+
+== BTL_0304_BTLSTART
+^Heheheheh! Bein' young is such a crime => Before a giant round vault door stands Kaneshiro: a stout man in a white three-piece suit, his skin purple, huge red fly's eyes, and a pair of thin insect wings on his back.
+@Here he is... My guardian robot => A hatch in the giant vault door opens, and out drops a huge round steel robot like a piggy bank, a vault wheel for a snout, on short stubby legs.
+
+# his hired guards (from slot 9 with Joker's Odin nulling the guards' blows: battle_live\0349_record_run4 - the winning run)
+== BTL_0304_GUARDS
+^Heheheh... A totally invincible wall => A hulking guard in a black suit, a white mask with red eyes for a face, plants himself in front of Kaneshiro behind a giant playing card held up as a shield.
+@Gah! I ran outta cash => His hired guards turn their backs and walk off, leaving him alone.
+
+# his end: the battle's own lines carry it (no "defeat:" look for him, it would come before them)
+== BTL_0304_END
+@Gotta get back in there => Kaneshiro scuttles back to Piggytron and squeezes in through its round vault hatch, which swings shut behind him.
+@Wait—what's wrong, Piggytron => Smoke pours out of Piggytron, it bursts into a ball of fire, and the battered steel sphere rolls to a stop as the picture freezes in black and white.

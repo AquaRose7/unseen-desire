@@ -1,0 +1,12 @@
+# E189_001 - an empty classroom: Mishima's website; then Sae (in-engine, 42 s of its own time; 58 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The Confidant card and the notices are read by the mod's readers; the choices are
+# the game's.
+^I'm the one who started it => Mishima scratches his head, awkward.
+^Sorry => Mishima steps back, too close a moment ago.
+^others who supported you => Sae sits in the dark, arms folded, looking down; [{player}|the boy] slumps at the table across from her.
+@...See you => Mishima hurries out of the classroom.
+^We heard all that => Morgana pokes out of [{player}|the boy]'s bag.
+0:00.6 In an empty classroom after school, Mishima stands facing [{player}|the boy].
+0:15.6 A white flash: the interrogation room, [{player}|the boy] at the table, a hand to his head.
+0:32.6 Ryuji comes in from the hallway.
+0:35.0 Ann follows him in.

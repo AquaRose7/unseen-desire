@@ -1,0 +1,6 @@
+# E497_023 - Maruki's Palace: a girl's voice - Violet's? - in the memory before them, with Dr. Maruki; Makoto and Crow would move
+# on, but Sumire asks everyone to watch with her - she should be honest with her teammates (in-engine, ~7 s of its own time; 20
+# lines; its first voice line is a Japanese placeholder). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Was that... => A dim walkway of glowing screens in the Palace: the thieves stand together, Sumire among them in her thief's outfit.
+@Looks like it's starting => A blinding white flash.

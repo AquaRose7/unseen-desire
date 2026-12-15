@@ -1,0 +1,8 @@
+# E717_011 - the Kanda church: Hifumi, the shogi player, agrees to teach him in exchange for his tactics; the Star Confidant
+# begins, then the interrogation (in-engine, ~45 s of its own time; 53 lines and choices; CORP017). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+# Cue times: the scene's own clock.
+^Yes...? Can I help you => In a pew by the stained-glass windows, Hifumi, long dark hair with a red ornament, sits beside [{player}|the boy], a shogi board on the pew.
+0:27.3 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^I think that quite advanced strategies => Sae, in a black suit, sits across the table from him.
+^Okay, let's end here for today => Back in the church pew, Hifumi sits beside him.

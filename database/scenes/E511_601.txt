@@ -1,0 +1,21 @@
+# E511_601 - the rooftop, Maruki cornered: he wasn't committed to his words; Akechi fires - "We hesitate right now, we die!";
+# Maruki gives himself to his Persona - "show us the reality we wish for" - and merges with it; the giant turns red and gold
+# (in-engine with pre-rendered shots, ~115 s of its own time; 20 lines, voiced, no Enter; the same shots as MOV252, the theater's
+# copy, retimed to this scene's clock; a boss battle follows). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:00.6 On the rooftop before his golden giant, Maruki staggers, leaning on his star-topped scepter, his white cloak whipping in the wind.
+0:27.9 The thieves stand ready: Ann, Sumire, Makoto, Futaba.
+0:33.9 The giant's hand sweeps down on them; a blinding blast.
+0:36.1 Akechi, in his black mask, aims his gun through the smoke.
+0:37.4 Maruki turns, the golden giant's hand closing around him.
+0:42.9 Maruki holds out his hand.
+0:45.0 The whole team stands in a line on the rooftop, Morgana at their feet.
+0:47.6 Maruki stands small on the giant's golden arm.
+1:03.9 Maruki stands in the giant's open palm.
+1:07.9 The golden giant towers over the thieves, its chest glowing blue.
+1:11.6 Maruki rises into the giant's chest, arms spread, swallowed by its light.
+1:15.5 Darkness, then Maruki inside a web of glowing blue cables, his cloak spread.
+1:35.7 A white flash; everything turns red.
+1:44.5 Close on the giant's face: a golden helm with round, glowing eyes.
+1:50.1 From above, the thieves stand on the glowing floor, looking up.
+1:52.3 They face the giant, now red and gold, its ribs blazing, as it towers over them.

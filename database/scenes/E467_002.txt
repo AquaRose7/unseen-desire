@@ -1,0 +1,6 @@
+# E467_002 - Christmas Eve in Shibuya: Sae asks him to turn himself in, and he agrees (in-engine, ~38 s of its own time; 42
+# lines and choices; December 24 evening, the calendar's "else": the path without Akechi's testimony; E485_290 is the Royal
+# path's version). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Shibuya on Christmas Eve at night, the round tower's screen scrolling "Merry Christmas". [{player}|The boy], in a black jacket and jeans, seen from behind, stands before the tower.
+0:05.7 Sae, in a dark coat, walks in from the left and stops beside him.
+0:36.0 Sae walks off through the crowd; [{player}|the boy] follows.

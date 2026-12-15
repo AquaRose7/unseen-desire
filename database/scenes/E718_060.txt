@@ -1,0 +1,6 @@
+# E718_060 - the pond park: Mishima pushes a popular young actor as the Phantom Thieves' next target, for the publicity, and
+# sends the data to his phone, insisting he is no "zero" (in-engine, ~32 s of its own time; 36 lines and choices; CORP018, Moon
+# rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I have some great info for you => A wooded park above a pond, a log fence along the slope: Mishima and [{player}|the boy] sit on the fence, a bag at their feet.
+^Hey, take out your phone => Mishima, now sitting beside him, takes out his own phone.
+@Hey, take out your phone => A question mark pops up over [{player}|the boy].

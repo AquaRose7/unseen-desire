@@ -1,0 +1,5 @@
+# E821_061 - Ueno Museum with Ann, the first visit: it reminds her of Madarame; after their horrible first impressions she never
+# expected to confide in him completely; the poses may help her modeling, though the descriptions are hard to read (in-engine,
+# ~6 s of its own time; 12 lines and a choice; a Confidant hangout spot, CORP006). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^coming to a museum reminds me => Ueno Museum: an upper gallery's railing above a warm-lit hall hung with gold-framed paintings, visitors on the walkways; Ann and [{player}|the boy] stand at the railing.

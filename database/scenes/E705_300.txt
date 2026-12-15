@@ -1,0 +1,4 @@
+# E705_300 - Leblanc after closing: Sojiro leaves him to lock up (in-engine, ~8 s of its own time; 8 lines and a choice; CORP005:
+# his parting scene when the next rank is not ready yet). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:00.6 Behind Leblanc's counter, [{player}|the boy], in a green apron, works among the siphons and kettles; Sojiro walks in from the side.

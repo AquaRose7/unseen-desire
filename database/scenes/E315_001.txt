@@ -1,0 +1,6 @@
+# E315_001 - the station walkway: the team's meeting on the culprit, Futaba's drive to copy Sae's laptop (in-engine, ~34 s of its
+# own time; ~49 lines with a choice; September 1). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.7 On the sunny walkway by the station, the friends gather at the railing: Yusuke, Ann, Makoto and [{player}|the boy] arrive, Ryuji behind; Futaba sits on the floor by the rail with her laptop.
+^Just stick this baby in => Futaba holds out a little storage stick.
+@Fine, I'll do it => Makoto takes the stick from Futaba's hand.

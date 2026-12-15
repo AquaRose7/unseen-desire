@@ -1,0 +1,4 @@
+# E289_001 - the attic after the assembly: Morgana's report on Futaba (in-engine, ~30 s of its own time; ~45 lines with choices;
+# July, summer break). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Man, that assembly had me bored => In the attic, the team gathers round the table of snacks and drinks: Ryuji in a red T-shirt, Yusuke in a blue shirt, Ann, Makoto, and [{player}|the boy] standing with Morgana by the sofa.
+@Boss is busy running the caf => The others have gone; he stands by the table, Morgana on it.

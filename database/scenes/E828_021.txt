@@ -1,0 +1,5 @@
+# E828_021 - the attic, Makoto as his girlfriend: her first visit alone (in-engine, ~6 s of its own time; 15 lines and a choice;
+# CORP002, the first time after the romance, bit 4597). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line, "@" after it.
+^You always keep this room clean => In the attic, Makoto and [{player}|the boy] sit side by side on the old sofa, a little apart, beside a blue bucket.
+@Let's stay like this a little bit longer => The room fades to black.

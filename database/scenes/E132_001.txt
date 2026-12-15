@@ -1,0 +1,16 @@
+# E132_001 - Ryuji's awakening: Captain Kidd (in-engine, voiced subtitles that run by themselves, 96 s of its own time). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py; times = the scene's clock). Captain Kidd is named in Ryuji's own
+# last line (1:33.4); before it, "a Persona" stays unnamed.
+0:01 In the dark of the great hall, a gold crown glints.
+0:04.5 Ryuji clutches his head and staggers under the chandelier, in pain.
+0:10.3 He doubles over, writhing, his face twisted.
+0:30 The gold-armored captain looms over [{player}|the boy], sword raised, shield gleaming.
+0:38.9 A metal skull mask has appeared on Ryuji's face; his eyes glow yellow.
+0:40.6 He grips the mask with both hands and wrenches at it.
+0:42.4 He tears it off in a spray of red, and blue flames roar up around him.
+0:49 A white flash. A huge pirate ship appears, ridden by a grinning skeletal captain with a cannon for an arm.
+1:01.2 Ryuji stands in a black leather jacket, a red scarf and yellow gloves, grinning, his Persona towering behind him.
+1:21.5 The gold captain swings his sword up over his shoulder.
+1:23.3 He bursts into a storm of red and black shapes.
+1:26.2 Out of it rides a red knight on a black horse, lance lowered.
+1:32.4 Close on Ryuji, eyes shut, blue light crackling around him.

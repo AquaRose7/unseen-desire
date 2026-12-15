@@ -1,0 +1,12 @@
+# F151_002 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Kamoshida's castle story moments: drawn from the scripts' own data (database\tools\field_moments, batch.py / render_moments.py) and
+# written 2026-11-28 night from the drawings - only where the picture shows what the lines do not say.
+
+== Gear_Lever
+^Something's moving => {player} reaches up into a gilded alcove in the stone wall.
+
+== D01_03_e161_312
+^Those intruders the other day => On the landing above the grand hall, Shadow Kamoshida stands at the stone balustrade, crowned, in a red robe patterned with hearts.
+
+== D01_03_e161_022
+^there's a guard over here too => {player} and the others crouch behind a low stone balustrade; {player} leans over it to look into the hall.

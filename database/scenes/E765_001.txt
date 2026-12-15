@@ -1,0 +1,12 @@
+# E765_001 - the maid café in Akihabara: the first visit, and Clara, the clumsy maid (in-engine, ~22 s of its own time; 31
+# lines, the menu, choices and social-stat banners; FHIT_007_001 CHK_MAIDCAFE). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+# The "All Star Set" and a photo with her (frames 376 - 515) play only with story flag 5179 (-> 3839; the clock jumps 136 -> 375,
+# and 376 -> 515 is not taken): recorded 2026-12-03 (E765_001_f1, F9 "bit 5179").
+0:00.5 The maid café, all pink: checkered floor, posters of maids on the walls. [{player}|the boy] sits at a round table; other customers fill the tables nearby.
+^Welcome home, Master => A maid in a black dress and white apron, her brown hair in pigtails, hurries up to his table.
+^I'm sorry to keep you waiting => The maid sets down a cup on his table.
+0:12.6 At his table, the maid stands over a spread: an omelette with ketchup, a stack of pancakes with cream.
+0:14.6 He stands beside the maid for a photo, the plates now empty; another maid, seen from behind, faces them.
+^There's a huge signature covering => He sits at the table again; a startle mark flashes over his head.
+@Have an amazing rest of your day, Master! I'l => A gray picture of a crowded train car.

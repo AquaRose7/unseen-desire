@@ -1,0 +1,5 @@
+# E511_050 - January 1, the attic at night: Morgana still hasn't come back; the Phan-Site's questionnaire has changed; the group
+# chat - Ryuji's first dream of the year, Ann's photo from the shrine, Mt. Fuji, a hawk and an eggplant; the boy: this afternoon
+# can't be normal (in-engine, ~6 s of its own time; 24 lines). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line.
+^Morgana still hasn't returned => The attic at night: [{player}|the boy] lies on his bed, looking at his phone.

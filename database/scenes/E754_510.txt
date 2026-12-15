@@ -1,0 +1,8 @@
+# E754_510 - White Day on the third-semester path, no lover: back at Leblanc he hands Sojiro a bouquet - thanks for everything;
+# Sojiro is caught off guard, never thought he'd get one of these, tells him to find someone special for next year's flowers, and
+# pours him a coffee (in-engine, ~12 s of its own time; 18 lines and a choice; the calendar's March 14 without bit 3819; after
+# E754_500; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^Oh, there you are => [{player}|The boy] comes in with his school bag.
+^Wait... This is for me => [{player}|The boy] holds out a bouquet of red roses; Sojiro takes it in his arms.
+0:00.6 Leblanc, dimly lit: Sojiro, in his apron, stands behind the counter.

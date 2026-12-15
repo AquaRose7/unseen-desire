@@ -1,0 +1,5 @@
+# E704_012 - Mementos: Yusuke sketches on the tracks to break his slump; inspiration strikes just as a Shadow attacks (in-engine,
+# ~12 s of its own time; 25 lines and a choice; CORP004, Emperor rank 1's Mementos sketch). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^This distorted realm, teeming with Shadows => The dark tracks of Mementos, red veins pulsing on the tunnel walls: Fox, in his white fox mask, stands with a sketchbook; Joker stands a few steps off.
+^Hmph, how inelegant => A lumpy green-and-yellow Shadow has risen from the ground beside them.

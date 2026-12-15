@@ -1,0 +1,10 @@
+# E511_410 - Maruki's Palace: the whole team breaks in - they threw away their happy realities to come; Akechi: Maruki made this
+# whole distorted reality - for their own joy, he says; he spares the exhausted thieves - February 3rd, he'll hear their final
+# decision; Futaba loses his reading; they take Sumire home to rest (in-engine, ~27 s of its own time; 36 lines). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 In the Palace's arena, Sumire, in her thief outfit, stands frozen among shattered black shards.
+0:04.0 A burst of blue-white light.
+0:05.3 The rest of the team rushes in, in their thief outfits: Ryuji, Ann, Morgana, Yusuke, Makoto, Futaba, Haru.
+@Yoshizawa-san! => Sumire, in a red coat, sways and falls; Joker catches her.
+^You've all => Dr. Maruki, in a white coat, stands facing the team.
+^I've lost his reading => Maruki has vanished; the team gathers around Sumire on the floor.

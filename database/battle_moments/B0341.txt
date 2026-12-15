@@ -1,0 +1,11 @@
+# B0341 - the first strange Shadow in Kamoshida's castle (encounter 833): event script 0x341. Written 2026-11-30 from its cutscenes played
+# by a test script in the real battle (battle_live\0341_<n>). Only what the scene shows; Morgana's own lines tell what it is.
+
+== BTL_0341_BTLSTART
+^Oh, is that...!? => A dark puddle swirls on the red carpet and a two-horned beast rises from it, its body crawling with glowing purple and blue veins, a purple haze curling around it.
+
+== BTL_0341_EVENT
+^Alright, then I'll go take care of it => Ryuji strides up to the veined beast and swings his spiked club into it.
+
+== BTL_0341_EVENT2
+^What the... It exploded => Ryuji stands clutching his head, a purple haze drifting over the hall.

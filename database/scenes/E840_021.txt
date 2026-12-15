@@ -1,0 +1,4 @@
+# E840_021 - hanging out with Makoto at her usual spot (in-engine, ~5 s of its own time; 3 lines; CORP002, a Confidant hangout;
+# its own script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 A bright shopping arcade, a pink clothing shop under a "Problem child" sign, shoppers strolling the checkered floor; Makoto and [{player}|the boy] stand looking in.

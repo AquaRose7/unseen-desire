@@ -1,0 +1,2 @@
+# E980_001 - a TEST build of a billiards hangout (Morgana's jump shot, Ryuji): its stat line is debug text ("Point up! Charm. Knowledge 1, Oblivious...").
+# No script calls it. Nothing to describe: this file only marks it as checked (recorded 2026-10-24).

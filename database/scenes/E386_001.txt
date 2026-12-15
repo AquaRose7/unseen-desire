@@ -1,0 +1,6 @@
+# E386_001 - the Niijimas' living room: Sae reads the calling card Makoto "found in the mailbox"; the underground interrogation room
+# (in-engine, ~9 s of its own time; 15 lines; the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py); played out of
+# order it hangs after its last line (the run was restarted). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it.
+0:00.6 In the dim living room, Sae sits on the purple sofa in her dark suit, a red calling card in her hand; Makoto sits on a chair beside her.
+@My time will be limited => The room tints purple, then flares white; in darkness, Shadow Sae sits where Sae was, across from Makoto.

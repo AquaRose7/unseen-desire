@@ -1,0 +1,9 @@
+# E511_240 - by the construction fence, after Maruki took her: Akechi - his motives make no sense; a choice (worried about
+# Sumire / we need to save her); it would be suicide to go back now, they need intel; Maruki said to wait until January 9th; the
+# boy alone: this is the reality Maruki made (in-engine, ~11 s of its own time; 9 lines and a choice). Out of order it hung at
+# Akechi's January portrait (RE_FINDINGS section 80); recorded 2026-12-04 in a game jumped to January 24 (F9
+# "confidant 35 10|bit 3186|bit 164|date 1 24 3"). Cue times: the scene's own clock.
+0:00.6 By a construction fence hung with a poster, Akechi, in a winter coat, stands a few steps from [{player}|the boy].
+0:05.9 Akechi walks off.
+0:07.0 [{player}|The boy] stands alone by the fence.
+0:10.9 A gray picture of a crowded train car.

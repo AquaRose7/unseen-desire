@@ -1,0 +1,6 @@
+# B0305 - Futaba's Palace, the first fight with the Sphinx (before Futaba awakens): event script 0x305, played by Royal's encounter 842
+# (0x34A) and the old 773. Written 2026-11-29 from Royal's fight recorded from slot 9 (battle_live\034A_record_part1 and 034A_record).
+# The face is described, never named (whose it is comes later in the story).
+
+== BTL_0305_BTLSTART
+^Do not approach the pharaoh's tomb => High above the pyramid's sandy summit, a huge sphinx swoops through the sky: a golden-tan lion's body with a red breastplate, great white feathered wings, and a woman's face with a short black bob and glasses.

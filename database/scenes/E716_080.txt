@@ -1,0 +1,4 @@
+# E716_080 - a back street by a vending machine: Shinya holds the Phantom Thieves' calling card for his mother, Hanae Oda, and
+# resolves to hand it to her himself to stop her (in-engine, ~19 s of its own time; 45 lines and choices; CORP016, Tower rank 8).
+# Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Another calling card => A dim back street, a vending machine and a green bicycle by the wall: Shinya, in his red cap, stands at the machine holding a card; [{player}|the boy] stands beside the bike.

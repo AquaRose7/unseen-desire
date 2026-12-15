@@ -1,0 +1,5 @@
+# E143_001 - the rooftop: Morgana's plan, a change of heart (in-engine, 19 s of its own time; 53 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^Don't be so rough with me => On the school rooftop at sunset, Morgana hops out of the bag onto the weedy concrete; Ryuji and [{player}|the boy] stand over him.
+@make sure you've made your decision => Morgana trots off across the rooftop.
+@get outta here => A gray picture of people walking.

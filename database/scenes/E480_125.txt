@@ -1,0 +1,7 @@
+# E480_125 - back from Kamoshida's castle with Ann for the first time: she's safe but still confused; Morgana - they stand out here,
+# better move to a safer spot (in-engine, ~6 s of its own time; 6 lines; April). Recorded 2026-10-24 (frida\scene_capture.py). Cue
+# times: the scene's own clock. The young man on the steps is person 1014 in his model 062: Dr. Maruki, a month before the game
+# names him (May 13, E481_030) - Royal's foreshadowing, said by what a sighted player can catch: small, under a second, then Ann stands in front of the steps -
+# so only his hair and coat (a player's find; Haru 2026-12-13: "only saying his hair and coat").
+0:00.5 A quiet back street beside a brick building, near the school.
+^...Mm, thanks => Ann stands with Ryuji, [{player}|the boy] and Morgana by the back wall; beyond them, a young man with brown hair, in a tan coat, walks down the school's front steps among the students.

@@ -1,0 +1,16 @@
+# F155_002 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Futaba's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D04_01_e295_101
+@Bad, bad, bad => A giant stone ball etched with glowing green code comes rolling down the great staircase, and the group runs down the steps ahead of it as it thunders after them.
+
+== D04_03_e296_101
+^But what is it a picture of => A great Egyptian-style mural fills the wall: a tall figure in white holding up a scroll, a row of dark figures in suits lined up beside it, a black bird at one edge.
+@She must have had some kind => The mural's colors fade from the wall, and a doorway behind the group fills with blue light.
+
+== D04_03_e295_041
+^Goddamm => The floor drops away beneath them, and the group plunges into darkness.
+
+== D04_03_e296_301
+@Don't be so selfish => A beam of green light shoots from the golden emblem beside the mural and streaks down the corridor to the blue-lit doorway.

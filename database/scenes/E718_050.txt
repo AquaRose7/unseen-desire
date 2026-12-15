@@ -1,0 +1,7 @@
+# E718_050 - a dim diner of dark wood, an old motorcycle hung with gold chains on display: Mishima shows the security gear he
+# bought to protect himself as the Phan-Site's admin, until three old middle-school classmates, Akiyama among them, mock him as
+# "zero" (in-engine, ~28 s of its own time; 48 lines and choices; CORP018, Moon rank 5). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So, how go the activities => A dim diner of dark wood beams and orange booths, an old motorcycle wrapped in gold chains on display. Mishima sits across a booth table from [{player}|the boy], a book and a model gun between them.
+^Akiyama-kun... => Three high-school boys in black gakuran uniforms stand by the booth.
+@C'mon, guys, let's go => The three walk off; Mishima and [{player}|the boy] sit alone.

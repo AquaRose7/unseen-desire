@@ -1,0 +1,6 @@
+# E393_003 - the recollection: the attic at night, the second half of Morgana's favor: bug one more person's phone (in-engine, ~23 s of
+# its own time; 17 lines with choices; November 20, remembering October 28). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 The attic at night: Futaba stands by the table in her pajamas and an open green jacket; Morgana sits on the table; [{player}|the boy] stands facing them.
+0:03.4 A white flash: the same night again, the part not shown before.
+0:17.0 Futaba whispers in [{player}|the boy]'s ear.

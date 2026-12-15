@@ -1,0 +1,4 @@
+# E325_101 - Leblanc, the next morning: Futaba asks after Morgana; the group chat (in-engine, ~12 s of its own time; 16 lines with a
+@Oh well. Have a good day... => A gray picture of a crowded train car.
+# choice and a phone chat; September 14). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Morning in Leblanc: [{player}|the boy] comes down the stairs in his uniform; Futaba sits alone at the counter.

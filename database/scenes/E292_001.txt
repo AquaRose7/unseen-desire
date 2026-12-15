@@ -1,0 +1,7 @@
+# E292_001 - Futaba's Palace: a desert, a far pyramid, the Mona car (in-engine, ~20 s of its own time; ~30 lines; July, summer
+# break). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+0:01.2 Red and black ripples clear: the five and Morgana stand in their summer clothes on golden sand, startled.
+0:02.7 From high above: they are tiny figures in an endless desert of dunes.
+^It's a desert => Under a blue sky, they look out over rolling sand dunes.
+^Oh yeah, there's somethin' shiny => Far off on the horizon something glints in the sun.
+@My paws will get burned => Morgana leaps and turns into a black cat-shaped van; Yusuke strokes its hood.

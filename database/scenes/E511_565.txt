@@ -1,0 +1,6 @@
+# E511_565 - the attic, the day of the final battle: they gave Maruki the calling card last night; no backing out now; they will
+# face him in his Palace and take back their own reality (in-engine, ~7 s of its own time; 13 lines and a choice). Out of order
+# it hung at Akechi's January portrait (RE_FINDINGS section 80); recorded 2026-12-04 in a game jumped to January 24 (F9
+# "confidant 35 10|bit 3186|bit 164|date 1 24 3"). Cue times: the scene's own clock.
+0:00.5 The attic under the red banner: the whole team has gathered around the table, Akechi in his camel coat standing among them; Morgana, a cat again, sits on the sofa.
+0:06.0 The picture fades to black.

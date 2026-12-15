@@ -1,0 +1,6 @@
+# E428_001 - Shido's Palace, a corridor of the sinking ship: the way out blocked, the floor tilting (in-engine, ~21 s of its own time;
+# 21 lines; the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it. MOV026 (the escape in the lifeboat) follows in the story.
+0:01.5 A smoke-filled corridor of red and gold carpet: the team stops short, the way ahead blocked.
+^Crap, this side too => The corridor tilts; the team staggers, bracing against the slope.
+0:09.0 The corridor tilts steeply; sparks burst on the floor.

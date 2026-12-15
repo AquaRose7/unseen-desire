@@ -1,0 +1,7 @@
+# E810_031 - Ginza Sushi Bar with Haru, the first visit: her first time at the counter instead of a private room; they leave the
+# order to the chef, and she finds the meal more fulfilling for the company (in-engine, ~10 s of its own time; 12 lines and a
+# choice; a Confidant hangout spot, CORP003). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so
+# they are not described. "^fragment => text" = said BEFORE that line.
+^doesn't it just melt in your mouth => Ginza Sushi Bar: a dim wooden counter, lanterns glowing behind lattice windows; Haru and [{player}|the boy] sit side by side at the counter, the chef in white working before them.
+^Your appetite sure is impressive => The chef's course eaten, they sit at the counter.
+@Thank you for today. => A gray picture of a crowded train car.

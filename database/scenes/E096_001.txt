@@ -1,0 +1,2 @@
+# E096_001 - plays for under a second with nothing on screen (recorded 2026-10-24). Nothing to show: this file only marks it
+# as checked.

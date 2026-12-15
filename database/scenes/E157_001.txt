@@ -1,0 +1,10 @@
+# E157_001 - the king's chamber: Ann bound (in-engine, 42 s of its own time; 53 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The king's double of her is labelled "Princess Ann"; the choice is the game's.
+^What's all this about => In a red chamber lit by candles, Ann, in her school clothes, is tied by the wrists to a gold X-shaped cross; armored knights stand guard.
+^Who's that => Beside the king in his crowned red robe stands her double in a pink bikini and cat ears.
+@This isn't funny => The king and the double stroll over to the cross.
+^This is effed up => In a pink-lit corridor of lounging, faceless girls, Ryuji, [{player}|the boy] and Morgana slip in through a doorway.
+^Takamaki! => They burst into the chamber; knights turn to face them.
+^Take one more step => Knights pin Ryuji and Morgana to the floor.
+^my punishment => Ann hangs her head on the cross.
+^You've pissed me off => She lifts her head, glaring, and strains against her bonds.

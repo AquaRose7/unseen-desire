@@ -1,0 +1,16 @@
+# E709_100 - Futaba, Hermit at MAX rank, in an Akihabara electronics store: she goes off alone for half an hour and comes back
+# late, having fun; Kana is studying for high school; for her reward she says he already gave her her life back; her Persona
+# changes; then she claims a month of instant yakisoba (in-engine, ~57 s of its own time; 64 lines and choices; CORP009, the
+# last rank). Recorded 2026-10-23 night (frida\scene_capture.py). The Confidant card is read by the mod's own reader; the new
+# Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the
+# scene's own clock.
+^I'm going to go take a look around by myself => An Akihabara electronics store, its aisles walled with air conditioners and washing machines: Futaba, in her headphones, stands with [{player}|the boy] among the shoppers.
+@Time to make like a tree => Futaba walks off down the aisle alone.
+^Futaba's been gone for forty-five minutes => Back in the store, [{player}|the boy] waits alone among the aisles.
+^Sorry! I totally forgot to check the time => Futaba comes back up the aisle to him.
+0:25.6 Futaba stands with her eyes closed as blue sparks swirl up around her.
+0:28.3 In blue space: Necronomicon, her saucer-shaped Persona, in a storm of blue light.
+0:32.5 A burst of white light.
+0:35.1 A new figure rises: a huge black sphere laced with glowing red, blue and yellow circuit lines, ringed in red flame.
+@Now I know how much fun walking around can be => Futaba turns her back to him, then turns around again.
+0:43.6 A white flash; back in the store, Futaba stands before [{player}|the boy].

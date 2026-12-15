@@ -1,0 +1,7 @@
+# E703_080 - the school rooftop garden: Haru's "magic item" is her soil, a special mix she will grow her coffee with, to make
+# coffee that shows Takakura how she feels; she will not stop his café chain, only oppose it if it is meant to deceive, and
+# asks him to be there when she speaks to Takakura (in-engine, ~21 s of its own time; 42 lines and choices; CORP003, Empress
+# rank 8). Recorded 2026-10-23 night (frida\scene_capture.py). Her first line holds the player's name, so the opening cue is
+# timed (the scene's own clock); "@fragment => text" = said AFTER that line.
+0:00.6 The school rooftop garden: Haru, in her red tracksuit, and [{player}|the boy] crouch side by side at the long beds of dark soil.
+0:05.3 Haru stands up from the bed; [{player}|the boy] gets up after her.

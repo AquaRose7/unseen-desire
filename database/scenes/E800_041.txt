@@ -1,0 +1,6 @@
+# E800_041 - Ogikubo's ramen shop with Yusuke, the first visit: doubtful of light ramen, he is won over and praises it as a cheap,
+# nourishing meal (in-engine, ~8 s of its own time; 13 lines and a choice; a Confidant hangout spot, CORP004). Recorded
+# 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^This place seems to be bustling => A narrow street before a ramen shop, a red sign in Chinese characters over its curtained door: Yusuke and [{player}|the boy] stand at the end of a line of customers.
+^I was ignorant of the possibilities => Inside, at the long red counter, Yusuke and [{player}|the boy] sit side by side, bowls before them, other customers eating down the row.

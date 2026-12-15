@@ -1,0 +1,6 @@
+# E751_000 - Christmas Eve on the third-semester path with Makoto, part 1 of 3 (then E751_003, E751_005): she wanted to see him on
+# this special day; dinner first, and in the cold she asks to hold hands (in-engine, ~10 s of its own time; 10 lines and a choice;
+# December 24 evening with Makoto as his girlfriend; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Sorry about this => Christmas Eve night in Shibuya: Makoto, in a blue coat, meets [{player}|the boy], in a leather jacket, among the crowds on the station square.
+@Do you want to hold hands => She slips her hand into his, and they stand hand in hand in the crowd.

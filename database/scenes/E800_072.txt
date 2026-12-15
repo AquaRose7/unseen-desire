@@ -1,0 +1,5 @@
+# E800_072 - Ogikubo's ramen shop with Ryuji, a later visit: they eat at the counter and he enjoys it (in-engine, ~6 s of its own
+@Man, we always go for the best freakin' food => A gray picture of a crowded train car.
+# time; 3 lines; a Confidant hangout spot, CORP007, after E800_071). Recorded 2026-10-23 (frida\scene_capture.py). Its thought
+# lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 At the ramen shop's long red counter, Ryuji and [{player}|the boy] sit side by side over their bowls, other customers eating down the row.

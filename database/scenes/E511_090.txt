@@ -1,0 +1,9 @@
+# E511_090 - Odaiba, January 2: Kasumi called - a Palace stands in plain sight, and nobody cares; Akechi admits he has the same
+# power; she is a Persona-user too; Akechi: go inside; the Metaverse Navigator is back on their phones (in-engine; 33 lines and
+# 2 choices). Out of order it hung at Akechi's January portrait (RE_FINDINGS section 80); recorded whole 2026-12-04 in a
+# game jumped to January 24 (E511_090_jan; on rainy January 20 it never left its loading screen). Cue times: the scene's own clock.
+0:00.6 Above Odaiba under a cloudy sky, a huge, faint tower shimmers, half see-through.
+0:03.9 By a construction fence, Kasumi waits; [{player}|the boy] and Akechi walk up to her.
+0:18.1 Akechi takes out his phone and looks at it.
+0:22.4 An exclamation mark pops over Kasumi as she looks at her own phone.
+0:25.6 The three draw close together, phones in hand.

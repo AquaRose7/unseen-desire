@@ -1,0 +1,10 @@
+How to send the crash record of Persona 5 Royal
+
+1. Press the Windows key, type powershell, and press Enter.
+2. Copy the command line below (the one long line), paste it into PowerShell with Ctrl+V, and press Enter.
+3. PowerShell says "Saved to" and the file's path. A file named "P5R crash info.txt" is now on your Desktop: please send that file.
+
+The command only reads the Windows error log of the last 7 days, the entries that mention P5R. It changes nothing on your computer.
+(Updated: it now finds your Desktop wherever Windows keeps it, OneDrive too.)
+
+$o=Join-Path ([Environment]::GetFolderPath('Desktop')) 'P5R crash info.txt'; $r=Get-WinEvent -FilterHashtable @{LogName='Application';StartTime=(Get-Date).AddDays(-7)} -ErrorAction SilentlyContinue | Where-Object { $_.Id -in 1000,1026 -and $_.Message -match 'P5R' } | Select-Object -First 8 | ForEach-Object { "=== $($_.TimeCreated) $($_.ProviderName) $($_.Id)"; ($_.Message -split "`n" | Select-Object -First 30) -join "`n" }; if (-not $r) { $r = "No P5R crash entries in the last 7 days." }; $r | Out-File $o -Width 300; if (Test-Path $o) { "Saved to $o" } else { "Could not save the file." }

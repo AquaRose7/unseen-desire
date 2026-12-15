@@ -1,0 +1,7 @@
+# E452_001 - the Velvet Room set free: the true master and Lavenza meet the thieves; Morgana remembers why he was made; the evil god's
+# rigged game (in-engine, ~51 s of its own time; 69 lines and choices; December 24). Recorded 2026-10-21 night (frida\scene_capture.py).
+# Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. Lavenza is named by her own line.
+0:01.5 From high above, the round blue room with its great emblem on the floor: the thieves stand in a group facing Igor at his desk; a girl in blue stands beside it.
+^I am Lavenza => Lavenza: a small girl with long pale hair, a blue headband and a blue dress, a book under her arm.
+^That's where you were hidin' => Morgana stands among the thieves in the dim blue room, by the master's desk.
+@Now follow me => Morgana leads the way; the thieves turn to follow him out.

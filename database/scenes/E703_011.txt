@@ -1,0 +1,8 @@
+# E703_011 - Haru, Empress rank 1: Sojiro tastes her rooftop vegetables at Leblanc, then the interrogation (in-engine, ~39 s of
+# its own time; 41 lines and choices; CORP003, her first rank). Recorded 2026-10-22 night (frida\scene_capture.py). The
+# Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line. Cue times: the scene's own clock.
+^Hello, Sakura-san. I'm sorry for asking => Leblanc: Haru stands at the counter beside [{player}|the boy], a shopping bag on it; Sojiro, in his apron, faces them with a plate.
+^vegetables have a bitterness to them => In a booth, Haru and [{player}|the boy] sit across from each other over a plate of the cut vegetables and glasses of water.
+0:23.3 A white flash: the interrogation room, [{player}|the boy] sits slumped at the table, his head in his hand.
+^It seems you were probing into a certain conglomerate => Sae, in a black suit, sits across the table from him.
+^Still, he was right... The taste => Back in Leblanc, Haru and [{player}|the boy] sit in the booth.

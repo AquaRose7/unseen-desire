@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Heavenay — Heaven's accessibility</title>
+    <meta name="description" content="Heavenay — Heaven's accessibility: mods and games made playable for blind and visually impaired players.">
+    <style>
+        :root { color-scheme: dark; }
+        body {
+            font-family: system-ui, sans-serif;
+            background: #101018;
+            color: #eee;
+            max-width: 80rem;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 4rem;
+            line-height: 1.6;
+            font-size: 1.125rem;
+        }
+        a { color: #8fd0ff; }
+        h1 { font-size: 2.25rem; line-height: 1.2; margin: 0 0 0.5rem; }
+        header p { margin: 0; }
+        .games {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+            gap: 1.25rem;
+            margin-top: 2.5rem;
+        }
+        .join { margin-top: 3rem; }
+        .join h2 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 0.5rem; }
+        .join p { margin: 0; }
+        .card {
+            display: flex;
+            flex-direction: column;
+            background: #1a1a26;
+            border: 1px solid #2a2a3a;
+            border-radius: 0.8rem;
+            padding: 1.25rem 1.25rem 1.5rem;
+        }
+        .card h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 0.6rem; }
+        .card p { margin: 0 0 1.25rem; }
+        .card p:last-child { margin-bottom: 0; }
+        .card .go { margin-top: auto; }
+        .cta {
+            display: block;
+            background: #2b6cb0;
+            color: #fff;
+            padding: 0.8rem 1rem;
+            border-radius: 0.6rem;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            line-height: 1.35;
+        }
+        .cta:hover, .cta:focus { background: #3a7cc4; }
+        footer { margin-top: 4rem; font-size: 0.9rem; color: #aaa; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Heavenay</h1>
+        <p><em>Heaven's accessibility.</em> Mods and games made playable for blind and visually impaired players.</p>
+    </header>
+
+    <main>
+        <!-- The games are cards in a grid (2026-11-29). A new game: copy one whole <div class="card"> ... </div> below, in
+             its place in the list, and change its name, sentence, link and button text. It goes inside <div class="games">;
+             "Come say hi" stays after the grid, on its own. Keep a copy of the old page on the server first
+             (index.html.bak-<what>-<date>). -->
+        <div class="games">
+        <div class="card">
+            <h2>CLANNAD</h2>
+            <p>
+                This is a mod that makes the visual novel CLANNAD, Steam version,
+                playable with a screen reader.
+            </p>
+            <p class="go"><a class="cta" href="https://heavenay.com/clannad-access/">Get CLANNAD Access</a></p>
+        </div>
+
+        <div class="card">
+            <h2>Fire Emblem: Three Houses</h2>
+            <p>
+                This is a mod that makes Fire Emblem: Three Houses, played on the Eden emulator,
+                playable with a screen reader.
+            </p>
+            <p class="go"><a class="cta" href="https://heavenay.com/fe3h/">Get FE3H Access</a></p>
+        </div>
+
+        <div class="card">
+            <h2>Game Dev Tycoon: BlindDev</h2>
+            <p>
+                This is a mod that makes the business simulation Game Dev Tycoon, Steam version,
+                playable with a screen reader.
+            </p>
+            <p class="go"><a class="cta" href="https://heavenay.com/blindDev/">Get BlindDev</a></p>
+        </div>
+
+        <div class="card">
+            <h2>Mimic Party</h2>
+            <p>
+                This is a mod that makes the online party game Mimic Party, Steam version,
+                playable with a screen reader.
+            </p>
+            <p class="go"><a class="cta" href="https://heavenay.com/mimic-access/">Get Mimic Access</a></p>
+        </div>
+
+        <div class="card">
+            <h2>osuAccess</h2>
+            <p>
+                A playable build of the rhythm game osu!lazer, with a spoken
+                interface and its own community leaderboard.
+            </p>
+            <p class="go"><a class="cta" href="https://osu.heavenay.com/">Get osuAccess</a></p>
+        </div>
+
+        <div class="card">
+            <h2>Persona 4 Golden</h2>
+            <p>
+                This is a mod that adds accessibility features to the game Persona 4 Golden,
+                Steam version.
+            </p>
+            <p class="go"><a class="cta" href="https://heavenay.com/p4gAccess/">Get Persona 4 Golden Access</a></p>
+        </div>
+
+        <div class="card">
+            <h2>Persona 5 Royal: Unseen Desire</h2>
+            <p>
+                This is a mod that adds accessibility features to the game Persona 5 Royal,
+                Steam version.
+            </p>
+            <p class="go"><a class="cta" href="https://heavenay.com/unseenDesire/">Get Persona 5 Royal: Unseen Desire</a></p>
+        </div>
+
+        </div>
+
+        <div class="join">
+            <h2>Come say hi</h2>
+            <p>
+                Questions, feedback, or just want to hang out?
+                <a href="https://discord.gg/dwZ9GyUeKT">Join the Heavenay Discord</a>.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Heavenay is an unofficial community accessibility project, not affiliated with any game company.</p>
+    </footer>
+</body>
+</html>

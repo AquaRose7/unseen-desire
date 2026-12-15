@@ -1,0 +1,6 @@
+# E202_001 - Yusuke's studio: Ann's layers, the decoy plan at work (in-engine, 37 s of its own time; 56 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^To think you'd really come => In the dim studio, Yusuke busies himself at the shelves, his back turned; Ann stands by the door, a bulging bag at her side.
+^Phew, that was tight => Behind Yusuke, a pile of shed clothes grows on the floor: sweaters, striped tops.
+^You were wearing all this => Ann, down to her black jacket, short skirt and red tights, stands beside a heap of colorful layers on the floor; Yusuke stares at it.
+@Please, wait => Yusuke hurries out of the room after Ann; the studio stands empty.

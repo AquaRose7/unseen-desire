@@ -1,0 +1,8 @@
+# E723_052 - the counselor's office: Maruki brings fancy cookies, tells of the scarcity experiment, and wonders whether
+# changing what people believe could heal them; he calls him almost an old friend (in-engine, ~24 s of its own time; 57 lines
+# and choices; CORP023, Councillor rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Well, today's just going to be another => The counselor's office: Dr. Maruki, in his white coat, sits in his armchair; [{player}|the boy] sits on the brown sofa; on the low table between them, a basket of cookies.
+@I still believe that method could => Maruki stands up, a startle mark over him, and rubs the back of his head.
+^Now then, I'd better show you another way => Maruki sits in his armchair again.
+@What I'm going to teach you today is => The room goes dark.

@@ -1,0 +1,12 @@
+# B02F5 - Shadow Mariko in Mementos (encounter 757): event script 0x2F5 (its later turns run procedures named BTL_0209_). Its cutscene
+# numbers are set at run time: played from its cutscene folder (folder_list.py) in the real battle (battle_live\02F5_<n>) and matched to
+# their lines through the script (scene_map.py). Named as the battle's own lines name her.
+
+== BTL_02F5_BTLSTART
+^I'll smash a service ace right into your face => In a red-lit tunnel, Shadow Mariko looms over the tracks: a wild mane of black hair around a fanged face, a body hung with red beads and a long striped serpent's tail.
+
+== BTL_0209_EVENT0
+^I won't give up yet! I'll show you the guts => Shadow Mariko rears up, flinging out her clawed arms.
+
+== BTL_02F5_TALK_EXE
+^Game set... => Shadow Mariko sinks low on the tracks, her mane drooping.

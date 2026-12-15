@@ -1,0 +1,7 @@
+# E099_010 - Shibuya: Morgana's idea for a finisher with Ann, and Jose's star starts to glimmer (in-engine, ~19 s of its own
+# time; 28 lines; FSCR4300 SUB_DaytimeInfo_CallField, the first Showtime). Recorded 2026-10-22 night (frida\scene_capture.py).
+# Cue times: the scene's own clock.
+0:01.0 The sunlit walkway by the station, its windows over the Shibuya streets. [{player}|The boy] leans on the railing; Morgana sits on it beside him.
+^Sorry for the wait => Ann walks up to join them.
+^'Sup? => Ryuji and Yusuke come up the walkway.
+0:14.9 The star Jose gave them glimmers. [{player}|The boy] takes it out; it glows blue in his hand.

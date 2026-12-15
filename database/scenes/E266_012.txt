@@ -1,0 +1,4 @@
+# E266_012 - an office: the SIU Director presses the public prosecutor on the phone - how long will her investigation take, after
+# what happened at her school? Their other operative sent a list of candidates at once (in-engine, ~9 s of its own time; 9 lines;
+# after Kaneshiro). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^About my request => A wood-paneled office lined with bookshelves: a bald man in glasses sits at his desk, a phone to his ear.

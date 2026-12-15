@@ -1,0 +1,11 @@
+# B0313 - the Holy Grail's second battle (encounter 787): event script 0x313. Written 2026-11-30 from its cutscenes played by a test
+# script in the real battle (battle_live\0313_<n>).
+
+== BTL_0313_BTLSTART
+^I am the one who grants the desires of the masses => A colossal golden grail stands in a vast red chamber walled with glowing cells, carved all over with gold figures, giant golden hands raised on either side of it.
+
+== BTL_0313_ACTEND
+^If we don't do something about those blood-pumping supply-line things => The view rises to the grail's rim, where countless thin red lines stream up from it into the ceiling.
+
+== BTL_0313_EVENT1
+^It can't heal itself anymore => The red lines above the grail have gone slack and fade.

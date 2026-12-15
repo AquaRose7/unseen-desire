@@ -1,0 +1,4 @@
+# E840_041 - hanging out with Yusuke: people-watching in a station passage (in-engine, ~6 s of its own time; 3 lines; CORP004, a
+# Confidant hangout; its own script picks the thought lines by his rank, so the cue is timed by the scene's own clock). Recorded
+# 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 An underground station passage, a striped orange pillar beside a juice stand; Yusuke and [{player}|the boy] lean by the pillar, watching the commuters hurry past.

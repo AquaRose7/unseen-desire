@@ -1,0 +1,4 @@
+# E060_040 - the Challenge Battle stage with the twin wardens (in-engine, ~2 s of its own time; no lines; FHIT_010_003
+# CHK_FOOD_DESK, the twins' version of E060_030). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:00.5 The Challenge Battle stage: a round floor swirled in purple and orange under a dark sky, blue sparks drifting down. Joker faces the twin wardens.

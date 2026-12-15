@@ -1,0 +1,10 @@
+# MOV079 - concert footage: Persona Super Live 2017 (520 s; real-world live footage of the series' songs). No script plays it: the Thieves
+# Den theater's extras. Timed cues as the shots change (the performers are not named). Written 2026-10-22 night from four of its
+# frames (tools\movie_sheets.py --range). Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, a frame every 5 s: one summing-up cue became timed cues; words on the screens no voice says are read.
+0:01 Concert footage, Persona Super Live 2017. Under blue light an orchestra plays: double basses, cellos and violinists in white.
+1:15 Trumpets and trombones take up the tune as the light turns red.
+2:35 In a beam of blue light, a dancer with a mass of curly hair, in a loose white top, kneels, then rises and dances alone across the dark stage. The screens read "Mistic".
+4:45 Under warm gold light she dances on, arms wide; the screens read "Heaven".
+7:00 The screens read "Our Beginning", and lights above the stage spell "Persona Super Live P-Sound Bomb!!!! 2017". She dances, smiling, among the band.
+8:30 She ends with her arms raised on the lit steps.

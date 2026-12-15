@@ -1,0 +1,7 @@
+# E747_003 - Hawaii with Hifumi: she didn't expect to see him here; does she look strange in a swimsuit? shrimp for a long life,
+# from a stand whose owner knows the Phantom Thieves; at sunset - a break from the shogi board, new moves to come - she fears she
+# bored him, gives him a Honu Charm, wishes they went to the same school, and wants a match soon (in-engine, ~41 s of its own time;
+# 44 lines and choices; a free afternoon of the Hawaii school trip, chosen on the phone (E747_101)). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I didn't expect to see you here => A Hawaiian beach under palm trees, the sea bright beyond: Hifumi, in a swimsuit, sits on a bench as [{player}|the boy], in swim trunks, walks up.
+@...Shall we take a walk => Walking along the sand, they come to a red food truck selling garlic shrimp.
+^It's so beautiful => Sunset: they sit side by side on a bench, the sun sinking into the sea.

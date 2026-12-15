@@ -1,0 +1,6 @@
+# B02DD - Shadow Kiritani in Mementos (encounter 733): event script 0x2DD. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02DD_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02DD_BTLSTART
+^Don't worry, I'll finish you off => In a red-lit tunnel, a tall red armored figure with a horned head raises a long curved blade high.

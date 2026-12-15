@@ -1,0 +1,6 @@
+# E764_001 - Crossroads in Shinjuku: the first shift helping Lala Escargot behind the bar (in-engine, ~23 s of its own time;
+# 33 lines, choices and a social-stat banner; FNPC010_012 OKAMABER_MAMA_talk). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The pink-lit bar Crossroads, a neon heart reading WELCOME on the wall behind rows of bottles: Lala Escargot stands behind the counter; [{player}|the boy], in an apron, stands at its end.
+@good luck => Customers sit along the counter; he works behind it, wiping and clearing.
+^Thanks for your help => The bar is empty again; Lala and he stand behind the counter.

@@ -1,0 +1,5 @@
+# E092_100 - the gallows, a short version: only the burst of light (in-engine, ~18 s of its own time; the twin wardens' red-lit version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.6 In the dim prison, a warden in blue stands with her head bowed.
+0:14.0 Streaks of pink light sweep across the dim prison and burst into sparks.

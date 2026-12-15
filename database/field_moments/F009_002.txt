@@ -1,0 +1,10 @@
+# F009_002 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Yongen-Jaya's first arrival (April 9, from the station): FINI_009_002's MAIN_10410200_GotoCafe_Play - the camera comes down over the
+# lane as he walks in, phone in hand (a clone the Ready procedure makes, its phone shown), a close shot as he stops, then the view from
+# behind him down the lane while his thought plays. Written 2026-12-14 from the drawings (render_moments.py, the script's own cameras;
+# the clone's phone animations 61 / 62 are not in the base set: drawn idle, so nothing is said of what he does with the phone). A
+# START rule: the scene's first act sets COUNT[16] 104101 -> 104102, so the line starts with the walk; a "^" on his thought came
+# after the walk, ~8 s late (Haru, 2026-12-14: "played after the animation with the dialog not with it").
+
+== MAIN_10410200_GotoCafe_Play
+start count 16 -> 104102 => {player} walks into the lanes, phone in hand, past a brick wall, a parked scooter and traffic cones, and stops. Beyond him the lane runs on between low buildings under power lines: the small cinema with its tall red sign, a white truck parked at the side, and a grocery's fruit and vegetables under a purple awning.

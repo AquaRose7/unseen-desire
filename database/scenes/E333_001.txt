@@ -1,0 +1,6 @@
+# E333_001 - the Okumura home: Haru and her father; the "young man" she must be cordial to (in-engine, ~20 s of its own time;
+# 25 lines; September 16). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it. Okumura is named by his speaker plate; his LOOK here.
+0:00.7 A large, modern living room with glass walls, night beyond them, black leather sofas and a stone table. A man in a dark blazer and tan trousers talks on his phone; Haru, in a lilac sleeveless top and a plaid skirt, stands by the window.
+^Drive them away => Okumura: a tall man with slicked-back dark hair, glasses and a stern face.
+@That's how a daughter of Okumura => He gets up from the sofa and lifts his phone to his ear again; Haru stands silent by the window.

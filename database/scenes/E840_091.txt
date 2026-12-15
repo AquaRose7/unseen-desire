@@ -1,0 +1,4 @@
+# E840_091 - hanging out with Futaba: practice in a crowded street (in-engine, ~8 s of its own time; 3 lines; CORP009, a Confidant
+# hangout; its own script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 A shopping street by a station pillar, a grocer's stall of vegetables across the way; Futaba stands close beside [{player}|the boy], watching the passers-by.

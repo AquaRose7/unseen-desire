@@ -1,0 +1,4 @@
+# E753_010 - February 15 on the third-semester path: Ann's giri-choco - as friends, close friends (in-engine, ~8 s of its own time; 9 lines and a choice; the calendar's
+# February 15 when Ann's Confidant is at rank 10; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). The opening is
+# timed (the scene's own clock): its first lines hold the player's name. Clothes are not described.
+0:00.5 A side street in the morning, bicycles parked by a building: [{player}|the boy] walks with the students heading to school; Ann catches up with him by a parked bike.

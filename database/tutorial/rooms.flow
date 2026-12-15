@@ -1,0 +1,10 @@
+// The mod's tutorial "Rooms" (Haru's text, 2026-10-19): SYSTEM entry 16, opened with "Map Cursor" (17) right after it at
+// the first free walk in the casino's Staff-Only Area (Components\ModTutorial.cs). Built by build_tutorial.py.
+import("rooms.msg");
+
+void tutorial_disp()
+{
+    MSG_WND_DSP();
+    MSG_TUTORIAL(ROOMS_01, 0, 0);
+    MSG_WND_CLS();
+}

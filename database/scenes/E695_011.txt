@@ -1,0 +1,2 @@
+# E695_011 - a cut train-car chat: passengers say Shido will win the election (Japanese text only; E695_001 is the one that plays). Never shipped: its lines are untranslated Japanese and no script
+# calls it by number. This file only marks it as checked (2026-10-24).

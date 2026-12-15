@@ -1,0 +1,5 @@
+# E307_002 - Futaba's room: she takes on Medjed while he and Morgana clean up (in-engine, ~20 s of its own time; 29 lines and
+# choices; August 21 after school, the calendar's "else" once Futaba's heart is changed). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^It's my turn to help out => Futaba's dark room, starry wallpaper, heaps of bags and boxes everywhere: she sits at her desk before glowing monitors; [{player}|the boy] stands behind her, Morgana on the bed.
+@Let's clean the place up => They pick up the mess: [{player}|the boy] hauls away bags; then he sweeps the floor while Futaba types on, hunched at her keyboard.

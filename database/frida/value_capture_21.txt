@@ -1,0 +1,10 @@
+start value=0
+  65.9s value=1 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\050_id21_val1_n1.png  (2562x1453)
+  70.7s value=2 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\051_id21_val2_n2.png  (2562x1453)
+  76.0s value=3 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\052_id21_val3_n3.png  (2562x1453)
+  81.1s value=4 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\053_id21_val4_n4.png  (2562x1453)
+  89.0s value=3 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\054_id21_val3_n5.png  (2562x1453)
+  91.9s value=2 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\055_id21_val2_n6.png  (2562x1453)
+  95.1s value=1 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\056_id21_val1_n7.png  (2562x1453)
+  98.7s value=0 shot=C:\Program Files (x86)\Steam\steamapps\common\P5R\Persona 5 Royal Access\database\screenshots\057_id21_val0_n8.png  (2562x1453)
+end

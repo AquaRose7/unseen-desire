@@ -1,0 +1,4 @@
+# E179_301 - Leblanc's kitchen: the news about Kamoshida on TV (in-engine, 9 s of its own time; 18 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^sorry I kinda pressured you => Behind Leblanc's counter, [{player}|the boy] works at the sink while Sojiro sits on a stool watching the little TV on the wall.
+^Isn't this => On the TV, a news report shows Kamoshida's photo, then blurred interviews with students.

@@ -1,0 +1,6 @@
+# E748_040 - the school festival's after-party with Kawakami, part 1 of 2 (then E748_041): today's youth give their all while
+# ignored - "that includes you"; she wants to talk somewhere alone, in the students' association room after the party; the MC
+# picks the boy, who passes - "a carefree spirit or an airhead" - and heads off to see her (in-engine, ~16 s of its own time; 23
+# lines and choices; October 26, Kawakami's invitation). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^All right, that was a great performance by the dance club => The school gym during the after-party: the MC on the stage before a banner of the school crest, students in rows of chairs; beside the stage's red-and-white striped curtain, Kawakami and [{player}|the boy] stand watching.

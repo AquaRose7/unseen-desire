@@ -1,0 +1,21 @@
+# E722_102 - Sumire, Faith at MAX rank, the friendship version: in the school gym she performs her ribbon routine for Coach
+# Hiraguchi, who says her dream is no longer impossible; her Persona changes (in-engine, ~71 s of its own time; 80 lines and
+# choices; CORP022, the last rank; E722_103 is the lover's version). Recorded 2026-10-23 night (frida\scene_capture.py). The new
+# Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the
+# scene's own clock.
+^Sorry to keep you waiting => The school gym, a pink-bordered mat on the wooden floor: Sumire, her hair in a bun, in a pale blue leotard, stands before [{player}|the boy].
+@Sorry to keep you waiting => Sumire looks off to one side across the gym.
+@When you compliment me like that => Coach Hiraguchi, in a navy coat, walks in beside Sumire.
+^All right, let's start => Sumire raises her arm, a long blue ribbon on a stick in her hand.
+@All right, let's start => She dances across the mat, the ribbon swirling in loops around her, as her coach and [{player}|the boy] watch from the side.
+^*gasp* *pant* => Sumire stands still at the mat's edge, catching her breath.
+^Absolutely! => A close-up of her face: her eyes closed, a confident smile.
+^Huh? => Her eyes go wide.
+0:42.0 In the dark, Sumire stands with her eyes closed as blue sparks rise around her.
+0:45.6 In blue space: Cendrillon, a slender figure with a big pale blue bow and great white wings, glides in a swirl of light.
+0:51.9 A flash of white light.
+0:55.1 A new figure rises: a dark goddess in red and black, horned, great feathered wings at her back, her arms spread wide.
+^Then... we can win together internationally => She grins, her eyes closed.
+^We're going to do a full routine => She smiles, her eyes closed.
+@We're going to do a full routine => The gym fades to black.
+1:00.6 A white flash; back in the gym, Sumire stands before [{player}|the boy], a blue glow about her.

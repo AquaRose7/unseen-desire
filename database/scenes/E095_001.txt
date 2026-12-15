@@ -1,0 +1,7 @@
+# E095_001 - the guillotine, two blades (a variant without the lever shot) (in-engine, ~28 s of its own time; the twin wardens' blue version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The Velvet Room's blue prison: two tall guillotines stand side by side, a twin warden at each side.
+0:11.3 From above: hooded figures lie in the guillotines' stocks under the raised blades.
+0:18.2 The blades crash down in a shower of sparks and a burst of blue light.
+0:23.0 Streams of light gather in the blue flames and form a new mask.

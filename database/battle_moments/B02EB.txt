@@ -1,0 +1,6 @@
+# B02EB - the Magario couple's Shadows in Mementos (encounter 747): event script 0x2EB. Its cutscene numbers are set at run time: played
+# from its cutscene folder (folder_list.py) in the real battle (battle_live\02EB_<n>) and matched to their lines through the script
+# (scene_map.py: 100 at the start). Which Shadow is which is not shown: the line names neither.
+
+== BTL_02EB_BTLSTART
+^Impertinent brat! I'll blow you away in one fell swoop => In a red-lit tunnel hover two winged Shadows: a red, horned demon on great curved wings, and a woman with dark bat wings.

@@ -1,0 +1,8 @@
+# E521_025 - Leblanc, the friends' news before Sojiro: Ryuji will move for knee rehab and the track team; Ann will study abroad;
+# Makoto and Haru will live on their own; Futaba passed her high school exam; Yusuke stays to finish his painting; they'll always
+# be connected; Sumire, at training camp, left a newspaper clipping from Maruki's Palace - the case of his loved one's family,
+# Maruki's Treasure; the boy keeps it; Sojiro throws them a celebration (in-engine, ~47 s of its own time; 62 lines). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^You sure you want me hangin' around => Leblanc: the friends gather around the booths and the counter, Morgana on the table, Sojiro behind the counter.
+^Is that... a newspaper clipping => Futaba lays an old newspaper clipping on the table.
+@Would you hold on to this => [{player}|The boy] steps up to the table and picks up the clipping.

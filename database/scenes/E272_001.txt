@@ -1,0 +1,4 @@
+# E272_001 - Leblanc: the TV reads out Medjed's message to the Phantom Thieves (in-engine, ~4 s of its own time; ~12 lines; July).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^These are the details of the message => Behind Leblanc's counter, Sojiro and [{player}|the boy] look up at the small TV: a green Medjed emblem fills the screen.
+^Akechi-san, why do you think => Akechi appears on the TV.

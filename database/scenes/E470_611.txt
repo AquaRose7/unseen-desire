@@ -1,0 +1,4 @@
+# E470_611 - while he is held: Hifumi speaks up for him to a TV crew in the church (in-engine, ~6 s of its own time; 4 lines;
+# January 31 or February 10, a calendar "if": Star at MAX rank). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^Yes, it's thanks to that young man => In the Kanda church, by the stained glass, Hifumi in her school uniform faces a reporter in a green jacket holding a microphone, a cameraman filming beside them.

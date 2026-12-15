@@ -1,0 +1,11 @@
+# E747_001 - Hawaii with Ann: finally just the two of them; he says she's cute in her swimsuit; garlic shrimp from a beach stand
+# whose owner knows the Phantom Thieves; at sunset - she told Shiho she wasn't into cheesy dates, but with someone special it's not
+# bad - "I love you", and a pair of Menehune Dolls holding hands; they'll come back, just the two of them (in-engine, ~45 s of its
+# own time; 48 lines and choices; a free afternoon of the Hawaii school trip, chosen on the phone (E747_101)). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^It's finally just the two of us => A Hawaiian beach under palm trees, the sea bright beyond: Ann, in a swimsuit, sits on a bench as [{player}|the boy], in swim trunks, walks up.
+@Hey, let's go for a walk => Walking along the sand, they come to a red food truck selling garlic shrimp.
+@We spent time on the beach until the sun => Sunset: they sit side by side on a bench, the sun sinking into the sea.
+@...Okay. => The picture fades to black.
+@The two of us basked in the stunning Hawaiian => A gray picture of people walking.
+0:19.5 On the sand, Ann and [{player}|the boy] stand before a man by the stand.

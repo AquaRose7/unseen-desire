@@ -1,0 +1,5 @@
+# B033A - Kasumi rushing in, in Maruki's Palace (encounter 826): event script 0x33A. Written 2026-11-30 from its cutscenes played by a
+# test script in the real battle (battle_live\033A_<n>). Named "Kasumi" as the battle's own lines name her.
+
+== BTL_033A_BTLSTART
+^Stop rushing into things => Kasumi, a red-haired girl in a black mask with silver swirls and a long black coat, has rushed ahead and fired her pistol; a blue blast bursts against one of the red winged demons, and it shrugs the blow off.

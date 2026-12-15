@@ -1,0 +1,3 @@
+# E121_001 - the faculty office, half a day late (in-engine, 10 s of its own time; 16 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+0:01.7 A busy faculty office lined with cluttered desks; [{player}|the boy] walks up to Kawakami at hers.

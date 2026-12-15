@@ -1,0 +1,6 @@
+# E828_151 - the attic, Ohya as his lover: her first visit (in-engine, ~6 s of its own time; 12 lines and a choice; CORP015, after
+# the romance): a pricey neighborhood - she suspects Boss hides something; she's never dated a high schooler, so she asks about
+# his school life, and doesn't want to go home yet. Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+^You live in a nice area => In the attic, Ohya and [{player}|the boy] sit side by side on the old sofa, a blue bucket beside it.
+^I don't wanna go home yet => The screen has gone black.

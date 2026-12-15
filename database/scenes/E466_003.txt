@@ -1,0 +1,6 @@
+# E466_003 - the final Palace: the last of the guardians - the others are slain; would they destroy the ruler they wished for?
+# Mankind can't handle its freedom; the thieves answer that people in chains aren't free; it calls them beyond salvation
+# (in-engine, ~8 s of its own time; 12 lines; before a battle; the nameplate reads "Apocalyptic Guide"). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^O, dire revelation => In a blaze of golden light, a winged figure with a halo and a great sword hovers over the thieves in the orange plaza.
+0:01.0 Pink sparks swirl around the thieves in the orange plaza.

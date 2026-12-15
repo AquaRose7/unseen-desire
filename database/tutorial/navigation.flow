@@ -1,0 +1,19 @@
+// The mod's first tutorial, "Navigation" (Haru's text, 2026-10-19): SYSTEM entry 15, opened by the mod with
+// CALL_TUTORIAL(4, 15) at the casino's first free walk (Components\ModTutorial.cs). The game's own shape
+// (SCRIPTTUTORIAL_SYSTEM_014: one MSG_TUTORIAL per page, the page count in INIT\TTRTABLE.BIN). Built by
+// database\tutorial\build_tutorial.py.
+import("navigation.msg");
+
+void tutorial_disp()
+{
+    MSG_WND_DSP();
+    MSG_TUTORIAL(NAVIGATION_01, 0, 0);
+    MSG_TUTORIAL(NAVIGATION_02, 0, 0);
+    MSG_TUTORIAL(NAVIGATION_03, 0, 0);
+    MSG_TUTORIAL(NAVIGATION_04, 0, 0);
+    MSG_TUTORIAL(NAVIGATION_05, 0, 0);
+    MSG_TUTORIAL(NAVIGATION_06, 0, 0);
+    MSG_TUTORIAL(NAVIGATION_07, 0, 0);
+    MSG_TUTORIAL(NAVIGATION_08, 0, 0);
+    MSG_WND_CLS();
+}

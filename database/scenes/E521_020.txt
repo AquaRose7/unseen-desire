@@ -1,0 +1,9 @@
+# E521_020 - Valentine's Day at Shujin: Ryuji - sprung yesterday and already back at school; thanks, dude - it's all on him that
+# they're still here; Sumire's big meet next month; Ryuji's news can wait; Kawakami; a box of chocolate in his desk - from whom?
+# (in-engine, ~23 s of its own time; 27 lines and 2 choices; February 14). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Yo! => Class 2-D in the morning: students chat by the desks; Ann sits at hers as [{player}|the boy] walks in.
+^So, uhhh... I know this is super late => Ryuji leans by the boy's desk at the window.
+@I gotta bounce => Ryuji walks off.
+@All right now, let's begin => Class is under way; [{player}|the boy] sits at his desk by the window.
+@so cramped in here today => Morgana pokes his head out of the desk.

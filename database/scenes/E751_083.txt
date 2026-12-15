@@ -1,0 +1,9 @@
+# E751_083 - Christmas Eve on the third-semester path with Hifumi, part 2 of 3: every restaurant booked, "a tragic miscalculation";
+# too early to part - his place, and her cake to contribute; at a shop she pushes on - "a battle cannot end before it's begun" -
+# and one canceled cake turns defeat into victory (in-engine, ~17 s of its own time; 22 lines and three choices; after E751_080).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What a tragic miscalculation => A busy shopping street at night: Hifumi and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@it looks like there's a shop over there => They head off together through the crowd.
+^Something tells me this might be a wasted effort => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Hifumi and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@I'm so glad we got to have today for ourselve => A gray picture of a crowded train car.

@@ -1,0 +1,3 @@
+# E384_101 - Sae's Palace, the manager's floor: the hazy Treasure over its pedestal; the route is secure (in-engine, ~15 s of its own
+# time; 18 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 Atop the casino, among palms and glass, the team stands before a pedestal where a shimmering, rainbow-edged haze of light hangs: the Treasure, still without form.

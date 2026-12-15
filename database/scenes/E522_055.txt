@@ -1,0 +1,6 @@
+# E522_055 - White Day at Leblanc: the women wait - where is he? - lights out; Sae emcees "showtime"; he goes from seat to seat
+# with chocolates - "I've come to take your hearts"; Sumire nearly faints; that's their Ren (in-engine, ~20 s of its own time;
+# 38 lines and choices; its cheers are Japanese voice notes). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line, "@" after it.
+^I didn't expect us to get something in return => Leblanc, the lights dimmed: the women sit in rows along the counter and in the booths like an audience.
+^Um, um... Over here too => [{player}|The boy] steps into the middle of the room in a black jacket, Sae at the side, and goes from seat to seat with chocolates.

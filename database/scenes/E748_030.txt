@@ -1,0 +1,9 @@
+# E748_030 - the school festival's after-party with Ryuji and Mishima, part 1 of 2 (then E748_031): Ryuji volunteers the boy for
+# the "Student Sharing Special", but the MC picks "Blondie" - karma; frozen by stage fright and asked if the Phantom Thieves are
+# Shujin students, Ryuji might spill the beans, so the boy shouts a question from the crowd; Ryuji drags him on stage too, where he
+# picks what to shout - anything risky, Ryuji cuts off - and the MC moves on (in-engine, ~35 s of its own time; 50 lines and
+# choices; October 26, without a girlfriend's invitation). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not
+# described. "^fragment => text" = said BEFORE that line, "@" after it.
+^All right, that was a great performance by the dance club => The school gym during the after-party: the MC on the stage before a banner of the school crest, students in rows of chairs. Beside the stage's red-and-white striped curtain, Ryuji, Mishima and [{player}|the boy] stand watching.
+^And what is your name => Ryuji stands at the microphone on the stage beside the MC.
+^Now, what would you like to share with us today => [{player}|The boy] stands on the stage at the microphone.

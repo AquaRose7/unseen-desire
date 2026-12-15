@@ -1,0 +1,11 @@
+# E451_013 - the Velvet Room: the twins walk to the guillotines and are fused into one girl (in-engine, ~38 s of its own time; no lines;
+# December 24; between E451_003 and E451_004). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+# The girl names herself only in E451_004.
+0:01.4 Two great guillotines stand side by side, a glowing V emblem on each blade.
+0:03.2 Through one round opening of the guillotine, a twin stands waiting, her baton on her shoulder.
+0:05.8 The twins glance at each other, then walk across the stone floor to the guillotines.
+0:15.3 From above, the two blades glow as they fall.
+0:22.3 Sparks fly; a burst of light and a swarm of white butterflies swirls up from the guillotines.
+0:27.0 A blinding white flash.
+0:29.2 Through the fading light, small feet in white stockings and black shoes stand on the stone floor.
+0:35.0 A girl in a blue dress, long pale hair and a blue headband, opens her golden eyes.

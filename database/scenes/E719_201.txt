@@ -1,0 +1,4 @@
+# E719_201 - Shibuya, by the old green train car, a quiz: Yoshida asks for Martin Luther King Jr.'s famous words; the right
+# answer keeps his trust (in-engine, ~5 s of its own time; 8 lines and a choice; CORP019, a visit that tests his trust). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^...Without a strong belief, the eloquence => By the old green train car in Shibuya: Yoshida, in his suit, stands facing [{player}|the boy].

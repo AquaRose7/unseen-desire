@@ -1,0 +1,7 @@
+# E703_070 - the school rooftop garden: Haru, worn out by Takakura's push for a chain of low-cost cafés and her employees'
+# demands, nearly collapses; resting, she decides to ask Takakura what he really thinks, and plans a "magic item" to show
+# him her feelings (in-engine, ~24 s of its own time; 49 lines and choices; CORP003, Empress rank 7). Recorded 2026-10-23
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So, I bought a mini roaster => The school rooftop garden: Haru, in her red tracksuit, stands with [{player}|the boy] by the planters.
+@dirt for the planters => Haru sways as she turns, and he catches her before she falls.
+^To be honest, I haven't been getting a lot of sleep => Haru now sits on a folding chair by the planters, [{player}|the boy] standing beside her.

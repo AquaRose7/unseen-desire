@@ -1,0 +1,4 @@
+# E791_030 - the Velvet Room in the third semester: the prison door stands open, and he wears his thief's outfit (in-engine,
+# ~6 s of its own time; 11 lines and a choice; FINI_010_003 SUB_Velvet_CombineEvent, January 12 - March 31). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The Velvet Room: [{player}|the boy] stands at the open door of his cell, in Joker's long black coat. Beyond, on the round blue carpet, Lavenza waits in her blue dress before Igor's desk.

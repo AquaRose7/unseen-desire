@@ -1,0 +1,10 @@
+# MOV077 - concert footage: Persona Super Live 2015, Night of the Phantom (289 s; real-world live footage of the series' songs). No script plays it: the Thieves
+# Den theater's extras. Timed cues as the shots change (the performers are not named). Written 2026-10-22 night from four of its
+# frames (tools\movie_sheets.py --range). Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, a frame every 5 s: one summing-up cue became timed cues; words on the screens no voice says are read.
+0:01 Concert footage, Persona Super Live 2015, Night of the Phantom. The screen shows the logo "Persona 4 The Golden".
+0:15 The singer with pointed ears in her hair sings with four dancers in pink rose-patterned sweatshirts.
+0:30 On the screen, a drawn card: "Kanji Tatsumi".
+1:35 They dance across a spiral floor lit green and gold, up and down neon stairs.
+3:10 The four dancers fling their arms wide around her.
+4:40 The stage goes dark, the dancers in silhouette.

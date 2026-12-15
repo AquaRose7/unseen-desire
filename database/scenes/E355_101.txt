@@ -1,0 +1,3 @@
+# E355_101 - the attic in the morning: Haru's chat, a meeting after school (in-engine, ~6 s of its own time; a phone chat and a choice,
+# read by the mod's own readers; October 13). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.4 The attic in the morning: [{player}|the boy], in a T-shirt, sits on the edge of his bed with his phone; Morgana sits on the mattress beside him.

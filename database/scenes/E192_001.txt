@@ -1,0 +1,11 @@
+# E192_001 - Madarame's exhibit at the department store (in-engine, 28 s of its own time; 58 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). Madarame's close look is here (named since E190_001); the choices are the game's.
+^So crowded => A crowded gallery hung with framed paintings behind velvet ropes; Ryuji and Ann wait by the entrance, Morgana peeking out of [{player}|the boy]'s bag.
+^You came => Yusuke walks up in a gray striped jacket over a white shirt.
+@see you guys later => Ann follows Yusuke into the crowd.
+^It's that old man from the other day => Across the hall, an old man in a long pale gray kimono jacket over a dark blue kimono, and wooden sandals, speaks to a TV crew with a camera. Gray hair swept back into a ponytail, a thin goatee, heavy-lidded eyes.
+^Hey, stop pushin => The crowd surges in around them.
+^I didn't know there were so many types => Further on, Ann and Yusuke stand before a wall of paintings.
+^There you are, Yusuke => Madarame walks up to them through the visitors.
+^the painting I wanted to see in person => They stop before a large painting of a dark red, swirling landscape.
+@There are better pieces => Yusuke turns away from the painting, his face troubled.

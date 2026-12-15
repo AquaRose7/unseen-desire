@@ -1,0 +1,7 @@
+# E334_201 - Mementos, while Morgana is away from the team: the thieves catch up with him and Haru, and lose them again
+# (in-engine, ~22 s of its own time; 14 lines; FHIT_191_050 D05_02_e334_201_START). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 A blue-lit stretch of Mementos' tracks. The black cat-faced bus stands on the rails; the thieves face it.
+0:02.2 In a puff of smoke the bus becomes Morgana again; Haru, in her thief's outfit and wide-brimmed hat, stands beside him.
+^What's that over there => The thieves all turn to look where she points.
+@Huh!? => Behind their backs, a puff of pink smoke: the bus again, and it speeds off down the tracks with Haru aboard.

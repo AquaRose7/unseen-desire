@@ -1,0 +1,6 @@
+# E714_040 - the attic, Becky the maid: Kawakami offers a massage, vents about her boss preferring younger maids, and confesses
+# the sick sister was a lie (in-engine, ~16 s of its own time; 41 lines and choices; CORP014, Temperance rank 4). Recorded
+# 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So, Master... => Leblanc's attic: Kawakami, in her maid outfit, sits close beside [{player}|the boy] on the old sofa, her hand on his shoulder.
+^You go out of your way to request me => Kawakami stands up beside the sofa, hands folded.
+@Let's just put an end to this => She walks off toward the stairs.

@@ -1,0 +1,7 @@
+# E723_062 - Leblanc: Maruki drops by with his research's problem, that even a cure could only help those within reach; at
+# "everyone's cognition" he remembers Morgana calling Mementos everyone's Palace, and Maruki seizes on the collective
+# unconscious (in-engine, ~26 s of its own time; 57 lines and choices; CORP023, Councillor rank 6). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Sorry for coming over out of the blue => Leblanc: Dr. Maruki sits at the counter over a cup of coffee; [{player}|the boy] stands behind it.
+^More importantly, what is this Mementos => A gray memory: on a Mementos platform, the Phantom Thieves in their thief outfits stand around Morgana.
+^Then again, that'd be impossible => Back in Leblanc, Maruki sits at the counter.

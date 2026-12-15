@@ -1,0 +1,5 @@
+# E760_501 - Leblanc's attic: a friend over to hang out, playing on the console before the TV (in-engine, ~10 s of its own time;
+# no lines when played alone - its script picks the friend (Ryuji, Yusuke, Futaba ...) and their lines by flags; F8 showed Ryuji's
+# model; the cues name no one). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The attic: [{player}|the boy] and a friend sit side by side on chairs before the TV, its screen glowing on their faces.
+0:05.2 They lean back from the game, laughing and stretching.

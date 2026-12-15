@@ -1,0 +1,2 @@
+# E491_010 - a cut scene of Madarame's past: his own teacher tells him he has no talent (Japanese text only). Never shipped: its lines are untranslated Japanese (the English game
+# translated every scene it shows) and no script calls it by number. This file only marks it as checked (2026-10-24).

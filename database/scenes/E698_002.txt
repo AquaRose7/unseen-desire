@@ -1,0 +1,4 @@
+# E698_002 - a rainy street by the station: two boys talk about a book (in-engine, ~6 s of its own time; 6 lines; June 15,
+# morning). Recorded 2026-10-20 night (frida\scene_capture.py) — played out of order it showed the Japanese message file, so it is
+# timed by the clock only (no line anchors).
+0:00.6 Rain on a street by vending machines and a station map; [{player}|the boy] walks under a dark blue umbrella among students with clear ones.

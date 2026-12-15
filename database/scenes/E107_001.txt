@@ -1,0 +1,21 @@
+# E107_001 - the first night in the Velvet Room: the cell, Igor, the wardens (in-engine, 892 frames = 29.7 s of its own
+# time; 33 voiced lines), right after the movie MOV004 (which gives the room's, the wardens' and Igor's LOOKS). Recorded
+# 2026-10-19 (frida\scene_capture.py; times = the scene's clock, which stands still while a line waits); REWRITTEN 2026-10-20
+# (Haru: "really short", the wardens "not described that good"; "if a thing happened before or with the dialog make it read
+# then the dialog"): "^fragment => text" = said BEFORE that line, so each is short.
+# NAMES as the game gives them: the old man until "I am Igor" (0:08.9); "the wardens" until Igor names them (0:19.5).
+0:00.5 Seen from above, [{player}|the boy] grips the bars of his cell; outside, the two small wardens look up at him.
+^presence of our master => From behind him, through the bars: a round hall, a desk far off at its center.
+^I am Igor, the master => At the desk, the old man leans on one gloved hand beside a brass lamp, a quill and a tall stack of papers.
+^summoned you to speak => Seen from above, the desk stands on a huge round emblem of laurel leaves set in the floor.
+0:11.4 Close on [{player}|the boy] at the bars, frowning, chains around his wrists.
+^this is a surprise => Igor turns his long nose toward the cell, grinning.
+^You truly are a => Close on him behind the bars, his chained hands raised to them.
+^speak of the end => The whole hall: blue mist drifts across the floor around Igor's desk; far off, the cell and its two wardens.
+0:18.3 Close on their feet: the wardens' knee socks and little boots, his striped legs and the iron ball behind them.
+^try and struggle => Caroline, her hair in two buns, a patch over one eye, stands with her hands on her hips, a long baton propped on her shoulder, smirking.
+^duty of wardens => Justine, a long braid over her shoulder, stands calm and straight, a clipboard at her side.
+0:21.2 The two wardens turn from his cell to face Igor, side by side.
+0:24 Igor raises a gloved hand, and the view pulls back to the cell from above.
+^Time's up => Caroline steps up to his cell and lifts her baton.
+0:27.2 Caroline bangs her baton, and the boy slumps against the bars into darkness.

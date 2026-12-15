@@ -1,0 +1,6 @@
+# B02E2 - Shadow Odo in Mementos (encounter 738): event script 0x2E2. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02E2_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02E2_BTLSTART
+^Outlaws who dare trespass in my sanctuary => In a dim tunnel, a figure in a yellow checkered tunic and a green-striped hood brandishes a long spear.

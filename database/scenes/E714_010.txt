@@ -1,0 +1,6 @@
+# E714_010 - Ryuji's maid flyer: "Operation Maidwatch" with Mishima (in-engine, ~20 s of its own time; 32 lines and choices; a
+# calendar "if": Coop_LUNCH_INVITE, Chariot's request). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^Hey, there you are => By a row of blue vending machines at school, [{player}|the boy] sits on a bench; Ryuji hurries over.
+@I found this flyer stuffed => The flyer, pink with strawberries and hearts: a maid housekeeping service called Victoria, "Cleaning, laundry, cooking", a smiling maid in black and pink at the bottom.
+^What the hell => Mishima has walked up beside the vending machines.

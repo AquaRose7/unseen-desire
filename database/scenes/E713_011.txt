@@ -1,0 +1,7 @@
+# E713_011 - Takemi's clinic: she catches him asking about her secret medicine and makes him her test subject; he drinks it
+# (in-engine, ~42 s of its own time; 47 lines and choices; CORP013, the Death Confidant's start). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^That "medicine," huh => In the exam room, Takemi, in her white coat, stands by the blue door with a clipboard; [{player}|the boy] sits on the stool by the desk.
+@Hang on. I'll be right back => Takemi steps out the blue door; then she stands by the curtain, a green clipboard in hand.
+^Here you go => By the desk, Takemi stands over him holding out a small bottle.
+@Still doing okay, huh => He slumps off the stool and crumples to the floor; the room goes dark.

@@ -1,0 +1,5 @@
+# E475_003 - the bad ending: the Velvet Room, the game lost; the prisoner left in his cell (in-engine, ~17 s of its own time; 6 lines).
+# Plays when he gave his friends up in the interrogation. Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.1 Blue chains in darkness; through a keyhole, [{player}|the boy] in striped prison clothes, his eyes closed.
+0:05.0 The round blue room from above: Igor at his desk; across the room, the twins stand by a cell where the boy stands behind the bars.

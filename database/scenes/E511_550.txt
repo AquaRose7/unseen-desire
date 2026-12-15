@@ -1,0 +1,6 @@
+# E511_550 - the safe room before Maruki's Palace: Sumire asks to come along and gets her code name, Violet (in-engine, ~20 s
+# of its own time; 30 lines; SAFETY_FLD MARUKI_PALACE_JUST_BEFORE_EVENT). Recorded 2026-10-22 night (frida\scene_capture.py).
+# Cue times: the scene's own clock.
+0:01.2 The Palace's safe room: tall pillars of glowing blue, banded with stripes of pink light. The thieves turn; someone is waiting by the pillars.
+@Oh, it's... => Sumire, in her winter coat, red scarf and glasses, stands facing them.
+@I'm done running away => She raises her hands to her head. Blue flame swirls around her, and she stands in a black thief's outfit, mask on, red hair tied back.

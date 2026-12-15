@@ -1,0 +1,6 @@
+# E712_000 - Untouchable, the Shibuya airsoft shop: the surly manager sizes up Ryuji and him and brings out model guns (in-engine,
+# ~17 s of its own time; 27 lines and choices; CORP012, before the Hanged Man Confidant opens). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The manager keeps the game's label ("Surly Manager"). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^You lookin' for recommendations => The cramped shop, model guns racked on the walls and lit glass cases: a man in a gray cap sits behind the counter at a laptop; [{player}|the boy] and Ryuji stand before it.
+@I'll bring 'em out => The manager gets up and heads into the back.

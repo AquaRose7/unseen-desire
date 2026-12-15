@@ -1,0 +1,10 @@
+# E480_150 - outside the guidance office: Kamoshida and a first-year girl with a red ribbon (in-engine, 18.3 s of its own time;
+# 15 lines; April 18 — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). NAMES as the game gives them: "Student with
+# Ribbon in Hair" until Kamoshida calls her "Yoshizawa" (0:09.4) — her LOOK here, her first appearance at school. "^fragment =>
+# text" = said BEFORE that line; "@" = after it.
+0:01.5 In a school hallway by the guidance office door, Kawakami, in her yellow top, stops with [{player}|the boy].
+^Thank you again => The girl with the ribbon nods politely to [{player}|the boy].
+^Oh, the delinquent transfer student => She looks at him, startled.
+@We should be going too => Kamoshida walks off with the teacher in the suit.
+^After you => The girl bows and hurries after them down the hallway.
+0:03.6 From the library door behind them Kamoshida walks out with a teacher in a suit and a first-year girl. She has long red hair in a high ponytail tied with a big red bow, and a black bow at her collar.

@@ -1,0 +1,6 @@
+# E511_060 - January 2, the attic: the boy wakes to a warm breeze on his face - a young man is asleep beside him, and acts as if he
+# always lives here ("Who am I?"); a woman's voice calls them down to lunch (in-engine, ~19 s of its own time; 10 lines and a
+# choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@I sense someone's presence => Under the blanket, [{player}|the boy] opens his eyes: someone is lying right beside him on the pillow, asleep.
+^*yawn* Hmm => [{player}|The boy] is up beside the bed; a young man with dark hair, in a gray sweatshirt, stretches out on it.
+0:10.0 The young man sits up on the edge of the bed.

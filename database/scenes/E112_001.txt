@@ -1,0 +1,7 @@
+# E112_001 - waking in the castle's dungeon cell (in-engine, 1,322 frames = 44 s of its own time; 12 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). "Vulgar Boy" stays unnamed.
+0:00.6 A dim dungeon cell of red brick, chains hanging from the walls. [{player}|The boy] stirs on a wooden cot; the blond boy crouches beside him.
+0:08.4 He sits up and looks around: an iron-barred door, barrels in a corner.
+@Ugh, what's goin' on => The blond boy rushes to the cell door and rattles the bars.
+0:28.2 A distant scream echoes through the dungeon; both of them freeze.
+0:35.9 They hurry to the bars and peer out into the dark corridor.

@@ -1,0 +1,9 @@
+# E714_091 - the attic, Becky's farewell: the Takases have apologized and stopped the payments; Kawakami quits the maid job to
+# be the teacher she wants to be. "Not really." = she says goodbye as his maid and leaves; "I want to keep seeing you.", then
+# "I mean what I say." and "I'm a man; you're a woman." = he tells her how he feels, and she, flustered, asks for time
+# (in-engine, ~20 s of its own time; 40 lines and choices; CORP014, Temperance rank 9). Both answers recorded 2026-10-23 night
+# (frida\scene_capture.py; the other with --choice); the anchors after the answer exist only in it. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^I'm so glad you requested me => Leblanc's attic: Kawakami, in her maid outfit, stands by the old table; [{player}|the boy] sits on the old sofa.
+^Whoa! H-H-Hold on => [{player}|The boy] has stood up and stepped close to her; a startle mark flashes over Kawakami, and she stares at him, wide-eyed.
+^Her response was delayed => A sweat drop appears over [{player}|the boy]; the picture fades to black.

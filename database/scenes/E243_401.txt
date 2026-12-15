@@ -1,0 +1,9 @@
+# E243_401 - a Shibuya backstreet: Makoto tags along, a sleazy recruiter offers a "delivery job" (in-engine, ~30 s of its own
+# time; ~33 lines with choices, then the group chat; June 16 — the field event 243_303). Recorded 2026-10-20 night
+# (frida\scene_capture.py). "Suspiciously Sleazy Guy" stays unnamed, his LOOK here. "^fragment => text" = said BEFORE that line;
+# "@" = after it.
+^Hello. => A narrow Shibuya backstreet by a "Protein Lovers" vending machine; [{player}|the boy] stands in the alley as Makoto walks up behind him.
+^It's real easy => By a wall of lockers, a young man in a loud patterned shirt, his hands on his hips, leans in toward Makoto and [{player}|the boy].
+^Oh... => The man leans closer, glaring.
+@Well, I'm outta here => The man turns and walks off down the alley.
+@I'm going to go now => Makoto walks away; [{player}|the boy] stays in the alley.

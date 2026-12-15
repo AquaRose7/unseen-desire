@@ -1,0 +1,5 @@
+# E754_060 - White Day (March 14, the third-semester path) with Kawakami, part 1 of 2 (then E754_063): a place to de-stress from work - but today is quality time with Master; she can't take the lead; he's earnest and devoted, and she likes that; a reservation - "you're the Master" (in-engine, ~9 s of its own
+# time; 18 lines and choices; with Kawakami as his lover and her own Valentine value in count 352 - another value plays the two-timing
+# variant; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 60"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Kawakami at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Kawakami and [{player}|the boy] stand at the glass, other visitors along it.

@@ -1,0 +1,13 @@
+# E702_091 - Makoto's confidant: in Shinjuku, Makoto confronts Eiko and her host boyfriend Tsukasa (in-engine, ~54 s of its own
+# time; 67 lines; ENPC702_090 enpc_CatchD_Talk). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:01.0 A Shinjuku back street lined with garish signs. Makoto and [{player}|the boy] face Eiko.
+^Did I make ya wait => Tsukasa strolls up: a host in a white suit, his red hair swept back.
+^Wh-What was that, you bastard => As Tsukasa comes at Makoto, [{player}|the boy] steps in his way.
+@I'll remember this => Tsukasa backs off and hurries away.
+@This sucks => Eiko turns and runs off down the street.
+^Whoa, did you see that => Around them, passersby have stopped to stare.
+@Right. Staying here now is only going to caus => A gray picture of people walking.
+0:14.6 Makoto steps up to Eiko.
+0:15.8 Makoto slaps Eiko; Eiko turns her head away.
+0:24.4 Eiko walks a few steps off and stands apart, her back to the others.

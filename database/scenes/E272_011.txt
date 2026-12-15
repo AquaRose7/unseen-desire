@@ -1,0 +1,4 @@
+# E272_011 - asleep, in the Velvet Room: Igor on the "unseen" enemy (in-engine, ~16 s of its own time; ~10 lines with a choice;
+# July, night). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 Close on [{player}|the boy] asleep in his striped prison clothes; his eyes open.
+0:05.3 The Velvet Room from above: Igor at his desk in the blue mist; behind him the wardens stand by the cell as the boy steps up to the bars.

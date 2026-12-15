@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\WalkMap*.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\BeamLine.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\RoutePlanner.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\WarpRows.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\CorridorRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\Compass.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\PromptZone.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\WallSectors.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\OpeningRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\RoomRules.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\CoverParse.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\StreetWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MapDrawing.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\MapGrid.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\Navigation\NavNames.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Components\ModWords.cs" LinkBase="mod" />
+    <Compile Include="..\..\..\p5r.accessibility\Native\GameLanguage.cs" LinkBase="mod" />
+  </ItemGroup>
+</Project>

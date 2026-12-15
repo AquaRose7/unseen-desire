@@ -1,0 +1,5 @@
+# E760_920 - the attic, a cold morning: Morgana on seeing your friends before the last job; they find an old heater (in-engine, ~5 s of
+# its own time; 21 lines with choices; November 25). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.5 The attic: [{player}|the boy], in a dark T-shirt, sits on the edge of his bed; Morgana sits beside him.
+^A heater, huh => [{player}|The boy] crouches by a small old kerosene heater glowing red; Morgana curls up beside it.

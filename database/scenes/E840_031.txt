@@ -1,0 +1,4 @@
+# E840_031 - hanging out with Haru: gardening on the school roof (in-engine, ~9 s of its own time; 3 lines; CORP003, a Confidant
+# hangout; its own script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 The school rooftop garden: Haru and [{player}|the boy] crouch side by side at the long vegetable beds, a green watering can beside them.

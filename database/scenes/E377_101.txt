@@ -1,0 +1,4 @@
+# E377_101 - the morning train: the monitor's news, the investigation and Shido's new party (in-engine, ~4 s of its own time; 4 lines;
+@That along with Legislator Shido's plan for a => A gray picture of people walking.
+# October 29). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 A packed rush-hour train rattles along; [{player}|the boy] stands squeezed among office workers, a monitor glowing above the doors.

@@ -1,0 +1,5 @@
+# E500_011 - Mementos, the twin wardens again: ready for the examination? - let's do it (in-engine, ~6 s of its own time; 6 lines
+# and a choice; a battle follows; the return visit after E500_001). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^Have you fully prepared for our examination => On the dim Mementos platform, the twin wardens stand before Joker.
+@do not disappoint us => The twins strike their battle poses: Caroline swings her baton, Justine raises her clipboard.

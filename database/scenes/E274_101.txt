@@ -1,0 +1,3 @@
+# E274_101 - a school hallway: Ryuji asks Mishima about Medjed (in-engine, ~15 s of its own time; ~20 lines with a choice; July).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^We were busy => By the stairwell on the school's second floor, Ryuji leans on the wall; [{player}|the boy] stands with Mishima, who wears a white shirt.

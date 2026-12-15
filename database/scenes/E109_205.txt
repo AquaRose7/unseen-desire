@@ -1,0 +1,3 @@
+# E109_205 - the packed morning train (in-engine, 153 frames = 5.1 s of its own time; his thoughts). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py).
+@crammed into this tiny car => Squeezed among office workers in dark suits, [{player}|the boy] can barely move; the man pressed against him stares at his phone.

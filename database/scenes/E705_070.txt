@@ -1,0 +1,9 @@
+# E705_070 - Leblanc late at night: Futaba brings dirt she hacked on her uncle; Sojiro scolds her and says there might be a
+# better home for her, and she runs upstairs hurt; in the attic Sojiro asks her to stay with him forever (in-engine, ~47 s of
+# its own time; 98 lines and choices; CORP005, Hierophant rank 7). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Futaba... What's wrong? It's not like you => Leblanc after closing: Futaba, in her headphones, leans over the counter holding up her phone; Sojiro and [{player}|the boy], in aprons, stand behind it.
+@You can just stay here and play with => Futaba runs up the stairs to the attic.
+@I should head upstairs => The attic: he walks up to Futaba, who sits hugging her knees on the floor by the boxes.
+@Mm-hm... => The picture dims and returns; Sojiro now stands in the attic beside [{player}|the boy], Futaba standing opposite.
+@I'm outta here! Byeee => Futaba hurries down the stairs; Sojiro and [{player}|the boy] stay in the attic.

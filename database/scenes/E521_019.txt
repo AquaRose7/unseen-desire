@@ -1,0 +1,6 @@
+# E521_019 - the attic, the night of his release: Morgana - home is what you make of it; the flight at the end of Maruki's Palace
+# was real - the Star Jose gave him has lost its luster; a text - spam (with a lover, her message: the script reads the lover
+# bits; F8 showed the version with none); bed - he works at the shop from tomorrow (in-engine, ~21 s of its own time; 23 lines).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Delicious food, fluffy sheets => The attic at night: [{player}|the boy], in casual clothes, sits on the edge of his bed, Morgana beside him.
+@won't be happening again anytime soon => [{player}|The boy] takes out his phone; Morgana pads across the bed toward him.

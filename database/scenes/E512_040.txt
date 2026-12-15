@@ -1,0 +1,4 @@
+# E512_040 - Mementos' depths in the third semester: the Holy Grail's chamber, overgrown with Maruki's cables (in-engine, ~9 s
+# of its own time; 15 lines; FHIT_192_062). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:01.0 A vast chamber in the depths of Mementos. Thick black cables twist across it like the roots of a giant tree, glowing veins of cyan light running along them and up the walls. The thieves stand below, staring up.

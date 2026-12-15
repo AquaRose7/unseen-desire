@@ -1,0 +1,6 @@
+# E710_001 - Leblanc that evening: Sojiro, in a good mood, hands him five thousand yen, just as the fortune teller said
+# (in-engine, ~12 s of its own time; 23 lines and a choice; CORP010, after E710_000). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Oh, you're home. I've been waiting => [{player}|The boy] comes into Leblanc; Sojiro, in his apron, waits behind the counter.
+^Here! => Sojiro lays a bill on the counter.
+@Anyway, make sure you close up the shop => Sojiro heads out; [{player}|the boy] stands alone at the counter.

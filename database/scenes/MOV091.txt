@@ -1,0 +1,5 @@
+# MOV091 - Showtime: Skull and Queen (20 s; the battle animation as a movie; MOV091_J = the Japanese voices). The Thieves Den
+# theater's copy (its list: "Showtime: ..."); in battle the Showtime is said by Components\Battle\Showtimes.cs, the same
+# words (no movie plays there). Written 2026-10-22 night. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the key moves at 4 frames a second, larger).
+0:00.5 Showtime: Skull and Queen. A wipe to a desert at sunset: cacti and a wanted poster against a huge setting sun. Skull and Queen stand back to back; Queen races in with a flying kick, and Skull leaps high to slam his spiked bat down in a burst of dust. Queen bursts into flames, throws a blur of punches, then charges through the enemy in a streak of dust. Afterward Skull offers her a can of grape soda, and ends up doubled over beside her.

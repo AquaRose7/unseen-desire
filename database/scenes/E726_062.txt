@@ -1,0 +1,5 @@
+# E726_062 - the bathhouse: soaking in the big bath, Akechi tells of his childhood — his mother worked at a nightclub and sent
+# him to the bathhouse when she brought men home; the father who abandoned her is the one he blames (in-engine, ~7 s of its own
+# time; 15 lines and choices; CORP008, Justice rank 6, its start: the changing room after is E726_063). Recorded 2026-10-23
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Ahh, this feels wonderful => The public bathhouse, yellow buckets stacked by the tiled wall and a mural of blue sky above: Akechi and [{player}|the boy] soak side by side in the big bath.

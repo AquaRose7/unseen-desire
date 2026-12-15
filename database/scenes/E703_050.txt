@@ -1,0 +1,6 @@
+# E703_050 - a diner: Haru found only mixed rumors about Takakura, who now presses the marriage and brings Sugimura into
+# company meetings; she wonders if marrying him is her only option, and is glad she joined the Phantom Thieves (in-engine,
+# ~21 s of its own time; 38 lines and choices; CORP003, Empress rank 5). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+@shall we go home => A gray picture of a crowded train car.
+0:00.6 A diner of orange booths and red pillars: Haru sits on the bench, a bag on the seat; [{player}|the boy] sits on a chair across the table from her.

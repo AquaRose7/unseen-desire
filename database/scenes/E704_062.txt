@@ -1,0 +1,6 @@
+# E704_062 - inside Madarame's old house: Yusuke remembers, and an old gentleman from the exhibition offers help; Emperor rank 6
+# (in-engine, ~23 s of its own time; 70 lines and choices; CORP004, after the door is fixed). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The gentleman is named only by his own card (Kawanabe). "^fragment => text" = said BEFORE that line.
+^The police confiscated everything => The empty room of the shack, bare plank floor and peeling walls, a sliding door at the back: Yusuke stands looking around; [{player}|the boy] stands by the door.
+^You're... the man from the exhibition => A gray-haired man in a gray jacket has stepped in by the door.
+^I must be going now => The man has gone; Yusuke and [{player}|the boy] stand alone in the empty room.

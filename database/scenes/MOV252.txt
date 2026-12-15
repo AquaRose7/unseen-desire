@@ -1,0 +1,36 @@
+# MOV252 - Maruki, cornered, merges with his golden Persona (116 s; in-engine, pre-rendered, its lines as Japanese subtitles
+# burned into the picture). No script plays it: most likely the Thieves Den theater's copy of the
+# battle with Maruki's in-engine cutscene (its list: "Cornered by the Phantom Thieves, Maruki merges with his Persona and grows
+# even stronger."). Written 2026-10-22 night from the movie's own frames (tools\movie_sheets.py --shots). Cue times: the
+# movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s: the lines burned in in Japanese are said by their voices - not typed;
+# a line that only says someone speaks is no description (Haru).
+0:00 On the rooftop before his golden giant, Maruki stands braced, his star-topped scepter in hand, his white cloak whipping in the wind.
+0:08 The wind whips his cloak as the view closes in on him.
+0:16.7 Close on Maruki's face under the gold helmet, grim.
+0:22.7 He lowers his head; a hand of blue circuitry rises behind him.
+0:27.4 The thieves stand ready: Panther, Violet, Fox, Queen, Noir, Oracle.
+0:31.4 Crow levels his gun past Violet, Noir behind him.
+0:33.3 The giant's hand sweeps down on them; a blinding blast.
+0:36.2 Crow, in his black mask, aims his gun through the smoke.
+0:37.2 Maruki turns, the golden giant's hand closing around him.
+0:40.5 His white shoes step across the grass toward the thieves.
+0:42.5 Maruki clenches his gloved fist.
+0:44.5 The whole team stands in a line on the rooftop, Mona at their feet.
+0:47.5 Maruki stands small on the giant's golden arm.
+0:54.7 A boot strikes the ground; a red blade glints as the thieves move.
+0:56.2 Noir, Violet and Panther stand ready.
+0:58.5 Crow stands before the giant's golden body, tentacles writhing behind him.
+1:01 Close on Violet's masked face; she lowers her eyes.
+1:03 Maruki stands in the giant's open palm.
+1:07 Mona stares up; the golden giant towers over the thieves, its chest glowing blue.
+1:11.5 Maruki rises into the giant's face, between its glowing teeth, arms spread, swallowed by its light.
+1:15.5 Darkness, then Maruki inside a web of glowing blue cables, his cloak spread.
+1:26.2 He reaches out an open hand.
+1:29.6 He lays a hand over his face, then throws his head back, mouth open.
+1:35 A white flash; everything turns red.
+1:39.3 Close on his helmet, his eyes closing.
+1:45 The giant's face changes: a gold mask of teeth and round eyes, its body burning red.
+1:46 Its hands rise and close over its face, then fall away from a body glowing red.
+1:51 From above, the thieves stand on the glowing floor, looking up.
+1:52.1 They face the giant, now red and gold, its ribs blazing, as it towers over them.

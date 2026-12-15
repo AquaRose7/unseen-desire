@@ -1,0 +1,5 @@
+# E259_143 - Kaneshiro's Palace, a monitoring room: a keycard, and a secret map showing a large basement - the Treasure must be down
+# there; the elevator is a last resort, first find where the keycard works (in-engine, ~15 s of its own time; 11 lines). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^This appears to be some kind of monitoring room => A monitoring room in the bank: a curved desk of glowing screens along a red-carpeted floor; the thieves spread out to search it.
+^And over here is a map => A floor map stamped "top secret" in red.

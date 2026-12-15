@@ -1,0 +1,4 @@
+# E713_080 - Takemi's clinic: she tells him about Miwa-chan, the girl she could not save, and about Oyamada (in-engine, ~31 s of its
+# own time; 46 lines and choices; CORP013, the Death Mementos request). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^Hey... => In the exam room, Takemi sits cross-legged at her desk, looking down; [{player}|the boy] sits on the edge of the exam bed facing her.

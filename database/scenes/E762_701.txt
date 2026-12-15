@@ -1,0 +1,15 @@
+# E762_701 - the gym in Shibuya: the treadmill, and a fall (in-engine, ~7 s of its own time; 11 lines; FHIT_001_003
+# MAIN_TRAINING_GIM; the base message file is still Japanese, the English lines come from the game's text). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+# The workout follows COUNT 75, the visits so far (e762_701_01): up to 3 the treadmill with Morgana (3836), 4 - 7 the bench press
+# (3837), 8 - 11 the wooden dummy (3838), 12+ the dummy shirtless (3839); the trainer stands there on visits 0, 4, 8 and 12 (3832
+# off). Recorded 2026-12-03 at counts 5, 9, 13 (E762_701_s5 / _s9 / _s13); the main recording is the first visit.
+0:00.6 The gym, its floor checkered red and black: [{player}|the boy], in gym clothes, by a row of treadmills.
+0:00.7 !3832 He faces the personal trainer, a man in a blue T-shirt.
+0:03.6 ?3836 He runs hard on a treadmill; Morgana watches from the next one.
+0:03.9 ?3839 Shirtless, he strikes at a wooden training dummy.
+0:04.2 ?3837 On a bench, he presses a heavy barbell.
+0:04.2 ?3838 He strikes at a wooden training dummy.
+0:05.4 !3836 He stands bent over, hands on his knees, worn out.
+^are you still alive => ?3836 He lies sprawled on the gray tile floor, worn out.
+@we've spent enough time here. Let's go home => A gray picture of a crowded train car.

@@ -1,0 +1,12 @@
+# E401_002 - Shibuya, Shido's street speech: Ryuji runs into his bodyguards, and he recognizes Shido (in-engine, ~35 s of its
+# own time; 38 lines and choices; FHIT_009_002 SUB_KFEVT_AlleySouth_Arcade, then E401_003 at Leblanc). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Shibuya, in front of the station: a crowd in dark suits fills the square before a campaign van, where a bald man in a suit speaks from its roof.
+^Is that the guy => Ryuji pushes into the crowd.
+^Heeey! Yo, Shido-san => By the curb, where Shido's black car waits among police officers and men in suits, Ryuji runs up and a bodyguard blocks him.
+@You're that asshole we met at the hotel => In a gray flash: the hotel elevator, the same bodyguard shoving him aside.
+@So you can butt in front of other people => A white flash, and back at the curb by the black car.
+^Come on, stop => Haru, [{player}|the boy] and Morgana hurry up behind Ryuji.
+@That voice => In gray flashes, [{player}|the boy] remembers that night: a dark street, a car's glaring headlights, then white.
+^What are you looking at => Shido stands before the black car with his bodyguards, looking them over.
+@Let them go => Shido gets into the car and it pulls away; Ryuji, Haru, [{player}|the boy] and Morgana are left on the sidewalk.

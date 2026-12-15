@@ -1,0 +1,5 @@
+# E481_080 - Shujin's hallway in the morning: the new school counselor, Dr. Maruki, says he looks forward to his visit after school;
+# Kawakami sighs - he's been scheduled for a session; Morgana will keep an eye on Maruki (in-engine, ~10 s of its own time; 12 lines
+# and a choice). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock (the first line holds the player's name).
+@I'll be on my way now => Maruki walks off down the hallway.
+0:00.6 A school hallway by a notice board: a man in a white coat and glasses greets [{player}|the boy].

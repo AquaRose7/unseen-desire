@@ -1,0 +1,5 @@
+# E811_091 - the Skytree's observation deck (the Asakusa hangout) with Futaba, the first visit: the crowds below look like grains
+# of sand and she feels like a deity; the city is a diorama of real lives, and she asks him to point out Leblanc (in-engine, ~5 s
+# of its own time; 12 lines and a choice; a Confidant hangout spot, CORP009). Recorded 2026-10-24 (frida\scene_capture.py).
+# Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^All the people down there look like tiny little grains => The Skytree's observation deck: tall windows over all of Tokyo, the red Tokyo Tower among the buildings. Futaba and [{player}|the boy] stand at the railing, other visitors beside them.

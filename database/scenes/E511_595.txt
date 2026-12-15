@@ -1,0 +1,11 @@
+# E511_595 - the end of the battle with Maruki's Persona: "Did I... fail?"; Maruki's Treasure - a torch, a light to guide people;
+# Akechi: take it; the Palace collapses; Maruki - "Rumi... I'm sorry"; he still won't give up; Morgana: jump in! (in-engine, ~25 s
+# of its own time; 15 lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+@Did I... fail? => Behind the thieves, a golden torch wreathed in fire floats in the air, chains hanging from it.
+0:00.5 A giant golden figure with a skull-like face, his Persona, dims and goes dark.
+0:05.8 In the dark, a small white glow hangs high up, a blue light turning beside it.
+^So... This is it => Maruki sinks down, leaning on his staff.
+@Guys! Jump in => Morgana, as the bus, pulls up; the thieves pile in.
+0:08.3 A blinding streak of light sweeps across the chamber.
+0:17.8 Joker raises his hand to the burning torch above him; flames flare around him.

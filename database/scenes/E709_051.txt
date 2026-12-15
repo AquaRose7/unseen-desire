@@ -1,0 +1,6 @@
+# E709_051 - the diner with Futaba: Mishima drops by and she keeps a promise by talking to him; Hermit rank 5 (in-engine, ~24 s
+# of its own time; 55 lines and choices; CORP009). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is
+# read by the mod's own reader. "^fragment => text" = said BEFORE that line, "@" after it.
+^So we've arrived at the diner => A booth in a warmly lit diner: Futaba, in her headphones, sits across the table from [{player}|the boy].
+^Oh crap, and you're with a girl => Mishima, his school bag in hand, stops by their table.
+0:14.2 Mishima sits at the end of their table.

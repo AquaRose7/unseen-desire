@@ -1,0 +1,9 @@
+# E309_101 - Futaba's room: talking practice behind a paper mask (in-engine, ~25 s of its own time; ~40 lines with choices;
+# August). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^...What is that supposed to be => In Futaba's tidy room, Makoto, [{player}|the boy] and Yusuke stand round her desk; Futaba sits in her chair wearing a big round paper mask with a painted face and red flowers.
+@L-Let's get started, shall we => After a blink of black, Futaba sits hunched in her chair, the paper mask set aside on the shelf; Yusuke stands at her shelves of figures, his back to the others.
+^By the way Yusuke, what have you been doing => Yusuke is still at the shelves, his back to the room.
+@...Ah, superb. => The view rushes in on her hero figures on a metal rack: Yusuke has posed them in one dramatic group, their colored helmets and parts mixed up.
+@W-Waaaaaaaah => Futaba springs up from her chair and rushes to the rack.
+@How dare you say that to me => Anger marks flare over Yusuke.
+@Yeah... => A fade; Futaba sits in her chair, Yusuke standing beside the desk.

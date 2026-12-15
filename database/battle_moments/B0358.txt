@@ -1,0 +1,9 @@
+# B0358 - Maruki and Azathoth (encounter 856): event script 0x358. Written 2026-11-30 from its cutscenes played by a test script in the
+# real battle (battle_live\0358_<n>). Named as the battle's own lines name them (Maruki, Azathoth).
+
+== BTL_0358_BTLSTART
+^Dr. Maruki... => In a cavern of dark, writhing tentacles studded with red pods, each with a glowing purple eye, a golden figure with a tall crested head stands bound in the tentacles, its arms spread, a white cape hanging at its waist.
+^I have to do this => Maruki swings round to face the party, his white cape billowing.
+
+== BTL_0358_EVENT5
+^Finally! His Persona can't act anymore => The golden figure slumps among the tentacles as streaks of blue light flicker across them.

@@ -1,0 +1,8 @@
+# E399_001 - Leblanc: the election on the news; Shido is the mastermind; the Diet Building is his Palace (in-engine, ~39 s of its own
+# time; 98 lines with choices; November 21). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.5 Leblanc: Haru and Futaba sit in a booth with Morgana on the table, Ryuji and [{player}|the boy] across from them; Ann and Sae sit on stools at the counter, Makoto and Yusuke stand, Sojiro is behind the counter; the news plays on the TV.
+^most likely become the next prime => Beside Sae, a newspaper page: a big headline over a photo of a man in a suit.
+^Got a hit! Well... duh => Ryuji has his phone out, the Nav open on it.
+^We got a hit! => Sharp white slashes flash across the café as the friends give a start.
+@We will need to be prepared => The café fades to black.

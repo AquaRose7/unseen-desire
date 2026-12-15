@@ -1,0 +1,8 @@
+# E294_001 - Futaba's Palace, the pyramid: the thieves, still in their street clothes, meet her Shadow, who says she killed her
+# mother (in-engine, ~41 s of its own time; 34 lines; FHIT_155_002, the first time inside). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What are these voices => Voices echo through the hall; the friends look around, startled.
+^My mother exists here => The Shadow, a golden circlet over her glasses, stands on the stairs looking down at them.
+@I will do so until I die => A burst of light sweeps over the group: their thief outfits appear on them.
+0:01.4 A torchlit stone hall inside the pyramid, purple flames in golden braziers. The friends, in their summer clothes, Morgana among them, come up before Futaba's Shadow at the foot of a great stairway: a pale gown, long orange hair.
+0:30.0 Startle marks flash over the friends.

@@ -1,0 +1,6 @@
+# B02F2 - Shadow Wakasa in Mementos (encounter 754): event script 0x2F2. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02F2_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02F2_BTLSTART
+^People say to model yourself after adults, right => In a red-lit tunnel, a thin dark-robed figure under a wide round hat stands with a long staff, its face a pale green mask.

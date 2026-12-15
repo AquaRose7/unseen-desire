@@ -1,0 +1,7 @@
+# E822_021 - Maihama Destinyland with Makoto, the first visit: the "kingdom of dreams"; she secretly wants one of the park's silly
+# hats - like their Metaverse disguises - but the shop has none they like; exams can wait, textbooks won't show her the world;
+# not a "bubbly girlfriend", she asks him to stay with her forever and to hold hands to the station (in-engine, ~9 s of its own
+# time; 21 lines and two choices; a Confidant hangout spot, CORP002). Recorded 2026-10-24 (frida\scene_capture.py). Clothes
+# change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^this place is very spacious => Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Makoto and [{player}|the boy] stand in the plaza.
+^They didn't have any either of us wanted => In the plaza before the castle.

@@ -1,0 +1,5 @@
+# E829_163 - Shinagawa Aquarium with Shinya: too many couples - why date somewhere you just stare at fish? - until a shark makes
+# him take it all back; out of the arcade for once, he had a blast (in-engine, ~7 s of its own time; 13 lines and a choice; a
+# Confidant hangout spot, CORP016). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not
+# described. "^fragment => text" = said BEFORE that line.
+^There's too many couples here => Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside, visitors along the glass; Shinya and [{player}|the boy] stand at the tank.

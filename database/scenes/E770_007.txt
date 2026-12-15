@@ -1,0 +1,7 @@
+# E770_007 - a free period in class: he sleeps through it (in-engine, 14.4 s of its own time; 9 lines with a choice — this
+# recording took "Sleep"; May — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line; the choice's own branch is described by the clock (the other choices play other frames).
+0:01.0 In the classroom a teacher stands at the front; the students sit with their textbooks open.
+0:06.1 ?3825 From above: [{player}|the boy] sleeps with his head on his desk by the window, while the girls around him chatter.
+0:06.9 ?3825 Startle marks pop up over the students beside his desk.
+0:10.0 After a fade, the class goes on: the teacher at the board, [{player}|the boy] sitting up at his desk.

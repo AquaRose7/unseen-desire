@@ -1,0 +1,6 @@
+# E347_002 - Morgana's nightmare again (in-engine, ~17 s of its own time; 7 lines; after the heist, night). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.1 Darkness streaked with red: a shapeless black mass writhes on the ground.
+0:05.2 It bursts apart in a splash of red; a small figure stands where it was.
+0:10.3 Close on Morgana, his eyes glowing yellow against the red.
+0:12.8 The attic at night: [{player}|the boy] asleep under his quilt; Morgana sits up at the foot of the bed.

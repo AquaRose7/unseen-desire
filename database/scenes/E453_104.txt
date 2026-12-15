@@ -1,0 +1,6 @@
+# E453_104 - the prison of the depths: Joker finds Makoto in a cell; her resolve returns, and her thief outfit with it (in-engine,
+# ~28 s of its own time; 33 lines and a choice; FHIT_160_010, freeing the team). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.2 Through the bars of a blue-lit cell, Makoto stands in a blue peacoat and brown boots; Joker stands outside.
+0:18.9 A blaze of white light; she stands in her studded biker suit and mask.
+0:21 The bars fade; Queen walks out to face Joker.

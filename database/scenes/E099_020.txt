@@ -1,0 +1,4 @@
+# E099_020 - a station platform: Ryuji's finisher idea with Makoto (in-engine, ~12 s of its own time; 26 lines; FSCR4300
+# SUB_DaytimeInfo_CallField, a Showtime). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 A subway platform: a yellow train stands at it. Ryuji waits by a pillar, his bag over his shoulder.
+^Oh, Ryuji => Makoto walks up to him. The train pulls out, and commuters pass along the platform behind them.

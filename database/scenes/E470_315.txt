@@ -1,0 +1,5 @@
+# E470_315 - while he is held: Iwai calls in favors for him in a back alley - and begs for an introduction to someone in Public
+# Security; he has to protect the kid, by any means (in-engine, ~9 s of its own time; 4 lines; the variant of E470_311 with Iwai
+# at a higher rank). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^...Yeah, that's the kid => A graffiti-covered back alley: Iwai, in his cap and dark coat, stands with two men in suits.
+^I'm begging you => Iwai bows low before them.

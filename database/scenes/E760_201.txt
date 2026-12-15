@@ -1,0 +1,13 @@
+# E760_201 - Leblanc: brewing coffee, and Sojiro tastes it (in-engine, ~18 s of its own time; 17 lines; a free afternoon or
+# evening at Leblanc when coffee is chosen: a calendar "if", bit 5006). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+# With a friend over (flags 4992 / 4994 / 4996 -> 3830 in its init: Ryuji, and two others by their models) the friend drinks
+# the coffee instead of Sojiro - frames 30 - 55, 100 - 160 and 196 - 270, which the other path jumps over by 2 s or less, so
+# those lines carry ?3830: recorded 2026-12-03 with Ryuji (E760_201_f1, F9 "bit 4992").
+0:00.8 ?3830 A friend sits at the counter, watching [{player}|the boy] pour in his green apron.
+0:03.4 ?3830 The two sit side by side at the counter, cups before them.
+0:07.3 ?3830 Turned toward each other on their stools, they drink and talk.
+^Looks like it'll turn out good => Behind Leblanc's counter, [{player}|the boy], in a green apron, pours hot water slowly over a coffee filter.
+@Looks like it'll turn out good => He sits at the counter and sips from the cup.
+^Looks like you're doing well => Sojiro has come in and stands by the door, watching.
+@Here, let me have a sip => Sojiro sits at the counter and sips; [{player}|the boy] waits across from him in his apron.

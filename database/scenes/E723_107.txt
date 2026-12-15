@@ -1,0 +1,6 @@
+# E723_107 - the morning assembly: Dr. Maruki's farewell speech, the version when his Confidant is not at rank 9 (in-engine,
+# ~11 s of its own time; 19 lines; November 18, a calendar "if"; the same stage as E723_102). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Dr. Maruki's really leaving => The school gym: students crowd before a stage hung with red curtains, where the vice principal stands at a microphone beside Dr. Maruki in his white coat.
+^Ow! => He doubles over, a hand over his face.
+0:03.4 Maruki stands at the microphone alone.

@@ -1,0 +1,10 @@
+# E752_090 - Valentine's Day on the third-semester path, alone: Ryuji at Leblanc again, with "nowhere else to go"; Yusuke got
+# chocolates and comes for coffee and curry he can barely afford; Ryuji wonders if he's doing something wrong; Sojiro on love:
+# women like a guy comfortable with who he is - never as simple as it looks; Sojiro treats them all to dinner, and Ryuji hands over
+# a convenience-store chocolate, "We're bros!" (in-engine, ~22 s of its own time; 67 lines and choices; February 14 evening with
+# no lover; count 352 = 90; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^I got nowhere else to go => Leblanc in the evening: Ryuji sits in a booth across from [{player}|the boy] and Morgana; Sojiro stands at the end of the table.
+^Pardon me => Yusuke comes in through the front door.
+^Ugh. It's just like last year => The three of them sit together in the booth, Sojiro behind the counter.
+^Oh, uh, you can have this => The others gone ahead, Ryuji and [{player}|the boy] sit alone in the booth.

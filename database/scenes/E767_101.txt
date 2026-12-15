@@ -1,0 +1,17 @@
+# E767_101 - the billiards hall in Kichijoji with friends, and a stranger who recommends a book (in-engine, ~42 s of its own
+# time; the friends' lines, a choice and a social-stat banner; FINI_005_002 SUB_BilliardStartAndEnd; this recording had Ryuji
+# and Ann, so the cues name nobody). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+# The trick shot played and its outcome come from the script (SUB_chk_shot, SUB_shot_bunki): Proficiency (GET_PC_PARAM_LV(1, 2),
+# as its own hint says, "you need enough Proficiency") at 2 for the jump shot, 3 behind the back, 5 for the masse. Recorded
+# 2026-12-03: the jump shot's fail (E767_101_jf, slot 5, Proficiency 1). Not described: the masse's success (no save has 5).
+0:01.0 A billiards hall, its floor checkered in purple, blue-felt tables under the lights: [{player}|the boy] stands at a table with a cue, the balls racked.
+0:03.2 He bends over the table and breaks; the balls scatter.
+^Nice! That was a perfect jump shot => With a klunk, a ball has dropped into a pocket; he has straightened up, cue in hand.
+^Y-You almost had it => With a yowl, Morgana has leapt into the air; a sweat drop appears over [{player}|the boy]'s head.
+^Good going! => With a klunk, a ball has dropped into a pocket.
+^That was quite a trip => He has slipped and fallen flat across the table.
+^You should probably cool that off => The cue has struck the table with a thump; he steps back, clutching his hand.
+^Hey there. Sorry to interrupt your fun => A man in a beige jacket walks up between the tables.
+0:10.2 [{player}|The boy] raises the cue steeply behind his head, aiming down at the ball.
+0:18.1 [{player}|The boy] perches on the table's edge and leans back, the cue behind his back.
+0:25.3 [{player}|The boy] props a foot up by the table and holds the cue almost straight up over the ball.

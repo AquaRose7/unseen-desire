@@ -1,0 +1,9 @@
+# E379_204 - Sae's Palace: the elevator needs a member's card; a guard Shadow attacks; Crow steps up and calls his Persona (in-engine,
+# ~24 s of its own time; 16 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. Crow's Persona is not named here.
+0:01.0 Before the glass elevator under a sign reading "Standard Floor", the team stands about, Mona in front.
+^A Shadow!? => In a domed pink hall, a guard bursts apart in black and red, and a creature looms, swinging a giant bottle.
+@Tch, here it comes => In a red flash, another Shadow springs up: a slim swordsman in a green hood.
+@I promise to surpass => Crow walks forward alone; blue light rises around him.
+0:15.3 The view climbs from his white trousers to his red mask.
+0:20.1 Crow puts a gloved hand to his mask; a towering figure in white and gold erupts behind him in blue fire.

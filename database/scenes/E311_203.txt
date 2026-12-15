@@ -1,0 +1,4 @@
+# E311_203 - Leblanc: Sojiro takes Futaba and the boy out for sushi (in-engine, ~13 s of its own time; 14 lines with a choice;
+# August 31). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Leblanc: Sojiro stands behind the counter, Futaba sits on a stool at the bar, and [{player}|the boy] comes in, his bag on his shoulder.
+^Sushi!? Take me with you => Morgana pokes his head out of the bag on [{player}|the boy]'s shoulder.

@@ -1,0 +1,21 @@
+# MOV037 - the interrogation room: the gunshot (54 s; November 20; also in the ending where he sold out his friends). Written
+# 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77).
+# No subtitle stream: short lines at the shot changes. [named|unnamed] = once the player has named the protagonist | before.
+# Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s, beside its spoken lines ("Have you finally pieced it all together?", "Case closed..."): no change.
+0:02 A gloved hand holds a pistol with a silencer, smoke curling from its muzzle.
+0:03 Akechi, in his light coat, looks down coolly.
+0:05 [{player}|The boy], bruised, stares wide-eyed.
+0:07.5 On the floor lies a police officer, blood pooling by his hand.
+0:11 Akechi raises the gun; across the table [{player}|the boy] sits, beaten, his hands on the tabletop.
+0:13.4 Akechi walks round the table toward him, gun in hand.
+0:17.4 [{player}|The boy] looks up, battered, his eyes heavy.
+0:22.3 Akechi steps behind him and presses the gun to his head.
+0:24.8 Akechi closes his eyes, then opens them with a cold, widening smile.
+0:30.8 The gun, at his head.
+0:32.2 [{player}|The boy]'s eyes go wide.
+0:34.2 A flash.
+0:36.2 His head jerks back; blood runs from his temple.
+0:43.6 He falls forward onto the table, his hands slapping down, blood spattering.
+0:46.1 Akechi stands over him.
+0:48 [{player}|The boy] lies slumped on the table, eyes open and empty, blood across his face.

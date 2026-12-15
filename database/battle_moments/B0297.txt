@@ -1,0 +1,6 @@
+# B0297 - Makoto's first fight with her Persona, in Kaneshiro's Palace (encounter 663): event script 0x297. Its cutscene numbers are set
+# at run time: played from its cutscene folder (folder_list.py) in the real battle (battle_live\0297_<n>) and matched to their lines through
+# the script (scene_map.py: 100 and 101 at the start). Named as the battle's own lines name them.
+
+== BTL_0297_BTLSTART
+^Let's go, Johanna! Full throttle => Blue flames roar around Makoto as she sits astride Johanna, a sleek motorcycle wreathed in blue fire.

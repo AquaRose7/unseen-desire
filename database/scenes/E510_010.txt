@@ -1,0 +1,9 @@
+# E510_010 - Christmas at Leblanc: Akechi turned himself in and confessed - he's alive; Sojiro lets them party; who brought
+# which dish (Ryuji brought sweets); they miss Morgana - and Sojiro comes back with fried chicken and Morgana, a cat again: only
+# the Metaverse Morgana vanished (in-engine, ~60 s of its own time; 74 lines and 3 choices; December 25). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@Eh, fine => Close on the table: a tower of cream puffs, a bowl of marinated seafood, a cheese board, sandwiches and a black gift box.
+@I brought that marinated seafood => Ryuji leans over the table, pointing at the dishes.
+@If only Mona could be here => The door opens: Sojiro steps in with a bucket of fried chicken, and Morgana, the cat, tucked under his arm.
+@Don't push your luck => The friends sit around the table together again, Morgana among them.
+0:00.6 Leblanc: the friends gather around a table laid with food and drinks, Yusuke standing at the back, Ryuji sitting at the table's end.

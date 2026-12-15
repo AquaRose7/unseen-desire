@@ -1,0 +1,4 @@
+# E830_143 - Nakano Broadway's merchandise shops with Kawakami (in-engine, ~7 s of its own time; 12 lines and a choice; FSCR3120
+# SUB_TALK_COOP_SPOT_EVT, a Confidant hangout spot: "Let's go to Nakano Broadway.", the Nakano Commerce Building District). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's
+# own clock.
+0:00.5 Nakano Broadway: a shop front crammed with figures in glass cases, shirts hanging on racks and a big red robot statue; Kawakami browses beside [{player}|the boy].

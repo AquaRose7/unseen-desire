@@ -1,0 +1,5 @@
+# E480_120 - Aoyama-Itchome station: the girl with the red ribbon catches up to thank him (in-engine, ~7 s of its own time; 7
+# lines and a choice; FINI_009_002 MAIN_12710100_GotoSchool_Play, after E480_110). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The ticket gates at Aoyama-Itchome station: [{player}|the boy] walks out, and the girl with the red ribbon hurries up behind him.
+@Please, excuse me => She bows, turns and walks off.

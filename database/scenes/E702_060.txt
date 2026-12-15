@@ -1,0 +1,13 @@
+# E702_060 - the dim diner, a double date: Makoto and he pose as a couple to meet Eiko's boyfriend Tsukasa, a host; while Eiko is
+# away he presses Makoto for her number and brushes off her worries (in-engine, ~36 s of its own time; 61 lines and choices;
+# CORP002, Priestess rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line,
+# "@" after it.
+# "We're fighting right now" (the second answer to "Are you seriously datin'?": local 0 = 1) plays frames 123 - 213, jumped over
+# otherwise: recorded 2026-12-03 (E702_060_b2, --choice="we just started:1").
+0:04.2 Startle marks flash over Makoto.
+0:04.9 Question marks pop up over Tsukasa and Eiko.
+^My name's Tsukasa => The diner of dark wood beams and orange booths: Makoto and [{player}|the boy] sit on one side of a table. Across from them sit Eiko and her boyfriend, a young man with reddish hair in a white suit.
+^I-I mean, like, OMG => An exclamation mark pops over Makoto.
+@Sorry, I hafta use the bathroom => Eiko gets up and leaves the table.
+^Huh? Is something wrong => Eiko is back at the table.
+@Byeee! => Tsukasa and Eiko leave together.

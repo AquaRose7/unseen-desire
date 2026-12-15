@@ -1,0 +1,6 @@
+# E791_010 - the Velvet Room: the twin wardens unveil the Fusion Alarm (in-engine, ~12 s of its own time; 20 lines and a tutorial
+# read by the mod; FINI_154_001, entering the Velvet Room after Kaneshiro's Palace opens). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The Velvet Room's round wall of cells, lit an ominous brown.
+0:03 Mist swirls over the blue carpet; Igor sits at his desk, and beyond him, behind the bars, [{player}|the boy] in his striped prison clothes and the twin wardens.
+0:06.4 He grips the bars of his cell; the twins stand outside it.

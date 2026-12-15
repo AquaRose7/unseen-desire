@@ -1,0 +1,9 @@
+# F007_001 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+
+== CHK_VELVET_DOOR
+# The Velvet Room ENTRY at this field's door: the warden's line, then ONE fixed shot at the door (the camera file
+# FCMR0100_001_000 against the door object, the Velvet Room's blue filter on), about 2 s, then the fade into the Velvet Room.
+# Drawn 2026-11-28 from the script's own data: database\tools\field_moments\jobs\velvet_entry.job.json.
+# Before Lavenza: Caroline's line, Joker / Caroline / Justine pack 30 (D_VELVET_ROOM_IN_EV). With her: her line, packs 31 / 30.
+@time to be playing around => Caroline leaps at {player} from behind, baton raised, and sends him stumbling forward; Justine watches, clipboard in hand. The view fades.
+@I believe that you can => Lavenza turns and walks forward beside {player}, a book under her arm. The view fades.

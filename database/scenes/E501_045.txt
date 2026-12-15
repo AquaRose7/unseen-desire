@@ -1,0 +1,4 @@
+# E501_045 - the Velvet Room after losing to Lavenza: she awaits a better duel (in-engine, ~3 s of its own time; 3 lines;
+# FNPC190_001, the optional Lavenza battle lost; the same blue room as E501_040). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 On the Velvet Room's blue carpet, Lavenza, holding her book, stands over Joker.

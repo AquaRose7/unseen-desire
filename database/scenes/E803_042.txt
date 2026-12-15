@@ -1,0 +1,4 @@
+# E803_042 - Jinbocho's used bookstore with Yusuke, a later visit: they browse the stacks and he finds a bargain (in-engine, ~5 s
+# of its own time; 3 lines; a Confidant hangout spot, CORP004, after E803_041). Recorded 2026-10-23 (frida\scene_capture.py).
+# Its thought lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 Jinbocho, a used bookstore's open front, books piled high on carts and shelves: Yusuke and [{player}|the boy] stand browsing side by side.

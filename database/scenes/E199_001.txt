@@ -1,0 +1,7 @@
+# E199_001 - outside the shack: a plan, a new hideout, and a journalist (in-engine, 34 s of its own time; 47 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The woman is "Woman with Camera" and stays UNNAMED: her look is
+# here. The choices and the hideout notice are read by the game's / the mod's readers.
+^He's totally out of his mind => Back on the street at sunset outside Madarame's shack, Ann stands fuming; Ryuji and [{player}|the boy] by the railing.
+^can I talk to you kids for a sec => A woman walks up with a camera. A black bob with orange goggles pushed up on her head, red lipstick, a loose top and jeans, a pink pouch at her hip.
+@See you then => She hands over a card and walks off down the street.
+@I guess we should go home for today => A gray picture of a crowded train car.

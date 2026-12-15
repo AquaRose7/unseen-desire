@@ -1,0 +1,6 @@
+# E715_101 - Ohya, Devil at MAX rank, the lover's version: a skyscraper's observation deck at dusk, where she once won Kayo as
+# her partner; the chief approves her exposé by phone; she thanks "Mister Phantom Thief" and invites him to her place (in-engine,
+# ~24 s of its own time; 58 lines and choices; CORP015, the last rank; E715_100 is the friendship version). Recorded 2026-10-23
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Oooh... the view is amaaazing => A high observation deck, the city spread out beyond tall windows: Ohya and [{player}|the boy] stand at the railing.
+^Chief? => Ohya takes a call on her phone.

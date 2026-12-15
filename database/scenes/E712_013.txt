@@ -1,0 +1,6 @@
+# E712_013 - outside the airsoft shop: Morgana talks him into peeking in the package, a very real-looking model gun (in-engine,
+# ~9 s of its own time; 14 lines and a choice; CORP012, after E712_010). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^What were those detectives doing there => In the dim back alley outside the shop, by trash cans and parked bicycles, [{player}|the boy] stands holding the paper bag.
+@Come on, let's open it up => He opens the bag and looks inside.
+@You should try striking a deal with him when => A gray picture of a crowded train car.

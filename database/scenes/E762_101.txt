@@ -1,0 +1,9 @@
+# E762_101 - the beef bowl shop job: alone on shift, every order to himself (in-engine, ~20 s of its own time; 22 lines and
+# choices; FHIT_001_003 CHK_BEEFDON). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The beef bowl shop's cluttered back office: [{player}|the boy], in a blue uniform and apron, faces the manager in a gray suit by the lockers.
+@Keep an eye on the shop until I get back => The manager hurries out, leaving him alone with Morgana. A gray picture of a crowded train car.
+^That customer in front of you is waiting to pay => Out front, along the long counter, customers crowd the stools; he works behind it alone.
+^Hey, look... There's a ton of customers => Out front, customers crowd the long counter; he hurries along behind it, taking orders.
+^...You appeared to have a difficult time => At the counter sits a man in a dark suit and a red tie.
+^I'll leave my payment here => The man gets up and walks out.
+^All right, good work => Back in the office, the manager has returned.

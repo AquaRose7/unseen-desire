@@ -1,0 +1,7 @@
+# E480_170 - Kamoshida's castle: the first Will Seed (in-engine, ~31 s of its own time; 31 lines and a choice; FDOOR151_005, the
+# Will Seed room). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@follow me => They walk up to a tangle of red tendrils growing from the floor, glowing at its heart.
+@Nothin' shitty better happen => Joker reaches into the tendrils; at their center sits a red skull-like seed.
+0:01.8 A dim room of dark purple checkered floor and red-veined walls: Skull, Joker and Panther stand together, Mona before them.
+0:20.9 Joker pulls his hand back, red tendrils trailing from it.
+0:22.6 He holds up a brown, wrinkled seed, then turns back to the others.

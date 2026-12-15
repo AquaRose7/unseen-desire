@@ -1,0 +1,4 @@
+# E712_300 - outside the airsoft shop: Iwai gives him a contact ID and sends him home (in-engine, ~5 s of its own time; 7 lines and
+# a choice; CORP012: his parting scene when the next rank is not ready yet). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^That's my contact info => In the dim alley outside the shop, Iwai, in his gray cap, stands facing [{player}|the boy], who looks at a slip of paper.

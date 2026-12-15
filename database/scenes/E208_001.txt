@@ -1,0 +1,6 @@
+# E208_001 - the museum's exit: Shadow Madarame shows his true face (in-engine, 22 s of its own time; 53 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). His label is "Shadow Madarame"; the choice is the game's.
+^The exit is right there => Guards in black uniforms and purple masks burst out of red splashes, surrounding the five.
+@Dispose of these thieves => The guards close in around the five.
+^It seems the truth is stranger => Yusuke stands among them, gazing at Madarame, unflinching.
+0:02.9 In a gold-papered hall, Madarame stands between two guards in a gleaming gold robe, his face painted white, his eyes glowing yellow.

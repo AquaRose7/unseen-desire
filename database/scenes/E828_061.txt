@@ -1,0 +1,5 @@
+# E828_061 - the attic, Ann as his girlfriend: her first visit alone (in-engine, ~6 s of its own time; 15 lines and a choice;
+# CORP006, the first time after the romance). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^It's normal for couples to get close => In the attic, Ann sits close beside [{player}|the boy] on the old sofa.
+@Was your heart... pounding => The room fades to black.

@@ -1,0 +1,4 @@
+# E840_171 - hanging out with Hifumi: shogi in the church (in-engine, ~9 s of its own time; 3 lines; CORP017, a Confidant hangout; its own
+# script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 The church in Kanda, stained-glass windows above the pews: Hifumi and [{player}|the boy] sit on a pew with a shogi board between them.

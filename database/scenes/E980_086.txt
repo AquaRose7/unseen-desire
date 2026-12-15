@@ -1,0 +1,2 @@
+# E980_086 - a test-range copy of a buffet scene's end (Yusuke goes back for more food; Morgana: let's get going).
+# No script calls it. Nothing to describe: this file only marks it as checked (recorded 2026-10-24).

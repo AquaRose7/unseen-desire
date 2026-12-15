@@ -1,0 +1,9 @@
+# E723_042 - a bench in the school courtyard: Maruki, scratched rescuing a kitten, talks about pain no one else can see, acts
+# out a heartache badly, and asks him to be his assistant (in-engine, ~21 s of its own time; 60 lines and choices; CORP023,
+# Councillor rank 4). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^I just found out how scary cats can be => A blue bench in the school courtyard beside a red vending machine: Dr. Maruki, in his white coat, and [{player}|the boy] sit side by side, a bag at his feet.
+^-kun, woe is me => Maruki jumps up and clutches his chest.
+^...Sorry, that was a poor attempt => Maruki sits back down, sheepish.
+@I know you've been waiting for this => The picture goes dark.
+@All right, be careful on your way home. => A gray picture of a crowded train car.

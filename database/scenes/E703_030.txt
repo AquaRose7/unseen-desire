@@ -1,0 +1,6 @@
+# E703_030 - the school rooftop garden, new beds of soil: Haru tells how she began the garden in secret, then asks his advice
+# about her fiancé — the arranged engagement her father made, his "early honeymoon", and the contract's reparations (in-engine,
+# ~30 s of its own time; 53 lines and choices; CORP003, Empress rank 3). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^Soil is quite a mysterious thing => The school rooftop, two long new beds of dark soil: Haru, in her red tracksuit, and [{player}|the boy] crouch at them, working the earth.
+@Perhaps that aspect is why I find this place so comforting => Haru gets up from the soil bed; [{player}|the boy] stands up beside her.

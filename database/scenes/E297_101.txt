@@ -1,0 +1,4 @@
+# E297_101 - Leblanc's attic: the plan to get into Futaba's room (in-engine, ~10 s of its own time; 16 lines and a choice;
+# FINI_001_006 GOTO_CALENDAR, before E297_002). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's
+# own clock.
+0:00.6 Leblanc's attic: the thieves sit around the table, Ryuji, Ann and Morgana on the sofa side, Makoto and Yusuke on chairs, [{player}|the boy] by the window.

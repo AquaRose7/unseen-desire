@@ -1,0 +1,6 @@
+# E243_211 - a quiet room at school: Iida admits the "easy part-time job" was carrying drugs (in-engine, ~18 s of its own time;
+# 53 lines and a choice the game asks until "drug smuggler"; a field event of June 15, 243_201, Ann's talk). Recorded 2026-10-22
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What's up with you? Especially in front => In a small room with a blue door and a dark wall, [{player}|the boy] faces Iida, a boy in glasses and the school blazer, Morgana peeking from the bag on his shoulder.
+@Well then... => Iida hurries out past him. A gray picture of a crowded train car.
+0:15.6 Alone among the brooms, [{player}|the boy] takes out his phone; Morgana pops out of the bag.

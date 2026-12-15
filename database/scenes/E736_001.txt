@@ -1,0 +1,4 @@
+# E736_001 - the exam results on the notice board (in-engine, 4.7 s of its own time; 8 lines; May 20). Recorded 2026-10-20
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Oh, our grades are out => In the school hallway, students crowd around the notice board with the exam results; [{player}|the boy] stands at the back.
+@Geez... You've gotta keep a schedule => He turns away from the board and walks off.

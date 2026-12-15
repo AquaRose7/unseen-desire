@@ -1,0 +1,5 @@
+# E723_045 - Makoto's counseling with Maruki (in-engine, ~25 s of its own time; ~40 lines; July — Royal). Recorded 2026-10-20 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@Come in => Makoto comes in at the door.
+^Sorry for coming by so suddenly => They sit across the low table in the leather armchairs, a bowl of snacks between them.
+0:00.6 In the nurse's office, Maruki stands by his cluttered desk.

@@ -1,0 +1,9 @@
+# E100_002 - the casino: the guards catch Joker at the foot of the grand stairs and show their true form (prologue, in-engine,
+# 644 frames = 21.5 s; it ends in the first battle). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py;
+# times = the scene's own clock, which stands still while a line waits). The game's own line: 0:07.4 "Take 'em down, Joker!"
+# The monster stays unnamed: the battle that follows names it.
+0:00.5 Two guards in black suits leap down a grand red staircase at a masked figure in black.
+0:03.8 He lands crouching. Across the floor the guards hunch over, gone red and black.
+0:09.6 Joker smirks, then flips through the air in a shower of cards and grabs a guard by the face.
+0:12.5 He tears the guard's mask away; the body twists and melts into black ooze spotted with red.
+0:17.5 Under a neon victory sign the ooze bursts in a red flash, and a horned, blue-faced demon in gold armor rises from it.

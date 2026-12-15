@@ -1,0 +1,10 @@
+# E441_001 - Mementos' depths, the Prison of Regression: the Palace rulers' Shadows sit in its cells, glad to be there; Shido calls the
+# people the rulers; Morgana remembers; guards give chase (in-engine, ~40 s of its own time; 70 lines and one choice; December 24).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it. The place's name is Shadow Shido's own line.
+0:01.3 A huge round hall lit red, cells all around its walls: the thieves stop short.
+^K-Kamoshida => Behind the bars among the crowd stands Kamoshida in his white tracksuit.
+^No... Madarame => In the next cell, Madarame in his gray robe.
+^Kaneshiro's over here => In another, Kaneshiro in his purple jacket.
+^Masayoshi Shido => Further on, Shido sits in a cell in his dark suit, a ball and chain at his feet.
+@I've discovered some escaped inmates => Guards in black close in from the shadows as the thieves run.

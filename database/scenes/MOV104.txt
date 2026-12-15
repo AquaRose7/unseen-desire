@@ -1,0 +1,19 @@
+# MOV104 - the final blow: Satanael's gun against Yaldabaoth (46 s; in-engine, pre-rendered). Played after the final battle
+# (encounter 785) by the game's battle test script, 311_LAST_2 (EN_BATTLE_EVENT_SCRIPT_TEST); no story script plays it, and
+# its one line is a Japanese subtitle burned into the picture. The Thieves Den's theater lists "Satanael fires his Sinful
+# Shell, piercing Yaldabaoth." Written 2026-10-22 night from the movie's own frames
+# (tools\movie_sheets.py --shots; RE_FINDINGS section 77). No subtitle stream. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s: the two lines burned in in Japanese (Joker's at 0:10, Yaldabaoth's at 0:11) are said by their voices - not typed (Haru: "we don't want to type the word"); "Yaldabaoth" by name: E458_001 reveals it ("The god of control, Yaldabaoth.", his speaker label from there), long before.
+0:00 Close on a red-gloved hand at the hip of a black coat.
+0:02 The hand closes around the grip of a pistol.
+0:04 Joker raises the pistol and takes aim; behind him, far larger, Satanael raises a gun of its own.
+0:06.4 Satanael's gun, huge and silver, levels at Yaldabaoth in the distance.
+0:07.5 Close on Joker's face, calm and set.
+0:10 His lips part, his eyes on Yaldabaoth.
+0:11.3 Yaldabaoth's angular head faces the open muzzle.
+0:15.3 A red-gloved finger tightens on the trigger.
+0:17.2 The muzzle flares; a blue spiral of light bursts out of the barrel.
+0:19.3 Satanael and the many-armed Yaldabaoth face each other across the clouds.
+0:23.8 A blinding flash; the sky burns orange.
+0:29.8 A round hole blown clean through, the sunset shining through it.
+0:36 Yaldabaoth's body hangs in the orange sky, arms limp, a hole through its head.

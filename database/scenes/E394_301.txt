@@ -1,0 +1,6 @@
+# E394_301 - in the dark, then a recollection: the attic, the plan to let Akechi "kill" a cognitive Ren (in-engine, ~18 s of its own time;
+# 49 lines with a choice; November 20, remembering the team's meeting). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times:
+# the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.4 Darkness, and his thoughts; Sae's voice.
+@The memories I thought were gone => A white flash; then the attic: the team gathered round the table, [{player}|the boy] sitting at it, Morgana on the sofa.
+^Aha! We can use the Palace => Futaba jumps up from the sofa; the others start.

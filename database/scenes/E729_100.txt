@@ -1,0 +1,19 @@
+# E729_100 - Lavenza visits the attic: she tries to build a tool, falls asleep on his bed, fights in her dream (in-engine, ~47 s of
+# its own time; 53 lines and choices; CORP011, the third semester's outing with Lavenza). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the scene's own clock.
+# Her two pastimes are parts the clock jumps over unless their flags are on (e729_100_03: 4168 -> 3824, frames 765 - 918, the
+# pull-ups; 4170 -> 3825, 922 - 1230, the video game): recorded 2026-12-03 with both (E729_100_f1, F9 "bit 4168|bit 4170"). His
+# collapse on the floor runs over the seam (906 - 940), so its line is said only with 3824 on (?3824).
+^This is a storage room, yes => In the attic, Lavenza, in her blue dress and headband, long pale hair to her knees, looks around; [{player}|the boy] stands by the shelves.
+^Is this your bed => They stand by his bed among the boxes and the laundry basket.
+^Optimum firmness, ideal warmth => Lavenza sits on the edge of the bed beside him.
+^Zzz... => She has fallen asleep, sitting up.
+^I've enjoyed this firsthand glimpse => They sit side by side on the old sofa.
+@May I stay a little longer => The attic fades to black.
+0:06.8 Lavenza sits at his workbench under the plastic sheet, a toolbox before her; he watches from beside the sofa.
+0:26.2 Seen from above, they stand apart on the attic floor.
+0:28.4 In a black tracksuit, [{player}|the boy] hangs from a ceiling beam, pulling himself up; Lavenza watches below, her book in her arms.
+0:30.2 ?3824 He lies face down on the floor.
+0:31.3 In his everyday clothes, he stands by the sofa; Lavenza looks over the old TV and the game console.
+0:34.1 They sit on two chairs before the TV, the controller in his hands.
+0:38.4 A sweat drop appears over his head as he hunches over the controller.

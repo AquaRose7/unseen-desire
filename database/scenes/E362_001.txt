@@ -1,0 +1,6 @@
+# E362_001 - a spare classroom: two detectives question the boy (in-engine, ~17 s of its own time; 17 lines with choices; October 21).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.5 A dim spare classroom: one detective in a suit sits at a table of files and papers; another, in glasses, stands with his arms crossed by the shelves; [{player}|the boy] comes in.
+@Take a seat => [{player}|The boy] sits down at the table across from the seated detective.
+@Takamaki-san is next. Could you ask her to co => A gray picture of a crowded train car.

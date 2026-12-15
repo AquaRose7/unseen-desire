@@ -1,0 +1,7 @@
+# E480_070 - Shujin, the first day: Sojiro brings him to school - everyone gives him the cold shoulder, a criminal record follows
+# you; if he's expelled, he's out; school never changes; then a voice only he hears - "it's a deal... your wish will come true...
+# From today onward, you are..." (in-engine, ~17 s of its own time; 15 lines and a choice; April). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Everyone's giving you the cold shoulder => Shujin's entrance hall, the shoe lockers and a red door: Sojiro, in his pink shirt, stands with [{player}|the boy] in his uniform.
+^Well then, it's a deal => The boy stops and holds his head; Sojiro turns back to him.
+0:10.4 Sojiro walks on ahead.

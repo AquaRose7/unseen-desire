@@ -1,0 +1,4 @@
+# E126_101 - Leblanc at closing time (in-engine, 13 s of its own time; 15 lines). Written 2026-10-19 from the scene's own frames
+# (frida\scene_capture.py).
+^I hear you ditched half a day => Evening in Café Leblanc: Sojiro, behind the counter in his apron, eyes [{player}|the boy] as he comes in.
+^Hey, what's up => Sojiro's phone rings, and he turns away to answer it.

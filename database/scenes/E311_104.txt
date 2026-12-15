@@ -1,0 +1,3 @@
+# E311_104 - the attic: Morgana fired up about the culprit behind the shutdowns (in-engine, ~9 s of its own time; 9 lines with a
+# choice; August 30). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 In the attic, [{player}|the boy] sits on the edge of his bed; Morgana stands on the mattress beside him.

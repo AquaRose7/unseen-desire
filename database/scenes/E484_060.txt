@@ -1,0 +1,6 @@
+# E484_060 - outside the stadium construction site in Odaiba: Kasumi alone, a couple walks by (in-engine, ~12 s of its own time;
+# 13 lines; October, Kasumi's story, a calendar "if"). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.8 Before the tall fences of a construction site, sandbags and traffic cones along them, Kasumi stands alone, looking at her phone.
+^C'mon, I wanna get a parfait => A young woman in a tan coat and a man in a black jacket walk up behind her.
+@What's it matter, anyway => The couple walk off; Kasumi stays by the fence.

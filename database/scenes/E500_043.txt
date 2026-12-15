@@ -1,0 +1,4 @@
+# E500_043 - the Velvet Room after the twin wardens' battle: Justine's verdict, "A Mere Child" (in-engine, ~6 s of its own time; 7 lines;
+# FNPC190_001, the version for 11 - 15 turns). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:00.5 On the Velvet Room's blue carpet, Joker kneels, worn out; the twin wardens stand before him.

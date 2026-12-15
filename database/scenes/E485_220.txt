@@ -1,0 +1,8 @@
+# E485_220 - Leblanc: the boy working the counter in an apron; Kasumi walks in, Morgana's surprise; she offers to help and is turned
+# down (in-engine, ~26 s of its own time; 69 lines with choices; November 25). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 Leblanc: [{player}|the boy], in a cream sweater and green apron, works behind the counter beside Sojiro; Futaba sits on a stool.
+^...Huh? => Kasumi, in her school blazer, stands frozen in the doorway.
+@Take a seat, why don'tcha => They sit in a booth: [{player}|the boy] and Futaba across the table from Kasumi, Morgana on the seat.
+@It all started about a week ago => A gray memory: the school roof, Kasumi and [{player}|the boy] at their lunch.
+@Uh, but that day's when => Back in Leblanc.

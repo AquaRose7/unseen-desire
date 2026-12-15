@@ -1,0 +1,5 @@
+# E176_001 - the school hallway: Kawakami's news, Kamoshida off (in-engine, 15 s of its own time; 19 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^Have you seen Kamoshida => In a school hallway by red lockers, cherry blossoms outside the window, Ryuji leans on the wall beside [{player}|the boy].
+@perfect timing => Kawakami, in a yellow sweater and a denim skirt, hurries up to them.
+@relayed what's going on => Kawakami hurries off down the hall.

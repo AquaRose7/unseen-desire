@@ -1,0 +1,12 @@
+# E481_040 - Maruki meets the three in the courtyard after the assembly; the interrogation room (in-engine, 40 s of its own
+# time; ~56 lines with choices; May 13, after school — Royal; his Confidant begins). Recorded 2026-10-20 night
+# (frida\scene_capture.py; the recording's name was "Amamiya" — the game's lines carry the player's own). Maruki is named by
+# Ann ("Maruki.") before he appears; his look was given in E481_030. "^fragment => text" = said BEFORE that line.
+^Yo. => In the courtyard, by a perforated metal fence under the cherry trees, Ryuji walks up to Ann and [{player}|the boy].
+^Hey there => Maruki walks up to them in his white coat, smiling.
+^I've made a deal with Maruki => The others have gone; [{player}|the boy] stands by the fence with Maruki.
+0:21.6 The interrogation room: [{player}|the boy] sits hunched over the table, a hand pressed to his brow.
+^It's hard to believe an ordinary => Sae sits across from him, her back to the view; a black file lies on the table.
+^Give me a name => Close on Sae, leaning in, her eyes hard.
+^What's the holdup, dude => Back in the courtyard, Maruki lingers by the fence.
+@Sorry for keeping you like this => [{player}|The boy] walks away down the path; Maruki watches him go.

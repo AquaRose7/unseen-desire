@@ -1,0 +1,10 @@
+# E750_008 - Valentine's Day on the old path (no third semester) with Hifumi, at Leblanc: she was worried, not lecturing; her chocolate isn't much - next year she'll atone with homemade ones; he tells her he's going home - she never felt lonely until she met him, but after waiting for his release, living apart won't be hard (in-engine, ~62 s of its own time; 45 lines and
+# choices; February 14 evening after the phone E750_101, "Spend time with Hifumi."; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Excuse me... => Hifumi comes in through the front door.
+@Excuse me... => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^I was worried, you know => Hifumi and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+0:48.6 Hifumi sits beside him on the booth seat.

@@ -1,0 +1,13 @@
+# E704_100 - Yusuke, Emperor at MAX rank: his "Desire and Hope" wins Kawanabe's competition; Kawanabe admits he provoked him on
+# purpose, tells of his old friendship with Madarame and offers support, which Yusuke declines; his Persona changes (in-engine,
+# ~64 s of its own time; 83 lines and choices; CORP004, the last rank). Recorded 2026-10-23 night (frida\scene_capture.py). The
+# Confidant card is read by the mod's own reader; the new Persona is named by the game's own line after it. "^fragment => text"
+# = said BEFORE that line, "@" after it. Cue times: the scene's own clock.
+^Yusuke's painting won the competition => The gallery of warm yellow walls, visitors crowding along it. Yusuke and [{player}|the boy] stand before his new painting: a burst of white light, rays of red, orange and blue streaming out of the dark.
+^Hmmm... => Kawanabe, the gray-haired man in a gray jacket, has walked up beside them.
+@Madarame really did have a good eye => Kawanabe walks off, laughing.
+0:34.8 Yusuke stands with his eyes closed as blue sparks swirl up around him.
+0:38.1 In blue space: Goemon, the kabuki thief, a long pipe in his hand, in a storm of blue light.
+0:41.2 A burst of white light.
+0:44.4 A new figure rises: a towering warrior, a mane of white hair, a long blade and billowing robes, in a swirl of blue.
+0:52.6 A white flash; back in the gallery, Yusuke stands with [{player}|the boy] before the paintings.

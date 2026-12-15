@@ -1,0 +1,4 @@
+# E700_310 - Leblanc's attic at night, after Makoto's outing to Shinjuku: she phones to thank him (in-engine, ~7 s of its own
+# time; 7 lines and a choice; AZITO_EXIT_SYS, a Confidant call at Leblanc). Recorded 2026-10-22 night (frida\scene_capture.py).
+# Cue times: the scene's own clock.
+0:00.6 The dim attic at night: [{player}|the boy] stands by the shelves; his phone buzzes, and he lifts it to his ear.

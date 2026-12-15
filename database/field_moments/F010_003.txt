@@ -1,0 +1,19 @@
+# F010_003 - the Velvet Room: the moments its field script plays (FHIT_010_003_00). Written 2026-11-28 from the drawings of the
+# script's own data (database\tools\field_moments: moments.py + render_moments.py; the cell from its scripted camera, {player} in the
+# striped prison clothes, C0001_101). The words follow the Velvet Room's scenes (E060_*, E090_*): "his cot", "striped prison clothes".
+# Not written yet: the talk at the bars (CHK_VELVET_GIRL_TALK_INIT) - its drawing is the back of his head; waits for a screenshot.
+
+== MAIN_02_BET
+# "Go to Bed", before Lavenza (with her the script plays no animation). Pack AF0001_211: he sits on the cot's edge, then lies back
+# (3 s), and the line comes after it. Then the screen goes dark for the voice (ten or more lines: "...hear...", "...are...final...
+# leave...", "...Chosen..." - heard live 2026-11-28); the light comes back before his thought, standing beside the cot.
+^What are you doing, Inmate? => {player} sits on the edge of his cot, chained hands in his lap, then lies back on it.
+@What are you doing, Inmate? => The screen goes dark.
+^I feel like I => The light returns: {player} stands beside the cot.
+
+== MAIN_01_TOILET
+# "Let Your Mind Wander", before Lavenza. Pack AF0001_210: he sits down (2.3 s), stays seated through the questions, gets up.
+# Caroline or Justine answers (SUB_VELVET_ReTutorial): either line starts it.
+^You look pretty relaxed => {player} sits on the rim of the cell's steel toilet and leans forward, elbows on his knees.
+^Lost in thought? => {player} sits on the rim of the cell's steel toilet and leans forward, elbows on his knees.
+end => {player} gets up from the toilet.

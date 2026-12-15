@@ -1,0 +1,8 @@
+# E511_605 - after the battle with the merged giant: Maruki - he gave everything, why?; running from the past - he admits it, but
+# every person deserves to escape; Morgana: real life can be cruel, but people stand with their friends - don't steal humanity's
+# potential; Maruki: he gave up on everyone (in-engine, ~17 s of its own time; 30 lines and 2 choices; its script reads Confidant
+# ranks - Sumire's and Maruki's). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line.
+0:01.1 On the wrecked rooftop, the thieves stand before Maruki, who is down on one knee.
+^It's true that I turned my back => Maruki staggers up in his gold suit and gold mask, his white cape whipping, leaning on a staff topped with a gold star.
+@just you giving up => Maruki stays hunched over his star-topped staff, his cape stirring.

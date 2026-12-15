@@ -1,0 +1,10 @@
+# E322_001 - the attic: the principal's death, the Okumura data, the team split; Morgana walks out (in-engine, ~45 s of its own time;
+# ~70 lines with a choice; September 13). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 The attic over Leblanc: the friends gather in their uniforms; Futaba sits on the floor at her glowing laptop, Morgana beside her, Yusuke on the bed.
+^Sheesh... Some team you are => Morgana jumps up onto the table.
+^Well, she was more useful => In black and white, a memory: the friends on the beach in their swimsuits, Morgana at their feet.
+^I'm going to show you who the useless one => Back in the attic.
+@Well, this is goodbye => Morgana walks to the table's edge, glaring.
+@...See you. => Morgana leaps down from the table and is gone.
+0:12.4 Yusuke gets up from the bed and steps forward to report.

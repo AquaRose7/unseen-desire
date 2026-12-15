@@ -1,0 +1,47 @@
+# STORY PIECES: models the story lays out in the city at run time (phase 3; Haru, 2026-12-01: "as well as the docerations themself").
+# MMM_NNN+MAJ_MIN<TAB>text: one area; *+MAJ_MIN<TAB>text: anywhere in the real world (only for a piece no area keeps loaded after it is
+# left: a model stays loaded a while in the next area). Found live with frida\runtime_pieces_watch.py (the engine's run-time models, flag
+# 0x40), rendered alone (tools\place_render\obj_render.py). Said after the place's line on arrival, each once per area (the "Place
+# descriptions" setting), and on Y. The attic's pieces have their own file (attic_looks.txt).
+# The Velvet Room's door (M100_001): the four areas whose hit list has a "Velvet Room" place prompt (Central Street, Kichijoji, Shinjuku,
+# Akihabara); the underground mall and Jimbocho only kept it loaded from the area before.
+001_003+100_001	A door of iron bars stands set into a dark wall panel, blue light glowing behind it, the shadows of its bars falling across the ground at its feet.
+005_001+100_001	A door of iron bars stands set into a dark wall panel, blue light glowing behind it, the shadows of its bars falling across the ground at its feet.
+006_001+100_001	A door of iron bars stands set into a dark wall panel, blue light glowing behind it, the shadows of its bars falling across the ground at its feet.
+007_001+100_001	A door of iron bars stands set into a dark wall panel, blue light glowing behind it, the shadows of its bars falling across the ground at its feet.
+# December (12/7 and 12/10, the winter run of 2026-12-02): a model's number names its area's series (M001 Shibuya, M002 the school); the
+# same model in the NEXT area visited was a leftover. Central Street's street stall (an EVENING piece: there on May 5's evening too, not
+# by April's day) and bare tree, the courtyard's bare tree (seen in its
+# picture behind the walkway). Shinjuku's M006_200 (small red and green bits) was hidden there: no line.
+001_003+001_034	A street vendor has set out a stall on the pavement: open black cases of necklaces and rings on a green cloth, beside a small red rug.
+001_003+001_212	A tree by the street stands bare for the winter, gray branches without a leaf.
+002_004+002_045	The tree in the yard stands bare for the winter, its gray branches without a leaf.
+# Summer and autumn (8/13, 10/31, the run of 2026-12-02 morning): the trees turn gold in autumn (M001_112 Central Street, M002_044 the
+# courtyard - its picture shows red and gold leaves); on 10/31 the classroom's blackboard (2-D, 002_006) carries the class's chalk
+# scribbles (M002_064, "rakugaki", four textures). Not lined: the walkway's summer cardboard (M001_035, clutter), Shinjuku's M006_118 (small
+# red bits - its Halloween set, below), 008_001's autumn trees (no place line there to follow).
+001_003+001_112	A tree by the street has turned gold for autumn, its fallen leaves scattered around its foot.
+002_004+002_044	The tree in the yard has turned red and gold for autumn, fallen leaves scattered on the ground beneath it.
+002_006+002_064	The blackboard is scrawled all over in chalk: lines of writing and a cartoon face in white, hearts and sparkles in colored chalk, a big VS, and WANTED! beside red crosses.
+# HALLOWEEN (10/31; the models found by their texture names, f..._halloween...): STATIC layout sets the game shows by date (Central
+# Street's M001_043 read 0x8 on April 24, 0x0 on 10/31 - PieceFlags.Shown is "not hidden" since) or run-time (Shinjuku's M006_118, 0x40).
+# One model keyed per area (the mall's 116 carries the Christmas textures too: 115 is keyed); every line checked against 10/31's pictures.
+# Station Square's set (M001_214) did not show from its spots on 10/31: no line.
+001_003+001_043	Halloween has come to the street: a big grinning jack-o'-lantern hangs overhead among HAPPY HALLOWEEN pennants and orange and red banners with black bats, ghosts and spiders.
+001_004+001_115	The mall is dressed for Halloween: long orange and purple banners with jack-o'-lanterns hang over the walkway, with HAPPY HALLOWEEN signs and garlands above the shops.
+006_001+006_118	The district is dressed for Halloween: a HAPPY HALLOWEEN banner arches over the street, orange and purple garlands hang from the buildings, and a pumpkin-headed figure stands by a doorway.
+007_001+007_021	Halloween decorations are up: orange and purple pennants strung over the shops, and jack-o'-lanterns and pumpkins set out in front of them.
+# CHRISTMAS (12/21 - 22, slot 5 by date jumps; the Halloween sets read 0x8 then): Central Street M001_044 (0x0), Shinjuku M006_200 (run-time
+# 0x40; hidden 0x48 on 12/7), Akihabara M007_022 (0x0), each against 12/22's pictures and its textures (f0061_christmas_a,
+# f007_001_christmas01, f001_004christmas01). The mall's M001_116 carries the Halloween textures too, but on 10/31 the mall loads only 115
+# (0x0) and no 116: it is the Christmas set. Not lined: Station Square's 214 / 215 (shown 0x0 in their seasons, but nothing of them from its
+# spots, the Buchiko statue's included); Leblanc's window view 003_104 / 105 (the cafe not reached).
+001_003+001_044	The street is dressed for Christmas: a big smiling snowman's face and white snowflakes hang overhead among red and green MERRY CHRISTMAS pennants and banners.
+006_001+006_200	The district is dressed for Christmas: a garland of evergreen and lights arches over the street with wreaths and red bows, and a snowman stands by a doorway.
+007_001+007_022	Christmas decorations are up: red and green MERRY CHRISTMAS pennants with snowflakes are strung over the shops, with a snowman out front.
+001_004+001_116	The mall is dressed for Christmas: long red and green banners reading MERRY CHRISTMAS and HAPPY CHRISTMAS hang over the walkway, with Santa's sleigh, wreaths and smiling snowmen.
+# SPRING (April 18, slot 6, the model dump + a picture at each spot): the cherry blossoms are run-time pieces with the falling-petal texture
+# (e105_sakura_ani) - the courtyard's M002_043 (in full bloom in its picture), Station Square's M001_213 (petals and their shadow: nothing of
+# them from the spot), 008_001's M008_013 (two trees in bloom, but no place line there); gone by April 24. Yongen-Jaya's "sakura house"
+# models are static and show no blossom: no line.
+002_004+002_043	The tree in the yard is in full bloom, a cloud of pink cherry blossoms, petals scattered on the grass beneath it.

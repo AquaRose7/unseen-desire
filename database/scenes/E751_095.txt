@@ -1,0 +1,9 @@
+# E751_095 - Christmas Eve on the third-semester path, alone: Leblanc is empty, Sojiro short of money since Shido's men wrecked his
+# business; Futaba wants a party and a turkey, and he sends her out for snacks; Sojiro credits him for the new Futaba; she comes
+# back with a turkey AND a cake (a lucky draw's gift certificates); she falls asleep stuffed, and Sojiro tells him he's on his
+# side (in-engine, ~29 s of its own time; 59 lines and four choices; December 24 evening with no girlfriend; RE_FINDINGS §94c).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@I'm gettin' me some turkey => Futaba jumps down from her stool and dashes out the door.
+^Whoa, what in the world's going on here => The three of them sit around a table in the café spread with a roast turkey and a Christmas cake.
+^Zzz... Mmm... Can't eat anymore => Futaba is asleep at the table, the plates empty.
+0:00.6 Christmas Eve at Leblanc, not a customer in sight: Futaba sits at the counter, Sojiro behind it, the TV glowing.

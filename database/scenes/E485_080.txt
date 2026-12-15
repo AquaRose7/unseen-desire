@@ -1,0 +1,4 @@
+# E485_080 - the attic: Makoto decides to invite Akechi to the school festival (in-engine, ~24 s of its own time; 42 lines with choices;
+# October 23). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+@Could you send that my way => [{player}|The boy] raises his phone; Makoto takes out hers.
+0:01.5 The attic: the friends gather round, Haru and Futaba on the sofa, Makoto standing at the far end; [{player}|the boy] stands in the middle of the room.

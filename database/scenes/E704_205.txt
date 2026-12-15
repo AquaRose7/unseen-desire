@@ -1,0 +1,5 @@
+# E704_205 - the third semester, a winter morning on a subway platform: Yusuke asks to see him later, whenever he has time
+@Thanks. I'll see you later. => A gray picture of a crowded train car.
+# (in-engine, ~6 s of its own time; 7 lines and a choice; CORP004, before E704_200). Recorded 2026-10-23 night
+# (frida\scene_capture.py; its first line came before the recording caught up). Cue times: the scene's own clock.
+0:00.5 A busy subway platform, a train waiting behind the yellow line: Yusuke, in a dark green coat, stands by a pillar; [{player}|the boy], in a black coat and blue scarf, stands facing him as commuters hurry past.

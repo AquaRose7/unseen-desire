@@ -1,0 +1,8 @@
+# E129_001 - the castle again, and Morgana (in-engine, 36 s of its own time; 48 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py).
+^Look! It's the castle from yesterday => Before the castle's huge barred gate, [{player}|the boy] already wears his long black coat; Ryuji stands beside him in uniform.
+@It's the castle from yesterday => [{player}|The boy] runs in through the gate, Ryuji behind him.
+^Those clothes => Inside a purple-lit hall, Ryuji stares at the black coat and mask.
+@Hey! => Morgana trots out of the shadows toward them.
+^What was that => A faint scream echoes from deep in the castle.
+@This is bullshit => Ryuji kicks at the stone wall.

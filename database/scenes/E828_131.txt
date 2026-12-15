@@ -1,0 +1,6 @@
+# E828_131 - the attic, Takemi as his lover: her first visit (in-engine, ~6 s of its own time; 13 lines and a choice; CORP013,
+# after the romance): not bad for a glorified attic; being a town doctor isn't so bad either; alone with him she relaxes, would
+# like coffee, and asks to stay a little longer - then it's late, and he walks her back to the clinic. Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^To think that I'd come here for personal reasons => In the attic, Takemi and [{player}|the boy] sit side by side on the old sofa, a blue bucket beside it.
+^I live right nearby, so => The screen has gone black.

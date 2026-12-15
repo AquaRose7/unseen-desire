@@ -1,0 +1,5 @@
+# E179_401 - the attic: Ann's call, Morgana dreams of sushi (in-engine, 11 s of its own time; 23 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The choices are the game's.
+0:00.6 In the attic over Leblanc, [{player}|the boy] walks to the middle of the room as his phone rings.
+@see you guys tomorrow => [{player}|The boy] lowers his phone; the room goes dark.
+^what do you think we're gonna be eating => He sits on the edge of his bed; Morgana sits beside him on the blanket.

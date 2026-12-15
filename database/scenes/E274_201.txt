@@ -1,0 +1,4 @@
+# E274_201 - homeroom: an emergency assembly before the summer break, then the group chat (in-engine, ~9 s of its own time; ~15
+# lines; July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I know summer vacation is due to begin => In the classroom, Kawakami speaks from the front; [{player}|the boy] sits by the window behind Ann.
+0:07.8 Under his desk he reads the group chat on his phone.

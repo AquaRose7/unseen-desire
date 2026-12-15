@@ -1,0 +1,8 @@
+# B035A - the last fight with Maruki (encounter 858): event script 0x35A. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\035A_<n>). Named as the battle's own lines name him; "So, why!?" is also a negotiation bark: not an anchor.
+
+== BTL_035A_BTLSTART
+^I gave up everything => On a platform of glowing glass high in a starry sky, shards of crystal floating all around, Maruki in plain white faces the leader of the Phantom Thieves alone; the two of them stand far apart on the long glass platform.
+
+== BTL_035A_ACTSTART
+^Why... Why Rumi => Maruki stands hunched and swaying, his arms hanging at his sides.

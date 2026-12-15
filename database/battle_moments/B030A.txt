@@ -1,0 +1,19 @@
+# B030A - Sae's boss battle: event script 0x30A, played by Royal's encounter 847 (0x34F) and the old 778. Written 2026-11-29 from Royal's
+# fight recorded from slot 9 (battle_live\034F_record: the party lost the first roulette) and her cutscenes played by a test script
+# (battle_live\030A_<n>). Her cheat caught and her change from the phase test (battle_live\034F_phases_2, 2026-11-30); her second
+# form and the late roulette scenes (computed arguments) are not described yet.
+
+== BTL_030A_RULES
+^Now, let us play a game of roulette => The party stands on green felt in the middle of a giant roulette wheel, its rim of red and black numbered pockets turning around them, and Sae stands across from them in a long black gown and a wide-brimmed black hat.
+
+== BTL_030A_EVENT5
+^WH— WHAT!? => Hidden behind a potted palm at the wheel's edge, Morgana draws his slingshot. The ball circles the wheel, and his shot shatters a glass lid over a pocket, dropping the ball inside.
+
+== BTL_030A_TALK
+@Shut up... SHUT UUUP! => Black mist pours up around Sae and swallows her. She bursts out of it as an armored figure hunched forward on long thin legs: dark spiked armor, a wild mane of silver-white hair, a visor barred with gold, and a huge copper gatling gun at her shoulder.
+
+== BTL_030A_ACTSTART
+^Wait! The roulette panels => The wheel's rim has changed: instead of numbers, its pockets now glow with the symbols of the elements.
+
+== BTL_030A_EXTRA_ROULET
+^My justice has revealed to me => Seen from above, the wheel spins under Sae and slows, one element's pocket lit beneath her.

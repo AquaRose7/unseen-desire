@@ -1,0 +1,9 @@
+# E751_063 - Christmas Eve on the third-semester path with Kawakami, part 2 of 3: so much for having it covered - no tables
+# anywhere; at a little cake shop a clerk offers the one cake whose order was canceled - a "miracle cake" (in-engine, ~16 s of its
+# own time; 22 lines and two choices; after E751_060). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^So much for having it covered => A busy shopping street at night: Kawakami and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@that looks like a little cake shop => They head off together through the crowd.
+^They might be sold out too => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Kawakami and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@Anyhow, let's get this miracle cake out of he => A gray picture of a crowded train car.

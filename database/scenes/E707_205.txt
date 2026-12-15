@@ -1,0 +1,4 @@
+# E707_205 - the third semester, on the way to school: Ryuji waits for him in a side street and asks to talk later (in-engine,
+# ~6 s of its own time; 8 lines and a choice; CORP007, before E707_200). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^...Yo. => A gray side street by the station, a white truck parked beyond: Ryuji, in a red hoodie under his blazer, leans against a concrete wall by a planter as [{player}|the boy] walks up.

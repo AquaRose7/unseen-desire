@@ -1,0 +1,7 @@
+# E287_001 - Leblanc: Sojiro tells them about Futaba and her mother (in-engine, ~45 s of its own time; ~60 lines with choices;
+# July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Now, where do I start => In Leblanc, Sojiro sits on a counter stool, leaning forward; around him stand Yusuke, [{player}|the boy] and Makoto, with Ryuji and Ann in the booth.
+@So can you just... leave her be => Sojiro gets down from the stool and stands among them.
+@You all had better head home soon too => The café goes dark for a moment; then the friends are alone in it.
+@Let's check. => [{player}|The boy] takes out his phone; the others gather round.
+@Is that gonna be enough => Exclamation marks flash over the friends.

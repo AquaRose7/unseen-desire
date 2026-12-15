@@ -1,0 +1,28 @@
+{
+  "ModId": "p5r.accessibility",
+  "ModName": "Unseen Desire",
+  "ModAuthor": "Haru",
+  "ModVersion": "0.2.1",
+  "ModDescription": "Screen-reader accessibility for Persona 5 Royal (NVDA and other screen readers through Prism).",
+  "ModDll": "p5r.accessibility.dll",
+  "ModIcon": "",
+  "ModR2RManagedDll32": "x86/p5r.accessibility.dll",
+  "ModR2RManagedDll64": "x64/p5r.accessibility.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "p5r.accessibility.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "reloaded.sharedlib.hooks",
+    "Reloaded.Memory.SigScan.ReloadedII",
+    "p5rpc.modloader",
+    "Reloaded.Universal.Localisation.Framework",
+    "crifs.v2.hook",
+    "p5rpc.lib"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": ["p5r.exe"],
+  "ProjectUrl": ""
+}

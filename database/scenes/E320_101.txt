@@ -1,0 +1,7 @@
+# E320_101 - a Hawaii shopping plaza by a Big Bang Burger: Okumura Foods, a photo (in-engine, ~27 s of its own time; 27 lines with
+# choices; September 9). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:00.6 A sunny shopping plaza under palm trees: Ann, Makoto, Ryuji, Yusuke and [{player}|the boy] stand by a bench in front of a big orange Big Bang Burger sign.
+@I only ask that you ensure the composition => The four line up by the bench; [{player}|the boy] steps back and raises his phone.
+^We still have some time to spare => On the phone: the four of them posing under the palms.
+@All right, let's head over there. => A gray picture of people walking.

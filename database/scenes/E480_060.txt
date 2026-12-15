@@ -1,0 +1,7 @@
+# E480_060 - after the rescue: the masked girl sends Joker on (prologue, in-engine, 13 s of its own time; 9 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). After E480_040 and its battle. The game calls her "Mysterious
+# Girl" here; [named|unnamed] as in E480_040: the named version (once the protagonist has a name) calls her Kasumi.
+0:00.5 In the empty storeroom, [Kasumi|the masked girl] lowers her rapier and turns toward Joker.
+@harder for them to track you => She steps back, her rapier at her side.
+@the promise we made => She leaps away up into the shadows.
+@get outta there => Joker stands alone among scattered cards, then dashes off.

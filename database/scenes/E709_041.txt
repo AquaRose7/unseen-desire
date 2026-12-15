@@ -1,0 +1,11 @@
+# E709_041 - Futaba visits Shujin after hours; Makoto shows her around; Hermit rank 4 (in-engine, ~39 s of its own time; 71 lines
+# and choices; CORP009). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is read by the mod's own reader.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Here we are... School => Shujin's entrance hall after school, by the shoe lockers and a notice board: Futaba, in her headphones, stands close behind [{player}|the boy].
+^Wh-What are you doing here => Makoto, in her school uniform, walks up to them.
+^This is the cafeteria => In the empty cafeteria, by the ticket machine, Makoto shows them around.
+^This is the school library => The school library: shelves of books, a potted plant, the three standing among them.
+^Only the classrooms remain => Back in a hallway by a bulletin board, the three stand together.
+^All right! I went back to school => Makoto has gone; Futaba stands by the entrance with [{player}|the boy].
+@How about curry? => Futaba walks off; the picture fades to black.
+0:32.4 Makoto walks off.

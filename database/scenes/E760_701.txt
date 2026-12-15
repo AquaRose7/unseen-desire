@@ -1,0 +1,10 @@
+# E760_701 - the attic: Ryuji comes to play on the old game console (in-engine, ~11 s of its own time; a console mini-game visit).
+# Recorded 2026-12-03 (frida\scene_capture.py; it played through). Cue times: the scene's own clock.
+# The friend is the EVT's object 4, a model the script swaps by flags 4992 / 4994 / 4996 (Ryuji, Yusuke, Futaba): the lines
+# name no one and no friend's pose (each has his own: Ryuji stands, then sits on the floor; Yusuke and Futaba sit) - recorded
+# 2026-12-03 with Ryuji, Yusuke (E760_701_f4994) and Futaba (_f4996).
+0:00.6 The attic: a friend stands by the old TV; [{player}|the boy] sits on a chair nearby.
+0:03.6 [{player}|The boy] leans in to the TV and the game console, his friend close by.
+0:04.8 They play, [{player}|the boy] with the controller in his hands.
+0:08.6 Orange light in the windows: the two sit by the TV, [{player}|the boy] on his chair.
+0:10.2 The picture fades to black.

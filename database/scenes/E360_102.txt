@@ -1,0 +1,4 @@
+# E360_102 - the classroom at lunch: the team's chat about the police questioning every student (in-engine, ~6 s of its own time; a
+# phone chat, read by the mod's own reader; October 21). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:01.5 Lunchtime in the classroom: [{player}|the boy] sits at his desk by the window, a lunch box beside him, looking at his phone.

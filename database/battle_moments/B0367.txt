@@ -1,0 +1,16 @@
+# B0367 - Maruki's second half, Adam Kadmon's last form (encounter 871): event script 0x367. Written 2026-11-30 from its cutscenes played
+# by a test script in the real battle (battle_live\0367_<n>). Named as the battle's own lines name them.
+# The fight was played to its end by the phase test (battle_live\0367_phases, 2026-11-30): after Futaba's "the next time he attacks" the
+# battle ends into the "Checkmate" scene (E511_604, described); cutscenes 900 and 920 - 960 never play in it. 910 and the death
+# (999, skill_looks defeat:598) from the folder capture of 2026-11-30.
+
+== BTL_0367_AISTART
+^This power is the source... and the destination => Inside a maze of glowing red veins, a figure floats in a white cape and a gold suit, his golden staff raised.
+@But we're still not going to run => On a rooftop under a purple night sky, the giant golden figure looms over the city, its grinning skull-like face turned toward the party.
+
+== BTL_0367_ACTSTART
+^I cannot fail... I must not fail you all => Light and red sparks streak from the golden giant's hands as it lashes out at the party.
+
+== BTL_0367_EVENT0
+^I got it! I've found his weakness => The golden giant rears back, its arms spread wide, its chest lit with glowing orange rings.
+^Joker—the next time he attacks, that's your chance => Joker stands before the golden giant's huge hand as crackling pink light swirls between them.

@@ -1,0 +1,8 @@
+# E395_005 - Leblanc: the rest of the trick; Sae and Sojiro join them; Leblanc becomes their hideout (in-engine, ~26 s of its own time;
+# 84 lines with choices; November 21). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment
+# => text" = said BEFORE that line, "@" after it. The little comic pictures in the speech bubbles are described as they look.
+0:01.0 Leblanc: Futaba sits at a table with her laptop, covered in stickers; the friends stand around her, Sae by the counter.
+^Asking her about it now => A little black-and-white sketch: Futaba, grinning, typing at her laptop.
+^It must have been truly hilarious => A sketch: Akechi grinning madly, firing a gun.
+^Surely he was acting quite cocky => A sketch: [{player}|the boy] at the interrogation table, grinning and waving his hands.
+@Heheh. => The café goes dark; only Morgana is left, a small figure in the black.

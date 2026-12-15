@@ -1,0 +1,5 @@
+# E726_083 - Mementos: Akechi ends their one-on-one sparring match (in-engine, ~6 s of its own time; 7 lines and a choice;
+# CORP008, Justice, after a duel in Mementos). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^No wonder you're the leader => In Mementos' red-veined darkness, Akechi, in his white princely suit and red beaked mask, faces Joker in his black coat.
+@We're done here. Let's go => Akechi turns and walks off beside Joker.

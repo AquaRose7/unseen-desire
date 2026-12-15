@@ -1,0 +1,8 @@
+# E349_001 - the school rooftop garden: planting with Haru, the idea of a night party at Destinyland (in-engine, ~31 s of its own
+# time; 44 lines with a choice; October 11). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The school roof: the friends gather round rows of planters of young green shoots; Futaba sits on a desk to one side, Morgana at their feet.
+@Well, let's get started => They set to work: kneeling at the planters with trowels, Ann with a green watering can, Yusuke framing the beds with his fingers.
+@Hold on. I'll go check => Haru walks off to the far end of the roof, her phone in hand.
+^Guys, it looks like it will work => Haru comes back; the others stand waiting among the planters.
+@having our celebration at Destinyland tonight => A gray picture of a crowded train car.

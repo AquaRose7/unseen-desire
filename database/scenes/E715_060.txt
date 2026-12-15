@@ -1,0 +1,4 @@
+# E715_060 - Crossroads: Ohya, very drunk, says her chief doubled her quota to stop her investigation; she blames herself for
+# drawing Kayo into politics and vows to find the truth (in-engine, ~19 s of its own time; 51 lines and choices; CORP015, Devil
+# rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It's my number one guy => The pink-lit bar Crossroads: Ohya slumps on the counter beside [{player}|the boy], a glass in her hand; behind the bar stands Lala Escargot.

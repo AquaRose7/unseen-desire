@@ -1,0 +1,11 @@
+# E511_070 - January 2 at Leblanc: New Year's dishes with Sojiro, Futaba - and Futaba's mother, Wakaba, alive; the boy remembers
+# Sojiro mourning her; the young man from the attic is Morgana, as a human, and nobody finds it strange; Futaba goes out for
+# dessert; at the door, someone who remembers (in-engine, ~44 s of its own time). Out of order it hung where the visitor's January
+# portrait is needed (RE_FINDINGS section 80); recorded whole 2026-12-03 in a game jumped to January 20 (E511_070_jan; F9
+# "confidant 35 10|bit 3186|bit 164|date 1 20 3"). "^fragment => text" = said BEFORE that line, "@" after it.
+^Your work and your kid => A white flash: a gray memory of Sojiro alone at the counter of an empty Leblanc.
+^He's been like this since yesterday => The young man from the attic has come down and stands beside [{player}|the boy].
+@What's the matter => The door opens: a young man in a rust-brown coat over a dark green sweater stands in the doorway.
+0:00.6 Leblanc: Futaba and a woman with short dark hair sit at a table laid with New Year's dishes; Sojiro stands beside it.
+0:35.8 The young man in the rust-brown coat walks in and stops by the counter, facing [{player}|the boy].
+0:41.8 [{player}|The boy] stands by the door, about to go out; the others stay at the table.

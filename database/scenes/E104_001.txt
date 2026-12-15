@@ -1,0 +1,6 @@
+# E104_001 - the Mysterious Voice in the dark, after the interrogation (prologue, in-engine, 808 frames = 26.9 s of its own
+# time). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py; times = the scene's clock, which stands
+# still while a line waits — the voice's eight lines run from 0:11.8 to 0:18.3). [named|unnamed] for the protagonist.
+0:01 In the dark, [{player}|a boy] in a school blazer slumps at a table, clutching his head; specks of blue light swirl around him.
+0:06.6 They gather into a glowing blue butterfly, then fade, leaving him alone in the dark.
+0:20.2 He lifts his head as a blue butterfly flutters out of the dark toward him, and its light floods everything white.

@@ -1,0 +1,5 @@
+# E469_001 - the merged world, in the street: people vanish, the police can do nothing; then Morgana's voice - "Take the world!" -
+# and the crowd half-remembers: the Phantom Thieves? Can they do anything now? (in-engine, ~23 s of its own time; 16 lines; during
+# the final battle). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^What was this again => The people look up at a giant screen on a building, its picture flickering.
+0:00.7 A street in a blood-red light, a huge rusted structure overhead: frightened people crowd together.

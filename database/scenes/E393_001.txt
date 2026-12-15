@@ -1,0 +1,4 @@
+# E393_001 - the Velvet Room: he wakes in his cell; Igor: "it would seem as though you have been killed" (in-engine, ~18 s of its own
+# time; 9 lines; November 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.3 Close on [{player}|the boy] in striped prison clothes, lying on his cot; his eyes open.
+0:05.3 The Velvet Room from above: Igor at his desk on the round blue carpet in the mist; behind him, between the twin wardens, [{player}|the boy] walks up to the bars.

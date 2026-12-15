@@ -1,0 +1,7 @@
+# E723_102 - the morning assembly: Dr. Maruki's farewell speech (in-engine, ~15 s of its own time; 22 lines; November 18, a
+# calendar "if": Councillor rank 9, after E723_101). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Dr. Maruki's really leaving => The school gym: students crowd before a stage hung with red curtains, where the vice principal stands at a microphone beside Dr. Maruki in his white coat.
+^Ow! => He doubles over, a hand over his face.
+^Dr. Marukiiiiiiii => At the side of the gym, the friends watch from among the students: Ryuji, Ann, [{player}|the boy], Haru and Makoto.
+0:03.4 Maruki stands at the microphone alone.

@@ -1,0 +1,8 @@
+# E332_001 - the school courtyard and rooftop garden: Haru Okumura and her bags of soil; Makoto confronts her, and she turns them down
+# (in-engine, ~38 s of its own time; ~41 lines with choices; September 16). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+^Would you happen to be interested in gardening => Haru turns, startled, and sees him.
+0:00.5 In the school courtyard, Haru, in a red tracksuit, strains to push a cart stacked with heavy sacks of soil; [{player}|the boy] stands nearby.
+^Boys sure are strong => On the rooftop garden among the planters, the cart of soil stands unloaded beside [{player}|the boy] and Haru.
+@Haru Okumura, correct => Makoto has come up and stands beside [{player}|the boy].
+0:33.5 Makoto turns and walks away, [{player}|the boy] after her; by the flower beds they stop, alone.

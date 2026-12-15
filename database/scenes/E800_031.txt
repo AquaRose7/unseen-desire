@@ -1,0 +1,6 @@
+# E800_031 - Ogikubo's ramen shop with Haru, the first visit: she admires the line as marketing, finishes her whole bowl and
+# finds eating out fun (in-engine, ~9 s of its own time; 14 lines and a choice; a Confidant hangout spot, CORP003). Recorded
+# 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said
+# BEFORE that line.
+^What a line => A narrow street before a ramen shop, a red sign in Chinese characters over its curtained door: Haru and [{player}|the boy] stand at the end of a line of customers.
+^I ate the whole bowl => Inside, at the long red counter, Haru and [{player}|the boy] sit side by side, bowls before them, other customers eating down the row.

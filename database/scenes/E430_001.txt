@@ -1,0 +1,9 @@
+# E430_001 - back outside the Diet Building's fence: Ryuji is missing, the Treasure is a legislator's pin; then Ryuji strolls up
+# (in-engine, ~44 s of its own time; 29 lines; the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Under a pale sky by the Diet Building's tall iron fence, the friends stand in their school clothes, shaken; Ryuji is not among them.
+0:09.5 The friends stand silent by the fence; Futaba turns away.
+0:20.3 Ryuji walks up along the fence, a hand on his neck, and leans on a post.
+^What'd I do => Ann kicks Ryuji in the shin.
+@you guys are joking... right => A fade; the friends stand in a row by the fence, Ryuji slumped on the ground at its right end.
+0:39.0 The friends walk off along the fence before the Diet building; Ryuji stays slumped at the fence.

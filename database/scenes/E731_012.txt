@@ -1,0 +1,5 @@
+# E731_012 - Kawakami's class: "My country, right or wrong" — Ann is asked, he helps her (in-engine, 6.8 s of its own time; 17
+# lines with an answer; April 25 — the other students' order of this class: E731_002). Recorded 2026-10-20 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I was reading the essays you turned in => Kawakami, in a pink dress, walks between the rows of desks, talking to the class.
+0:03.6 From above: Ann, flustered at her desk; [{player}|the boy] leans forward behind her and whispers.

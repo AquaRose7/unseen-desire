@@ -1,0 +1,5 @@
+# E320_201 - the hotel lobby, the last day: Ryuji drags Mishima off to Waikiki; a message on the boy's phone (in-engine, ~15 s of
+# its own time; 27 lines with a choice; September 10). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.8 The busy hotel lobby: Mishima, [{player}|the boy] and Ryuji, in his red T-shirt, stand together by the flowers.
+@Man... => Ryuji and Mishima head off across the lobby, leaving [{player}|the boy] alone.

@@ -1,0 +1,11 @@
+# E704_013 - Mementos after the Shadow: Fox draws on a blank card the Shadow dropped and it becomes a real skill card; their
+# deal is struck, then the interrogation room, Sae asking about the copied cards (in-engine, ~33 s of its own time; 47 lines and
+# choices; CORP004, the Emperor Confidant's start, after E704_012). Recorded 2026-10-23 night (frida\scene_capture.py). The
+# Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the
+# scene's own clock.
+^It seems I've become too passionate => The dark tracks of Mementos: the Shadow is gone; Fox, in his white fox mask, and Joker stand on the rails.
+^...May I? => Joker hands him the blank card.
+^What do you think? Not bad => Fox holds up the card he has drawn on; it glows in his hand.
+0:15.5 The tunnel fades out around Fox.
+0:17.7 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^Multiple cards were discovered => Sae, in a black suit, sits across the table from him.

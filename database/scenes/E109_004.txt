@@ -1,0 +1,3 @@
+# E109_004 - Leblanc on a rainy morning: a customer and the news (in-engine, 221 frames = 7.4 s of its own time; 16 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The game calls him "Man in a Suit".
+0:00.7 In Café Leblanc, a man in a dark suit sits at the counter with a coffee while Sojiro stands behind it; the TV murmurs in the corner.

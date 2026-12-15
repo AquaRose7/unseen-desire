@@ -1,0 +1,7 @@
+# E521_017 - juvenile hall, the visiting room: Sae brings news of Shido's prosecution and his release (in-engine, ~21 s of its own
+# time; 48 lines and choices; February 13, a calendar "if": bits 164 and 165, the third semester's ending; E471_001 is the other
+# version). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@Long time no see => Sae sits down at the counter across the glass.
+@Going forward, I want to enact justice => Sae rises from her chair.
+@See you later => Sae turns and walks out.
+0:00.6 A bare visiting room: [{player}|the boy], in a dark shirt, sits on a folding chair at the counter; behind the glass partition with its round speaking grille, Sae, in a long tan coat, walks in.

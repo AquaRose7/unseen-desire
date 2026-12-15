@@ -1,0 +1,6 @@
+# E830_091 - Nakano Broadway with Futaba, the first visit: figures everywhere, there must be super rares - an expedition! They find
+# none... until she spots one they don't make anymore, right under their noses, and runs off to buy it (in-engine, ~11 s of its
+# own time; 14 lines and two choices; a Confidant hangout spot, CORP009). Recorded 2026-10-24 (frida\scene_capture.py). Clothes
+# change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Ahh, time well spent => Before the store front.
+0:00.6 Nakano Broadway, a corridor of shops. Futaba and [{player}|the boy] stand before a store front crammed with glass cases of figures, shirts on racks and a big red robot statue.

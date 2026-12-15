@@ -1,0 +1,215 @@
+# The game's BATTLE tutorials (kind 0 of CALL_TUTORIAL; F9: `tutorial 0 N`) — offline from INIT\TTRTABLE.BIN and
+# TUTORIAL\SCRIPTTUTORIAL_BATTLE_nnn.BF (2026-10-21). sort = the row in the camp's System > Tutorial > Battle list
+# ('-' = never listed); a page's {glyph N} = the button glyph [f 1 10 N] (Native\ButtonGlyphs.ActionOf → the player's
+# keys). Battle scripts open 39 (0290), 32 (0341), 36 (0342), 35 (0344), 31, 51; the field / Mementos open 10, 32, 36, 42.
+
+ 0  Blank  (sort -, seen flag 0x0, 1 pages)
+ 1  Battle Commands  (sort -, seen flag 0x300000D0, 2 pages)
+    1. Basic Battle Commands {glyph 41}: Select a target {glyph 23}: Melee attack
+    2. {glyph 26}: Use a Persona's skill {glyph 32}: Use an item {glyph 39}: Guard
+ 2  Weaknesses and 1 More  (sort 13, seen flag 0x300000D1, 3 pages)
+    1. Skills have varying affinities, and each enemy is weak to certain affinities. If you attack an enemy's weakness, you will deal more damage and knock them down.
+    2. You will be able to take another action after knocking an enemy down. This is called a 1 More.
+    3. If you then topple another enemy, you will gain another 1 More. This will continue as long as you continue to attack enemy weaknesses.
+ 3  Gun Attacks  (sort 34, seen flag 0x300000D2, 2 pages)
+    1. Gun attacks are considered a "Gun Skill." Press {glyph 40} to ready your gun, then {glyph 21} to attack.
+    2. You can continue shooting until you run out of ammunition. You can also change targets between shots with {glyph 41}.
+ 4  Gun Properties and Ammo Restoration  (sort 15, seen flag 0x300000D3, 2 pages)
+    1. Guns have a higher attack power than melee weapons, but they have a limited amount of ammunition.
+    2. However, your ammunition will be restored after the battle, so feel free to use it all up.
+ 5  Hold Up  (sort -, seen flag 0x300000D4, 2 pages)
+    1. Once you have knocked every enemy down, you will gain complete control of the battle and a Hold Up will occur.
+    2. If you press {glyph 27} during a Hold Up, your whole team will perform an All-Out Attack.
+ 6  Shadow Negotiation  (sort 17, seen flag 0x300000D5, 3 pages)
+    1. During a Hold Up, you can negotiate with any enemy Shadow. A successful negotiation may even earn you a new Persona.
+    2. If your enemy is a Persona that you already have, a mask will appear beside its name. If you ask it, "Lend me your power," it will grant EXP to your own Persona, even if it's not currently equipped.
+    3. Decide whether to defeat your foes quickly with All-Out Attacks and earn experience, or negotiate with them to obtain a Persona or other reward.
+ 7  Changing Personas  (sort 33, seen flag 0x300000D6, 4 pages)
+    1. 's potential allows him to hold multiple Personas. As such, you can freely change which Persona you have summoned.
+    2. When you change Personas, your stats, attribute affinities, and available skills will change to match the Persona you select.
+    3. While in the Persona menu, press {glyph 47} or {glyph 48} to change Personas. Outside battle, press {glyph 25}, then select Persona to change.
+    4. You may normally change Personas whenever you'd like, but during battle you can only change Personas once per turn.
+ 8  Rush  (sort 35, seen flag 0x300000D7, 2 pages)
+    1. If you press {glyph 60} during battle, your party will continually perform melee attacks. This is called Rush mode.
+    2. Battle proceeds faster during Rush and you will not need to input actions. Rush can be canceled by pressing {glyph 70}.
+ 9  Skill Selection Assistance  (sort 36, seen flag 0x300000D8, 2 pages)
+    1. If you are able to attack an enemy's weakness, you can press {glyph 52} during battle to automatically move the cursor to that option.
+    2. This should save you some time if you already know that enemy's weakness.
+10  All-Out Attacks  (sort 16, seen flag 0x300000D9, 2 pages)
+    1. You can initiate an All-Out Attack from a Hold Up by pressing {glyph 27}.
+    2. All-Out Attacks are ultimate attacks which deal heavy damage to all foes. However, you cannot use one if cannot act or if only he can act.
+11  Surrounded by Enemies  (sort 18, seen flag 0x300000DA, 2 pages)
+    1. If an enemy takes your party by surprise, you may find yourself at a disadvantage at the start of battle.
+    2. In this situation, not only will the enemy gain a preemptive attack, but you will also be unable to escape the battle.
+12  Bullet Hail  (sort -, seen flag 0x300000DB, 2 pages)
+    1. Gun attacks can't perform critical hits, however, they will weaken the enemy's defense. This makes critical hits more likely with other attacks.
+    2. The higher your attack power, the more likely you will crack your foe's defense. Following a critical hit, the enemy's defense will return to normal.
+13  Baton Pass  (sort -, seen flag 0x300000DC, 3 pages)
+    1. You can now perform a Baton Pass by pressing {glyph 55} after triggering a 1 More.
+    2. This allows you to give the action you obtained from the 1 More to a teammate, whose strength will be greatly increased.
+    3. A Baton Pass can be performed with anyone who is able to act, so use it wisely.
+14  Guarding  (sort 37, seen flag 0x300000DD, 2 pages)
+    1. When you Guard, you not only reduce damage received, but you will also be protected temporarily from being knocked down and from ailments.
+    2. If you think the enemy will perform a powerful attack or target your weaknesses, it would be wise to employ Guard to protect yourself.
+    3. After selecting Guard, you will continue guarding until the beginning of your next turn.
+15  Using Skills  (sort -, seen flag 0x300000DE, 2 pages)
+    1. You can use skills by pressing {glyph 26} during your turn.
+    2. After selecting which skill you wish to use, you will be able to choose what enemy to target.
+    3. Using a skill will consume a set amount of HP or SP.
+16  Melee Attacks  (sort -, seen flag 0x300000DF, 2 pages)
+    1. During your turn, select a target and press {glyph 23} to perform a melee attack with your currently equipped melee weapon.
+    2. Melee attacks are not particularly strong, but they do not consume any HP or SP upon use.
+    3. 
+17  Party Tactics  (sort 31, seen flag 0x300000E0, 4 pages)
+    1. You can change your party member's actions during battle by assigning tactics to them.
+    2. You can either set a particular course of action for them to take, or choose to control them directly.
+    3. You can assign tactics by going to Stats in the {glyph 25} menu.
+    4. You can also change tactics by pressing {glyph 50} on 's turn, then select Tactics under the Order menu.
+18  Mid-Battle Party Change  (sort 25, seen flag 0x300000E1, 3 pages)
+    1. Hifumi Togo's Confidant Ability Koma Sabaki allows you to switch out party members mid-battle.
+    2. On 's turn, you can select who to switch in by pressing {glyph 50} and selecting Party from the Order menu.
+    3. Switching out party members will count as 's action for that particular turn. Also, you cannot switch out an afflicted teammate.
+19  Skill Cards  (sort 12, seen flag 0x300000E2, 2 pages)
+    1. A skill card is a special type of item used to teach one of your Personas a particular skill.
+    2. These cards can only be used on Personas currently has in his stock. The card will be consumed upon use, so employ them wisely.
+20  Shadow Personalities  (sort 5, seen flag 0x300000E3, 4 pages)
+    1. Enemy Shadows have personalities that determine the kinds of answers they like to hear. Consideration of these personalities is vital to negotiation success.
+    2. Upbeat Shadows like jokey answers, but dislike serious or vague ones. Timid Shadows like kind answers, but dislike vague or jokey ones.
+    3. Irritable Shadows like serious answers, but dislike vague or kind ones. Gloomy Shadows like vague answers, but dislike serious or jokey ones.
+    4. You can check a Shadow's personality when selecting it on the Hold Up screen or by checking the Analysis screen.
+21  Variations of Technicals  (sort 3, seen flag 0x300000E4, 2 pages)
+    1. Technicals will occur during these combinations: - Burn → Wind, Nuclear - Freeze → Physical, Gun, Nuclear - Shock → Physical, Gun, Nuclear
+    2. - Dizzy, Sleep → Any type of damage - Confuse, Fear, Rage, Despair, Brainwash, Forget → Psychokinesis
+22  Ailments  (sort 1, seen flag 0x300000E5, 6 pages)
+    1. Ailments are abnormal negative statuses, usually bearing drawbacks for a period of affliction. The ailments are as follows:
+    2. Burn: Receive damage after acting. Freeze: Cannot act. Shock: Cannot act, and may electrocute others around you.
+    3. Dizzy: Accuracy greatly reduced. Forget: Cannot use skills. Sleep: Cannot act, but HP and SP will slowly recover over time.
+    4. Confuse: Take actions that will be disadvantageous to your party. Fear: High chance of ignoring commands. May flee from battle.
+    5. Despair: Cannot act and SP decreases over time. Eventually leads to death. Rage: Increases attack, but lowers defense. Can only use melee attacks.
+    6. Brainwash: Attack allies and buff or heal enemies. Hunger: Greatly lowers the power of all attacks.
+23  Treasure Skimmer  (sort 28, seen flag 0x300000E6, 1 pages)
+    1. If you ask for an item during a Hold Up from an enemy that has been targeted by Treasure Skimmer, you'll get their rare item without fail.
+24  Begging for Life  (sort 20, seen flag 0x300000E7, 2 pages)
+    1. When an enemy is in a dire situation, it may try to bargain for its life, enabling you to negotiate with it and possibly gain a Persona.
+    2. A Shadow's personality determines how likely it is to beg. Timid Shadows are more likely to beg, while Irritable Shadows won't beg very often.
+25  Hostage Situation  (sort 21, seen flag 0x300000E8, 1 pages)
+    1. A knocked down party member may be taken as a hostage. Whether or not you can rescue them depends on your negotiation abilities, so choose your words wisely.
+26  Preventing Enemy Escape  (sort 40, seen flag 0x300000E9, 2 pages)
+    1. When a panicked enemy attempts to run, you can request assistance from the Thieves Guild to prevent their escape.
+    2. However, you can only request help a certain number of times during any given Metaverse infiltration. These will replenish when the date changes.
+27  Rescuing Hostages  (sort 22, seen flag 0x300000EA, 2 pages)
+    1. When an ally has been taken hostage, you can request help from the Thieves Guild to rescue them without fail.
+    2. However, you can only request help a certain number of times during any given Metaverse infiltration. These will replenish when the date changes.
+28  The Thieves Guild  (sort 39, seen flag 0x300000EB, 3 pages)
+    1. You can receive aid from allies via the Thieves Guild. This is available when infiltrating the Metaverse while connected online.
+    2. You can only request help a limited number of times, as the Thieves Guild will be able to help you out of a variety of desperate situations.
+    3. There are no downsides to receiving aid, so be sure to use it proactively if you find yourself in trouble.
+29  Heat Wave  (sort 29, seen flag 0x300000EC, 2 pages)
+    1. On days marked by a heat wave, the Shadows in Mementos will occasionally have Burn at the start of battle.
+    2. Furthermore, some special negotiation options are only available during a heat wave.
+30  Flu Season  (sort 30, seen flag 0x300000ED, 2 pages)
+    1. On days marked by flu season, the Shadows in Mementos will occasionally be in Despair at the start of the battle.
+    2. Furthermore, some special negotiation options are only available during a flu season.
+31  Special Orders  (sort 32, seen flag 0x300000EE, 3 pages)
+    1. In certain battles, you will be able to carry out special orders. If these strategies succeed, the flow of battle will turn greatly in your favor.
+    2. Be sure to choose the party member you feel has the best chance of success.
+    3. However, keep in mind that this party member will act separately, meaning you will have to fight with one fewer party member for a period of time.
+32  Disaster Shadows  (sort 6, seen flag 0x30000120, 5 pages)
+    1. There are Shadows in the Metaverse called Disaster Shadows.
+    2. Disaster Shadows will not act. However, when attacked, they will counter and possibly perform an additional attack.
+    3. Disaster Shadows are tough. However, when defeated, they will drop an item and then explode, damaging the surrounding Shadows.
+    4. The more damage they take when defeated, the more damage they inflict to surrounding Shadows. Time your attacks well!
+    5. However, if a Disaster Shadow is defeated by a reflected attack or by Despair, it will not explode and it will not drop any items.
+33  Special Orders  (sort -, seen flag 0x30000121, 3 pages)
+    1. In certain battles, you will be able to carry out special orders. If these strategies succeed, the flow of battle will turn greatly in your favor.
+    2. Be sure to choose the party member you believe has the best chance of success.
+    3. However, keep in mind that this party member will act separately, meaning you will have to fight with one fewer party member for a period of time.
+34  Accessories with Skills  (sort 11, seen flag 0x30000122, 2 pages)
+    1. Certain accessories come attached with a skill. When a party member equips such an accessory, they will be able to use that skill.
+    2. To view the details of an accessory, go to Equip in the {glyph 25} menu and press {glyph 56}.
+35  Baton Pass  (sort 7, seen flag 0x30000124, 4 pages)
+    1. You can now pass the 1 More you obtained to another party member.
+    2. The recipient of the Baton Pass will have their attack power and healing ability increase. If they pass it on again, that party member's stats will also increase.
+    3. If you successfully pass the baton to all 4 people in your party, the 4th party member will be able to use a skill without using any HP or MP.
+    4. Pass the baton to another party member by pressing {glyph 55}.
+36  Timing of Showtime and Combinations  (sort 9, seen flag 0x30000125, 3 pages)
+    1. Showtime is most likely to occur when you Baton Pass to , or to another member in a pinch. It can also happen when an enemy is near defeat.
+    2. At first, Showtime will only activate for Ann and Morgana. However, you will obtain more combinations as the story progresses.
+    3. Showtime may become available even if the other party member is in reserve. You can view the various combinations under Stats in the {glyph 25} menu.
+37  Traits  (sort 10, seen flag 0x30000126, 3 pages)
+    1. Every Persona has a specific Trait, each of which has a different effect. Some may decrease the cost of a skill, or increase the power of a specific attribute.
+    2. There are various benefits associated with using a Persona's Trait in battle. Be sure to take into account which actions will best utilize the Trait.
+    3. You can view the details of a Persona's Trait in the Persona's status screen by pressing {glyph 33}.
+38  Strengthening a Trait  (sort -, seen flag 0x30000127, 2 pages)
+    1. When fusing Personas together, you will be able to strengthen the base Persona's Trait.
+    2. You can strengthen a Persona's Trait a maximum of 5 times. Fuse Personas together to create a powerful Persona.
+39  Technical Attacks  (sort 2, seen flag 0x30000128, 4 pages)
+    1. Performing a specific attack on an enemy with a status ailment will make it a Technical Attack. This increases the damage dealt and may knock the enemy down.
+    2. Various conditions are required to perform a Technical Attack. Those conditions will be displayed in the skill list or on your cursor.
+    3. However, if the enemy's affinities are unknown, the conditions will not be shown.
+    4. More information will be listed in Variations of Technicals.
+40  Sleuthing Instinct  (sort 27, seen flag 0x30000129, 2 pages)
+    1. Whenever Sleuthing Instinct kicks in at the start of a battle, you will deduce information about an enemy's affinity.
+    2. It may even reveal the enemy's weaknesses to you— check the Analysis screen post-sleuthing for more tactical information.
+41  How to Use Showtime  (sort 26, seen flag 0x3000012A, 3 pages)
+    1. Showtime, an attack where two team members work together, has been unlocked.
+    2. Showtime activates at the start of a party member's turn. It is a powerful attack that can only be used at this time, and will not consume HP or SP.
+    3. You can use Showtime by pressing {glyph 64} when the Showtime icon appears.
+42  Baton Pass Rank  (sort 8, seen flag 0x3000012C, 5 pages)
+    1. The higher your Baton Pass rank, the more powerful the effects will be when performing a Baton Pass.
+    2. Rank 1 Increase damage dealt.
+    3. Rank 2 Increase damage dealt. Heal HP after a Baton Pass.
+    4. Rank 3 Increase damage dealt. Heal even more HP after a Baton Pass. Recover SP after a Baton Pass.
+    5. You can verify a party member's Baton Pass Rank on the Stats screen.
+43  Shadow Calculus  (sort 23, seen flag 0x3000012D, 2 pages)
+    1. You can now use Shadow Calculus.
+    2. You can see which skills the Shadow possesses, as well as its item drop, in the Analyze screen.
+44  Shadow Factorization  (sort 24, seen flag 0x3000012E, 3 pages)
+    1. You can now use Shadow Factorization.
+    2. When you highlight a target in battle, you will be able to see which attacks are Nulled, Repelled, and Drained.
+    3. However, if the enemy's attribute affinities are displayed as "?", the status of the attack will not be shown.
+45  Challenge Battle  (sort 41, seen flag 0x3000012F, 4 pages)
+    1. You can access a Challenge Battle by speaking to the Wardens in the Velvet Room.
+    2. In a Challenge Battle, you fight foes with your current party and aim for a high score by dealing as much damage as possible.
+    3. You will receive a reward from the Wardens based on your score.
+    4. After the battle, your HP and SP will be restored to their previous levels. However, items consumed won't be returned. If you're defeated, the game won't end.
+    5. Dummy
+46  How to Fight in Challenge Battles  (sort 42, seen flag 0x300001DA, 3 pages)
+    1. In a Challenge Battle, you will have to focus on defeating your enemies, as well as how much damage you deal to them.
+    2. To deal massive damage, increase your party's attack power and lower the enemies' defenses. You can also knock the enemy down and try for a Technical Attack.
+    3. You can achieve a high score by earning bonus points, monitoring the order of battle, and knowing which party member should receive a Baton Pass.
+47  Battling Savage Enemies  (sort 19, seen flag 0x300001DB, 3 pages)
+    1. Savage Enemies have red auras as they roam around Palaces. These enemies tend to be at a higher level than the Shadows around them.
+    2. In order to negotiate with a Savage Enemy, you will need to inflict damage until it changes its fighting stance. At this point, you can initiate a Hold Up.
+    3. If you are unable to defeat a Savage Enemy, you can always run away. Press {glyph 50} then choose Escape in the Order menu.
+48  Technical Rank  (sort -, seen flag 0x30000140, 3 pages)
+    1. ダミー
+    2. ダミー
+    3. ダミー
+49  Types of Equipment  (sort 38, seen flag 0x30000141, 4 pages)
+    1. You can purchase model guns (ranged weapons), melee weapons, protectors, and accessories at the Airsoft Shop.
+    2. Melee weapons will increase the power of your normal attacks, which may be useful for those who want to defeat enemies without using skills.
+    3. Ranged weapons increase the power of your gun attacks. These deal more damage than melee weapons, so they may be more useful against tough enemies.
+    4. Protectors decrease the damage you take—vital to lasting longer in battle. Accessories have a variety of effects, such as providing skills and protection against status ailments.
+50  Challenge Battle Rewards and Bonuses  (sort 43, seen flag 0x30000142, 3 pages)
+    1. There are 3 different types of rewards you can receive in a Challenge Battle, depending on your final score. You can only obtain each type once.
+    2. You cannot do a Hold Up or an All-Out Attack during a Challenge Battle. However, if you fulfill certain requirements, you will receive bonus points.
+    3. On the Rewards screen, use {glyph 3} to view the bonus requirements and opponents. Aim for a high score by utilizing your party members accordingly.
+51  Challenge Battle Screen  (sort 44, seen flag 0x30000143, 3 pages)
+    1. During a Challenge Battle, you can view your current score, the score needed to obtain a reward, and the score bonus requirements.
+    2. Even if you lose a Challenge Battle, the game won't end. If you feel that you can't win, press {glyph 50} and select Escape in the Order menu.
+    3. Challenge Battle scores are based on damage dealt. Aim for a high score by dealing massive damage.
+52  Additional Technical Types  (sort 4, seen flag 0x30000144, 2 pages)
+    1. New Technical Attack combinations added. In addition to Psychokinesis, you can now use: - Confuse → Gun, Wind - Fear → Ice
+    2. - Forget → Electricity - Rage → Fire - Despair → Curse - Brainwash → Bless
+    3. Dummy
+53  Attribute Affinities  (sort 14, seen flag 0x30000145, 4 pages)
+    1. Every Persona and Shadow has its own attribute affinities.
+    2. ?: Unknown since you have not attacked it. Weak: Incurs high amounts of damage and can be knocked down.
+    3. Strong: Will not incur much damage. Null: Will not incur damage. Repel: Reflects damage. Drain: Absorbs damage.
+    4. You can change attribute affinities with buffs and passive skills.
+54  Challenge Battle High Scores  (sort 45, seen flag 0x300001D9, 2 pages)
+    1. Challenge Battle scores are based on the amount of damage dealt. Therefore, dealing massive damage will help you obtain a high score.
+    2. Use abilities such as Support Skills, Baton Pass, and Technical in order to obtain a high score. Bonus effects will give you an even higher score.
+    3. Dummy
+    4. Dummy

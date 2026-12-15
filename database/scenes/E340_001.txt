@@ -1,0 +1,8 @@
+# E340_001 - Okumura's Palace: Shadow Okumura and the fiancé's cognition; he trades his daughter away (in-engine, ~25 s of its own
+# time; ~52 lines with a choice; September, in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.3 A gray steel deck in the space station: the Phantom Thieves stand together in their thief outfits, Haru in her feathered hat among them, Morgana at their feet.
+^What are you doing here => A figure strides onto the deck: Shadow Okumura, in a black space suit trimmed with gold and a long red-lined cape, his blue face behind a round glass helmet, his eyes glowing yellow.
+^That bastard => Beside him appears the fiancé in his white suit.
+^Mr. Okumura, we don't need a girl => Shadow Okumura and the fiancé stand side by side, facing the team across the deck.
+^I... => Haru sinks to her knees.

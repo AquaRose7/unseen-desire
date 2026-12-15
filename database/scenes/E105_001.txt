@@ -1,0 +1,8 @@
+# E105_001 - arriving at Café Leblanc and the attic (prologue's April, in-engine, 1,263 frames = 42 s of its own time; 45
+# lines). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py; times = the scene's clock, still while a
+# line waits). NAMES as the game shows them: the owner is "Manager" until he says "I'm Sojiro Sakura" (0:23.3), then "Sojiro".
+0:01 A dim old café of dark wood: an elderly couple in a booth, and behind the counter a man in a pink shirt and a dark pinstriped apron, with his newspaper.
+^shellfish used in pearl farming => The man behind the counter is in his fifties: black hair slicked back into a short ponytail, a goatee, thin glasses, a pink shirt under a dark apron.
+0:14.5 The elderly couple shuffles out past [{player}|the boy], who waits by the counter with his bag.
+0:24.9 Sojiro leads him up the stairs into a dusty attic crammed with junk: boxes, an old bike, a bare bed, piles of books.
+0:40.5 Sojiro heads for the stairs, leaving him alone in the attic.

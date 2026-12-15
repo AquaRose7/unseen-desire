@@ -1,0 +1,4 @@
+# E753_090 - February 15 on the third-semester path: Futaba's giri-choco, out of Sojiro's sight - for her friend and squadmate; payback: a year's supply of instant noodles, just kidding; he's her key item (in-engine, ~9 s of its own time; 10 lines and a choice; the calendar's
+# February 15 when Futaba's Confidant is at rank 10; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the
+# scene's own clock (first lines hold the player's name or are too short to anchor).
+0:00.5 The back street outside Leblanc's door at night, the lamp above it lit: [{player}|the boy], in his apron, stands at the door as Futaba walks up in a black knit beanie and a green hoodie, her headphones round her neck.

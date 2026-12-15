@@ -1,0 +1,26 @@
+# MOV251 - Maruki's Persona changes: the skull-faced giant becomes a giant in gold (80 s; in-engine, pre-rendered, no lines).
+# No script plays it: most likely the Thieves Den theater's copy of the in-engine cutscene of the battle with Maruki (its list:
+# "To satisfy his own concept of happiness, Maruki evolves his own Persona."). His Personas are not named here (the battle
+# names them). Written 2026-10-22 night from the movie's own frames (tools\movie_sheets.py --shots). Cue times: the movie's
+# frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (no spoken lines).
+0:00 On a rooftop before walls of glowing windows, Maruki, in a white cloak and gold mask, holds a flaming golden scepter.
+0:02.9 Close on his stern face behind the mask.
+0:05 He raises the scepter; beams of golden light pour down.
+0:07.2 A burning golden figure rises out of the light behind him.
+0:09 Panther braces herself on the glowing floor.
+0:10.9 The golden shape folds into a blade of light and shoots upward.
+0:15 A flash; a huge hand of blue circuitry reaches out of the light.
+0:19 A dome of tangled blue wiring, a single eye ringed in light at its center.
+0:23 Joker, crouched, puts a hand to his mask, a faint smile on his lips.
+0:25.3 From behind Joker: a colossal skull-faced giant looms over him, veins of blue light across its body.
+0:30.2 Close on the giant's face: hollow eyes and teeth of glowing blue.
+0:35.7 Golden light pours down onto twisted steel; the thieves stand scattered across the floor below.
+0:46 A smooth golden helmet closes over the skull face.
+0:48.1 In blinding light, a giant in gleaming gold armor stands before the thieves, Mona small among them.
+0:54.8 Fox, behind his fox mask, looks up.
+0:58 Maruki, his white cloak swirling, now holds a scepter crowned with a silver star.
+1:04 He sweeps his white cloak about him, the star-topped scepter in one hand.
+1:13.7 He steps forward, frowning.
+1:16.2 Close on Maruki under his tall gold helmet.
+1:18.2 Behind him the golden giant spreads its arms in a burst of light.

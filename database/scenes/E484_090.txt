@@ -1,0 +1,19 @@
+# E484_090 - a white, warped station in Mementos: Kasumi stands before a girl in a leotard who says "It's my fault..."; black ooze
+# and a Shadow attack, Kasumi is thrown down; Joker and Morgana rush in, a monstrous winged Shadow condemns her for spurning "our
+# lord's mercy"; voices call her not good enough - and she rises: no one speaks ill of "our dream" (in-engine, ~73 s of its own
+# time; 28 lines; she is Kasumi here, the girl only "Girl in Leotard"). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment
+# => text" = said BEFORE that line.
+^Why... How are you here => A station plaza in Mementos, all white and cracked like glass: Kasumi, in her school uniform, faces a girl in a pale blue leotard with long brown hair and glasses.
+^Who's that? Is she a cognitive being => Joker and Morgana run across the white floor toward them.
+^Stop! Stop it => Kasumi raises a clenched fist.
+^Hurry! Yoshizawa's in trouble => Joker sprints toward her, Morgana at his side.
+^You dare to spurn our lord's mercy => A tall golden winged Shadow hovers over Kasumi as she crawls away.
+^Where are these voices => The white walls tilt and crack; voices echo around them.
+@That's...! => Kasumi lies on the floor; Joker and Morgana stand near her, the golden Shadow hovering behind them.
+^I've had enough of this => Kasumi pushes herself up from the floor, her fists clenched.
+0:11.0 Kasumi falls, tumbling across the white floor.
+0:14.4 Close on the girl in the leotard, long brown hair, glasses; pink and black ooze bursts up beside her into a tall black figure with a white swirl for a face.
+0:19.0 The girl crawls across the floor, reaching out; Kasumi kneels, clutching her head.
+0:25.0 Kasumi crouches, clutching her head, as black flakes stream from a tall dark figure beside her.
+0:44.0 From above: Kasumi lies on the white floor as black specks drift down around her.
+1:03.8 Kasumi lies on the floor, Morgana beside her; Joker stands to the right, the yellow figure hovering at the left.

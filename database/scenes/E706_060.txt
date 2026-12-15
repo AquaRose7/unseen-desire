@@ -1,0 +1,5 @@
+# E706_060 - the dim restaurant again: Ann tells how hard Shiho's rehab was and cries without knowing why; strength is fighting
+# through it (in-engine, ~25 s of its own time; 43 lines and choices; CORP006, Lovers rank 6). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So I talked to Shiho about what happened with Mika => The dim restaurant of dark wood beams and gold chains: Ann sits across a small table from [{player}|the boy].
+^I... I don't know why I'm crying => Ann lowers her head and wipes her eyes.

@@ -1,0 +1,7 @@
+# E751_030 - Christmas Eve on the third-semester path with Futaba, part 1 of 3 (then E751_033, E751_035): nervous on such a special
+# day, she plans roast chicken "as big as me"; then reminds her boyfriend he's forgetting something - holding hands, as long as
+# they take it slow (in-engine, ~11 s of its own time; 15 lines and two choices; December 24 evening with Futaba as his girlfriend;
+# RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Oh, there you are! Merry Christmas => Christmas Eve night in Shibuya: Futaba, in a green jacket and her headphones, meets [{player}|the boy], in a leather jacket, on the station square.
+^Okay, let's get down to business => The square fills with the Christmas Eve crowd around them.
+@there ya go => She takes his hand.

@@ -1,0 +1,11 @@
+# B0311 - the last battle with the god of control (encounter 785): event script 0x311. Written 2026-11-30 from its cutscenes played by a
+# test script in the real battle (battle_live\0311_<n>). The giant demon is not named: the battle's lines do not name it.
+# Played through live on 2026-11-30 (battle_live\0311_live): every line here spoken in place; the demon after "Impossible!" added from it.
+
+== BTL_0311_BTLSTART
+^Man, it's huge => A gigantic winged demon towers over the city: dark blue armor, vast black bat-like wings, a red sash across its chest pinned with a gold star, and a dark horned helmet framed by a great pale-gold crescent crest.
+@Is it a Persona => The giant demon looses a stream of glittering light at its enemy: a colossal silver figure whose body is one huge diamond shape, a golden sunburst crown above it and long, dark jointed arms holding a sword, a gun, a bell and a book.
+
+== BTL_0311_EVENT1
+^I see... If a god plays naughty => The giant demon stands unharmed in the dark, and glittering motes of light rise and fill the air around it.
+@Put an end to this => Joker stands in his black coat among drifting motes of light and raises a hand in a burst of light; the giant winged demon rises behind him.

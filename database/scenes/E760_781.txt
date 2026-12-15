@@ -1,0 +1,8 @@
+# E760_781 - the attic: Pro Golfer Sarutahiko on the old console, Morgana watching (in-engine, ~8.5 s of its own time; the
+# result is the mini-game's own text). Recorded 2026-12-03 (frida\scene_capture.py; it played through). Cue times: the scene's
+# own clock.
+0:00.6 The attic: [{player}|the boy] sits before the old TV, a game's yellow title on its screen.
+0:00.7 ?66 Morgana watches from the chair beside him.
+0:01.7 Closer: he holds the controller.
+0:04.6 Seen from behind, he sits before the TV, a white score screen on it.
+0:08.0 The picture fades to black.

@@ -1,0 +1,4 @@
+# E729_020 - the cinema with the twin wardens after a prison-escape film in 3D (in-engine, ~18 s of its own time; 46 lines and
+# choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line.
+^That was rather enjoyable, Inmate => The cinema's red hallway by the screen 4 door: the twin wardens, in their blue uniforms and caps, stand before [{player}|the boy] as moviegoers pass.

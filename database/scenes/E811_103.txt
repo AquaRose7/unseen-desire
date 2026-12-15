@@ -1,0 +1,6 @@
+# E811_103 - the Skytree's observation deck with Chihaya: from up here Tokyo is no prison but huge; she resolves to help the
+# members still trapped in their tiny world, and gives him a Skytree Lamp for always encouraging her (in-engine, ~7 s of its own
+# time; 16 lines and a choice; a Confidant hangout spot, CORP010). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change
+# with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Ooh, what a beautiful sight => The Skytree's observation deck: tall windows over all of Tokyo, the red Tokyo Tower among the buildings. Chihaya and [{player}|the boy] stand at the railing, other visitors beside them.
+^I had a great time today => They stand facing each other by the windows.

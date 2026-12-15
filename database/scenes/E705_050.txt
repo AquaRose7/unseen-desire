@@ -1,0 +1,6 @@
+# E705_050 - Leblanc at night: Futaba eats the curry again and runs home for an anime; over coffee Sojiro tells him the recipe
+# was Wakaba's, and why he kept it alive (in-engine, ~24 s of its own time; 55 lines and choices; CORP005, Hierophant rank 5).
+# Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Phew... I'm wicked full => Leblanc, empty but for them: Futaba, in her headphones, stands by the counter, an empty curry plate before her; Sojiro and [{player}|the boy], in aprons, stand behind it.
+@Making like a leaf => Futaba hurries out.
+@I'll pour you some coffee => [{player}|The boy] now sits at the counter with a cup of coffee, Sojiro behind it.

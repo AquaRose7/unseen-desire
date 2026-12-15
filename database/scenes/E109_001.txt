@@ -1,0 +1,5 @@
+# E109_001 - back in the attic: the diary, a phone call (in-engine, 563 frames = 18.8 s of its own time; 13 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+^Eighty people were involved => In the tidied attic, Sojiro, in his white hat, stands by the table with [{player}|the boy].
+@record your daily activities => He sets a notebook on the table, then his phone rings and he turns away to answer it.
+0:12.4 Sojiro heads downstairs, leaving [{player}|the boy] alone by the table.

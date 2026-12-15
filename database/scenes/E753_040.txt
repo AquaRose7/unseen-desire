@@ -1,0 +1,4 @@
+# E753_040 - February 15 on the third-semester path: Haru's giri-choco - she waited a day so as not to intrude on anyone special; coffee again sometime (in-engine, ~6 s of its own time; 9 lines and a choice; the calendar's
+# February 15 when Haru's Confidant is at rank 10; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). The opening is
+# timed (the scene's own clock): its first lines hold the player's name. Clothes are not described.
+0:00.5 Outside the school's entrance by the notice boards, students passing: [{player}|the boy] stops as Haru comes up to him.

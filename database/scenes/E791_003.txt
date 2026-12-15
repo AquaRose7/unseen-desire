@@ -1,0 +1,4 @@
+# E791_003 - the wardens open the Gallows (in-engine, 6.9 s of its own time; 6 voiced lines). Played by the Velvet Room's
+# field script (FINI_010_003) on a visit from August 1 on (date flag 10227; the scene sets the menu's flag 11896). Recorded
+# 2026-10-21 (frida\scene_capture.py, the scene player on April 21; the camera does not move after the opening).
+0:00.6 In the blue gloom of the Velvet Room, [{player}|the boy], in striped prison clothes, walks up to the bars of his cell and grips them; outside stand the two wardens.

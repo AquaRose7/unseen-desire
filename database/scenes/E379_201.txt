@@ -1,0 +1,5 @@
+# E379_201 - Sae's Palace, the casino's back stair: in their thief outfits, Crow's first look (in-engine, ~16 s of its own time; 26 lines
+# with a choice; October 29). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:01.1 On a landing by a tall green door, the team stands in their thief outfits; among them Crow, in a white princely suit with gold epaulets and a red, beaked mask.
+^That aside, the people in here => Below, the casino floor: palms, glowing slot machines and well-dressed guests milling about.

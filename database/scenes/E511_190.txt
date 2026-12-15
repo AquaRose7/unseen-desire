@@ -1,0 +1,3 @@
+# E511_190 - a cut early version of the parade in Maruki's Palace, where Dr. Maruki meets the thieves (Japanese text only). Never
+# shipped: its lines are untranslated Japanese (the English game translated every scene it shows) and no script calls it by
+# number. This file only marks it as checked (2026-10-24).

@@ -1,0 +1,8 @@
+# E722_032 - the school cafeteria: Kasumi made him a bento to find her confidence, every dish tasting of curry; she frets,
+# he eats it all, then they train in the gym (in-engine, ~37 s of its own time; 76 lines and choices; CORP022, Faith rank 3).
+# Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^I'm sorry I called you here so suddenly => The school cafeteria, red chairs at white tables, a few students around: Kasumi, her red hair tied with a big red bow, sits across a round table from [{player}|the boy], a wrapped bento box between them.
+@Well, anyway... => A fade; both bento boxes now stand open on the table, Kasumi's a big pink one.
+@Was it too light? Excuse me => Kasumi reaches over to his box with her chopsticks; a fade, and she sits back.
+^I'm so sorry! I did this all wrong => Kasumi jumps up from her chair.
+@...Well, thank you! Now, we should really eat => Kasumi sits back down.

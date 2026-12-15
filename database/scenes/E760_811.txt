@@ -1,0 +1,6 @@
+# E760_811 - the attic after a friend's visit (in-engine, ~4 s of its own time; its lines are the friend's goodbye, which
+# friend picked by the visit - none played in this recording). Recorded 2026-12-03 (frida\scene_capture.py). Cue times: the
+# scene's own clock.
+0:00.5 The attic: [{player}|the boy] sits at the workbench, Morgana across the room.
+0:02.0 Orange light in the windows: he gets up from the stool.
+0:03.4 The picture fades to black.

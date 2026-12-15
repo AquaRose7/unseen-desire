@@ -1,0 +1,5 @@
+# E791_001 - Shibuya's back alley, dyed blue: the twin wardens summon him to the Velvet Room (in-engine, ~13 s of its own time;
+# 2 lines; FHIT_001_003 CHK_CallOfVelvetRoom, the first call; E791_002 follows). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A back alley in Shibuya, washed in blue light: the twin wardens in their blue uniforms wait by the wall; [{player}|the boy] stops before them.
+@Please come this way => The twins lead him along the alley to a blue door glowing in the wall.

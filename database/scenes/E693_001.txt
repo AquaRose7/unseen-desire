@@ -1,0 +1,5 @@
+# E693_001 - the station ticket gates, the morning back at school: Ryuji fired up, Kasumi joins them (in-engine, ~9 s of its own time;
+# 17 lines with a choice; September 13, and the scheduler plays it again on December 21: no season's uniform). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^It's our first time at school in a while => By the ticket gates of the station near school, [{player}|the boy] walks up to Ryuji.
+^and... Sakamoto-senpai, correct => Kasumi, a red bow in her ponytail, walks up to them.

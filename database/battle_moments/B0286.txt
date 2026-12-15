@@ -1,0 +1,6 @@
+# B0286 - the stronger Shadows in Kamoshida's castle (encounter 646): event script 0x286. Its cutscene numbers are set at run time: played
+# from its cutscene folder (folder_list.py) in the real battle (battle_live\0286_<n>) and matched to their lines through the script
+# (scene_map.py: 100 at the start, 103 under Morgana's warning).
+
+== BTL_0286_BTLSTART
+^No way! It caught up to us => On a cobbled floor by a barred gate, three small pale figures in red jester caps and green ruffs dance toward the party.

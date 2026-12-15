@@ -1,0 +1,3 @@
+# E203_001 - the museum: waiting at the laser door (in-engine, 8 s of its own time; 10 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py). The choice is the game's.
+^They seriously gonna be able to pull this off => In the Palace, [{player}|the boy] and Ryuji wait in their thief outfits before the gold-studded door behind its fence of red lasers.

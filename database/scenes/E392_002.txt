@@ -1,0 +1,4 @@
+# E392_002 - the bad ending: Leblanc, Sojiro alone at the counter senses something (in-engine, ~6 s of its own time; 1 line). Plays when
+# the boy gave his friends up in the interrogation. Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Leblanc, empty: Sojiro stands at the counter in his apron, wiping it down by the bubbling coffee siphons; he stops and looks up.

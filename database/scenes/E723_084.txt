@@ -1,0 +1,6 @@
+# E723_084 - a candlelit restaurant after a get-together: Maruki's friend Shibusawa admits he set it up to find Maruki a
+# girlfriend; Maruki speaks of Rumi, his ex (in-engine, ~18 s of its own time; 43 lines and choices; CORP023, a Councillor rank
+# 8 variant). Its message file is JAPANESE even in the English data: probably cut content (E723_083 is the English buffet scene
+# with Shibusawa). Recorded 2026-10-23 night (frida\scene_capture.py); brief timed cues, no anchors. Cue times: the scene's own
+# clock.
+0:01.0 A candlelit restaurant of dark wood beams: Maruki sits at a table with [{player}|the boy] and his friend Shibusawa, a man with short dark hair.

@@ -1,0 +1,6 @@
+# E196_101 - the vending machines: Yusuke's answer; Makoto questions Mishima (in-engine, 18 s of its own time; 7 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+^I got a response from Kitagawa-kun => In the shelter by the vending machines, [{player}|the boy] sits on the bench; Ryuji and Ann stand nearby, Morgana on the round table.
+@It's that student council president => Down on the courtyard path, among fallen cherry petals, Makoto stands talking with Mishima.
+@Okay, see you later => Ann and Ryuji walk off.
+0:12.0 Back in the shelter by the vending machines, Ryuji and Ann stand by the bench.

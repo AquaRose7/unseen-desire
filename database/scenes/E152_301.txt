@@ -1,0 +1,6 @@
+# E152_301 - Leblanc at closing time: a regular and the news, Sojiro's hideaway (in-engine, 22 s of its own time; 23 lines).
+# Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The man is labelled "Haughty Regular"; the choices are
+# the game's.
+^Boss, did you hear => Evening in Leblanc: a brown-haired man in a jacket sits at a table with his coffee; Sojiro stands behind the counter as [{player}|the boy] comes in.
+@at least => The regular gets up and leaves.
+@Don't cause any trouble => Sojiro heads for the door.

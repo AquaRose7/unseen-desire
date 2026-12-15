@@ -1,0 +1,7 @@
+# E250_001 - Makoto is driven off in Kaneshiro's men's car; a taxi gives chase (in-engine, ~27 s of its own time; ~18 lines; June
+# 20). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^He says he'll meetcha. Get in => In the backstreet, the man in the dark jacket holds open the back door of a black car for Makoto.
+@He said get the fuck in => Makoto gets into the back seat; the men climb in after her.
+@We gotta go after them => Ann, Yusuke, Ryuji and [{player}|the boy] run out of the side street to the edge of a wide road.
+^Hurry up and get in => A dark taxi pulls up at the curb; they pile in.
+0:22.0 Ryuji waves at a passing taxi; it drives on.

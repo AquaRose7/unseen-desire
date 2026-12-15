@@ -1,0 +1,7 @@
+# E160_003 - the back alley: phantom thieves; Ann watching (in-engine, 9 s of its own time; 14 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). In the story it comes before E156_001 (inside, the princess). The choices are the
+# game's.
+^The moment we cross over => In the dim back alley by the air-conditioner units, [{player}|the boy] and Ryuji stand with Morgana at their feet.
+^Let's go => [{player}|The boy] takes out his phone.
+^They really are going to do something => Around the corner, Ann peeks out from behind the wall, watching them.
+@Huh...!? => The alley turns red around her.

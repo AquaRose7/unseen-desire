@@ -1,0 +1,9 @@
+# E511_330 - by the construction fence, the day they face Maruki: Akechi - so you came; the friends will be of no use (a choice);
+# they need all the manpower they can get; are you ready - they may have to fight Maruki (in-engine, ~6 s of its own time; 7
+# lines and a choice). Out of order it hung at Akechi's January portrait (RE_FINDINGS section 80); recorded 2026-12-04 in a game
+# jumped to January 24 (F9 "confidant 35 10|bit 3186|bit 164|date 1 24 3"). Cue times: the scene's own clock.
+# Akechi's coat: the scene plays on 1/9 (SCHEDULER_01 sdl01_09_PM_B_S3), a holiday - his holiday coat, rust-brown over a
+# green sweater (seen in E511_080_hol, 1/22); the 1/24 recording, a school day, shows his camel uniform coat instead.
+0:00.5 By the construction fence, Akechi, in a rust-brown coat over a dark green sweater, waits, looking at his phone.
+0:01.5 [{player}|The boy] walks up to him.
+0:05.0 A black wipe sweeps across the picture.

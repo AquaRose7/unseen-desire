@@ -1,0 +1,6 @@
+# F156_003 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Okumura's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D05_02_e341_024
+^there're a ton of 'em => Out of a doorway walk the station's employees: small blocky robots painted blue and yellow, one after another.

@@ -1,0 +1,9 @@
+# E749_006 - Christmas Eve on the old path (no third semester) with Kawakami: shocked by kids kissing in uniform; the busiest season survived; her present, a Pen Case, thanks for everything; happy to spend time with him when she thought he was dead, but this isn't normal - does her worry bother him? He knows he must turn himself in to keep her safe and can't tell her; she read it on his face (in-engine, ~46 s of its own time; 36 lines and five choices;
+# December 24 night after E467_002 and the phone invite E749_101; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py).
+# Out of order the models wore the recording save's season clothes: not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^Kawakami and I roamed the snowy Shibuya streets => Leblanc at night, closed: Kawakami and [{player}|the boy] stand just inside the door.
+^we made it through the busiest time of the year => Up in the attic, they sit side by side on the old sofa.
+@fabricate a crime and move to arrest you all => A gray flash of memory: Sae beside him in the Shibuya crowd earlier tonight.
+0:24.3 A white flash, and back in the attic.
+0:35.9 She gets up from the sofa.
+0:41.6 [{player}|The boy] gets up from the sofa.

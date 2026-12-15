@@ -1,0 +1,7 @@
+# E827_061 - the Shibuya Wilton Hotel's buffet with Ann, the first visit: "Operation: Eat a Bit of Everything" - after last time's
+# overeating she asks him to keep an eye on her; she is given a Choco Fountain for being the millionth customer and hands it to
+# him so she won't eat from it nonstop (in-engine, ~8 s of its own time; 16 lines and a choice; a Confidant hangout spot,
+# CORP006). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^This looks so amazing => The Shibuya Wilton Hotel's buffet: long tables of dishes, glasses of juice and a tiered chocolate fountain under warm lamps, diners browsing; Ann and [{player}|the boy] stand at the buffet.
+^They gave me this present for being the millionth customer => Ann and [{player}|the boy] sit at a table, plates before them.

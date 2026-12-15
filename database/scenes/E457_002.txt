@@ -1,0 +1,5 @@
+# E457_002 - on the way to the temple: the thieves cut through the Shadows; a winged guardian, the "Cleanser of Heaven", bars
+# the way; Morgana: beat this one too - more people will notice them; Haru: exactly what they want (in-engine, ~7 s of its own
+# time; 4 lines; a boss battle follows). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Among the red iron spires, the thieves charge and cut through the Shadows in bursts of red and pink.
+0:03.3 A blinding pillar of light falls before them, and a winged angel in gold and violet descends in it.

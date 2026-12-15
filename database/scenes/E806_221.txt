@@ -1,0 +1,5 @@
+# E806_221 - Meiji Shrine with Kasumi, the first visit: she likes the inspiring air of shrines and decides they should pray, but
+# forgets the steps after two bows and two claps (in-engine, ~6 s of its own time; 6 lines and a choice; a Confidant hangout
+# spot, CORP022). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^I really like the atmosphere of shrines => Meiji Shrine: a wooden shrine hall under a green copper roof, tall trees around it, visitors crossing the courtyard. Kasumi and [{player}|the boy] stand facing the hall.

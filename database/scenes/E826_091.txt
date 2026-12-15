@@ -1,0 +1,5 @@
+# E826_091 - the Ferris wheel in Odaiba with Futaba, the first visit: a kaiju over the ant-sized people; she's no longer afraid of
+# going out and would go anywhere with him; is she a good girlfriend? His stare sets her face on fire (in-engine, ~8 s of its own
+# time; 12 lines and a choice; a Confidant hangout spot, CORP009). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change
+# with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^The people look like ants => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Futaba sits beside [{player}|the boy].

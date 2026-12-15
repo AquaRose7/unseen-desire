@@ -1,0 +1,8 @@
+# E714_050 - the attic, Becky the maid: Kawakami tells him the truth, that she pays "apology" money to the guardians of
+# Takase, a student she stopped tutoring who died in a car crash; he stays involved anyway (in-engine, ~25 s of its own time;
+# 75 lines and choices; CORP014, Temperance rank 5). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Are you serious? => Leblanc's attic: Kawakami, in her maid outfit, stands by the old sofa, a hand on her hip; [{player}|the boy] sits on it.
+^...An "apology." => Kawakami sits down on the sofa beside him.
+^All righty, time to clean => Kawakami is up and about the attic with her duster, cleaning.
+@I'll work hard to earn my keep => After a fade, Kawakami stands by the sofa again.

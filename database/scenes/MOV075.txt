@@ -1,0 +1,9 @@
+# MOV075 - concert footage: Persona Super Live 2015, Night of the Phantom (236 s; real-world live footage of the series' songs). No script plays it: the Thieves
+# Den theater's extras. Timed cues as the shots change (the performers are not named). Written 2026-10-22 night from four of its
+# frames (tools\movie_sheets.py --range). Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, a frame every 5 s: one summing-up cue became timed cues; words on the screens no voice says are read.
+0:01 Concert footage, Persona Super Live 2015, Night of the Phantom. The dark arena is full of yellow glow sticks.
+0:20 A singer stands atop gold-lit stairs under the words "Opening Theme"; then the screen shows "Dance!"
+0:35 A singer with her hair done up in pointed ears, in a white shirt, black tie and striped arm warmers, sings with a smile. A man in a patterned white jacket trades lines with her.
+1:40 Dancers swirl across a spiral-patterned floor before neon stairs, as the song's words flash on the screens.
+3:45 Everyone poses under a glowing pattern of diamonds.

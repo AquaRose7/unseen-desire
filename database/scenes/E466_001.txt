@@ -1,0 +1,3 @@
+# E466_001 - the final Palace: the path to the temple is open - no more of the Holy Grail doing whatever it wants (in-engine, ~2 s
+# of its own time; 3 lines). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A glowing orange plaza of twisted spires and ruined buildings: the thieves stand ready.

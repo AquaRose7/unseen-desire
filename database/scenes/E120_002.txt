@@ -1,0 +1,5 @@
+# E120_002 - the interrogation room: the calling card (in-engine, 16 s of its own time; 14 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). Sae names Kamoshida herself (0:08.9).
+0:01.2 Back in the interrogation room, [{player}|the boy] slumps at the table, clutching his head.
+^continue the story => Sae lays a red card on the table, printed with a black top-hat logo.
+^the PE teacher Suguru Kamoshida => Beside it she sets a photo of a smiling man with curly black hair.

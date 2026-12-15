@@ -1,0 +1,7 @@
+# E184_001 - the Shibuya station passage: a target from the website, the keyword "Mementos" (in-engine, 19 s of its own time; 40
+# lines). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^What're you bringin' us here for => In a busy station passage in Shibuya, Ann leans on a pillar and Ryuji squats by the wall, Morgana on a ledge beside [{player}|the boy].
+^Now what => Ryuji holds up his phone: a red-and-black fan site about the Phantom Thieves.
+@Just as I thought! => The passage ripples with red and black, and the crowd is gone.
+^walking on air => The three stand in the emptied, dim passage; Ann and Ryuji wear their thief outfits now.
+@Wait up, cat => They run after Morgana down the passage.

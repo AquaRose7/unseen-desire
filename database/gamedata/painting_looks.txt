@@ -1,0 +1,8 @@
+# THE PAINTINGS ONE WALKS INTO (Madarame's gallery, 153_7): said once on stepping into each (the Place descriptions setting), and the pathfinder
+# names a painting after it (PaintingNames). Key = field:painting as tools\painting_names.py names them. Written from screenshots 3044 - 3050
+# (Haru leading, 2026-11-28; plans\2026-11-28-madarame-paintings.md).
+153_007:Desert	Inside the desert painting: pale sand dunes roll away under a grey-blue sky, and three camels walk across them, all in a heavy gold frame.
+153_007:Clouds	Inside the clouds painting: a snow-capped mountain rises over a sea of white clouds, and a red shrine gate stands in the clouds with a thick golden rope across it, hung with paper streamers and bells; a silver frame.
+153_007:Rock	Inside the rock painting: a tall pillar of rock overgrown with green trees, seen through a natural stone arch against a pale sky, with mist and boulders below, soft like an ink-wash landscape; a dark wavy frame.
+153_007:Ship	Inside the ship painting, which hangs tilted at an angle: a wooden boat with a tall pointed bow rides huge curling waves with clawed white foam, drawn in ink lines on pale paper like a woodblock print; a dark carved frame.
+153_007:Autumn	Inside the autumn painting: a traditional room with a tatami floor and wooden pillars, open onto a garden of red autumn maples, everything hazy orange and red; a copper frame.

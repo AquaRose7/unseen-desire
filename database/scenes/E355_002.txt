@@ -1,0 +1,5 @@
+# E355_002 - the SIU Director's office: on the phone, "she'll be next" (in-engine, ~9 s of its own time; 7 lines; October 13).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.2 In his wood-paneled office, the SIU Director sits at his broad desk, a phone to his ear.
+^Yes, I've already spoken => He has risen and walked to the tall window, looking down over the city.

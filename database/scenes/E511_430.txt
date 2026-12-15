@@ -1,0 +1,11 @@
+# E511_430 - Odaiba, the team together before Maruki's Palace: the Navigator is back, a Palace stands in their own reality; the
+# boy tells them what he knows - Maruki altered reality to make their dreams come true; then Akechi arrives (in-engine; 33 lines
+# and 2 choices). Out of order it hung at Akechi's January portrait (RE_FINDINGS section 80); recorded whole 2026-12-04 in a
+# game jumped to January 24 (E511_430_jan; F9 "confidant 35 10|bit 3186|bit 164|date 1 24 3"). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^I'm still just as shocked => Odaiba, by the construction fence: the whole team stands together, Morgana a cat again at their feet; [{player}|the boy] carries Sumire on his back.
+@This is all too much for me => Akechi walks up to them in his winter coat.
+0:20.6 Akechi walks away.
+0:24.5 [{player}|The boy] crouches, and Sumire climbs down from his back.
+0:26.4 She stands beside him in her red coat.
+0:31.3 A gray picture of a crowded train car.

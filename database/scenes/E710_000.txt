@@ -1,0 +1,5 @@
+# E710_000 - Shinjuku: a fortune teller, Chihaya, reads his fate and tries to sell him a stone (in-engine, ~23 s of its own time;
+# 41 lines and choices; CORP010, before the Fortune Confidant opens). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^This is your first time here, yes => In a back street of Shinjuku, a young woman with long reddish-blond hair and a black headband sits at a small table draped in purple. [{player}|The boy] sits on a folding chair across from her.
+@Bring forth this boy's fortune => She lays out her cards on the table.

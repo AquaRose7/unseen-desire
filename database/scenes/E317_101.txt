@@ -1,0 +1,4 @@
+# E317_101 - Leblanc, the night before the Hawaii trip: Morgana is acting strange (in-engine, ~20 s of its own time; 18 lines;
+# FSCR4300 SUB_NightInfo_CallField). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Leblanc at night: Sojiro stands behind the counter in his apron. Futaba sits on a stool at the counter, Morgana on the stool beside her; [{player}|the boy] washes up at the sink in the back.
+@don't let the cat up on the counter => Morgana hops down from his stool and pads off along the floor.

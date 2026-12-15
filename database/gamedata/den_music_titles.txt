@@ -1,0 +1,263 @@
+# The Thieves Den's MUSIC PLAYER: each track's name, by track id (= its sprite in EN\MYPALACE\SOUND\MUSIC_TITLE_001.SPD,
+# whose sprite i is track i). The names are artwork: read off the sprites (2026-10-22). Ids 83-86, 90, 91, 99 draw nothing.
+0	Wake Up, Get Up, Get Out There -opening movie version-
+1	Wake Up, Get Up, Get Out There
+2	Phantom
+3	Life Will Change
+4	Interrogation Room
+5	Tension
+6	Awakening
+7	Confession / Secret
+8	Life Will Change -instrumental version-
+9	Blood of Villain
+10	Regret
+11	Endless Days
+12	My Homie
+13	Wicked Plan
+14	Alright
+15	Alright -elp version-
+16	Sunset Bridge
+17	Days of Sisters
+18	Suspicion
+19	High Pressure
+20	New Beginning
+21	Break it Down
+22	Break it Down -elp version-
+23	Life Goes On
+24	Alleycat
+25	The Spirit
+26	What's Going On?
+27	Sweet
+28	Swear to My Bones
+29	So Boring
+30	RUN, RUN, RUN!
+31	Disquiet
+32	Desire
+33	Hoshi To Bokura To
+34	Beneath the Mask
+35	Beneath the Mask -instrumental version-
+36	Beneath the Mask -rain-
+37	Beneath the Mask -rain, instrumental version-
+38	Tokyo Daylight
+39	Tokyo Emergency
+40	Butterfly Kiss
+41	Layer Cake
+42	Aria of the Soul
+43	TRIPLE SEVEN
+44	Big Bang Burger March
+45	Time to Repent
+46	Crossroads
+47	Planetarium
+48	Home Electronics Store
+49	Destinyland
+50	Welcome Home, Master!
+51	Crane Game
+52	Tanaka's Shady Commodities
+53	Last Surprise
+54	Triumph
+55	Talk
+56	Will Power
+57	Keeper of Lust
+58	Blooming Villain
+59	Rivers In the Desert -instrumental version-
+60	Rivers In the Desert
+61	Yaldabaoth
+62	Our Beginning
+63	Have a Short Rest
+64	King, Queen, and Slaves
+65	King, Queen, and Slaves -another version-
+66	A Woman
+67	A Woman -another version-
+68	Price
+69	Price -another version-
+70	When Mother Was There
+71	When Mother Was There -another version-
+72	Sweatshop
+73	Sweatshop -another version-
+74	The Whims of Fate
+75	Ark
+76	Freedom and Peace
+77	Mementos
+78	Colors Flying High
+79	Royal Days
+80	I believe
+81	Another Ideology
+82	Ideal and the Real
+87	Our Light
+88	So Happy World
+89	No More What Ifs -instrumental version-
+92	No More What Ifs
+93	Kichijoji 199X
+94	Take Over
+95	Keep Your Faith
+96	Throw Away Your Mask
+97	Gentle Madman
+98	Out of Kindness
+100	Mementos: Upper Area
+101	Mementos: Mid Area
+102	Mementos: Lower Area
+103	Mementos: New Area
+104	He's a Trickster☆
+105	Ideal and the Real -end version-
+106	Prison Labor
+
+# Each language's own title where its sprite draws other words (<LANG>\MYPALACE\SOUND\MUSIC_TITLE_001.SPD, read 2026-12-14): id<TAB>LANG<TAB>title; a title drawn in the same English has no row.
+4	JP	尋問室
+5	JP	緊迫
+6	JP	覚醒
+7	JP	告白/秘密
+11	JP	終わらない日々
+18	JP	疑惑
+29	JP	つまらない
+31	JP	不穏
+32	JP	欲望
+33	JP	星と僕らと
+42	JP	全ての人の魂の詩
+44	JP	ビッグバン・バーガーのマーチ
+45	JP	懺悔のお時間
+46	JP	BAR にゅぅカマー
+47	JP	プラネタリウム
+48	JP	家電量販店
+49	JP	デスティニー・ランド
+50	JP	おかえりなさいませ！ご主人様
+51	JP	クレーンゲーム
+52	JP	闇ネットたなか
+54	JP	勝利
+61	JP	Jaldabaoth
+64	JP	王と王妃と奴隷
+65	JP	王と王妃と奴隷 -another version-
+70	JP	母のいた日々
+71	JP	母のいた日々 -another version-
+75	JP	方舟
+76	JP	自由と安心
+77	JP	メメントス
+87	JP	僕らの光
+100	JP	メメントス・上層
+101	JP	メメントス・中層
+102	JP	メメントス・下層
+103	JP	メメントス・新層
+104	JP	あいつはトリック☆スター→
+4	KR	심문실
+5	KR	긴박
+6	KR	각성
+7	KR	고백/비밀
+11	KR	끝나지 않는 나날
+18	KR	의혹
+29	KR	따분해
+31	KR	불온
+32	KR	욕망
+33	KR	별과 우리들과
+42	KR	모든 이의 혼의 시
+44	KR	빅뱅 버거의 행진
+45	KR	참회의 시간
+46	KR	BAR 뉴커머
+47	KR	플라네타륨
+48	KR	가전 양판점
+49	KR	데스티니 랜드
+50	KR	다녀오셨습니까! 주인님
+51	KR	크레인 게임
+52	KR	다크 넷 타나카
+54	KR	승리
+61	KR	Jaldabaoth
+64	KR	왕과 왕비와 노예
+65	KR	왕과 왕비와 노예 -another version-
+70	KR	어머니가 있었던 나날
+71	KR	어머니가 있었던 나날 -another version-
+75	KR	방주
+76	KR	자유와 안심
+77	KR	메멘토스
+87	KR	우리의 빛
+100	KR	메멘토스·상층
+101	KR	메멘토스·중층
+102	KR	메멘토스·하층
+103	KR	메멘토스·신층
+104	KR	그 녀석은 트릭☆스타→
+4	SC	审讯室
+5	SC	紧迫
+6	SC	觉醒
+7	SC	告白/秘密
+11	SC	永无止尽的日子
+18	SC	疑惑
+29	SC	无趣
+31	SC	危机四伏
+32	SC	欲望
+33	SC	群星与我们
+42	SC	全人类的灵魂之诗
+44	SC	大爆炸汉堡行进曲
+45	SC	忏悔时间
+46	SC	BAR 新男大姐
+47	SC	天文馆
+48	SC	家电量贩店
+49	SC	戴斯德尼乐园
+50	SC	欢迎回来！主人
+51	SC	抓娃娃机
+52	SC	田中暗黑购物网
+54	SC	胜利
+61	SC	Jaldabaoth
+64	SC	王、王妃、奴隶
+65	SC	王、王妃、奴隶 -another version-
+70	SC	母亲相伴的日子
+71	SC	母亲相伴的日子 -another version-
+75	SC	方舟
+76	SC	自由与安心
+77	SC	印象空间
+87	SC	我们的光
+100	SC	印象空间·上层
+101	SC	印象空间·中层
+102	SC	印象空间·下层
+103	SC	印象空间·新层
+104	SC	他就是TRICK☆STER→
+4	TC	偵訊室
+5	TC	緊迫
+6	TC	覺醒
+7	TC	告白/秘密
+11	TC	永無止盡的日子
+18	TC	疑惑
+29	TC	無趣
+31	TC	不穩
+32	TC	慾望
+33	TC	群星與我們
+42	TC	全人類靈魂之詩
+44	TC	大爆炸漢堡行進曲
+45	TC	懺悔時間
+46	TC	BAR 新男大姐
+47	TC	天文館
+48	TC	家電量販店
+49	TC	戴斯德尼樂園
+50	TC	歡迎回來！主人
+51	TC	夾娃娃機
+52	TC	田中闇黑購物網
+54	TC	勝利
+61	TC	Jaldabaoth
+64	TC	王、王妃、奴隸
+65	TC	王、王妃、奴隸 -another version-
+70	TC	母親相伴的日子
+71	TC	母親相伴的日子 -another version-
+75	TC	方舟
+76	TC	自由與安心
+77	TC	印象空間
+87	TC	我們的光
+100	TC	印象空間·上層
+101	TC	印象空間·中層
+102	TC	印象空間·下層
+103	TC	印象空間·新層
+104	TC	他就是TRICK☆STER→
+87	FR	Notre lumière
+100	FR	Mémento : zone supérieure
+101	FR	Mémento : centre
+102	FR	Mémento : zone inférieure
+103	FR	Mémento : Nouvelle zone
+104	FR	C'est un Trickster☆
+104	DE	Er ist ein Trickster☆
+87	ES	Nuestra luz
+100	ES	Mementos: zona superior
+101	ES	Mementos: zona intermedia
+102	ES	Mementos: zona inferior
+103	ES	Mementos: zona nueva
+104	ES	Es un Embaucador☆
+87	IT	La nostra luce
+100	IT	Mementos: Area superiore
+101	IT	Mementos: Area intermedia
+102	IT	Mementos: Area inferiore
+103	IT	Mementos: Nuova area
+104	IT	È un Trickster☆

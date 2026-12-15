@@ -1,0 +1,4 @@
+# E386_002 - Leblanc, then the attic: Makoto outlines the plan without words; Morgana on tomorrow (in-engine, ~16 s of its own time;
+# 3 lines; November). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.4 Leblanc: the friends listen as Makoto, standing by the counter, explains something; they react, startled.
+0:10.3 A white flash; then the attic, [{player}|the boy] sitting on his bed beside Morgana.

@@ -1,0 +1,5 @@
+# E228_001 - the attic: the friends see his room, a hot pot planned (in-engine, 30 s of its own time; 46 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^Whaddya think of this room => In the attic, cluttered with crates, plants, a bicycle and stacks of books, Yusuke looks around; Ryuji and [{player}|the boy] stand by the shelves.
+^Oh... => Ann comes up the stairs, Morgana trotting at her feet.
+@We can split the cost later => The others walk off; [{player}|the boy] sits on the bed, and Morgana trots across the floor.

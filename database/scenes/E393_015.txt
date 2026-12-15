@@ -1,0 +1,4 @@
+# E393_015 - the Velvet Room: the wardens tell him to recall his bonds (in-engine, ~10 s of its own time; 9 lines; November 20). Recorded
+# 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.1 The Velvet Room in blue mist: Igor's desk and empty chair, his lamp lit; beyond, [{player}|the boy] in striped prison clothes stands in his cell between the twin wardens.
+^And grasp the truth that will save you => Seen from behind, he stands at the bars, his hands on them, a chain hanging from his wrist.

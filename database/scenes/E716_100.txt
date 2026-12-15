@@ -1,0 +1,12 @@
+# E716_100 - Shinya, Tower at MAX rank, at the Shibuya arcade: he apologizes to the boys he took money from, who ask him to teach
+# them; Takekuma challenges him and loses, his cheating armor useless against Shinya's aim; Shinya guesses he is a Phantom Thief
+# and fist-bumps him goodbye (in-engine, ~49 s of its own time; 98 lines and choices; CORP016, the last rank). Recorded 2026-10-23
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Uh, not like that. It's okay though => The Shibuya arcade, by the Gun About cabinet: Shinya, in his red cap, coaches [{player}|the boy] as he aims a plastic gun at the screen.
+^So what did you want to talk to us about => The three boys from his school have come up to them by the claw machines.
+^Sorry, kids, I don't mean to interrupt => Takekuma, in his red jacket, walks up behind the boys.
+^...What the hell!? => A crowd gathers as Shinya and Takekuma play side by side, guns raised.
+@I'm not going to enter the tournament => Takekuma walks off.
+@Okay, put out your hand => Shinya bumps his fist against [{player}|the boy]'s.
+@Later! => A gray picture of a crowded train car.
+0:30.8 Shinya and [{player}|the boy] stand at a claw machine.

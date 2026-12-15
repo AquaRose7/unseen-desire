@@ -1,0 +1,6 @@
+# E185_002 - the depths of Mementos: Shadow Nakanohara (in-engine, 7 s of its own time; 10 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). His label is "Shadow Nakanohara"; the monster after stays unnamed (the battle names
+# it).
+^Who are you => On a round platform veined with glowing red lines, a thin man in a black suit and glasses, his bowl-cut hair black, stands facing the four.
+@The hell's this guy goin' on about => Red and black ooze erupts around him.
+@Here he comes => From it bursts a squat orange demon with a wild mane, grinning.

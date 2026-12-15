@@ -1,0 +1,47 @@
+# MOV064 - the memory of the rainy day: the two sisters, the crossing (2 min 24 s; January 2 in Maruki's Palace: FIELD\SCRIPT\
+# BOSS.BF D10_04_e511_225_BATTLE plays it - MOVIE_PLAY(0x40) - between E511_170 and E511_210). Written 2026-10-21 night from the movie's own frames
+# (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream in the file, but the game's own subtitle table has the
+# sisters' talk (RE_FINDINGS 106; read aloud with Anime subtitles on): Kasumi walks ahead, Sumire trails, says she'll never
+# be understood and hurries off; "Hey, wait up!", "The light's red!", "Sumire, stop!", [car honks, tires screech]. Short lines at the
+# shot changes. The girl with red hair and glasses is not named here: the scene's own lines name her (the stadium banner's "Kasumi Yoshizawa" is read: the screen shows it). Cue times: the movie's
+# frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, frame by frame (movie_sheets --range: every 0.5 s, the crowd every 0.1 s, the crash every
+# 0.25 s): she walks ahead, her sister behind, head bowed; the sister turns away and hurries off through the crowd, she
+# follows; static, then the lunge at the viewer, the sister's lilac umbrella in the air. No one is seen stopping in the road.
+0:02 Rain on a city street; a girl in a black and gold tracksuit, a red bow in her long brown ponytail, waits under a cream umbrella with black stripes.
+0:06.4 She turns and looks back from under the umbrella, her face gentle.
+0:12 The picture darkens to a single circle of light, then goes black.
+0:14.6 Looking down at the wet paving: a hand holds a closed umbrella by its handle; sneakers step into view beside it.
+0:20 Under her umbrella, the girl with the red bow talks and smiles.
+0:25 She holds a hand flat on top of her head, then out toward the viewer, and laughs.
+0:34.8 A pink sports bag on her shoulder, she leans in, a hand on her hip, then lays a hand on her chest and laughs, eyes closed.
+0:43.6 She turns to look down the rainy street.
+0:47.2 Close on her face in profile: she gazes up, lips parted.
+0:50.7 On a building, a big screen shows a gymnastics world championship.
+0:54.7 She walks on ahead under her umbrella among people with umbrellas, then looks back over her shoulder.
+0:57.2 Behind her walks another girl in the same tracksuit: long red hair, glasses, under a lilac umbrella, her head bowed, eyes on the ground.
+1:02.0 She turns sharply away, her long red hair swinging out; on the pavement, the girl with the bow looks back over her shoulder.
+1:04.7 Static. A flash of a gymnast with brown hair in a bun, in a pink leotard, whirling a red ribbon.
+1:10.9 Static again. At the crossing, among men in suits holding umbrellas, the red-haired girl hurries past with her blue bag; a moment later the brown-haired girl pushes through after her, her pink bag swinging.
+1:15 In a hallway, the brown-haired gymnast talks with a gray-haired woman in a red jacket.
+1:16.6 The gymnast with her hair in a bun smiles, cheeks flushed.
+1:20.6 People wait at the crossing under their umbrellas; a man in a red scarf turns his head to look.
+1:24.4 In a stadium, fans cheer under a banner: "Kasumi Yoshizawa."
+1:25 The brown-haired gymnast, a medal ribbon around her neck, waves to the crowd, then holds up a gold cup and makes a peace sign.
+1:29.6 Static.
+1:31.8 A blur: something big rushing past.
+1:32.2 In the rain, the brown-haired girl with the red bow lunges straight at the viewer, both hands thrust out, eyes wide, mouth open; her pink bag flies up behind her.
+1:36.6 A lilac umbrella with black stripes tumbles through the gray sky; then black.
+1:41.6 A thin slit of light opens, blurred, like eyes opening.
+1:44 Blurred, from down on the wet road: a red truck, and a hand lying on the asphalt.
+1:46.6 The red-haired girl is on her hands and knees on the crossing, staring; behind her, people with umbrellas stand back and watch.
+1:49.6 Close on her wide eye behind her glasses, wet red hair across it: mirrored in it, people under umbrellas stand on the road, and before them a pink bag and someone in a dark tracksuit lying on the asphalt.
+1:53 Red spreads across the wet stripes of the crossing.
+1:57 From above: the crossing. The brown-haired girl lies on the stripes in a pool of red, her cream umbrella and pink bag beside her; across the road the lilac umbrella lies open, and the red-haired girl kneels by a blue bag.
+2:01 The scene shrinks to a screen in the dark.
+2:05 A masked thief with red hair, a black mask over her eyes, stares, her eyes wide; light bursts around her.
+2:06.5 Blue-white flames burn her mask and thief outfit away: the red-haired girl stands in a red coat, eyes wide with shock, sweat on her brow.
+2:09 Seen from the side, her mouth open, she sobs; a tear drops from her chin.
+2:11.6 From behind: the green checked bow in her short red hair comes undone and slips away.
+2:14.6 Her mouth open in a sob, her red hair now falls long and loose.
+2:17.6 Seen from behind, her long hair down her back, she stands before the giant screen; on it, the girl with red hair and glasses stands in the rain among the crowd.

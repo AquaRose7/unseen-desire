@@ -1,0 +1,4 @@
+# E080_001 - GAME OVER after a Palace deadline, the wardens' version: the Velvet Room behind bars and chains (in-engine, ~7 s of
+# its own time; 5 lines, then the game-over menu; sdl_conquest_fail_gameover, bit 127 off; E080_003 is the other version).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Through thick prison bars hung with chains: the Velvet Room in blue mist, Igor at his desk; the two wardens in blue uniforms stand on either side.

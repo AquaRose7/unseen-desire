@@ -1,0 +1,5 @@
+# E369_001 - the attic: Makoto decides to invite Akechi; Futaba finds his number (in-engine, ~23 s of its own time; 44 lines with a
+# choice; October 23; the variant of E485_080 where the boy has no number for Akechi). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.5 The attic: the friends gather round, Haru and Futaba on the sofa, Makoto standing at the far end; [{player}|the boy] stands in the middle of the room.
+^I have a response already => Makoto, at the far end of the room, looks down at her phone.

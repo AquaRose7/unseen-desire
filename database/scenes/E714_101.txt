@@ -1,0 +1,5 @@
+# E714_101 - Kawakami, Temperance at MAX rank, the friendship version: in Leblanc's booth she scolds his diet and messy room,
+# guesses he is one of the Phantom Thieves and promises to support him, then drills him on fifty terms (in-engine, ~17 s of its
+# own time; 49 lines and choices; CORP014, the last rank; E714_102 is the lover's version). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Sorry I'm late. A student asked me => Leblanc, a booth by the counter: Kawakami sits across a table from [{player}|the boy], coffee cups between them.

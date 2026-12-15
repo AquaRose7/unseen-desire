@@ -1,0 +1,5 @@
+# E480_020 - the casino in the prologue: a girl's voice in his ear warns Joker of an enemy right beside him; Shadows burst out of
+# the shadows (in-engine, ~5 s of its own time; 5 lines; before a battle). Recorded 2026-10-24 (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:00.6 A dark casino hall, green walls and a tiled floor: Joker crouches low, creeping forward.
+0:02.4 A Shadow bursts out of the dark beside him: a yellow, horned creature with bat wings.

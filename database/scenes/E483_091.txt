@@ -1,0 +1,4 @@
+# E483_091 - a restaurant after Kasumi's meet: she ate a lot; it went badly (in-engine, ~12 s of its own time; ~20 lines with
+# choices; July — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@The best way to stave off hunger is with some => A gray picture of people walking.
+0:00.6 In a dim restaurant of warm wood, Kasumi and [{player}|the boy] sit at a booth table stacked with empty plates.

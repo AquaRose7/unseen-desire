@@ -1,0 +1,7 @@
+# E392_003 - the bad ending's branch on November 20: Akechi takes the guard's gun in the interrogation room (in-engine, ~13 s of its own
+# time; 8 lines). Plays when the boy gave his friends up in the interrogation. Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.4 The basement corridor: Akechi walks up to a uniformed guard at the interrogation room door.
+^Ah! => Inside the dim room, [{player}|the boy] sits at the table; Akechi leans over it and snatches the guard's pistol.
+^What're you— => Akechi holds the pistol, the guard reaching toward him.
+@What're you— => The guard is gone; Akechi stands alone at the table across from [{player}|the boy].

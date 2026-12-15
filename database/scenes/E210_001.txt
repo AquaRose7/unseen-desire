@@ -1,0 +1,6 @@
+# E210_001 - a cozy diner booth: Yusuke joins the Phantom Thieves (in-engine, 30 s of its own time; 54 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^And because of that, this PE teacher => In a warm, wood-paneled diner, the four sit around a candlelit table in a booth; Yusuke in his white uniform across from [{player}|the boy].
+^Let me join => Yusuke bows his head over the table.
+^what is this => Morgana pokes his head up onto the table; Yusuke peers at him.
+^Hey, don't touch me => Yusuke reaches over and squeezes Morgana's face.

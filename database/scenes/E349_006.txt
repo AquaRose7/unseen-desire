@@ -1,0 +1,10 @@
+# E349_006 - the press conference: Okumura's mental shutdown, live (in-engine, ~30 s of its own time; 5 voiced lines, plays by itself;
+# October 11). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock, between the voiced lines; the
+# on-screen Japanese (the stream's "Please stand by" card, the viewers' scrolling comments) given in English.
+0:00.5 On the stream: Okumura, behind the microphones, starts to speak.
+0:02.9 He stops; his eyes widen, and he clutches at his chest.
+0:06.5 Close on his face, twisted, sweating, his eyes rolling up white.
+0:12.3 His hand slips off the microphone and he slumps forward onto the table; a journalist stares.
+0:19.9 His head lifts: black ooze streams from his blank eyes and open mouth.
+0:24.2 The picture glitches; staff rush across in front of him, and the viewers' comments scroll over the screen.
+0:27.0 The stream cuts to a cheerful "Please stand by" card, a cartoon puppy among flowers, as the comments pour over it.

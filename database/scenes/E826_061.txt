@@ -1,0 +1,5 @@
+# E826_061 - the Ferris wheel in Odaiba with Ann, the first visit: "duopolizing" the view; the quiet and his closeness make her
+# nervous - his calm stare isn't fair - and she tells him she loves him and asks to stay together forever (in-engine, ~8 s of its
+# own time; 11 lines and a choice; a Confidant hangout spot, CORP006). Recorded 2026-10-24 (frida\scene_capture.py). Clothes
+# change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^We're so high up => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Ann sits beside [{player}|the boy].

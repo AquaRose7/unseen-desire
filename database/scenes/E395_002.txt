@@ -1,0 +1,4 @@
+# E395_002 - a recollection: on the casino's top floor after Shadow Sae's defeat; the empty briefcase (in-engine, ~7 s of its own time;
+# 8 lines; November 21, remembering the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.6 The casino's top floor: the team gathers in their thief outfits, Crow with them, Shadow Sae slumped on the floor.
+0:03.5 A screen of green light flickers before them; Skull holds a silver briefcase, and the picture turns gray.

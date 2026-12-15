@@ -1,0 +1,28 @@
+# MOV035 - New Year's Eve: the countdown in Shibuya (89 s; December 31). Written 2026-10-21 night from the movie's own frames
+# (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the
+# shot changes. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (Haru's, Yusuke's and Makoto's faces at full size), beside its spoken lines (tools\movie_subs.py).
+0:02 New Year's Eve in Shibuya: a vast crowd packs the streets under the giant screens.
+0:03.5 Police officers watch from a high platform; yellow placards in the crowd demand that sinners confess and accept judgment.
+0:07 A line of officers with red light batons holds the crowd back.
+0:09 An officer blows his whistle, waving his baton.
+0:11.5 From a glass-walled walkway above the crossing, the friends look down: Yusuke, Haru, Makoto, Futaba, Ann and Ryuji.
+0:13.5 Ryuji, in a purple hoodie, looks out over the crowd, then lifts an arm and rubs the back of his head, eyes closed.
+0:22 Ann gazes out over the crowd, her reflection faint in the glass.
+0:26 Haru, Makoto and Futaba stand together in their winter coats.
+0:27.9 Yusuke, arms crossed, opens his eyes.
+0:33.9 Ryuji stares ahead and clenches a fist.
+0:39.3 Futaba, fists at her chest, and Ann, with a slight smile, look on.
+0:41.3 Haru smiles up at Yusuke; he stands with his arms crossed, then lowers his head and closes his eyes.
+0:48.3 Below, the crowd raises its hands, counting down.
+0:50.3 The screens show "3", "2", then "1", fireworks bursting across them; then a white flash and "Happy New Year".
+0:53 People cheer and wave; a man climbs a traffic light.
+0:55.9 The officers push the crowd back.
+0:57.4 Makoto closes her eyes and smiles, Haru and Futaba beside her.
+1:01.9 Ann turns to look at Ryuji.
+1:05.4 Haru looks up with a gentle smile as Ann walks past in front of her.
+1:08.9 On the walkway the friends gather together.
+1:11.3 Ann and Makoto side by side; Makoto opens her eyes, her face set.
+1:17.3 Yusuke, Haru and Futaba; Futaba pumps her fists; Ryuji steps in, raising a thumbs-up.
+1:21.3 Close on Ryuji's thumbs-up.
+1:23.3 Seen from below, the glass walkway, small figures walking off along it.

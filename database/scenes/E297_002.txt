@@ -1,0 +1,20 @@
+# E297_002 - Sojiro's house: the thieves get Futaba to open her door, meet her for the first time, and leave her the calling
+# card (in-engine, ~82 s of its own time; 136 lines and choices, the chat with Alibaba shown twice; FINI_001_006 GOTO_CALENDAR).
+# Recorded 2026-10-22 night (frida\scene_capture.py); like the other calling-card scenes it hung after its last line, the scene
+# whole. Cue times: the scene's own clock.
+0:01.5 A dark upstairs hallway in Sojiro's house: the five stand before a closed door taped over with yellow tape, Morgana at their feet.
+^You should've told me you were going to come here => Alibaba's replies pop up as chat messages on a phone screen.
+^All right, let's go in => The door opens.
+^The closet!? => All of them jolt, exclamation marks flashing over their heads.
+^Th-This makes no sense => Futaba's voice comes from inside the closet; its door stays shut.
+^Hold on. => Ann stands at the closet door, facing it.
+^Th-There! Now steal it => The closet door bursts open: Futaba stands there, a slight girl with long orange hair, glasses and big headphones, in a long black top with black-and-white striped sleeves, bare-legged, her arms flung wide.
+^She went back in => She darts back into the closet and pulls it shut.
+@you better not forget about our promise => They turn to go.
+^Let's see... => She stands in the blue glow, reading the calling card.
+^Futaba Sakura has committed a great sin => The calling card fills the screen: red, with the thieves' top-hat logo in its corner.
+^No. I'm going to die => A white flash. In darkness stands her Shadow: Futaba in a long pale gown trimmed with gold, golden eyes behind her glasses.
+0:18.7 Inside: a dark room lit blue by computer screens, glow-in-the-dark stars on the walls. Garbage bags fill the corners, papers and books cover the floor, a bed stands by the wall.
+1:06.5 Ryuji walks up to the closet door, a red card in his hand.
+1:12.0 The room is empty; the closet slides open.
+1:14.4 Futaba steps out alone.

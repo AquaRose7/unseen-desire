@@ -1,0 +1,4 @@
+# E714_060 - the attic, Becky the maid: grateful he heard her secret, Kawakami means to clean but is worn out and coughing; the
+# guardians want more money and she has begged for more shifts (in-engine, ~16 s of its own time; 37 lines and choices; CORP014,
+# Temperance rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hey... you know how you listened => Leblanc's attic: Kawakami, in her maid outfit, stands by the old sofa; [{player}|the boy] sits on it.

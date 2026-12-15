@@ -1,0 +1,3 @@
+# E880_005 - passers-by grumbling outside the Diet Building (in-engine, 2.5 s of its own time; 5 thought bubbles; November 23). Recorded
+# 2026-10-21 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:01.0 Before the gray stone tower of the National Diet Building, guards at its gate, office workers hurry past, their grumbles floating above them.

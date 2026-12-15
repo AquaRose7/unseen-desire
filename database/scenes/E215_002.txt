@@ -1,0 +1,5 @@
+# E215_002 - Madarame's Shadow transforms (in-engine, 12 s of its own time; 1 voiced line). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The boss stays unnamed (the battle names it).
+0:00.6 Close on Madarame's face, laughing, his eyes glowing; his features stretch and smear like wet paint, splattering black and red.
+0:05.4 A giant painted eye in a gold frame stares out, then a nose in another frame.
+^I'll paint all over you => A huge grinning mouth in a gilded frame floats up beside the eyes and the nose: his face, scattered across the gallery in pieces.

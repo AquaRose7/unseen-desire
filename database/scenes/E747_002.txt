@@ -1,0 +1,9 @@
+# E747_002 - Hawaii with Kawakami: some "me" time at last; she catches him looking at her swimsuit; garlic shrimp - she craves a
+# beer, banned on the beach; the stand's owner knows the Phantom Thieves and asks if they're honeymooning; at sunset she worries
+# her position leaves him lonely, wants to come back together, and gives him a Hawaiian Ring engraved with their initials - "the
+# power of a paycheck" (in-engine, ~44 s of its own time; 52 lines and choices; a free afternoon of the Hawaii school trip, chosen on the phone (E747_101)). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^It's nice to finally have some => A Hawaiian beach under palm trees, the sea bright beyond: Kawakami, in a swimsuit, sits on a bench as [{player}|the boy], in swim trunks, walks up.
+@Let's take a walk. => Walking along the sand, they come to a red food truck selling garlic shrimp.
+0:20.4 On the sand, Kawakami and [{player}|the boy] stand before a man by the stand.
+0:28.2 Sunset: they sit side by side on a bench, the sun sinking into the sea.

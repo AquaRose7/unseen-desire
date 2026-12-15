@@ -1,0 +1,4 @@
+# E470_301 - while he is held: Kawakami speaks up for him in the faculty office (in-engine, ~9 s of its own time; 3 lines; January 10).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.5 The crowded faculty office: Kawakami, in a yellow sweater, stands facing the teachers seated at their desks.

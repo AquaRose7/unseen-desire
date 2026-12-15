@@ -1,0 +1,4 @@
+# E191_001 - the station ticket gates: exams over, tickets to the exhibit (in-engine, 24 s of its own time; 33 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^it's over => By the station's ticket machines and route maps, Ann stretches; Ryuji leans against a vending machine beside [{player}|the boy].
+@You traitor => Ryuji slumps against the machine.

@@ -1,0 +1,4 @@
+# E470_311 - while he is held: Iwai calls in favors for him in a back alley (in-engine, ~8 s of its own time; 5 lines; January 13).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^...Yeah, that's the kid => A graffiti-covered back alley: Iwai, in his cap and dark coat, stands with two men in suits.

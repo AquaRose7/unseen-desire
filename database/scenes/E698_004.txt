@@ -1,0 +1,4 @@
+# E698_004 - a rainy street on the way to school: students under umbrellas gossip (in-engine, ~5 s of its own time; 5 lines; October
+# 17, morning). Recorded 2026-10-21 night (frida\scene_capture.py) — played out of order it showed another day's lines (April's), so it
+# is timed by the clock only (no line anchors).
+0:01.0 Rain on a narrow street: students in Shujin uniforms walk to school under clear umbrellas, [{player}|the boy] among them under a dark one.

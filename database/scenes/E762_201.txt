@@ -1,0 +1,7 @@
+# E762_201 - the Big Bang Burger in Akihabara: the first Big Bang Challenge, the Comet Burger, and he can't finish it (in-engine,
+# ~11 s of its own time; 17 lines and a social-stat banner; FINI_010_019 SUB_Burger_Staret). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Big Bang Burger: [{player}|the boy] sits in a red booth before a huge burger on a tray; a waitress in a yellow top and a starry red skirt stands beside the table. Other customers turn to stare.
+@Go! => He picks up the burger with both hands and starts eating.
+^Aw, it didn't work out => He slumps face down on the table beside the half-eaten burger.
+@Come on, we should head home. I'm full just f => A gray picture of a crowded train car.

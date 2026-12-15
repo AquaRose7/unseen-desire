@@ -1,0 +1,4 @@
+# E714_200 - Leblanc: Kawakami phones to check what he does when he skips class (in-engine, ~5 s of its own time; 9 lines and
+# a choice; FSCR3120 SUB_DOUBT_EVT, her "doubt" call; E714_201 is the other version). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Leblanc, empty: [{player}|the boy] stands by the door at the end of the counter, his phone to his ear.

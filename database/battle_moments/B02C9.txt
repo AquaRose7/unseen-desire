@@ -1,0 +1,5 @@
+# B02C9 - Shadow Aino in Mementos (encounter 713): event script 0x2C9. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\02C9_<n>). Named as the battle's own lines name it.
+
+== BTL_02C9_BTLSTART
+^I'll be the one to protect the snowballs => In a dark blue tunnel, Shadow Aino faces the party: a slim figure in a white shirt and a black mask, red veins running down its dark legs, a long curved blade in its hand.

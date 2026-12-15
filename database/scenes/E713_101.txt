@@ -1,0 +1,6 @@
+# E713_101 - Takemi, Death at MAX rank, the lover's version: coffee at Leblanc after hours; she thanks him, guesses he is one of
+# the Phantom Thieves and promises them her strongest medicine, then stays the evening (in-engine, ~25 s of its own time; 43
+# lines and choices; CORP013, the last rank; E713_100 is the friendship version). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+@...Hm? => She stands and draws close to him; the two lean together by the counter as the scene fades.
+0:00.6 Leblanc, lit low: [{player}|the boy] and Takemi sit side by side at the counter over coffee cups.

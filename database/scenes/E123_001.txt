@@ -1,0 +1,9 @@
+# E123_001 - after class: Sakamoto in the hallway, Kamoshida and the principal (in-engine, 30 s of its own time; 22 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+# He is "Sakamoto": the game's label for him until the rooftop, E124_001 (Haru, 2026-10-26).
+0:01.6 After class, [{player}|the boy] walks out into the hallway; for an instant it flickers into the castle's red-carpeted corridor.
+@Don't get involved => Sakamoto walks up the hallway toward them, hands in his pockets.
+^waitin' on the rooftop => He leans in to murmur to [{player}|the boy].
+@waitin' on the rooftop => Sakamoto saunters off down the hallway.
+@That's why I don't want you getting involved => Kawakami leaves; [{player}|the boy] stands alone by the lockers.
+^Why did you allow a student like him => By the stairs, Kamoshida in his T-shirt and the principal in his yellow suit watch [{player}|the boy] from down the hall.

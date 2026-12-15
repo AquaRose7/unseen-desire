@@ -1,0 +1,4 @@
+# E484_057 - the school hallway after class: Kasumi calls back about the charm (in-engine, ~7 s of its own time; 15 lines with a
+# choice; October, Kasumi's story, a calendar "if"). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:01.4 By the stairs on the second floor, students walk past; [{player}|the boy] stands by a classroom door, his phone ringing.

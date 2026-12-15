@@ -1,0 +1,3 @@
+# E221_103 - the principal's office: the blackmail case dropped on Makoto (in-engine, 9 s of its own time; 24 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+^What is the meaning of this, Principal => Makoto stands before the principal's desk again; he sits slumped behind it.

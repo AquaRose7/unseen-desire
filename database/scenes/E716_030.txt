@@ -1,0 +1,5 @@
+# E716_030 - the diner: Shinya calls the bullying at school a war; at the next booth a mother comforts her crying son for losing,
+# and Shinya says his mother taught him that losing means it's over; she fights his school alone since the divorce (in-engine,
+# ~19 s of its own time; 47 lines and choices; CORP016, Tower rank 3). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^Phew, I'm stuffed => The diner of dark wood beams and orange booths. Shinya, in his red cap, sits across a table from [{player}|the boy], empty plates between them; a mother and her small son sit in the booth behind.

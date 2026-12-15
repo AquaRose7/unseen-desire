@@ -1,0 +1,5 @@
+# E443_001 - an office high above the city: Sae is barred from questioning Shido and taken off the case (in-engine, ~8 s of its own
+# time; 15 lines; December 23). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it. The two men keep the game's labels.
+^What do you mean I can't question him => A green-carpeted office, a wall of glass over the city's rooftops: Sae faces the Psychiatrist in his white coat and the Proxy SIU Director.
+@You'll be on leave for a long time => The two men walk out, leaving Sae alone at the window.

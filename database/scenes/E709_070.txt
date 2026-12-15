@@ -1,0 +1,6 @@
+# E709_070 - Futaba's room: she has traced Kana — her parents, deep in gambling debt, keep her from school and sell pictures
+# of her; Kana posted on the Phan-Site; Futaba found the parents' names and asks him to change their hearts in Mementos
+# (in-engine, ~15 s of its own time; 37 lines and choices; CORP009, Hermit rank 7). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^So I looked up Kana-chan online => Futaba's room, its walls papered with printouts and lined with monitors: Futaba stands by her desk; [{player}|the boy] sits on the floor against the wardrobe.
+^Actually though, Kana-chan herself made a request => Futaba has curled up in her orange desk chair again.

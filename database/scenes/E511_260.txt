@@ -1,0 +1,7 @@
+# E511_260 - the third semester, Maruki's reality: Ryuji on the track team, scouted by a college; he tries to remember
+# (in-engine, ~19 s of its own time; 35 lines and choices; FHIT_002_001 EX_NPC_0103_RYUJI, January 3). Recorded 2026-10-22
+# night (frida\scene_capture.py). Cue times: the scene's own clock.
+@Uh... Sure. => The street tints a pale blue-green.
+^Here goes! Aaaaaaah => A glimpse of a face crying out, then a white flash.
+0:01.0 A gray winter day by a flight of stone steps near the school. Ryuji, in a white tank top and red track shorts, stands chatting with two teammates in red tracksuits. [{player}|the boy], in a gray coat, walks up.
+@See ya => Ryuji and his teammates jog off up the street; [{player}|the boy] is left alone at the foot of the steps.

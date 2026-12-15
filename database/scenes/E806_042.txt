@@ -1,0 +1,4 @@
+# E806_042 - Meiji Shrine with Yusuke, a later visit: he enjoys the silence (in-engine, ~6 s of its own time; 3 lines; a
+# Confidant hangout spot, CORP004, after E806_041). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by
+# visit, so the cue is timed (the scene's own clock).
+0:00.6 Meiji Shrine: a wooden shrine hall under a green copper roof, tall trees around it, visitors in the courtyard; Yusuke and [{player}|the boy] stand facing it.

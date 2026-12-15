@@ -1,0 +1,70 @@
+list0 _pre <GFD>                       node=0x4BD6E00 work=0x0 fn=0x140179BB0
+list0 PeripheralManager                node=0x4BD6B00 work=0x0 fn=0x1413C4B50
+list0 MouseManager                     node=0x4BD6BC0 work=0x0 fn=0x14173ACF0
+list0 PadDisconnectedDialog            node=0x4BD6C80 work=0x0 fn=0x1413C46A0
+list0 clippertask                      node=0x4BD7640 work=0x105E2B70 state=0 fn=0x1416B8D30
+list0 fontMan                          node=0x4BD7AC0 work=0x0 fn=0x14162FC40
+list0 dungeonMatchProc                 node=0x4BD8900 work=0x6473A950 state=0 fn=0x141516260
+list0 LOADING_PROC                     node=0x4BD8A80 work=0x142902970 state=1 fn=0x1413D3030
+list0 netTrophyProc                    node=0x4BD8CC0 work=0x652973E0 state=0 fn=0x1403273C0
+list0 netRichPresenceProc              node=0x4BD8D80 work=0x0 fn=0x14033A5F0
+list0 taskFade                         node=0x4BD7580 work=0x64E51710 state=0 fn=0x14139D2B0
+list0 field sky filter                 node=0x4BD98C0 work=0x636C1080 state=0 fn=0x14118CEF0
+list0 ImageManager                     node=0x4BD6A40 work=0x1075BFD0 state=4192 fn=0x1413A0FB0
+list0 sprFileManager                   node=0x4BD7340 work=0x6458B6A0 state=25660 fn=0x1413AF520
+list0 IconManager                      node=0x4BD7400 work=0x63938B10 state=0 fn=0x14139EDD0
+list0 mdl_sel_task                     node=0x4BD7700 work=0x64BE3AC0 state=0 fn=0x1416B26F0
+list0 itfBacklogDraw                   node=0x4BD7C40 work=0x739BE150 state=29595 fn=0x1416436F0
+list0 itfBacklogDraw_KF                node=0x4BD7DC0 work=0x73993800 state=29595 fn=0x14164BF20
+list0 fclBank                          node=0x4BD8000 work=0x0 fn=0x141627BD0
+list0 evt leading main                 node=0x4BD8B40 work=0x739BA7C0 state=0 fn=0x140E1C750
+list0 fld panel geom anim update       node=0x4BD8540 work=0x739F8650 state=0 fn=0x141298F80
+list0 dbg speaker level                node=0x4BD86C0 work=0x1428E7CD0 state=0 fn=0x140D83E60
+list0 dbg loudness level               node=0x4BD8780 work=0x1428E7CA8 state=0 fn=0x140D82CB0
+list0 disconnectDispProc               node=0x4BD89C0 work=0x739BA790 state=0 fn=0x141516C40
+list0 PrismWatcher                     node=0x4BD6D40 work=0x5EF487A8 state=16766 fn=0x140327F70
+list0 CreateKeyboardButtonResources    node=0x4BD9F80 work=0x0 fn=0x1417314B0
+list0 KeyHelpMouseControl              node=0x4BDC740 work=0x5EF69140 state=16793 fn=0x140C78F60
+list0 date draw                        node=0x4BD8300 work=0x643ABE70 state=0 fn=0x140BAE530
+list0 evt_letter_box                   node=0x4BD8480 work=0x636EFEC0 state=0 fn=0x140E0B540
+list0 field crowd CTRL(NEW)            node=0x4BDB540 work=0x13744F8E0 state=1213 fn=0x14106C730
+list0 field animal                     node=0x4BDB600 work=0x41A0B93470 state=1213 fn=0x140FCE170
+list0 Mob stock Resource Read.         node=0x4BDB6C0 work=0x7DED6200 state=0 fn=0x1410710F0
+list0 fld_dng_filter_capture           node=0x4BDB180 work=0x0 fn=0x1411C7920
+list0 fld_dng_filter                   node=0x4BDB240 work=0x5A3C0270 state=17673 fn=0x1411C52A0
+list0 EventCharaCamera                 node=0x4BD74C0 work=0x4A7A5D0 state=0 fn=0x140DDC520
+list0 ConfigCategoryMenu               node=0x4BDC680 work=0x5EF693F8 state=16793 fn=0x140C3EFD0
+list0 ConfigSoundMenu                  node=0x4BD7280 work=0x5EF69568 state=16793 fn=0x140C3EFD0
+list0 GAME_SEQUENCE                    node=0x4BDADC0 work=0x458D86C0 state=0 fn=0x14137B500
+list0 GAME_SEQ_RES_PROC                node=0x4BDAE80 work=0x73A36BF0 state=4 fn=0x141379720
+list0 LOGO_RES_PROC                    node=0x4BDAF40 work=0x4521AB0 state=2 fn=0x14137EF80
+list0 TITLE_RES_PROC                   node=0x4BDB000 work=0x4585A060 state=4 fn=0x141398560
+list0 TITLE_DRAW                       node=0x4BDB900 work=0x41E9697970 state=23 fn=0x14138E3C0
+list0 GAME_NET_MATCH                   node=0x4BD8840 work=0x739BAC10 state=0 fn=0x141379140
+list0 CMP_BG                           node=0x4BD9200 work=0x73D813B0 state=0 fn=0x140BD6980
+list0 CMP_BG_CHARA_TEX_PROC            node=0x4BD92C0 work=0x73FA44F0 state=3 fn=0x140BE0C10
+list0 MSG_PNL_PROC                     node=0x4BDB9C0 work=0x45B476E0 state=0 fn=0x140D027A0
+list0 MSG_PNL_PROC                     node=0x4BD8C00 work=0x41B4B4D0E0 state=515 fn=0x140D027A0
+list0 MSG_PNL_PROC                     node=0x4BD8E40 work=0x41B4B4ADD0 state=0 fn=0x140D027A0
+list0 MissionManager                   node=0x4BD77C0 work=0x6458B5E0 state=25660 fn=0x141484770
+list0 itfMsgProcWinBack                node=0x4BD7880 work=0x0 fn=0x141676580
+list0 CalcMsgMng                       node=0x4BD7B80 work=0x0 fn=0x141661B10
+list0 itfChatDraw                      node=0x4BD7D00 work=0x739BE910 state=29595 fn=0x1416527B0
+list0 MsgAssist                        node=0x4BD7E80 work=0x0 fn=0x1416B4410
+list0 MsgGreeting                      node=0x4BD7F40 work=0x0 fn=0x1416B5BC0
+list0 bustup                           node=0x4BD80C0 work=0x0 fn=0x141626E00
+list0 ITF_MPW_SBM_TASK                 node=0x4BD8180 work=0x636C6750 state=0 fn=0x141676F40
+list0 Resource Cam Info Update         node=0x4BD7040 work=0x64BFBA20 state=16182 fn=0x141556780
+list0 cam_shake_task                   node=0x4BD8F00 work=0x73F9A7C0 state=0 fn=0x14139B810
+list0 Resource MNG Update              node=0x4BD6F80 work=0x65163A10 state=0 fn=0x141542EC0
+list0 resrc_cache                      node=0x4BD7100 work=0x0 fn=0x141554980
+list0 sound app Listener update        node=0x4BD8240 work=0x739BA5B0 state=0 fn=0x141615E20
+list0 bg env [RESRC MNG]               node=0x4BDB0C0 work=0x10F52EE0 state=0 fn=0x141566CB0
+list0 draw ALERT                       node=0x4BD83C0 work=0x739FBE40 state=0 fn=0x140B74E60
+list0 update AlertRing params          node=0x4BD8600 work=0x636E9790 state=0 fn=0x140B80420
+list0 drawTask                         node=0x4BD7940 work=0x0 fn=0x1416273A0
+list0 drawTaskClear                    node=0x4BD7A00 work=0x0 fn=0x141627240
+list0 sequence_observer                node=0x4BD71C0 work=0x643CCB30 state=0 fn=0x1413CE3E0
+list0 _post <GFD>                      node=0x4BD6EC0 work=0x0 fn=0x140179B40
+list0 (head 0x142530FB0, next +0x80): 68 node(s)
+list1 (head 0x142530FA0, next +0x70): 0 node(s)

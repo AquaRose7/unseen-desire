@@ -1,0 +1,9 @@
+# E752_050 - Valentine's Day on the third-semester path with Takemi, at Leblanc: Sojiro leaves them the store; suicide in jail, New Year's in the reformatory - she can't take her eyes off him; her chocolates, nothing too dangerous in them; the medicine works, she's a regular neighborhood doctor; he tells her he's going home - she'll miss him a lot, she can't lie; he's more confident now; she has one person she'd risk it all to make happy (in-engine, ~45 s of its own time; 46 lines and choices;
+# February 14 evening with Takemi as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Good evening... => Takemi comes in through the front door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+@Can I sit next to you => Takemi sits down beside him on the booth seat.
+0:21.8 Takemi and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.

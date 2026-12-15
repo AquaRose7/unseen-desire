@@ -1,0 +1,7 @@
+# E717_020 - the Kanda church: a shogi match in a pew; Hifumi narrates her moves like a warrior queen, then is embarrassed by the
+# habit and by being mocked online; she mentions a magazine photoshoot she is reluctant to do (in-engine, ~24 s of its own time;
+# 41 lines and choices; CORP017, Star rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line.
+^Vanguard of my Togo Kingdom => The Kanda church, by a blue stained-glass window. Hifumi and [{player}|the boy] sit at either end of a pew, a shogi board between them; two men sit in the pew behind.
+@a soldier cannot show his true bravery => A sweat drop appears over [{player}|the boy]; the picture fades to black and back in.
+@...Check. => Another sweat drop; the picture fades to black and back in.

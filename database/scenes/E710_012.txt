@@ -1,0 +1,4 @@
+# E710_012 - Leblanc that evening: the hundred-thousand-yen Holy Stone breaks in his bag; it is only rock salt (in-engine, ~12 s
+# of its own time; 30 lines and a choice; CORP010, after buying the stone). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^Oh, you're home => [{player}|The boy] comes into Leblanc, his bag on his shoulder, Morgana inside; Sojiro, in his apron, stands behind the counter by the coffee siphons.

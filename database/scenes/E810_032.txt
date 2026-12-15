@@ -1,0 +1,4 @@
+# E810_032 - Ginza Sushi Bar with Haru, a later visit: she savors the sushi, the shrimp most of all (in-engine, ~6 s of its own
+# time; 3 lines; a Confidant hangout spot, CORP003, after E810_031). Recorded 2026-10-24 (frida\scene_capture.py). Its thought
+# lines differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 Ginza Sushi Bar: a dim wooden counter, lanterns glowing behind lattice windows; Haru and [{player}|the boy] sit side by side at the counter, the chef in white working before them.

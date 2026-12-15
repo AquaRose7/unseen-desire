@@ -1,0 +1,5 @@
+# E803_041 - Jinbocho's used bookstore with Yusuke, the first visit: he finds a rare out-of-print art book and learns from it to
+# draw on the old as well as the new; then buys it for five hundred yen, his train fare (in-engine, ~7 s of its own time;
+# 12 lines and a choice; a Confidant hangout spot, CORP004). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with
+# the season, so they are not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^This art book went out of print long ago => Jinbocho, a used bookstore's open front, books piled high on carts and shelves: Yusuke, an old art book in his hands, stands browsing beside [{player}|the boy].

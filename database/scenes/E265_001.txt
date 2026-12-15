@@ -1,0 +1,12 @@
+# E265_001 - Kaneshiro's Palace, after the boss: Shadow Kaneshiro, beaten, calls himself a victim of society; they'll change his
+# heart "free of charge"; he warns of a criminal using other people's Palaces - psychotic breakdowns, mental shutdowns - and a
+# chance encounter could be fatal; the Palace shakes, Morgana goes wild for the shiny gold, they heave the Treasure into the van -
+# and there's no road (in-engine, ~35 s of its own time; 48 lines; then E266_001). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Kaneshiro! => The vault, heaped with glowing gold bars: Shadow Kaneshiro, back in his human shape, kneels before the thieves.
+^We can think about that later! Grab the Treasure => The vault shakes; the Treasure glows on the floor behind them.
+^What's gotten into him => Morgana pounces on the gold, eyes shining.
+@L-Leff ho off mee => Panther lifts Morgana off the gold and flings him aside; in a puff of smoke, he turns into the van.
+@Let's get it in, everyone => Morgana, a black van now, waits; the thieves heave the Treasure inside.
+@Grrr... Fine! => Inside the van the thieves sit beside the glowing Treasure; the van races off.
+@Wait, there's no road => The van speeds out to the Palace's edge, nothing but the city far below.

@@ -1,0 +1,6 @@
+# B0315 - the Treasure of Mementos (encounter 789, the first of the two battles in Mementos' depths; 786, script 0x312, follows): event
+# script 0x315 (its cutscenes load from 786's folder). Written 2026-11-30 from its cutscenes played by a test script in the real battle
+# (battle_live\0312_<n>).
+
+== BTL_0315_BTLSTART
+^Let's hurry up and destroy this thing => A colossal dark grail, woven of black twisted metal, stands in a vast red chamber walled with glowing cells, red cables rising from inside it into the ceiling and beams of white light sweeping the air.

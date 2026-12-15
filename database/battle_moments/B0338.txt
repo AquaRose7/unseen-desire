@@ -1,0 +1,5 @@
+# B0338 - Kasumi's first fight beside the party (encounter 824): event script 0x338. Written 2026-11-30 from its cutscenes played by a
+# test script in the real battle (battle_live\0338_<n>). Named as the battle's own lines name her.
+
+== BTL_0338_BTLSTART
+^We'll show you the way to do this => Blue flames swirl around Kasumi as a tall figure with great white wings and a big pale blue bow rises behind her; before them stands a yellow, insect-like Shadow.

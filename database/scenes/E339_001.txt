@@ -1,0 +1,3 @@
+# E339_001 - the attic: Haru's deadline, the 10th; she joins the team (in-engine, ~8 s of its own time; 34 lines with a choice;
+# September 18). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The attic: the friends gather round; Haru, in a pale green shirt dress, sits on a chair, Morgana on the table beside [{player}|the boy].

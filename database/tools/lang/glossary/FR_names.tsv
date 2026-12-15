@@ -1,0 +1,3638 @@
+# The game's names of things in FR (NAME.TBL): English <TAB> FR <TAB> kind (desc_glossary.py)
+Fool	Le Mat	arcana
+Magician	Le Bateleur	arcana
+High Priestess	La Papesse	arcana
+Empress	L'Impératrice	arcana
+Emperor	L'Empereur	arcana
+Hierophant	Le Pape	arcana
+Lovers	L'Amoureux	arcana
+Chariot	Le Chariot	arcana
+Justice	La Justice	arcana
+Hermit	L'Hermite	arcana
+Fortune	La Roue de Fortune	arcana
+Strength	La Force	arcana
+Hanged Man	Le Pendu	arcana
+Death	La Mort	arcana
+Temperance	La Tempérance	arcana
+Devil	Le Diable	arcana
+Tower	La Maison Dieu	arcana
+Star	L'Étoile	arcana
+Moon	La Lune	arcana
+Sun	Le Soleil	arcana
+Judgement	Le Jugement	arcana
+Aeon	L'Éon	arcana
+???	???	arcana
+World	Monde	arcana
+Faith	La Foi	arcana
+Councillor	L'Édile	arcana
+Attack	Attaque	skill
+Agi	Agi	skill
+Agilao	Agilao	skill
+Agidyne	Agidyne	skill
+Maragi	Maragi	skill
+Maragion	Maragion	skill
+Maragidyne	Maragidyne	skill
+Fire Ball	Boule de feu	skill
+Raging Flames	Flammes déchaînées	skill
+Bufu	Bufu	skill
+Bufula	Bufula	skill
+Bufudyne	Bufudyne	skill
+Mabufu	Mabufu	skill
+Mabufula	Mabufula	skill
+Mabufudyne	Mabufudyne	skill
+Snow Ball	Boule de neige	skill
+Megidolaon	Megidolaon	skill
+Garu	Garu	skill
+Garula	Garula	skill
+Garudyne	Garudyne	skill
+Magaru	Magaru	skill
+Magarula	Magarula	skill
+Magarudyne	Magarudyne	skill
+Gale Ball	Boule de tornade	skill
+Bless Ball	Boule de bénédiction	skill
+Curse Ball	Boule maudite	skill
+Zio	Zio	skill
+Zionga	Zionga	skill
+Ziodyne	Ziodyne	skill
+Mazio	Mazio	skill
+Mazionga	Mazionga	skill
+Maziodyne	Maziodyne	skill
+Volt Ball	Boule de foudre	skill
+Make it Rain	Place au déluge	skill
+Hama	Hama	skill
+Hamaon	Hamaon	skill
+Mahama	Mahama	skill
+Mahamaon	Mahamaon	skill
+Kouha	Kouha	skill
+Kouga	Kouga	skill
+Kougaon	Kougaon	skill
+Makouha	Makouha	skill
+Makouga	Makouga	skill
+Makougaon	Makougaon	skill
+Mudo	Mudo	skill
+Mudoon	Mudoon	skill
+Mamudo	Mamudo	skill
+Mamudoon	Mamudoon	skill
+Eiha	Eiha	skill
+Eiga	Eiga	skill
+Eigaon	Eigaon	skill
+Maeiha	Maeiha	skill
+Maeiga	Maeiga	skill
+Maeigaon	Maeigaon	skill
+Megido	Megido	skill
+Megidola	Megidola	skill
+Frei	Frei	skill
+Freila	Freila	skill
+Freidyne	Freidyne	skill
+Mafrei	Mafrei	skill
+Mafreila	Mafreila	skill
+Mafreidyne	Mafreidyne	skill
+Nuke Ball	Boule nucléaire	skill
+Dazzler	Éblouissement	skill
+Nocturnal Flash	Foudre nocturne	skill
+Pulinpa	Pulinpa	skill
+Tentarafoo	Tentarafoo	skill
+Evil Touch	Caresse du Mal	skill
+Evil Smile	Sourire du Mal	skill
+Makajama	Makajama	skill
+Makajamaon	Makajamaon	skill
+Famine's Breath	Souffle affamé	skill
+Famine's Scream	Cri affamé	skill
+Dormina	Dormina	skill
+Lullaby	Berceuse	skill
+Taunt	Provocation	skill
+Wage War	Bellicisme	skill
+Ominous Words	Paroles menaçantes	skill
+Abysmal Surge	Bouffée de terreur	skill
+Marin Karin	Marin Karin	skill
+Brain Jack	Attaque cérébrale	skill
+Trapped Rat	Rat piégé	skill
+Psy Ball	Balle psychokinétique	skill
+Self-destruct	Autodestruction	skill
+Life Drain	Siphon vital	skill
+Spirit Drain	Siphon spirituel	skill
+Life Leech	Saignée vitale	skill
+Spirit Leech	Saignée spirituelle	skill
+NOT USED	NON UTILISÉ	skill
+Foul Breath	Souffle fétide	skill
+Stagnant Air	Air stagnant	skill
+Reverse Rub	Frottement inversé	skill
+Ghastly Wail	Gémissement sinistre	skill
+Drain	Absor.	skill
+Launch	Lancement	skill
+Special Fireworks	Feux d'artifice spéciaux	skill
+Drift	Dérive	skill
+Inferno	Fournaise	skill
+Blazing Hell	Enfer ardent	skill
+Low Burn	Brûlure faible	skill
+Med Burn	Brûlure moyenne	skill
+High Burn	Brûlure élevée	skill
+Low Freeze	Gel faible	skill
+Med Freeze	Gel moyen	skill
+High Freeze	Gel élevé	skill
+Low Shock	Électrocution faible	skill
+Med Shock	Électrocution moyenne	skill
+Diamond Dust	Poussière de diamant	skill
+Ice Age	Ère glaciaire	skill
+High Shock	Électrocution élevée	skill
+Low Dizzy	Étourdissement faible	skill
+Med Dizzy	Étourdissement moyen	skill
+High Dizzy	Étourdissement aug.	skill
+Low Confuse	Confusion faible	skill
+Med Confuse	Confusion moyenne	skill
+High Confuse	Confusion élevée	skill
+Low Fear	Peur faible	skill
+Panta Rhei	Panta Rhei	skill
+Vacuum Wave	Onde du néant	skill
+Med Fear	Peur moyenne	skill
+High Fear	Peur élevée	skill
+Low Forget	Amnésie faible	skill
+Med Forget	Amnésie moyenne	skill
+High Forget	Amnésie élevée	skill
+Low Brainwash	Lobotomie faible	skill
+Med Brainwash	Lobotomie moyenne	skill
+High Brainwash	Lobotomie élevée	skill
+Thunder Reign	Orage écrasant	skill
+Wild Thunder	Foudre déchaînée	skill
+Low Sleep	Sommeil faible	skill
+Med Sleep	Sommeil moyen	skill
+High Sleep	Sommeil élevé	skill
+Low Rage	Rage faible	skill
+Med Rage	Rage moyenne	skill
+High Rage	Rage élevée	skill
+Low Despair	Désespoir faible	skill
+Med Despair	Désespoir moyen	skill
+Divine Judgment	Jugement divin	skill
+Samsara	Samsara	skill
+High Despair	Désespoir élevé	skill
+Low All Ail	Souffrance faible	skill
+Med All Ail	Souffrance moyenne	skill
+High All Ail	Souffrance élevée	skill
+Adam Skill 1	Adam Compétence 1	skill
+Revitalize Soul	Revitaliser l'âme	skill
+Grand Palm	Grande Paume	skill
+Full Force	Pleine force	skill
+Demonic Decree	Décret démoniaque	skill
+Die For Me!	Mort instantanée	skill
+Support Plus 3	Soutien Plus 3	skill
+Support Plus 2	Soutien Plus 2	skill
+Support Plus 1	Soutien Plus 1	skill
+Support Rate Up	Taux soutien	skill
+Atomic Flare	Bombe atomique	skill
+Cosmic Flare	Bombe cosmique	skill
+Mindfulness	Pleine conscience	skill
+Wakefulness	Qui-vive	skill
+Black Viper	Vipère noire	skill
+Morning Star	Étoile du matin	skill
+Abyssal Eye	Œil abyssal	skill
+Champion's Cup	Trophée du champion	skill
+Bleeding Dry Brush	Brosse sanglante	skill
+Vault Guardian	Gardien ch. forte	skill
+Wings of Wisdom	Ailes de la sagesse	skill
+President's Insight	Perspicacité du prés.	skill
+Gambler's Foresight	Flair du parieur	skill
+Tyrant's Will	Volonté du tyran	skill
+Psi	Psi	skill
+Psio	Psio	skill
+Psiodyne	Psiodyne	skill
+Mapsi	Mapsi	skill
+Mapsio	Mapsio	skill
+Mapsiodyne	Mapsiodyne	skill
+Attack Position	Position d'attaque	skill
+Psycho Force	Force psychique	skill
+Psycho Blast	Bombe psychique	skill
+Universal Power	Puissance universelle	skill
+Lunge	Fente	skill
+Assault Dive	Attaque plongeon	skill
+Megaton Raid	Mégatonne	skill
+God's Hand	Main de Dieu	skill
+Lucky Punch	Coup de chance	skill
+Miracle Punch	Frappe miraculeuse	skill
+Kill Rush	Ruée meurtrière	skill
+Gatling Blow	Mitraille	skill
+Piercing Strike	Frappe perforante	skill
+Cleave	Fissure	skill
+Giant Slice	Balafre	skill
+Brave Blade	Lame du courage	skill
+Sword Dance	Danse de l'épée	skill
+Holy Benevolence	Bienveillance sacrée	skill
+Hassou Tobi	Hassou Tobi	skill
+Ayamur	Ayamur	skill
+Death Scythe	Faux de la mort	skill
+UNUSED	INUTILISÉ	skill
+Cornered Fang	Croc acculé	skill
+Rising Slash	Taillade verticale	skill
+Deadly Fury	Rage mortelle	skill
+Nuclear Crush	Écrasement nucléaire	skill
+Snap	Tir simple	skill
+Triple Down	Triple action	skill
+One-shot Kill	Tir fatal	skill
+Riot Gun	Pistolet anti-émeute	skill
+Double Shot	Tir double	skill
+Origin Light	Lumière originelle	skill
+Vajra Blast	Bombe vajra	skill
+Vorpal Blade	Lame vorpale	skill
+Vicious Strike	Frappe vicieuse	skill
+Heat Wave	Canicule	skill
+Gigantomachia	Gigantomachie	skill
+Swirling Psychokinesis	Psychokinésie tourbillonnante	skill
+Tyrant's Purge	Purge du tyran	skill
+Mass Ball	Balle de masse	skill
+Rampage	Saccage	skill
+Swift Strike	Frappe éclair	skill
+Deathbound	Raid meurtrier	skill
+Agneyastra	Agneyastra	skill
+Regeneration	Régénération	skill
+Tyrant's Judgement	Jugement du tyran	skill
+Double Fangs	Double crocs	skill
+Power Slash	Puissante taillade	skill
+Shapeless Guard	Garde informe	skill
+Tempest Slash	Incision tempétueuse	skill
+Myriad Slashes	Déluge dévastateur	skill
+Amplify Force	Amplifier Force	skill
+Amplify Magic	Amplifier Magie	skill
+Raining Seeds	Pluie de graines	skill
+Energy Stream	Flux d'énergie	skill
+Flow	Cadence	skill
+Sledgehammer	Coup de massue	skill
+Skull Cracker	Brise-crâne	skill
+Terror Claw	Serre sanguinaire	skill
+Headbutt	Coup de tête	skill
+Stomach Blow	Coup à l'estomac	skill
+Dream Needle	Aiguillon onirique	skill
+Hysterical Slap	Gifle hystérique	skill
+Negative Pile	Empilement négatif	skill
+Brain Shake	Commotion cérébrale	skill
+Flash Bomb	Bombe aveuglante	skill
+Mind Slice	Tronçon d'esprit	skill
+Bloodbath	Bain de sang	skill
+Memory Blow	Coup de mémoire	skill
+Insatiable Strike	Frappe insatiable	skill
+Dormin Rush	Ruée Dormin	skill
+Oni-Kagura	Oni-Kagura	skill
+Bad Beat	Bastonnade	skill
+Brain Buster	Explosion cérébrale	skill
+Laevateinn	Laevateinn	skill
+Handgun	Arme de poing	skill
+Shotgun	Fusil à pompe	skill
+Slingshot	Fronde	skill
+Machine Gun	Mitraillette	skill
+Assault Rifle	Fusil d'assaut	skill
+Revolver	Revolver	skill
+Grenade Launcher	Lance-grenades	skill
+Laser Gun	Pistolet laser	skill
+Antique Rifle	Fusil ancien	skill
+Tyrant Stance	Posture du tyran	skill
+Fighting Spirit	Esprit combatif	skill
+Miracle Rush	Ruée miraculeuse	skill
+Checkmate	Échec et mat	skill
+Hyakka Ryouran	Hyakka Ryouran	skill
+High Energy	Énergie élevée	skill
+Ultimate Support	Soutien ultime	skill
+Life Wall	Mur de vie	skill
+Rebellion Blade	Lame de rébellion	skill
+Masquerade	Bal masqué	skill
+Guiding Tendril	Tentacule principal	skill
+Dia	Dia	skill
+Diarama	Diarama	skill
+Diarahan	Diarahan	skill
+Brave Step	Pas de courage	skill
+Maruki Punch	Frappe de Maruki	skill
+Media	Media	skill
+Mediarama	Mediarama	skill
+Mediarahan	Mediarahan	skill
+Brutal Impact	Impact brutal	skill
+Cursed Strike	Frappe maudite	skill
+Recarm	Recarm	skill
+Samarecarm	Samarecarm	skill
+Recarmdra	Recarmdra	skill
+Sleuthing Instinct	Instinct d'enquêteur	skill
+Sleuthing Mastery	Maîtrise d'enquête	skill
+Amrita Drop	Goutte d'Amrita	skill
+Amrita Shower	Pluie d'Amrita	skill
+Holy Strike	Frappe sacrée	skill
+Salvation	Salut	skill
+Nuclear Strike	Frappe nucléaire	skill
+Psychokinesis Strike	Frappe psy	skill
+Taunting Aura	Aura provocatrice	skill
+Storm Punishment	Tempête punitive	skill
+Concealment	Dissimulation	skill
+Lightning Punishment	Foudre punitive	skill
+Patra	Patra	skill
+Punishing Hail	Pluie punitive	skill
+Energy Shower	Déluge énergisant	skill
+Energy Drop	Goutte énergisante	skill
+Baisudi	Baisudi	skill
+Me Patra	Me Patra	skill
+Mabaisudi	Mabaisudi	skill
+Charge Ball	Boule de charge	skill
+Concentrated Ball	Boule de concentration	skill
+Inferno Punishment	Fournaise punitive	skill
+Tarukaja	Tarukaja	skill
+Rakukaja	Rakukaja	skill
+Sukukaja	Sukukaja	skill
+Heat Riser	Embellie	skill
+Gunfire Punishment	Arme à feu punitive	skill
+Matarukaja	Matarukaja	skill
+Marakukaja	Marakukaja	skill
+Masukukaja	Masukukaja	skill
+Thermopylae	Thermopyles	skill
+Guillotine Punishment	Guillotine punitive	skill
+Tarunda	Tarunda	skill
+Rakunda	Rakunda	skill
+Sukunda	Sukunda	skill
+Debilitate	Affaiblissement	skill
+Quadruple Summon	Quadruple invocation	skill
+Matarunda	Matarunda	skill
+Marakunda	Marakunda	skill
+Masukunda	Masukunda	skill
+Analysis	Analyse	skill
+Dekunda	Dekunda	skill
+Dekaja	Dekaja	skill
+Explosion!	Explosion !	skill
+Sphinx Swipe	Frappe du sphinx	skill
+Charge	Charge	skill
+Concentrate	Concentration	skill
+Nose Dive	Plongée en piqué	skill
+Kill Reward Up	Bonus Récomp. meurtre	skill
+Guard Reward Up	Bonus Récomp. garde	skill
+Rebellion	Rébellion	skill
+Revolution	Révolution	skill
+Special Guards	Garde spécial	skill
+Fake Artist's Grace	Fausse grâce de l'artiste	skill
+Tetrakarn	Tetrakarn	skill
+Makarakarn	Makarakarn	skill
+Tetraja	Tetraja	skill
+Taste of Wrath	Le goût de la colère	skill
+True Fake	Vrai Faux	skill
+Tetra Break	Stop Tetra	skill
+Makara Break	Stop Makara	skill
+Killshot of Love	Tir d'amour	skill
+Fire Wall	Mur de feu	skill
+Ice Wall	Mur de glace	skill
+Elec Wall	Mur d'électricité	skill
+Wind Wall	Mur de vent	skill
+Fire Break	Stop feu	skill
+Ice Break	Stop glace	skill
+Wind Break	Stop vent	skill
+Elec Break	Stop élec.	skill
+Trafuri	Trafuri	skill
+Traesto	Traesto	skill
+Active Barrier	Barrière active	skill
+Nuke Wall	Mur nucléaire	skill
+Psy Wall	Mur psychokinétique	skill
+Nuke Break	Stop nucléaire	skill
+Psy Break	Stop psy.	skill
+All-out Lv 1	Assaut général Niv. 1	skill
+All-out Lv 2	Assaut général Niv. 2	skill
+All-out Lv 3	Assaut général Niv. 3	skill
+Emergency Escape	Issue de secours	skill
+Down Shot	Tir imparable	skill
+Summon	Invocation	skill
+Call for Backup	Appeler des renforts	skill
+Outlaw Attack	Attaque hors-la-loi	skill
+Barrage	Barrage	skill
+Follow Crush	Écraseur de poursuite	skill
+Follow Claw	Serre de poursuite	skill
+Follow Whip	Fouet de poursuite	skill
+Follow Blade	Lame de poursuite	skill
+Follow Knuckle	Poing de poursuite	skill
+Follow Axe	Hache de poursuite	skill
+Follow Saber	Sabre de poursuite	skill
+Dispose Item	Suppression d'objet	skill
+Heal Enemy	Soin ennemi	skill
+Death (Despair)	Mort (Désespoir)	skill
+Member 1 Pursue Up	Coéquipier 1, poursuite améliorée	skill
+Member 2 Pursue Up	Coéquipier 2, poursuite améliorée	skill
+Member 3 Pursue Up	Coéquipier 3, poursuite améliorée	skill
+Member 4 Pursue Up	Coéquipier 4, poursuite améliorée	skill
+Member 5 Pursue Up	Coéquipier 5, poursuite améliorée	skill
+Member 6 Pursue Up	Coéquipier 6, poursuite améliorée	skill
+Member 7 Pursue Up	Coéquipier 7, poursuite améliorée	skill
+Power Up Enemy	Ennemi renforcé	skill
+Steal Info	Vol d'infos	skill
+Sup Matarukaja	Matarukaja sup	skill
+Sup Marakukaja	Marakukaja sup	skill
+Sup Masukukaja	Masukukaja sup	skill
+Sup All Kaja	Tous kaja sup	skill
+Sup Charge	Charge sup	skill
+Sup HP +30%	PV +30% sup	skill
+Sup SP +10%	PC +10% sup	skill
+Sup Escape Route	Voie de repli sup	skill
+Sup Third Eye	Troisième œil sup	skill
+Subrecover HP	Sous-récupération PV	skill
+Subrecover SP	Sous-récupération PC	skill
+Deep Analysis	Analyse profonde	skill
+Full Analysis	Analyse complète	skill
+All-Out Attack	Assaut général	skill
+Dust Flurry	Déluge de poussière	skill
+Tongue Whip	Langue-fouet	skill
+Whip Strike	Coup de fouet	skill
+Lustful Slurp	Gorgée lubrique	skill
+Libido Boost	Stim. libido	skill
+Golden Knife	Couteau doré	skill
+Lick	Léchage	skill
+Gold Medal Spike	Smash en or	skill
+Volleyball Assault	Assaut volleyball	skill
+Maelstrom	Maelström	skill
+Flame Dance	Danse des flammes	skill
+Silent Snowscape	Paysage enneigé	skill
+Thunderclap	Coup de tonnerre	skill
+Hunger All	Affameur	skill
+Ocular Vulcan	Vulcain oculaire	skill
+Missile Party	Volée de missiles	skill
+Fear Gas	Gaz de peur	skill
+Super VIP Form	Super forme VIP	skill
+March of the Piggy	Marche des cochons	skill
+Wing Blast	Bombe ailée	skill
+Rapid Ascent	Ascension rapide	skill
+Sphinx Dive	Plongeon du sphinx	skill
+Dreadful Scream	Cri effroyable	skill
+Bite	Morsure	skill
+Restore	Restauration	skill
+The Artist's Grace	Grâce de l'artiste	skill
+Work Order	Commande	skill
+Sacrifice Order	Ordre de sacrifice	skill
+Selfless Devotion	Dévotion altruiste	skill
+Penalty	Pénalité	skill
+Coin Attack	Attaque de pièces	skill
+Severing Slash	Taillade irréversible	skill
+Gatling Gun	Mitrailleuse Gatling	skill
+Berserker Dance	Dance du berserk	skill
+Roulette: HP	Roulette : PV	skill
+Roulette: SP	Roulette : PC	skill
+Roulette: Money	Roulette : argent	skill
+Roulette: Support 1	Roulette : soutien 1	skill
+Roulette: Support 2	Roulette : soutien 2	skill
+Roulette: Support 3	Roulette : soutien 3	skill
+Beast King's Wrath	Colère du roi-bête	skill
+Hunting Stance	Posture de chasse	skill
+Arm of Destruction	Bras de destruction	skill
+Gryphon's Breath	Souffle du griffon	skill
+Royal Wing Beam	Rayon d'aile royale	skill
+Cannon Fire	Feu de canon	skill
+Cannon Barrage	Barrage de canon	skill
+Unholy Convergence	Convergence impie	skill
+Pyramid Blast	Bombe pyramide	skill
+Tyrant's Fist	Poing du tyran	skill
+Tyrant's Glare	Regard du tyran	skill
+Tyrant's Wave	Vague du tyran	skill
+Fig Seed	Graine de figue	skill
+Medicine	Médicament	skill
+Ointment	Pommade	skill
+Antibiotic Gel	Gel antibiotique	skill
+Life Stone	Pierre de vie	skill
+Bead	Perle	skill
+Value Medicine	Médicament de valeur	skill
+Medical Kit	Kit de soin	skill
+Maka Leaf	Feuille de maka	skill
+Bead Chain	Chaîne de perles	skill
+Soul Drop	Goutte d'âme	skill
+Snuff Soul	Âme à priser	skill
+Chewing Soul	Mâche-âme	skill
+Soul Food	Nourriture de l'âme	skill
+Revival Bead	Perle de renaissance	skill
+Balm of Life	Baume de vie	skill
+Royal Jelly	Gelée royale	skill
+Organic Herb	Herbe organique	skill
+Disclose	Révélation	skill
+Tranquilizer	Tranquillisant	skill
+Kopi Luwak	Kopi Luwak	skill
+Goho-M	Eva-D	skill
+Vanish Ball	Balle de disparition	skill
+Soma	Soma	skill
+Amrita Soda	Soda Amrita	skill
+Hiranya	Hiranya	skill
+Muscle Drink	Boisson protéinée	skill
+Odd Morsel	Morceau étrange	skill
+Rancid Gravy	Sauce rance	skill
+Plume of Dusk	Plume du crépuscule	skill
+Magic Mirror	Miroir magique	skill
+Physical Mirror	Miroir physique	skill
+Universe Ring	Anneau d'univers	skill
+Sleipnir	Sleipnir	skill
+Obsidian Mirror	Miroir d'obsidienne	skill
+Purifying Water	Eau purificatrice	skill
+Purifying Salt	Sel purificateur	skill
+Firecracker	Pétard	skill
+San-zun Tama	Tama de San-zun	skill
+Ice Cube	Cube de glace	skill
+Dry Ice	Glace sèche	skill
+Pinwheel	Toupie	skill
+Yashichi	Yashichi	skill
+Ball Lightning	Boule d'éclair	skill
+Tesla Coil	Bobine tesla	skill
+Smart Bomb	Bombe maligne	skill
+Segami Rice	Riz Segami	skill
+Curse Paper	Papier maudit	skill
+Flame Magatama	Magatama des flammes	skill
+Wind Magatama	Magatama du vent	skill
+Freeze Magatama	Magatama gelé	skill
+Bolt Magatama	Magatama de foudre	skill
+Homunculus	Homuncule	skill
+Removal Potion	Potion de retrait	skill
+Kouga Ball	Balle Kouga	skill
+Makouha Ball	Balle Makouha	skill
+Eiga Ball	Balle Eiga	skill
+Maeiga Ball	Balle Maeiga	skill
+Psio Ball	Balle psio	skill
+Mapsi Ball	Balle Mapsi	skill
+Freila Ball	Balle Freila	skill
+Mafrei Ball	Balle Mafrei	skill
+Nuke Magatama	Magatama nucléaire	skill
+Psy Magatama	Magatama psy.	skill
+Bless Magatama	Magatama béni	skill
+Curse Magatama	Magatama maudit	skill
+Cooking	Cuisiner	skill
+Snack	Encas	skill
+Juice 1	Jus 1	skill
+Juice 2	Jus 2	skill
+Juice 3	Jus 3	skill
+Juicer Bar 1	Bar à jus 1	skill
+Juicer Bar 2	Bar à jus 2	skill
+Juicer Bar 3	Bar à jus 3	skill
+Juicer Bar 4	Bar à jus 4	skill
+Health Drink 1	Boisson saine 1	skill
+Health Drink 2	Boisson saine 2	skill
+Health Drink 3	Boisson saine 3	skill
+Canned Juice 1	Jus en canette 1	skill
+Canned Juice 2	Jus en canette 2	skill
+Canned Juice 3	Jus en canette 3	skill
+Canned Juice 4	Jus en canette 4	skill
+Military Food 1	Ration militaire 1	skill
+Military Food 2	Ration militaire 2	skill
+Military Food 3	Ration militaire 3	skill
+Drug Store 1	Pharmacie 1	skill
+Drug Store 2	Pharmacie 2	skill
+Drug Store 3	Pharmacie 3	skill
+Drug Store 4	Pharmacie 4	skill
+Drug Store 5	Pharmacie 5	skill
+Drug Store 6	Pharmacie 6	skill
+Drug Store 7	Pharmacie 7	skill
+Drug Store 8	Pharmacie 8	skill
+Drug Store 9	Pharmacie 9	skill
+Drug Store 10	Pharmacie 10	skill
+Drug Store 11	Pharmacie 11	skill
+Drug Store 12	Pharmacie 12	skill
+Special Coffee 1	Café spécial 1	skill
+Special Coffee 2	Café spécial 2	skill
+Twins Down Attack	Attaques jumelles	skill
+Caro Rod	Canne de Caro	skill
+Caro Attack	Attaque de Caro	skill
+Rays of Control	Rayons de contrôle	skill
+Arrow of Light	Flèche de lumière	skill
+Diffraction Arrow	Flèche de diffraction	skill
+Light Edge	Lame légère	skill
+Gathering Light	Lumière fédératrice	skill
+Eternal Light	Lumière éternelle	skill
+Holy Change	Monnaie trouée	skill
+Distortion Wave	Vague de distorsion	skill
+Tough Law	Dure loi	skill
+Frail Law	Loi fragile	skill
+New Creation	Nouvelle création	skill
+Distortion Surge	Afflux de distorsion	skill
+Manifest Sword	Épée de manifestation	skill
+Manifest Gun	Pistolet manifeste	skill
+Manifest Bell	Cloche manifeste	skill
+Sword of Judgment	Épée du jugement	skill
+Capital Punishment	Peine capitale	skill
+Manifest Book	Livre manifeste	skill
+Distorted Lust	Luxure pervertie	skill
+Gospel	Gospel	skill
+Distorted Wrath	Colère pervertie	skill
+Distorted Vanity	Vanité pervertie	skill
+Song of Salvation	Chant de salut	skill
+Wrath of God	Colère divine	skill
+Distorted Gluttony	Gourmandise pervertie	skill
+Distorted Envy	Jalousie pervertie	skill
+Song of Placation	Chant d'apaisement	skill
+Divine Apex	Apogée divine	skill
+Distorted Avarice	Avarice pervertie	skill
+Will of the People	Volonté du peuple	skill
+Moral Support	Soutien moral	skill
+Active Support	Soutien actif	skill
+Mental Hack	Attaque mentale	skill
+Emergency Shift	Changement d'urgence	skill
+Final Guard	Protection finale	skill
+Position Hack	Volte-face	skill
+Fitness Talk	Arguments de sportif	skill
+Treasure Skimmer	Chasseur de trésors	skill
+Subrecover HP EX	Sous-récup. PV EX	skill
+Subrecover SP EX	Sous-récup. PC EX	skill
+Big Bang Treat	Délice du Big Bang	skill
+Big Bang Order	Commande du Big Bang	skill
+Roulette Time	Roulette	skill
+Trip-Upper	Trip-Upper	skill
+Shot of Lust	Tir de luxure	skill
+Down Shot 2	Tir imparable 2	skill
+Down Shot 3	Tir imparable 3	skill
+Down Shot 4	Tir imparable 4	skill
+Electro Attack	Attaque électrique	skill
+Sinful Shell	Cartouche immorale	skill
+Madara-Megido	Madara-Megido	skill
+Curry Raku	Curry Raku	skill
+Enemy Benefit	Amélioration ennemie	skill
+Curry Suku	Curry Suku	skill
+Decoy Ball	Balle leurre	skill
+Super Decoy Ball	Super balle leurre	skill
+Metabolic Wave	Vague métabolique	skill
+Desperation	Désespoir	skill
+Call of Chaos	Appel du chaos	skill
+Big Bang Challenge	Défi du Big Bang	skill
+Grail Light 2	Lumière du Graal	skill
+Rage Transmission	Message enragé	skill
+Hundred Slaps	Mille-frappes	skill
+Distorted Pride	Orgueil perverti	skill
+Divine Punishment	Punition divine	skill
+Wind Cutter	Coupe-vent	skill
+Shoot Up	Tir en l'air	skill
+Executive Punch	Coup d'exécution	skill
+Big Bang Burger	Big Bang Burger	skill
+Earth Burger	Earth Burger	skill
+Mars Burger	Mars Burger	skill
+Moon Burger	Moon Burger	skill
+Saturn Burger	Saturn Burger	skill
+Justine Attack	Attaque de Justine	skill
+Caroline Attack	Attaque de Caroline	skill
+Curry Makara	Curry Makara	skill
+Curry Tetra	Curry Tetra	skill
+Curry Endure	Encaissement de curry	skill
+Curry Charge	Charge de curry	skill
+Curry Concentrate	Concentré de curry	skill
+Curry Heat Riser	Embellie de curry	skill
+Magic Wall	Mur de magie	skill
+Cadenza	Cadence	skill
+Cross Slash	Taillade transversale	skill
+Door of Hades	Porte d'Hadès	skill
+Magatsu Mandala	Mandala de Magatsu	skill
+Shining Arrows	Flèches brillantes	skill
+Beast Weaver	Tisse-bête	skill
+Titanomachia	Titanomachie	skill
+Abyssal Wings	Ailes abyssales	skill
+Oratario	Oratorio	skill
+Myriad Truths	Déluge de vérités	skill
+Neo Cadenza	Neo cadence	skill
+Akashic Arts	Arts akashique	skill
+Phantom Show	Spectacle de fantôme	skill
+Confuse Ball	Boule de confusion	skill
+Baptism Ball	Boule de baptême	skill
+Exorcism Ball	Boule d'exorcisme	skill
+Slam	Claquement	skill
+Eternal Radiance	Luminosité éternelle	skill
+Tyrant Chaos	Chaos du tyran	skill
+New Curry 1	Nouveau curry 1	skill
+New Curry 2	Nouveau curry 2	skill
+Reviv-All	Multi-ranim	skill
+Reviv-All Z	Multi-ranim Z	skill
+Dark Akechi・For pursuing	Dark Akechi・Pour poursuite	skill
+Dark Akechi・For Gun pursuing	Dark Akechi・Pour poursuite armée	skill
+Wild Talk	Discours ténébreux	skill
+Baton Pass	Transfert	skill
+Punk Talk	Arguments de voyou	skill
+Pickpocket	Pickpocket	skill
+Harisen Recovery	Harisen de soins	skill
+Protect	Protection	skill
+Girl Talk	Arguments féminins	skill
+Crocodile Tears	Larmes de crocodile	skill
+Sexy Technique	Technique sexy	skill
+Smooth Talk	Arguments charmeurs	skill
+Art Talk	Arguments d'artiste	skill
+Diplomacy	Diplomatie	skill
+Fundraising	Levée de fonds	skill
+Manipulation	Manipulation	skill
+Mind Control	Force de persuasion	skill
+Charismatic Speech	Discours charismatique	skill
+Black Belt Talk	Arguments de ceinture noire	skill
+Koma Sabaki	Koma Sabaki	skill
+Kakoi Kuzushi	Kakoi Kuzushi	skill
+Touryou	Touryou	skill
+Togo System	Système Togo	skill
+Bullet Hail	Pluie de balles	skill
+Warning Shot	Tir de sommation	skill
+Celeb Talk	Arguments bourgeois	skill
+Kitty Talk	Arguments félins	skill
+Womanizing	Charme	skill
+Indignant Revenge	Vengeance indignée	skill
+Healing Power	Pouvoir de guérison	skill
+Iridescent Change	Changement irisé	skill
+Adam Skill 5	Adam Compétence 5	skill
+Adam Skill 6	Adam Compétence 6	skill
+Mona/Ryuji Unison Attack	Attaque de groupe Mona/Ryuji	skill
+Mona/Ann Unison Attack	Attaque de groupe Mona/Ann	skill
+Mona/Haru Unison Attack	Attaque de groupe Mona/Haru	skill
+Yusuke/Ann Unison Attack	Attaque de groupe Yusuke/Ann	skill
+Ryuji/Yusuke Unison Attack	Attaque de groupe Ryuji/Yusuke	skill
+Ryuji/Makoto Unison Attack	Attaque de groupe Ryuji/Makoto	skill
+Protag/Akechi Unison Attack	Attaque de groupe protagoniste/Akechi	skill
+Makoto/Haru Unison Attack	Attaque de groupe Makoto/Haru	skill
+UNUSED: Akechi Unison Attack	INUTILISÉE : Attaque de groupe Akechi	skill
+Protag/Kasumi Unison Attack	Attaque de groupe protagoniste/Kasumi	skill
+Unused: Akechi Unison Attack	Inutilisée : Attaque de groupe d'Akechi	skill
+Counter	Contre-attaque	skill
+Counterstrike	Contre-offensive	skill
+High Counter	Boomerang	skill
+Resist Burn	Résist. brûlure	skill
+Null Burn	Ann. brûlure	skill
+Endure	Résilience	skill
+Enduring Soul	Âme coriace	skill
+Resist Freeze	Résist. gel	skill
+Null Freeze	Ann. gel	skill
+Survival Trick	Survie prodigieuse	skill
+Dodge Fire	Dérobade feu	skill
+Evade Fire	Esquive feu	skill
+Dodge Ice	Dérobade glace	skill
+Evade Ice	Esquive glace	skill
+Dodge Wind	Dérobade vent	skill
+Evade Wind	Esquive vent	skill
+Dodge Elec	Dérobade élec.	skill
+Evade Elec	Esquive élec.	skill
+Dodge Phys	Dérobade phys.	skill
+Evade Phys	Esquive phys.	skill
+Fire Boost	Stim. feu	skill
+Fire Amp	Ampli. feu	skill
+Ice Boost	Stim. glace	skill
+Ice Amp	Ampli. glace	skill
+Wind Boost	Stim. vent	skill
+Wind Amp	Ampli. vent	skill
+Elec Boost	Stim. élec.	skill
+Elec Amp	Ampli. élec.	skill
+Angelic Grace	Grâce angélique	skill
+Divine Grace	Grâce divine	skill
+Regenerate 1	Régénération 1	skill
+Regenerate 2	Régénération 2	skill
+Regenerate 3	Régénération 3	skill
+Dodge Bless	Dérobade bén.	skill
+Dodge Curse	Dérobade malédiction	skill
+Invigorate 1	Revigoration 1	skill
+Invigorate 2	Revigoration 2	skill
+Invigorate 3	Revigoration 3	skill
+Evade Bless	Esquive bén.	skill
+Evade Curse	Esquive malédict.	skill
+Attack Master	Maître de l'att.	skill
+Auto-Mataru	Auto-Mataru	skill
+Resist Shock	Résist. électrocution	skill
+Defense Master	Maître de la défense	skill
+Auto-Maraku	Auto-Maraku	skill
+Null Shock	Ann. électrocution	skill
+Speed Master	Maître de la vitesse	skill
+Auto-Masuku	Auto-Masuku	skill
+Resist Hunger	Résist. faim	skill
+Null Hunger	Ann. faim	skill
+Fast Heal	Soin éclair	skill
+Insta-Heal	Soin instantané	skill
+Arms Master	Maître des armes	skill
+Spell Master	Maître des sorts	skill
+Rage Atk Up	Bonus atq rage	skill
+Sharp Student	Élève brillant	skill
+Apt Pupil	Disciple doué	skill
+Ali Dance	Danse d'Ali	skill
+Firm Stance	Posture ferme	skill
++50% EXP	+50 % EXP	skill
+Life Aid	Coup de pouce	skill
+Victory Cry	Cri de victoire	skill
+Growth 1	Essor 1	skill
+Growth 2	Essor 2	skill
+Growth 3	Essor 3	skill
+Unshaken Will	Volonté de fer	skill
+Null Bless Insta-kill	Ann. coup fatal bén.	skill
+Soul Touch Unused	Caresse d'âmes inutilisée	skill
+Resist Fire	Résist. feu	skill
+Null Fire	Ann. feu	skill
+Repel Fire	Renv. feu	skill
+Drain Fire	Absor. feu	skill
+Null Curse Insta-kill	Ann. coup fatal maudit	skill
+Resist Ice	Résist. glace	skill
+Null Ice	Ann. glace	skill
+Repel Ice	Renv. glace	skill
+Drain Ice	Absor. glace	skill
++15% EXP	+15 % EXP	skill
+Resist Wind	Résist. vent	skill
+Null Wind	Ann. vent	skill
+Repel Wind	Renv. vent	skill
+Drain Wind	Absor. vent	skill
+All-Out Attack Boost	Stim. assauts gén.	skill
+Resist Elec	Résist. élec.	skill
+Null Elec	Ann. élec.	skill
+Repel Elec	Renv. élec.	skill
+Drain Elec	Absor. élec.	skill
+Money Boost	Stim. argent	skill
+Resist Bless	Résist. bén.	skill
+Null Bless	Ann. bén.	skill
+Repel Bless	Renv. bén.	skill
+Drain Bless	Absor. bén.	skill
+Hide	Se cacher	skill
+Resist Curse	Résist. malédict.	skill
+Null Curse	Ann. malédict.	skill
+Repel Curse	Renv. malédict.	skill
+Drain Curse	Absor. malédict.	skill
+Life Boost	Stim. vie	skill
+Resist Phys	Résist. phys.	skill
+Null Phys	Ann. phys.	skill
+Repel Phys	Renv. phys.	skill
+Drain Phys	Absor. phys.	skill
+Null Bless/Curse	Annule bén./malédict.	skill
+Ailment Boost	Stim. altération	skill
+Hama Boost	Stim. Hama	skill
+Mudo Boost	Stim. Mudo	skill
+Gun Accuracy +5%	Précision arme +5 %	skill
+Samurai Spirit	Esprit du samouraï	skill
+Dizzy Boost	Stim. étourd.	skill
+Confuse Boost	Stim. confusion	skill
+Fear Boost	Stim. peur	skill
+Forget Boost	Stim. amnésie	skill
+Sleep Boost	Stim. sommeil	skill
+Rage Boost	Stim. rage	skill
+Despair Boost	Stim. désespoir	skill
+Kuzunoha Emblem	Emblème Kuzunoha	skill
+Brainwash Boost	Stim. lobotomie	skill
+Critical Rate Up (High)	Taux critique (élevé)	skill
+Resist Dizzy	Résist. étourd.	skill
+Resist Confuse	Résist. confusion	skill
+Resist Fear	Résist. peur	skill
+Resist Forget	Résist. amnésie	skill
+Resist Sleep	Résist. sommeil	skill
+Resist Rage	Résist. rage	skill
+Resist Despair	Résist. désespoir	skill
+Fusion Accident Up	Bonus accidents de fusion	skill
+Resist Brainwash	Résist. lobotomie	skill
+Tyrant's Mind	Esprit du tyran	skill
+Null Dizzy	Ann. étourd.	skill
+Null Confuse	Ann. confus.	skill
+Null Fear	Ann. peur	skill
+Null Forget	Ann. amnésie	skill
+Null Sleep	Ann. sommeil	skill
+Null Rage	Ann. rage	skill
+Null Despair	Ann. désespoir	skill
+Holy Whisper	Murmure sacré	skill
+Null Brainwash	Ann. lobotomie	skill
+Holy Embrace	Étreinte sacrée	skill
+Burn Boost	Stim. brûlure	skill
+Freeze Boost	Stim. gel	skill
+Shock Boost	Stim. électro.	skill
+Fortified Moxy	Moxy renforcé	skill
+Adverse Resolve	Détermination adverse	skill
+Last Stand	Baroud d'honneur	skill
+Heat Up	Embrasement	skill
+Touch n' Go	Gagné d'avance	skill
+Climate Decorum	Décorum climatique	skill
+Ambient Aid	Point météo	skill
+RESERVE	RESERVE	skill
+Gun Boost	Stim. arme	skill
+Gun Amp	Ampli. arme	skill
+Trigger Happy	As de la gâchette	skill
+Resist Nuke	Résist. nucléaire	skill
+Null Nuke	Ann. nucléaire	skill
+Repel Nuke	Renv. nucléaire	skill
+Drain Nuke	Absorption nucléaire	skill
+Resist Psy	Résist. psy.	skill
+Null Psy	Ann. psy.	skill
+Repel Psy	Renv. psy.	skill
+Drain Psy	Absor. psy.	skill
+Nuke Boost	Stim. nucléaire	skill
+Nuke Amp	Ampli. nucléaire	skill
+Psy Boost	Stim. psy.	skill
+Psy Amp	Ampli. psy.	skill
+Dodge Nuke	Dérobade nucléaire	skill
+Evade Nuke	Esquive nucléaire	skill
+Detox	Désintox	skill
+Dodge Psy	Dérobade psy.	skill
+Evade Psy	Esquive psy.	skill
+Bless Boost	Stim. bén.	skill
+Bless Amp	Ampli. bén.	skill
+Curse Boost	Stim. malédict.	skill
+Curse Amp	Ampli. malédict.	skill
+Not Found by Enemy	Introuvable	skill
+Magic Ability	Capacité magique	skill
+Fortify Spirit	Renfort spirituel	skill
+Almighty Boost	Stim. absolue	skill
+Almighty Amp	Amplification absolue	skill
+Zenith Defense	Défense zénith	skill
+Soul Chain	Chaîne d'âmes	skill
+Vanity Copy	Copie de vanité	skill
+Gluttonous Snuff	Souffle glouton	skill
+Sloth Defense	Défense paresseuse	skill
+Brush of Vanity	Pinceau de vanité	skill
+Life Rise	Accroissement de vie	skill
+Mana Rise	Accroiss. de mana	skill
+Soul Touch	Caresse d'âmes	skill
+Trait DLC for Bitedown	Trait DLC for Bitedown	skill
+Ailment Effect Up	Effet d'altération augmenté	skill
+Ailment Effect Up+	Effet d'altération augmenté +	skill
+Instakill SP Heal Low	Coup fatal PC (faible)	skill
+Instakill SP Heal Mid	Coup fatal PC (moyen)	skill
+Instakill SP Heal High	Coup fatal PC (élevé)	skill
+Technical Effect Up	Bonus technique	skill
+Technical Effect Up+	Bonus technique +	skill
+Low HP Attack Up	Bonus d'ATQ pour PV bas	skill
+Low HP Attack Up+	Bonus atq PV bas +	skill
+WEAK Hit Effect Up	Bonus coup point faible	skill
+WEAK Hit Effect Up+	Bonus coup point faible +	skill
+Null Insta-kill	Ann. coup fatal	skill
+HP Cost Down 10%	Coût PV -10 %	skill
+HP Cost Down 25%	Coût PV -25 %	skill
+SP Cost Down 10%	Coût PC -10 %	skill
+SP Cost Down 25%	Coût PC -25 %	skill
+Heal Magic Up 10%	Magie de soin +10 %	skill
+Heal Magic Up 25%	Magie de soin +25 %	skill
+Chance of 0 HP Cost	Chance : aucun coût en PV	skill
+Chance of 0 SP Cost	Chance : aucun coût en PC	skill
+Target ATK Up	ATQ de la cible augmentée	skill
+Target ATK Up+	ATQ de la cible augmentée+	skill
+All Crits, No Evasion	100 % coups critiques, pas d'esquive	skill
+Heal Cost Down 25%	Coût de soin -25 %	skill
+Heal Cost Down 10%	Coût de soin -10 %	skill
+ATK Up, Aim Down	Bonus ATQ, malus Précision	skill
+Ailment Success Up	Succès d'altération augmenté	skill
+4-Affinity Boost	Boost 4 affinités	skill
+3-Affinity Light Boost	Léger boost 3 affinités	skill
+Support Turn Extend	Extension d'aide	skill
+Insta-kill Up	Bonus coup fatal	skill
+Insta-kill Up+	Bonus coup fatal +	skill
+Life Bonus	Bonus de vie	skill
+Life Gain	Gain de vie	skill
+Life Surge	Bouffée de vie	skill
+Mana Bonus	Bonus de mana	skill
+Mana Gain	Gain de mana	skill
+Mana Surge	Bouffée de mana	skill
+Critical Effect Up	Bonus atq crit.	skill
+Critical Effect Up+	Bonus atq crit. +	skill
+Hit Damage Doubled	200 % de dégâts	skill
+All Target ATK Up	Toutes cibles ATQ augmentée	skill
+All Target ATK Up+	Toutes cibles ATQ augmentée +	skill
+Auto Barrier	Auto Barrière	skill
+Backup Support	Soutien allié	skill
+Absolute Escape	Fuite assurée	skill
+Shield of Loyalty	Bouclier de loyauté	skill
+All Amp	Ampli. Tous	skill
+Not Used	Non utilisé	enemy
+Shadow of God	Ombre de Dieu	enemy
+Fly of the Dead	Mouche des morts	enemy
+Spear-Wielding General	Général lancier	enemy
+Crypt-dwelling Pyromaniac	Pyromane des cryptes	enemy
+Mocking Snowman	Bonhomme de neige moqueur	enemy
+Beguiling Girl	Séductrice	enemy
+Guard Dog of Hades	Cerbère d'Hadès	enemy
+Woman Who Brings Ruin	Oracle de destruction	enemy
+War-Hungry Horseman	Cavalier belliqueux	enemy
+Hero-Gathering Tyrant	Tyran attrape-héros	enemy
+Girl of the Hanging Tree	Fille de l'arbre du pendu	enemy
+Vicious Pentagram	Pentagramme vicieux	enemy
+Throbbing King of Desire	Roi du Désir lancinant	enemy
+Cruel Leopard	Léopard cruel	enemy
+Thunder Emperor	Empereur du Tonnerre	enemy
+Expressionless Beast	Bête inexpressive	enemy
+Herald of Death	Hérault de la mort	enemy
+Strumming Veena Player	Joueuse de vînâ	enemy
+Funerary Warrior	Guerrier funéraire	enemy
+Human-eating Lady	Mangeuse d'hommes	enemy
+Auspicious Pachyderm	Pachyderme de bon augure	enemy
+Bearer of the Scales	Porteur de la balance	enemy
+Coffin-borne God	Dieu né du Sarcophage	enemy
+Cleanser of Heaven	Purificateur du paradis	enemy
+The Shadowed One	Le Ténébreux	enemy
+Prankster Leader	Chef des farceurs	enemy
+Dancing Lion	Lion dansant	enemy
+Rebellious Elephant	Éléphant insoumis	enemy
+Monarch of Snow	Monarque de la neige	enemy
+Self-Infatuated Star	Étoile imbue d'elle-même	enemy
+She of Life and Death	Dame de vie et de mort	enemy
+Slithering Snakewoman	Femme-serpent rampante	enemy
+Fused Ghost	Fantôme fusionné	enemy
+Battle Fiend	Monstre combattant	enemy
+Night-Walking Warrior	Guerrier nocturne	enemy
+Rhetorician of the Sea	Orateur de la Mer	enemy
+Vicious Young Warrior	Jeune guerrier vicieux	enemy
+Scandalous Queen	Reine scandaleuse	enemy
+Bedside Brute	Brute de chevet	enemy
+Chivalrous Fiend	Monstre chevaleresque	enemy
+Harlot of Desire	Catin de désir	enemy
+Dancing Witch	Sorcière dansante	enemy
+Hunting Wolf Spirit	Esprit de loup en chasse	enemy
+Destructive Beauty	Beauté destructrice	enemy
+Declarer of Anguish	Annonciatrice de douleur	enemy
+Angry Warrior	Guerrier en colère	enemy
+Mysterious Little Girl	Mystérieuse petite fille	enemy
+The Blackened Fury	La rage noire	enemy
+Monk of the Valley	Moine de la vallée	enemy
+Unfaithful Dream-King	Roi des rêves infidèle	enemy
+Bringer of Misfortune	Porte-malheur	enemy
+Drunken Serpents	Serpents alcooliques	enemy
+Equine Sage	Sage équestre	enemy
+Nimble Monkey King	Roi des singes agile	enemy
+Heavenly Punisher	Justicier des cieux	enemy
+Piggyback Demon	Démon dorsal	enemy
+Midnight Queen	Reine de minuit	enemy
+Prison Master	Maître de la prison	enemy
+Abyssal King of Avarice	Roi de l'avarice abyssal	enemy
+Rooftop Lion	Lion du toit	enemy
+Envoy of Slumber	Envoyé du sommeil	enemy
+Missionary of Depravity	Missionnaire de décadence	enemy
+Jealous Lover	Maîtresse jalouse	enemy
+Bloody Goddess	Déesse sanglante	enemy
+The Black Avenger	Le vengeur noir	enemy
+RESERVE	RESERVE	enemy
+Embittered Blacksmith	Forgeron aigri	enemy
+Twin-headed Guardian	Gardien à deux têtes	enemy
+Twilight Prostitute	Prostituée du crépuscule	enemy
+Vampire Moth	Phalène vampirique	enemy
+Merciless Inquisitor	Inquisiteur impitoyable	enemy
+Ascended Feline	Félin élevé	enemy
+Evil Snowman	Bonhomme de neige du Mal	enemy
+Awakened God	Dieu éveillé	enemy
+Zealous Messenger	Messagère zélée	enemy
+Quaking Lady of Shadow	Dame de l'ombre inquiète	enemy
+Mountain Girl	Fille de la montagne	enemy
+Divine Warrior	Guerrier divin	enemy
+Possessing Dog Ghost	Fantôme canin possessif	enemy
+Wandering Reviver	Réanimateur errant	enemy
+Viscid Rotting Meat	Viande visqueuse putride	enemy
+Thief of Tablets	Voleur de tablettes	enemy
+Grudging Warrior Arisen	Guerrier réticent élevé	enemy
+Defeated Avenger	Vengeur vaincu	enemy
+Captivating Dancer	Danseuse captivante	enemy
+Lamenting Sacrifice	Sacrifice en pleurs	enemy
+Life-Draining Spirit	Esprit drain-de-vie	enemy
+Shadowy Ninja	Ninja de l'ombre	enemy
+Samurai Killer	Tueur de samurais	enemy
+Raging Water Demon	Démon aquatique enragé	enemy
+Tornado Devil	Diable de la tornade	enemy
+Arrogant Vulture	Vautour arrogant	enemy
+Wishless Star	Étoile sans vœu	enemy
+Mad Marsh Horse	Cheval fou des marais	enemy
+Chanting Baboon	Babouin chantant	enemy
+Hedonistic Braggart	Fanfaron hédoniste	enemy
+Waterside Nymph	Nymphe de rivière	enemy
+Menacing Owlman	Homme-hibou menaçant	enemy
+Torn King of Desire	Roi du Désir déchiré	enemy
+Leafy Old Man	Vieillard feuillu	enemy
+Foolish Monk	Moine stupide	enemy
+Regent	Régent	enemy
+Queen's Necklace	Collier de la reine	enemy
+Stone of Scone	Pierre du destin	enemy
+Koh-i-Noor	Koh-i-Noor	enemy
+Orlov	Orlov	enemy
+Emperor's Amulet	Amulette de l'Empereur	enemy
+Hope Diamond	Diamant de l'Espoir	enemy
+Crystal Skull	Crâne de cristal	enemy
+Orichalcum	Orichalque	enemy
+Gallows-Flower	Fleur de potence	enemy
+Reviled Dictator	Dictateur méprisé	enemy
+Bloodthirsty Demoness	Démone enragée	enemy
+Troublesome Housemaid	Servante difficile	enemy
+Killer Teddy Bear	Ours en peluche tueur	enemy
+Pulsing Mud	Boue frémissante	enemy
+Dirty Two-horned Beast	Bête sale à deux cornes	enemy
+Dark Sun	Soleil noir	enemy
+Noisy Mountain Spirit	Esprit montagnard bruyant	enemy
+Wavering Tree Spirit	Esprit sylvain vacillant	enemy
+Apprentice in a Jug	Apprenti dans un pot	enemy
+Corpse Bird	Oiseau cadavérique	enemy
+Night Chimera	Chimère nocturne	enemy
+Corpse-eating Corpse	Cadavre nécrophage	enemy
+Pagan Savior	Sauveur païen	enemy
+Heretic Goat	Chèvre hérétique	enemy
+Snake King	Roi des serpents	enemy
+Cavern Snakeman	Serpent des cavernes	enemy
+Raging Bird God	Dieu oiseau enragé	enemy
+Sacrificial Pyrekeeper	Gardien du bûcher	enemy
+Final Assessor	Contrôleur final	enemy
+Ambassador of Filth	Ambassadeur de la saleté	enemy
+Brutal Cavalryman	Cavalier brutal	enemy
+Gathering Devil	Diable fédérateur	enemy
+Apocalyptic Guide	Guide apocalyptique	enemy
+Execurobo MDL-ED	Execurobo MDL-ED	enemy
+Corporobo MDL-?	Corporobo MDL-?	enemy
+Corporobo MDL-CH	Corporobo MDL-CH	enemy
+Corporobo MDL-WKR	Corporobo MDL-WKR	enemy
+Shadow Takanashi	Ombre de Takanashi	enemy
+Shadow Nakanohara	Ombre de Nakanohara	enemy
+The Reaper	La faucheuse	enemy
+Incubus	Incube	enemy
+Justine	Justine	enemy
+Caroline	Caroline	enemy
+Holy Grail Tentacle A	Tentacule A (Saint Graal)	enemy
+Holy Grail Tentacle B	Tentacule B (Saint Graal)	enemy
+Holy Grail Tentacle C	Tentacule C (Saint Graal)	enemy
+Suguru Asmodeus Kamoshida	Suguru Asmodeus Kamoshida	enemy
+Trophy of Obsession	Prix de l'obsession	enemy
+Teacher Boss Post Aff Change	Prof. post-rotation aff.	enemy
+Weak Tomb of Human Sacrifice	Tombe faible du sacrifice	enemy
+Holy Grail	Saint Graal	enemy
+Painter's Right Eye	Œil droit du peintre	enemy
+Painter's Left Eye	Œil gauche du peintre	enemy
+Painter's Nose	Nez du peintre	enemy
+Painter's Mouth	Bouche du peintre	enemy
+Ichiryusai Azazel Madarame	Ichiryusai Azazel Madarame	enemy
+Museum Boss All Weakness	Boss du musée pts faibles	enemy
+Treasure of Mementos?	Trésor du Mémento ?	enemy
+Junya Bael Kaneshiro	Junya Bael Kaneshiro	enemy
+Piggytron	Cybergroin	enemy
+Beast That Rules the Palace	Bête maîtresse du palais	enemy
+Goro Akechi	Goro Akechi	enemy
+Cognitive Wakaba Isshiki	Wakaba Isshiki psychique	enemy
+Kunikazu Mammon Okumura	Kunikazu Mammon Okumura	enemy
+Corporobo MDL-GM	Corporobo MDL-GM	enemy
+Corporobo MDL-DM	Corporobo MDL-DM	enemy
+Corporobo MDL-AM	Corporobo MDL-AM	enemy
+Shadow Sae	Ombre de Sae	enemy
+Sae Leviathan Niijima	Sae Niijima Léviathan	enemy
+Beast of Human Sacrifice	Bête du sacrifice humain	enemy
+Wings of Human Sacrifice	Ailes du sacrifice humain	enemy
+Tomb of Human Sacrifice	Tombe du sacrifice humain	enemy
+Masayoshi Samael Shido	Masayoshi Samael Shido	enemy
+True Masayoshi Samael Shido	Vrai Masayoshi Samael Shido	enemy
+God of Control Yaldabaoth	Dieu du contrôle	enemy
+Sword of Conviction	Épée de conviction	enemy
+Gun of Execution	Arme d'exécution	enemy
+Bell of Declaration	Cloche de déclaration	enemy
+Book of Commandments	Livre des commandements	enemy
+Haru's Fiancé	Fiancé d'Haru	enemy
+Museum Boss, Right Eye	Boss du musée, œil droit	enemy
+Museum Boss, Left Eye	Boss du musée, œil gauche	enemy
+Museum Boss, Nose	Boss du musée, nez	enemy
+Museum Boss, Mouth	Boss du musée, bouche	enemy
+Shadow TV President	Ombre du Président de TV	enemy
+Shadow Cleaner	Agent d'entretien (Ombre)	enemy
+Guard Captain	Capitaine des gardes	enemy
+Shadow Mr. Takase	Ombre de M. Takase	enemy
+Shadow Mrs. Magario	Ombre de Mme Magario	enemy
+Shadow Oyamada	Ombre d'Oyamada	enemy
+Shadow Mr. Magario	Ombre de M. Magario	enemy
+Shadow Nejima	Ombre de Nejima	enemy
+Shadow Uchimura	Ombre d'Uchimura	enemy
+Shadow Akitsu	Ombre d'Akitsu	enemy
+Security Shadow	Ombre d'agent de sécurité	enemy
+Shadow Wakasa	Ombre de Wakasa	enemy
+Shadow Politician	Ombre du politicien	enemy
+Shadow Shimizu	Ombre de Shimizu	enemy
+Shadow IT President	PDG informatique (Ombre)	enemy
+Shadow Honjo	Ombre d'Honjo	enemy
+Shadow Jochi	Ombre de Jochi	enemy
+Shadow Fukurai	Ombre de Fukurai	enemy
+Shadow Oda	Ombre d'Oda	enemy
+Shadow Sakoda	Ombre de Sakoda	enemy
+Shadow Mrs. Takase	Ombre de Mme Takase	enemy
+Shadow Mogami	Ombre de Mogami	enemy
+Shadow Togo	Ombre de Togo	enemy
+Shadow Tsuda	Ombre de Tsuda	enemy
+Shadow Isazuka	Ombre d'Isazuka	enemy
+Shadow Hashisato	Ombre d'Hashisato	enemy
+Shadow Isshiki	Ombre d'Isshiki	enemy
+Shadow Asakura	Ombre d'Asakura	enemy
+Shadow Arita	Ombre d'Arita	enemy
+Shadow Shimomi	Ombre de Shimomi	enemy
+Shadow Kishi	Ombre de Kishi	enemy
+Shadow Takena	Ombre de Takena	enemy
+Shadow Naguri	Ombre de Naguri	enemy
+Shadow Yoshioka	Ombre de Yoshioka	enemy
+Shadow Odo	Ombre d'Odo	enemy
+Shadow Mrs. Togo	Ombre de Mme Togo	enemy
+Shadow Tsuboi	Ombre de Tsuboi	enemy
+Shadow Former Noble	Ombre de l'ancien noble	enemy
+Shadow Kiritani	Ombre de Kiritani	enemy
+Shadow Makigami	Ombre de Makigami	enemy
+Dancer of Death	Danseur macabre	enemy
+Decadent False God	Usurpateur décadent	enemy
+Storm-Invoking Ptarmigan	Lagopède des tempêtes	enemy
+Evil Voracious Dragon	Dragon vorace maléfique	enemy
+Evil Synthetic Organism	Corps de synthèse vicieux	enemy
+Warped Abyss	Abîme tortueux	enemy
+Trembling Fairy Knight	Chevalier magique inquiet	enemy
+Fire Assassin	Pyromane	enemy
+Burning Giant	Géant flamboyant	enemy
+Dream-Dwelling Skull	Crâne des songes	enemy
+Deformed Lion God	Dieu lion difforme	enemy
+Infuriated Wisdom King	Roi du savoir furieux	enemy
+Hunting Puss in Boots	Chat botté en chasse	enemy
+Dragon-slaying Genius	Génie tueur de dragons	enemy
+ラヴェ専用ケルピー	ラヴェ専用ケルピー	enemy
+ラヴェ専用ベリス	ラヴェ専用ベリス	enemy
+ラヴェ専用イヌガミ	ラヴェ専用イヌガミ	enemy
+ラヴェ専用ヌエ	ラヴェ専用ヌエ	enemy
+ラヴェ専用オニ	ラヴェ専用オニ	enemy
+ラヴェ専用アヌビス	ラヴェ専用アヌビス	enemy
+ラヴェ専用ミトラス	ラヴェ専用ミトラス	enemy
+ラヴェ専用オセ	ラヴェ専用オセ	enemy
+ラヴェ専用アタバク	ラヴェ専用アタバク	enemy
+ラヴェ専用トール	ラヴェ専用トール	enemy
+ラヴェ専用ルシファー	ラヴェ専用ルシファー	enemy
+P3 Orpheus	Orphée P3	enemy
+P4 Izanagi	Izanagi P4	enemy
+P3 Thanatos	Thanatos P3	enemy
+P3 Messiah	Messie P3	enemy
+P3 Attis	Attis P3	enemy
+P3 Siegfried	Siegfried P3	enemy
+P4 Kohryu	Kohryu P4	enemy
+P4 Kaguya	Kaguya P4	enemy
+P4 Sraosha	Sraosha P4	enemy
+P4 Yoshitsune	Yoshitsune P4	enemy
+P4 Izanagi-no-Okami	Izanagi-no-Okami P4	enemy
+Lavenza	Lavenza	enemy
+Maruki	Maruki	enemy
+Cendrillon	Cendrillon	enemy
+Kasumi	Kasumi	enemy
+Ersatz Sorrow	Ersatz de chagrin	enemy
+Ersatz Fury	Ersatz de fureur	enemy
+Ersatz Mirth	Ersatz d'hilarité	enemy
+Ersatz Joy	Ersatz de joie	enemy
+Sumire	Sumire	enemy
+Azathoth	Azathoth	enemy
+Adam Kadmon	Adam Kadmon	enemy
+Additional Employee	Employé supplémentaire	enemy
+Azathoth 2	Azathoth 2	enemy
+EX Kamoshida Color Change	EX Kamoshida couleur alt.	enemy
+Cognitive Yuuki Mishima	Yuuki Mishima psychique	enemy
+Cognitive Shiho Suzui	Shiho Suzui psychique	enemy
+Pisaca	Pisaca	enemy
+Hitman-For-Hire	Tueur à gages	enemy
+Bodyguard-For-Hire	Garde du corps	enemy
+EXカネシロ攻略用踏み台	EXカネシロ攻略用踏み台	enemy
+Shadow Nagata	Ombre de Nagata	enemy
+Cognitive Kyoto Nagata	Kyoto Nagata psychique	enemy
+Adam Target 1	Adam Cible 1	enemy
+Adam Target 2	Adam Cible 2	enemy
+Dirty Two-Horned Beast	Bête sale à deux cornes	enemy
+Tentacle of Assistance	Tentacule d'aide	enemy
+Tentacle of Protection	Tentacule de protection	enemy
+Tentacle of Healing	Tentacule de soin	enemy
+Lilith's Eldest Daughter	Fille aînée de Lilith	enemy
+Lilith's Second Daughter	Deuxième fille de Lilith	enemy
+Lilith's Third Daughter	Troisième fille de Lilith	enemy
+Lilith's Fourth Daughter	Quatrième fille de Lilith	enemy
+Azatoth Tendril Second Half 1	Tenta. d'Azatoth, 2e moitié 1	enemy
+Azatoth Tendril Second Half 2	Tenta. d'Azatoth, 2e moitié 2	enemy
+Azatoth Tendril Second Half 3	Tenta. d'Azatoth, 2e moitié 3	enemy
+Azatoth Tendril Second Half 4	Tenta. d'Azatoth, 2e moitié 4	enemy
+Azatoth Tendril Second Half 5	Tenta. d'Azatoth, 2e moitié 5	enemy
+Azatoth Tendril Second Half 6	Tenta. d'Azatoth, 2e moitié 6	enemy
+Blazing Giant	Géant ardent	enemy
+Maruki Second Half	Maruki, seconde moitié	enemy
+Adam Kadmon Second Half	Adam Kadmon, 2e moitié	enemy
+Oni	Oni	enemy
+Cognitive Haru Okumura	Haru Okumura psychique	enemy
+Jose	Jose	enemy
+Girl Enthralled by a Dream	Fille attachée à un rêve	enemy
+Hallucinating Captain	Capitaine démentiel	enemy
+Daydreaming Queen	Reine de la rêverie	enemy
+Laughing Snow King	Roi des neiges hilare	enemy
+Pleasant Snowman	Bonhomme de neige aimable	enemy
+Snowman Living an Evil Life	Bonhomme de neige cruel	enemy
+Joyful Snake King	Roi des serpents joyeux	enemy
+Snakeman in an Ominous Place	Serpent d'un lieu sombre	enemy
+Militant Elephant	Éléphant combatif	enemy
+Wealth-Cultivating Pachyderm	Pachyderme vénal	enemy
+Insolent Cavalryman	Cavalier insolent	enemy
+Night Guard Horseman	Veilleur de nuit à cheval	enemy
+Delusive Leopard	Léopard illusoire	enemy
+Omniscient Fish of the Sea	Poisson omniscient	enemy
+Shadowless Pentagram	Pentagramme sans ombre	enemy
+Light Guardian	Gardien de la lumière	enemy
+Guard Dog of Paradise	Chien de garde du paradis	enemy
+Immortal Feline	Félin immortel	enemy
+Playful Puss in Boots	Chat botté joueur	enemy
+Endless Pulsing Mud	Boue frémissante infinie	enemy
+Bloated Rotting Meal	Repas avarié	enemy
+Satiated Bird God	Dieu oiseau rassasié	enemy
+Ecstatic Vulture	Vautour extatique	enemy
+Light-Indulgent Messenger	Messagère indulgente	enemy
+Shining Punisher	Justicier brillant	enemy
+Sacred Warrior	Guerrier sacré	enemy
+Entranced Dancer	Danseuse fascinée	enemy
+Raptured Mountain Girl	Fille des massifs enlevée	enemy
+Jade Comb Wielder	Fille au brushing parfait	enemy
+Blood-Thirsty Ogress	Ogresse assoiffée de sang	enemy
+Debaucherous Demoness	Démone débauchée	enemy
+The Blackened Bloom	La floraison noire	enemy
+Inviting Pyromaniac	Pyromane attirant	enemy
+会話クエ1相性変更用	会話クエ1相性変更用	enemy
+会話クエ2相性変更用	会話クエ2相性変更用	enemy
+会話クエ3相性変更用	会話クエ3相性変更用	enemy
+会話クエ4相性変更用	会話クエ4相性変更用	enemy
+会話クエ6相性変更用	会話クエ6相性変更用	enemy
+会話クエ7相性変更用	会話クエ7相性変更用	enemy
+会話クエ8相性変更用	会話クエ8相性変更用	enemy
+会話クエ9相性変更用	会話クエ9相性変更用	enemy
+会話クエ10相性変更用	会話クエ10相性変更用	enemy
+Cait Sith	Cait Sith	enemy
+Archangel	Archange	enemy
+Succubus	Succube	enemy
+Kelpie	Kelpie	enemy
+High Pixie	Pixie supérieure	enemy
+Berith	Berith	enemy
+Yaksini	Yaksini	enemy
+Eligor	Eligor	enemy
+Ippon-Datara	Ippon-Datara	enemy
+Shiki-Ouji	Shiki-Ouji	enemy
+Nekomata	Nekomata	enemy
+Shiisaa	Shiisaa	enemy
+Rakshasa	Rakshasa	enemy
+S.E.E.S. Boy	Membre de la S.E.E.S.	enemy
+Investigation Team Boy	Garçon enquêteur	enemy
+Shadow Kaneshiro	Ombre de Kaneshiro	enemy
+Shadow Aino	Ombre d'Aino	enemy
+Shadow Yatagai	Ombre de Yatagai	enemy
+Shadow Arihara	Ombre d'Arihara	enemy
+Shadow Ono	Ombre d'Ono	enemy
+Shadow Amasaki	Ombre d'Amasaki	enemy
+Shadow Saeki	Ombre de Saeki	enemy
+Shadow Amai	Ombre d'Amai	enemy
+Shadow Kagami	Ombre de Kagami	enemy
+Shadow Oi	Ombre d'Oi	enemy
+Shadow Chiyo	Ombre de Chiyo	enemy
+Shadow Ushiwata	Ombre d'Ushiwata	enemy
+Shadow Saburi	Ombre de Saburi	enemy
+Shadow Fuwa	Ombre de Fuwa	enemy
+Shadow Minamoto	Ombre de Minamoto	enemy
+会話クエ12パラ変更	会話クエ12パラ変更	enemy
+Pixie	Pixie	enemy
+Arahabaki	Arahabaki	enemy
+Jack Frost	Jack Frost	enemy
+Koppa Tengu	Koppa Tengu	enemy
+Jack-o'-Lantern	Jack-o'-Lantern	enemy
+Bicorn	Bicorne	enemy
+Decarabia	Decarabia	enemy
+Kaiwan	Kaiwan	enemy
+Mini Mara	Mini Mara	enemy
+Dakini	Dakini	enemy
+Thoth	Thoth	enemy
+Scathach	Scáthach	enemy
+Cu Chulainn	Cúchulainn	enemy
+Setanta	Séadanda	enemy
+Koropokguru	Koropokguru	enemy
+Ongyo-Ki	Ongyo-Ki	enemy
+Raja Naga	Raja Naga	enemy
+Angry Wisdom King	Roi du savoir énervé	enemy
+Skadi	Skadi	enemy
+Loa	Loa	enemy
+Dionysus	Dionysos	enemy
+Yamata-no-Orochi	Yamata-no-Orochi	enemy
+Titania	Titania	enemy
+000	000	Persona
+Metatron	Métatron	Persona
+Beelzebub	Belzébuth	Persona
+Cu Chulainn	Cúchulainn	Persona
+Jack-o'-Lantern	Jack-o'-Lantern	Persona
+Jack Frost	Jack Frost	Persona
+Pixie	Pixie	Persona
+Cerberus	Cerbère	Persona
+Lilim	Lilim	Persona
+Eligor	Eligor	Persona
+Odin	Odin	Persona
+Hua Po	Hua Po	Persona
+Decarabia	Decarabia	Persona
+Mara	Mara	Persona
+Ose	Ose	Persona
+Thor	Thor	Persona
+Unicorn	Licorne	Persona
+Uriel	Uriel	Persona
+Sarasvati	Sarasvati	Persona
+Valkyrie	Valkyrie	Persona
+Yaksini	Yaksini	Persona
+Ganesha	Ganesh	Persona
+Anubis	Anubis	Persona
+Mot	Mot	Persona
+Raphael	Raphaël	Persona
+Scathach	Scáthach	Persona
+High Pixie	Pixie supérieure	Persona
+Barong	Barong	Persona
+Girimehkala	Girimehkala	Persona
+King Frost	King Frost	Persona
+Narcissus	Narcisse	Persona
+Isis	Isis	Persona
+Lamia	Lamia	Persona
+Legion	Légion	Persona
+Rakshasa	Rakshasa	Persona
+Mokoi	Mokoi	Persona
+Forneus	Forneus	Persona
+Setanta	Séadanda	Persona
+Titania	Titania	Persona
+Incubus	Incube	Persona
+Oni	Oni	Persona
+Lilith	Lilith	Persona
+Rangda	Rangda	Persona
+Makami	Makami	Persona
+Parvati	Parvati	Persona
+Gabriel	Gabriel	Persona
+Zaou-Gongen	Zaou-Gongen	Persona
+Alice	Alice	Persona
+Kali	Kali	Persona
+Kurama Tengu	Kurama Tengu	Persona
+Oberon	Obéron	Persona
+Shiki-Ouji	Shiki-Ouji	Persona
+Yamata-no-Orochi	Yamata-no-Orochi	Persona
+Orobas	Orobas	Persona
+Hanuman	Hanuman	Persona
+Archangel	Archange	Persona
+Obariyon	Obariyon	Persona
+Queen Mab	Reine Mab	Persona
+Sandalphon	Sandalphon	Persona
+Abaddon	Abaddon	Persona
+Shiisaa	Shiisaa	Persona
+Sandman	Marchand de sable	Persona
+Belial	Bélial	Persona
+Leanan Sidhe	Leanan Sidhe	Persona
+Cybele	Cybèle	Persona
+Chernobog	Tchernobog	Persona
+Flauros	Flauros	Persona
+Ippon-Datara	Ippon-Datara	Persona
+Orthrus	Orthros	Persona
+Succubus	Succube	Persona
+Mothman	Homme-phalène	Persona
+RESERVE	RESERVE	Persona
+Dominion	Domination	Persona
+Nekomata	Nekomata	Persona
+Black Frost	Black Frost	Persona
+Arahabaki	Arahabaki	Persona
+Angel	Ange	Persona
+Skadi	Skadi	Persona
+Kikuri-Hime	Kikuri-Hime	Persona
+Chi You	Chi You	Persona
+Power	Puissance	Persona
+Inugami	Inugami	Persona
+Nebiros	Naberius	Persona
+Slime	Slime	Persona
+Anzu	Anzù	Persona
+Yatagarasu	Yatagarasu	Persona
+Yoshitsune	Yoshitsune	Persona
+Take-Minakata	Take-Minakata	Persona
+Ame-no-Uzume	Ame-no-Uzume	Persona
+Kushinada	Kushinada	Persona
+Kumbhanda	Kumbhanda	Persona
+Ongyo-Ki	Ongyo-Ki	Persona
+Kin-Ki	Kin-Ki	Persona
+Sui-Ki	Sui-Ki	Persona
+Fuu-Ki	Fuu-Ki	Persona
+Jatayu	Jatâyu	Persona
+Kaiwan	Kaiwan	Persona
+Kelpie	Kelpie	Persona
+Thoth	Thoth	Persona
+Dionysus	Dionysos	Persona
+Apsaras	Apsara	Persona
+Andras	Andras	Persona
+Koropokguru	Koropokguru	Persona
+Koppa Tengu	Koppa Tengu	Persona
+Regent	Régent	Persona
+Queen's Necklace	Collier de la reine	Persona
+Stone of Scone	Pierre du destin	Persona
+Koh-i-Noor	Koh-i-Noor	Persona
+Orlov	Orlov	Persona
+Emperor's Amulet	Amulette de l'Empereur	Persona
+Hope Diamond	Diamant de l'Espoir	Persona
+Crystal Skull	Crâne de cristal	Persona
+Orichalcum	Orichalque	Persona
+Mandrake	Mandragore	Persona
+Baal	Baal	Persona
+Dakini	Dakini	Persona
+Silky	Silky	Persona
+Bugs	Bugs	Persona
+Black Ooze	Vase noire	Persona
+Bicorn	Bicorne	Persona
+Mithras	Mithras	Persona
+Sudama	Sudama	Persona
+Kodama	Kodama	Persona
+Agathion	Agathion	Persona
+Onmoraki	Onmoraki	Persona
+Nue	Nue	Persona
+Pisaca	Pisaca	Persona
+Melchizedek	Melchisédech	Persona
+Baphomet	Baphomet	Persona
+Raja Naga	Raja Naga	Persona
+Naga	Naga	Persona
+Garuda	Garuda	Persona
+Moloch	Moloch	Persona
+Norn	Norne	Persona
+Belphegor	Belphégor	Persona
+Berith	Berith	Persona
+Choronzon	Choronzon	Persona
+Nigi Mitama	Nigi Mitama	Persona
+Kushi Mitama	Kushi Mitama	Persona
+Ara Mitama	Ara Mitama	Persona
+Saki Mitama	Saki Mitama	Persona
+Shiva	Shiva	Persona
+Michael	Michel	Persona
+Asura	Asura	Persona
+Mada	Mada	Persona
+Mother Harlot	La Courtisane	Persona
+Clotho	Clotho	Persona
+Lachesis	Lachésis	Persona
+Atropos	Atropos	Persona
+Ardha	Ardha	Persona
+Vishnu	Vishnou	Persona
+Hariti	Hariti	Persona
+Yurlungur	Yurlungur	Persona
+Hecatoncheires	Hécatonchires	Persona
+Satanael	Satanaël	Persona
+Orpheus	Orphée	Persona
+Thanatos	Thanatos	Persona
+Izanagi	Izanagi	Persona
+Magatsu-Izanagi	Magatsu-Izanagi	Persona
+Kaguya	Kaguya	Persona
+Ariadne	Ariane	Persona
+Asterius	Astérion	Persona
+Tsukiyomi	Tsukiyomi	Persona
+Messiah	Messie	Persona
+Messiah Picaro	Messie Picaro	Persona
+Orpheus Picaro	Orphée Picaro	Persona
+Thanatos Picaro	Thanatos Picaro	Persona
+Izanagi Picaro	Izanagi Picaro	Persona
+M. Izanagi Picaro	M. Izanagi Picaro	Persona
+Kaguya Picaro	Kaguya Picaro	Persona
+Ariadne Picaro	Ariane Picaro	Persona
+Asterius Picaro	Astérion Picaro	Persona
+Tsukiyomi Picaro	Tsukiyomi Picaro	Persona
+???	???	Persona
+Arsène	Arsène	Persona
+Captain Kidd	Capitaine Kidd	Persona
+Zorro	Zorro	Persona
+Carmen	Carmen	Persona
+Goemon	Goemon	Persona
+Johanna	Jeanne	Persona
+Milady	Milady	Persona
+Necronomicon	Necronomicon	Persona
+Robin Hood	Robin des Bois	Persona
+Loki	Loki	Persona
+Seiten Taisei	Seiten Taisei	Persona
+Mercurius	Mercure	Persona
+Hecate	Hécate	Persona
+Kamu Susano-o	Kamu Susano-o	Persona
+Anat	Anat	Persona
+Astarte	Astarté	Persona
+Prometheus	Prométhée	Persona
+Lucifer	Lucifer	Persona
+Cendrillon	Cendrillon	Persona
+Vanadis	Vanadis	Persona
+William	William	Persona
+Diego	Diego	Persona
+Célestine	Célestine	Persona
+Gorokichi	Gorokichi	Persona
+Agnes	Agnès	Persona
+Lucy	Lucie	Persona
+Al Azif	Al Azif	Persona
+Hereward	Hereward	Persona
+Ella	Ella	Persona
+Satan	Satan	Persona
+Kohryu	Kohryu	Persona
+Okuninushi	Okuninushi	Persona
+Futsunushi	Futsunushi	Persona
+Seth	Seth	Persona
+Ishtar	Ishtar	Persona
+Surt	Surt	Persona
+元ジークフリード	元ジークフリード	Persona
+Lakshmi	Lakshmi	Persona
+Ex-Belphegor	Ex-Belphégor	Persona
+Fortuna	Fortuna	Persona
+Suzaku	Suzaku	Persona
+Seiryu	Seiryu	Persona
+Genbu	Genbu	Persona
+Byakko	Byakko	Persona
+Bishamonten	Bishamonten	Persona
+Koumokuten	Koumokuten	Persona
+Jikokuten	Jikokuten	Persona
+Zouchouten	Zouchouten	Persona
+Hell Biker	Motard de l'Enfer	Persona
+Daisoujou	Daisoujou	Persona
+Trumpeter	Héraut	Persona
+White Rider	Cavalier blanc	Persona
+Matador	Matador	Persona
+Pale Rider	Cavalier pâle	Persona
+Horus	Horus	Persona
+Attis	Attis	Persona
+Sraosha	Sraosha	Persona
+Mitra	Mitra	Persona
+Phoenix	Phénix	Persona
+Principality	Principauté	Persona
+Neko Shogun	Neko Shogun	Persona
+Vasuki	Vasuki	Persona
+Ananta	Ananta	Persona
+Throne	Trône	Persona
+Quetzalcoatl	Quetzalcoatl	Persona
+Red Rider	Cavalier rouge	Persona
+Black Rider	Cavalier noir	Persona
+Ex-Moloch	Ex-Moloch	Persona
+Pazuzu	Pazuzu	Persona
+タイマン用シンデレラ	タイマン用シンデレラ	Persona
+Asmodeus	Asmodée	Persona
+Azazel	Azazel	Persona
+Tithoes	Toutou	Persona
+Mammon	Mammon	Persona
+Leviathan	Léviathan	Persona
+Samael	Samaël	Persona
+Maria	Marie	Persona
+Vohu Manah	Vohu Manah	Persona
+Cait Sith	Cait Sith	Persona
+Mishaguji	Mishaguji	Persona
+チャレンジ用フロスト	チャレンジ用フロスト	Persona
+チャレンジ用エンジェル	チャレンジ用エンジェル	Persona
+P5 Unused	P5 non utilisé	Persona
+P6 Unused	P6 non utilisé	Persona
+Izanagi-no-Okami	Izanagi-no-Okami	Persona
+Psyche	Psyché	Persona
+Athena	Athéna	Persona
+Raoul	Raoul	Persona
+Orpheus Telos	Orphée Telos	Persona
+Izanagi-no-Okami Pic.	Izanagi-no-Okami Pic.	Persona
+Psyche Picaro	Psyché Picaro	Persona
+Athena Picaro	Athéna Picaro	Persona
+Neo Arsène Picaro	Néo Arsène Picaro	Persona
+Orpheus Telos Picaro	Orphée Telos Picaro	Persona
+Macabre	Macabre	Persona
+Alilat	Al-Lat	Persona
+Thunderbird	Wakinyan	Persona
+Fafnir	Fafnir	Persona
+Byakhee	Byakhee	Persona
+Hastur	Hastur	Persona
+Tam Lin	Tam Lin	Persona
+Loa	Loa	Persona
+Chimera	Chimère	Persona
+Atavaka	Atavaka	Persona
+Siegfried	Siegfried	Persona
+ラヴェ専用ケルピー	ラヴェ専用ケルピー	Persona
+ラヴェ専用ベリス	ラヴェ専用ベリス	Persona
+ラヴェ専用イヌガミ	ラヴェ専用イヌガミ	Persona
+ラヴェ専用ヌエ	ラヴェ専用ヌエ	Persona
+ラヴェ専用オニ	ラヴェ専用オニ	Persona
+ラヴェ専用アヌビス	ラヴェ専用アヌビス	Persona
+ラヴェ専用ミトラス	ラヴェ専用ミトラス	Persona
+ラヴェ専用オセ	ラヴェ専用オセ	Persona
+ラヴェ専用アタバク	ラヴェ専用アタバク	Persona
+ラヴェ専用トール	ラヴェ専用トール	Persona
+ラヴェ専用ルシファー	ラヴェ専用ルシファー	Persona
+P3専用オルフェウ	P3専用オルフェウ	Persona
+P4専用イザナギ	P4専用イザナギ	Persona
+P3用タナトス	P3用タナトス	Persona
+P3用メサイア	P3用メサイア	Persona
+P3用アティス	P3用アティス	Persona
+P3用ジークフリード	P3用ジークフリード	Persona
+P4用コウリュウ	P4用コウリュウ	Persona
+P4用カグヤ	P4用カグヤ	Persona
+P4用スラオシャ	P4用スラオシャ	Persona
+P4用ヨシツネ	P4用ヨシツネ	Persona
+P4用イザナギノオオカミ	P4用イザナギノオオカミ	Persona
+RESERVE	RESERVE	trait
+Relentless	Impitoyable	trait
+Savior Bloodline	Lignée du sauveur	trait
+Grace of Mother	Grâce de la mère	trait
+Relief Bloodline	Lignée du salut	trait
+Ave Maria	Ave Maria	trait
+Foul Stench	Puanteur	trait
+Static Electricity	Courant statique	trait
+Ghost Nest	Nid fantôme	trait
+Cold-Blooded	Sans pitié	trait
+Allure of Wisdom	Attrait de sagesse	trait
+Frenzied Bull	Taureau enragé	trait
+Intense Focus	Attention aigüe	trait
+Mighty Gaze	Regard puissant	trait
+Striking Weight	Poids frappant	trait
+Undying Fury	Fureur éternelle	trait
+Retaliating Body	Corps de riposte	trait
+Inviolable Beauty	Beauté inviolable	trait
+Pagan Allure	Attrait païen	trait
+Rare Antibody	Anticorps rares	trait
+Immunity	Immunité	trait
+Skillful Combo	Combo habile	trait
+Linked Bloodline	Lignée liée	trait
+Foul Odor	Odeur fétide	trait
+Thermal Conduct	Conduite thermique	trait
+Pinch Anchor	Ancre de fixation	trait
+Vitality of the Tree	Vitalité sylvestre	trait
+Gloomy Child	Enfant morose	trait
+Skillful Technique	Technique habile	trait
+Universal Law	Loi universelle	trait
+Ailment Hunter	Chasse-altération	trait
+Hollow Jester	Bouffon du Néant	trait
+Deathly Illness	Maladie mortelle	trait
+Omen	Présage	trait
+Explosive Scheme	Système explosif	trait
+Infinite Scheme	Système infini	trait
+Raging Temper	Esprit colérique	trait
+Eccentric Temper	Esprit excentrique	trait
+Proud Presence	Présence fière	trait
+Majestic Presence	Présence impériale	trait
+Mastery of Magic	Maître en magie	trait
+Pinnacle of Magic	Expert en magie	trait
+Scoundrel Eyes	Yeux de scélérat	trait
+Unparalleled Eyes	Yeux incomparables	trait
+Gaia Pact	Pacte de la nature	trait
+Gaia Blessing	Don de Gaïa	trait
+Icy Glare	Esprit glacial	trait
+Cool Customer	Détente	trait
+Tactical Spirit	Esprit tactique	trait
+Ingenious Spirit	Esprit ingénieux	trait
+Flawless Spirit	Esprit exemplaire	trait
+Veil of Midnight	Voile de minuit	trait
+Veil of Sunrise	Voile de l'aube	trait
+Heated Bloodline	Lignée de feu	trait
+Drunken Passion	Passion d'ivrogne	trait
+Frigid Bloodline	Lignée glaciale	trait
+Cocytus	Cocytus	trait
+Electric Bloodline	Lignée électrique	trait
+Bargain Bolts	Carreaux d'aubaine	trait
+Wind Bloodline	Lignée de vent	trait
+Vahana's Wings	Ailes de Vahana	trait
+Psychic Bloodline	Lignée psychique	trait
+Chi You's Blessing	Faveur de Chi You	trait
+Atomic Bloodline	Lignée atomique	trait
+Atomic Hellscape	Enfer atomique	trait
+Blessed Bloodline	Lignée bénie	trait
+Martyr's Gift	Cadeau du martyr	trait
+Cursed Bloodline	Lignée maudite	trait
+Mother's Lament	Plainte maternelle	trait
+Gluttonmouth	Bouche gloutonne	trait
+Demon's Bite	Morsure du démon	trait
+Mouth of Savoring	Bouche de délice	trait
+Naranari	Naranari	trait
+Hallowed Spirit	Esprit sanctifié	trait
+Potent Hypnosis	Puissante hypnose	trait
+Wealth of Lotus	Richesse du lotus	trait
+Internal Hypnosis	Hypnose interne	trait
+Positive Thoughts	Pensées positives	trait
+Draining Mouth	Embouchure	trait
+Tag Team	Relève	trait
+Iron Heart	Cœur de fer	trait
+Crisis Control	Gestion des crises	trait
+Bloodstained Eyes	Yeux ensanglantés	trait
+Will of the Sword	Volonté de l'épée	trait
+Circle of Sadness	Cercle d'amertume	trait
+Bolstering Force	Force soutenue	trait
+God Maker	Créateur divin	trait
+Hazy Presence	Présence floue	trait
+Country Maker	Créateur de pays	trait
+Grace of the Olive	Grâce de l'olive	trait
+Just Die	Meurs !	trait
+Blessed Spirit	Esprit béni	trait
+Ultimate Vessel	Vaisseau ultime	trait
+Hip Glasses	Lunettes branchées	accessory
+Suspenders	Bretelles	accessory
+Fanny Pack	Banane	accessory
+Hairpin	Barrette	accessory
+Silver Key Ring	Porte-clé en argent	accessory
+Black Tights	Collants noirs	accessory
+Dotted Tights	Collants à pois	accessory
+Headphones	Écouteurs	accessory
+Black Necktie	Cravate noire	accessory
+RESERVE	RESERVE	accessory
+Breath Ring	Anneau de souffle	accessory
+Energy Ring	Anneau d'énergie	accessory
+Ring of Vitality	Anneau de vitalité	accessory
+Chakra Choker	Ras-de-cou du chakra	accessory
+Mind Choker	Ras-de-cou psychique	accessory
+Soul Choker	Ras-de-cou de l'âme	accessory
+Red Band	Bracelet rouge	accessory
+Blue Band	Bracelet bleu	accessory
+Green Band	Bracelet vert	accessory
+Yellow Band	Bracelet jaune	accessory
+Lantern Necklace	Collier de lanterne	accessory
+Star Bracelet	Bracelet stellaire	accessory
+Circular Band	Bracelet circulaire	accessory
+White Band	Bracelet blanc	accessory
+Black Band	Bracelet noir	accessory
+Raging Wristband	Bracelet enragé	accessory
+Eccentric Belt	Ceinture excentrique	accessory
+Magnetic Necklace	Collier magnétique	accessory
+Pick-Me-Up Tie	Cravate revigorante	accessory
+Sturdy Suspenders	Bretelles robustes	accessory
+Strength Belt	Ceinture de force	accessory
+Wood Clappers	Claquettes de bois	accessory
+Hot Water Pouch	Gourde d'eau chaude	accessory
+Rubber Gloves	Gants en caoutchouc	accessory
+Shield Goggles	Lunettes protectrices	accessory
+Calming Mask	Masque apaisant	accessory
+Wooden Clogs	Sabots en bois	accessory
+Notebook	Carnet	accessory
+Well-Fed Cape	Cape repue	accessory
+Sleepless Gem	Gemme d'insomnie	accessory
+Calming Cape	Cape apaisante	accessory
+Cape of Hope	Cape d'espoir	accessory
+Brain Guard	Protection cérébrale	accessory
+Burn Charm	Talisman de brûlure	accessory
+Freeze Charm	Talisman de gel	accessory
+Grand Slam Charm	Talisman Grand Chelem	accessory
+Shockproof Charm	Talisman antichoc	accessory
+Fearless Cape	Cape de bravoure	accessory
+Despair Charm	Talisman de désespoir	accessory
+Revenge Mirror	Miroir de vengeance	accessory
+Reprisal Mirror	Miroir de représailles	accessory
+Retribution Mirror	Miroir de châtiment	accessory
+Caffeine Patch	Patch de caféine	accessory
+Peaceful Potpourri	Pot-pourri paisible	accessory
+Positivity Calendar	Calendrier positivité	accessory
+Designer Shades	Nuances de marque	accessory
+Clarity Cape	Cape de clarté	accessory
+Oil Pack	Pack d'huile	accessory
+Cooling Pack	Pack réfrigérant	accessory
+Portable Battery	Batterie portable	accessory
+Dizzy Mask	Masque de vertige	accessory
+Mysterious Mask	Masque mystérieux	accessory
+Sinister Mask	Masque sinistre	accessory
+Forgetful Mask	Masque d'amnésie	accessory
+Drowsy Mask	Masque somnolence	accessory
+Clown Mask	Masque de clown	accessory
+Corrupting Mask	Masque de corruption	accessory
+Occult Mask	Masque conspiration	accessory
+Ring of Lust	Anneau de luxure	accessory
+Ring of Vanity	Anneau de vanité	accessory
+Ring of Gluttony	Anneau gourmandise	accessory
+Ring of Wrath	Anneau de colère	accessory
+Ring of Greed	Anneau d'avarice	accessory
+Ring of Envy	Anneau de jalousie	accessory
+Ring of Pride	Anneau de l'orgueil	accessory
+Ring of Sorrow	Anneau de chagrin	accessory
+Crystal of Lust	Cristal de la luxure	accessory
+Crystal of Vanity	Cristal de la vanité	accessory
+Crystal of Gluttony	Cristal gourmandise	accessory
+Crystal of Wrath	Cristal de la colère	accessory
+Crystal of Greed	Cristal de l'avarice	accessory
+Crystal of Envy	Cristal de la jalousie	accessory
+Crystal of Pride	Cristal de l'orgueil	accessory
+Crystal of Sorrow	Cristal du chagrin	accessory
+Rakshasa Belt	Ceinture Rakshasa	accessory
+Vajra Belt	Ceinture Vajra	accessory
+Skanda Belt	Ceinture Skanda	accessory
+Ace Cap	Casquette de pro	accessory
+Willful Belt	Ceinture déterminée	accessory
+Lure Keychain	Porte-clé leurre	accessory
+Bravery Sash	Écharpe de bravoure	accessory
+Magic Misanga	Misanga magique	accessory
+Hades Harp	Harpe d'Hadès	accessory
+Hades Harp R	Harpe d'Hadès R	accessory
+Darkness Ring	Anneau des ténèbres	accessory
+Darkness Ring R	Anneau des ténèbres R	accessory
+White Headband	Bandeau blanc	accessory
+White Headband R	Bandeau blanc R	accessory
+Black Headband	Bandeau noir	accessory
+Black Headband R	Bandeau noir R	accessory
+Red String	Fil rouge	accessory
+Red String R	Fil rouge R	accessory
+Blazing Horns	Cornes ardentes	accessory
+Inferno Horns	Cornes de fournaise	accessory
+Black Moon	Lune noire	accessory
+Black Moon R	Lune noire R	accessory
+Graceful Harp	Harpe gracieuse	accessory
+Graceful Harp R	Harpe gracieuse R	accessory
+Kugelbein	Kugelbein	accessory
+Kugelbein R	Kugelbein R	accessory
+Shiny Belt	Ceinture brillante	accessory
+Shiny Belt R	Ceinture brillante R	accessory
+Picaresque Hat	Chapeau picaresque	accessory
+Picaresque Crown	Couronne picaresque	accessory
+Bold Eyepatch	Cache-œil audacieux	accessory
+Compression Socks	Bas de compression	accessory
+Fireproof Choker	Ras-de-cou anti-feu	accessory
+Fireproof Bracelet	Bracelet anti-feu	accessory
+Iceproof Choker	Ras-de-cou anti-glace	accessory
+Iceproof Bracelet	Bracelet anti-glace	accessory
+Elecproof Choker	Ras-de-cou anti-élec.	accessory
+Elecproof Bracelet	Bracelet anti-élec.	accessory
+Windproof Choker	Ras-de-cou coupe-vent	accessory
+Windproof Bracelet	Bracelet coupe-vent	accessory
+Nukeproof Choker	Ras-de-cou anti-nuc.	accessory
+Nukeproof Bracelet	Bracelet anti-nuc.	accessory
+Psyproof Choker	Ras-de-cou anti-psy	accessory
+Psyproof Bracelet	Bracelet anti-psy	accessory
+Blessproof Choker	Ras-de-cou anti-bén.	accessory
+Blessproof Bracelet	Bracelet anti-bén.	accessory
+Curseproof Choker	Ras-de-cou anti-malé.	accessory
+Apotropaic Hairpin	Épingle apotropaïque	accessory
+Angel Badge	Badge angélique	accessory
+Expedite Ring	Anneau d'accélération	accessory
+Regent	Régent	accessory
+Queen's Necklace	Collier de la reine	accessory
+Stone of Scone	Pierre du destin	accessory
+Koh-i-Noor	Koh-i-Noor	accessory
+Orlov	Orlov	accessory
+Emperor's Charm	Talisman Empereur	accessory
+Hope Diamond	Diamant de l'Espoir	accessory
+Crystal Skull	Crâne de cristal	accessory
+Cross-Shaped Charm	Talisman en croix	accessory
+Umi Sachihiko's Belt	Ceinture Sachihiko	accessory
+Idaten's Belt	Ceinture d'Idaten	accessory
+Hall of Fame Belt	Ceinture du Panthéon	accessory
+Thief Mask	Masque de voleur	accessory
+Black Rock	Pierre noire	accessory
+Skull Charm	Talisman crâne	accessory
+Crimson Necklace	Collier carmin	accessory
+Silver Ice Necklace	Collier glace-argent	accessory
+Jade Wind Necklace	Collier vent en jade	accessory
+Purple Bolt Necklace	Collier de boulons	accessory
+Atom Necklace	Collier d'atomes	accessory
+Psy Necklace	Collier psy	accessory
+Heavenly Necklace	Collier des cieux	accessory
+Night Necklace	Collier de la nuit	accessory
+Menehune Dolls	Poupées Menehune	accessory
+Hawaiian Ring	Anneau hawaiien	accessory
+Forneus Badge	Badge de Forneus	accessory
+Train Badge	Badge de train	accessory
+PI Badge	Badge de puissance	accessory
+Punch Badge	Badge de coup	accessory
+Gambla Badge	Badge Gambla	accessory
+Golfer Badge	Badge de golf	accessory
+Tough Belt	Ceinture coriace	accessory
+Dandy Mirror	Miroir élégant	accessory
+Leblanc Charm	Talisman de Leblanc	accessory
+Boss Undies	Dessous de patron	accessory
+2nd Mate Badge	Badge de sous-lieut.	accessory
+1st Mate Badge	Badge de lieutenant	accessory
+Captain Badge	Badge de capitaine	accessory
+Regen Patch 1	Patch régénération 1	accessory
+Regen Patch 2	Patch régénération 2	accessory
+Regen Patch 3	Patch régénération 3	accessory
+SP Adhesive 1	Pansement de PC 1	accessory
+SP Adhesive 2	Pansement de PC 2	accessory
+SP Adhesive 3	Pansement de PC 3	accessory
+The Victory Cup	Coupe de la victoire	accessory
+Fish God's Badge	Badge du Dieu poisson	accessory
+Omnipotent Orb	Orbe omnipotent	accessory
+Divine Pillar	Pilier divin	accessory
+Invisible Veil	Voile invisible	accessory
+Attachment Pearl	Perle d'attachement	accessory
+Nuisance Belt	Ceinture de nuisance	accessory
+Holy Stone	Pierre sacrée	accessory
+Team Glasses	Lunettes d'équipe	accessory
+S.E.E.S. Armband	Bandeau S.E.E.S.	accessory
+Sevens Emblem	Emblème des sept	accessory
+St. Hermelin Badge	Badge de St Hermelin	accessory
+ARM PC	PC MONTÉ SUR BRAS	accessory
+Midnight Bandana	Bandana de minuit	accessory
+Evoker	Evoker	accessory
+Honu Charm	Talisman Honu	accessory
+Tiki Keychain	Porte-clé Tiki	accessory
+Beast Headphones	Écouteurs de bête	accessory
+Babel Headphones	Écouteurs de Babel	accessory
+Lambs' Pillow	Oreiller de l'agneau	accessory
+Gauntlet	Gantelet	accessory
+Kuzunoha Tubes	Tubes Kuzunoha	accessory
+Featherman Badge	Badge de Featherman	accessory
+Fire Augite	Augite de feu	accessory
+Ice Augite	Augite de glace	accessory
+Lightning Augite	Augite de foudre	accessory
+Wind Augite	Augite de vent	accessory
+Psy Augite	Augite psy	accessory
+Nuclear Augite	Augite nucléaire	accessory
+Cross Augite	Augite quadrangulaire	accessory
+Skeleton Augite	Augite squelettique	accessory
+Healing Augite	Augite de soin	accessory
+Ultimate Augite	Augite ultime	accessory
+Wing Ring	Anneau ailé	accessory
+Engraved Dog Tag	Plaque d'identité	accessory
+Red Ribbon	Ruban rouge	accessory
+Ember Ring	Anneau de braise	accessory
+Flame Ring	Anneau de flamme	accessory
+Inferno Ring	Anneau de fournaise	accessory
+Spiral Ember Ring	Anneau de braise	accessory
+Spiral Flame Ring	Anneau de flamme	accessory
+Spiral Inferno Ring	Anneau de fournaise	accessory
+Frost Ring	Anneau de gel	accessory
+Snow Ring	Anneau de neige	accessory
+Blizzard Ring	Anneau de blizzard	accessory
+Spiral Frost Ring	Anneau de gel	accessory
+Spiral Snow Ring	Anneau de neige	accessory
+Spiral Blizzard Ring	Anneau de blizzard	accessory
+Breeze Ring	Anneau de brise	accessory
+Wind Ring	Anneau de vent	accessory
+Gale Ring	Anneau de tempête	accessory
+Spiral Breeze Ring	Anneau de brise	accessory
+Spiral Wind Ring	Anneau de vent	accessory
+Spiral Gale Ring	Anneau de tempête	accessory
+Static Ring	Anneau de statique	accessory
+Spark Ring	Anneau d'étincelle	accessory
+Thunder Ring	Anneau de tonnerre	accessory
+Spiral Static Ring	Anneau de statique	accessory
+Spiral Spark Ring	Anneau d'étincelle	accessory
+Spiral Thunder Ring	Anneau de tonnerre	accessory
+Holy Ring	Anneau sacré	accessory
+Hallowed Ring	Anneau sanctifié	accessory
+Spiral Holy Ring	Anneau sacré	accessory
+Spiral Hallowed Ring	Anneau sanctifié	accessory
+Prayer Ring	Anneau de prière	accessory
+Blessing Ring	Anneau de bénédiction	accessory
+Divine Ring	Anneau divin	accessory
+Spiral Prayer Ring	Anneau de prière	accessory
+Spiral Blessing Ring	Anneau bénédiction	accessory
+Spiral Divine Ring	Anneau divin	accessory
+Death Ring	Anneau de mort	accessory
+Hell Ring	Anneau de l'Enfer	accessory
+Spiral Death Ring	Anneau de mort	accessory
+Spiral Hell Ring	Anneau de l'Enfer	accessory
+Grudge Ring	Anneau de rancœur	accessory
+Curse Ring	Anneau de malédiction	accessory
+Hex Ring	Anneau de damnation	accessory
+Spiral Grudge Ring	Anneau de rancœur	accessory
+Spiral Curse Ring	Anneau de malédiction	accessory
+Spiral Hex Ring	Anneau de damnation	accessory
+Mighty Ring	Anneau de puissance	accessory
+Almighty Ring	Anneau absolu	accessory
+Supreme Ring	Anneau suprême	accessory
+Atom Ring	Anneau atomique	accessory
+Nuclear Ring	Anneau nucléaire	accessory
+Reactor Ring	Anneau de réacteur	accessory
+Spiral Atom Ring	Anneau atomique	accessory
+Spiral Nuclear Ring	Anneau nucléaire	accessory
+Spiral Reactor Ring	Anneau de réacteur	accessory
+Dizzy Bangle	Bracelet de vertige	accessory
+Spiral Dizzy Bangle	Bracelet de vertige	accessory
+Addle Bangle	Bracelet de confusion	accessory
+Spiral Addle Bangle	Bracelet de confusion	accessory
+Fear Bangle	Bracelet de peur	accessory
+Retail Smile Mask	Masque de sourire	accessory
+Forget Bangle	Bracelet d'amnésie	accessory
+Spiral Forget Bangle	Bracelet d'amnésie	accessory
+Sleep Bangle	Bracelet de sommeil	accessory
+Spiral Sleep Bangle	Bracelet de sommeil	accessory
+Rage Bangle	Bracelet de rage	accessory
+Spiral Rage Bangle	Bracelet de rage	accessory
+Gloom Bangle	Bracelet de morosité	accessory
+Spiral Gloom Bangle	Bracelet de morosité	accessory
+Brainwash Bangle	Bracelet de lobotomie	accessory
+Agitation Crown	Couronne d'agitation	accessory
+Life Sapping Mask	Masque sapeur de vie	accessory
+Spirit Sapping Mask	Masque sape-esprit	accessory
+Spirit Sense Mirror	Miroir spirituel	accessory
+Dark Spirit Mirror	Miroir d'esprit sombre	accessory
+Spirit Camera	Caméra spirituelle	accessory
+Dark Flame Band	Collier flamme sombre	accessory
+Ardhanari Band	Collier d'Ardhanari	accessory
+Diamond Dust Lily	Lys de diamant	accessory
+Frozen Crown	Couronne gelée	accessory
+Storm Sculpture	Sculpture de tempête	accessory
+Vacuum Crown	Couronne du néant	accessory
+Goddess Horn	Corne de la déesse	accessory
+Thunder Charm	Talisman du tonnerre	accessory
+Judgment Cross	Croix de jugement	accessory
+Spinning Crown	Couronne tournante	accessory
+Cursed Ribbon	Ruban maudit	accessory
+Crown of Death	Couronne de la mort	accessory
+Fire Dragon Horn	Corne de dragon	accessory
+Atomic Crown	Couronne atomique	accessory
+Black Viper Crown	Couronne de vipère	accessory
+Astral Crown	Couronne astrale	accessory
+Psy Ring	Anneau psy	accessory
+Karma Ring	Anneau de karma	accessory
+Mystic Ring	Anneau mystique	accessory
+Spiral Psy Ring	Anneau en spirale psy	accessory
+Spiral Karma Ring	Anneau de karma	accessory
+Spiral Mystic Ring	Anneau mystique	accessory
+Dragon's Heart	Cœur de dragon	accessory
+Psycho Blast Crown	Couronne bombe psy.	accessory
+Lunge Belt	Ceinture de fente	accessory
+Assault Belt	Ceinture d'attaque	accessory
+Megaton Belt	Ceinture mégatonne	accessory
+God's Hand Belt	Ceinture main de Dieu	accessory
+Lucky Belt	Ceinture de chance	accessory
+Miracle Belt	Ceinture miraculeuse	accessory
+Rush Belt	Ceinture de ruée	accessory
+Gatling Belt	Ceinture Gatling	accessory
+Cleave Belt	Ceinture de fissure	accessory
+Giant Slice Belt	Ceinture de balafre	accessory
+Brave Belt	Ceinture de courage	accessory
+Sword Dance Belt	Ceinture danse d'épée	accessory
+Hassou Tobi Belt	Ceinture Hassou Tobi	accessory
+Ayamur Belt	Ceinture d'Ayamur	accessory
+Cornered Belt	Ceinture acculée	accessory
+Rising Slash Belt	Ceinture de taillade	accessory
+Deadly Fury Belt	Ceinture de rage	accessory
+Snap Belt	Ceinture de tir simple	accessory
+Triple Shot Belt	Ceinture de tir triple	accessory
+Special Shot Belt	Ceinture de tir spécial	accessory
+Magic Bullet Belt	Ceint. balle magique	accessory
+Double Shot Belt	Ceinture de tir double	accessory
+Vajra Blast Belt	Ceinture bombe Vajra	accessory
+Vorpal Blade Belt	Ceinture lame vorpale	accessory
+Vicious Strike Belt	Ceinture malveillance	accessory
+Heat Wave Belt	Ceinture de canicule	accessory
+Gigantomachia Belt	Ceint. gigantomachie	accessory
+Brawler Belt	Ceinture de combattant	accessory
+Swift Strike Belt	Ceint. frappe éclair	accessory
+Deathbound Belt	Ceinture de raid	accessory
+Agneyastra Belt	Ceinture d'Agneyastra	accessory
+Double Fangs Belt	Ceinture double croc	accessory
+Power Slash Belt	Ceinture puissance	accessory
+Tempest Slash Belt	Ceinture de tempête	accessory
+Myriad Slash Belt	Ceinture de déluge	accessory
+Sledgehammer Belt	Ceinture massue	accessory
+Skull Cracker Belt	Ceinture brise-crâne	accessory
+Terror Claw Belt	Ceinture sanguinaire	accessory
+Headbutt Belt	Ceinture coup de tête	accessory
+Dream Needle Belt	Ceinture onirique	accessory
+Hysterical Slap Belt	Ceinture de gifle	accessory
+Negative Pile Belt	Ceinture négative	accessory
+Brain Shaker Belt	Ceinture de commotion	accessory
+Flash Bomb Belt	Ceinture aveuglante	accessory
+Mind Slice Belt	Ceinture tronçon	accessory
+Bloodbath Belt	Ceinture bain de sang	accessory
+Memory Blow Belt	Ceinture anti-mémoire	accessory
+Dormin Rush Belt	Ceinture ruée Dormin	accessory
+Oni-Kagura Belt	Ceinture Oni-Kagura	accessory
+Bad Beat Belt	Ceinture bastonnade	accessory
+Brain Buster Belt	Ceinture explosion	accessory
+Aid Charm	Talisman d'assistance	accessory
+Cure Charm	Talisman de guérison	accessory
+Heal Charm	Talisman de soin	accessory
+Spiral Aid Charm	Talisman d'assistance	accessory
+Spiral Cure Charm	Talisman de guérison	accessory
+Spiral Heal Charm	Talisman de soin	accessory
+Revival Charm	Talisman renaissance	accessory
+Rejuvenate Charm	Talisman de jouvence	accessory
+Rosary of Purity	Chapelet de pureté	accessory
+Amrita Charm	Talisman d'Amrita	accessory
+Spiral Amrita Charm	Talisman d'Amrita	accessory
+Salvation Crown	Couronne de salut	accessory
+Alluring Belt	Ceinture attrayante	accessory
+Hidden Ring	Anneau caché	accessory
+Alarm Charm	Talisman d'alarme	accessory
+Spiral Energy Charm	Talisman d'énergie	accessory
+Energy Charm	Talisman d'énergie	accessory
+Baisudi Charm	Talisman de Baisudi	accessory
+Spiral Alarm Charm	Talisman d'alarme	accessory
+Spiral Baisudi Charm	Talisman de Baisudi	accessory
+Rasetsu Anklet	Chaîne de Rasetsu	accessory
+Vajra Anklet	Chaîne Vajra	accessory
+Cat Brooch	Broche de chat	accessory
+Heat Riser Anklet	Chaîne embellie	accessory
+Spiral Rasetsu Anklet	Chaîne de Rasetsu	accessory
+Spiral Vajra Anklet	Chaîne vajra	accessory
+Spiral Idaten Anklet	Chaîne d'Idaten	accessory
+Savior Brooch	Broche mort imminente	accessory
+Weak Anklet	Chaîne de faiblesse	accessory
+Feeble Anklet	Chaîne de fragilité	accessory
+Stalling Anklet	Chaîne de blocage	accessory
+Debilitate Anklet	Chaîne de faiblesse	accessory
+Spiral Weak Anklet	Chaîne de faiblesse	accessory
+Spiral Feeble Anklet	Chaîne de fragilité	accessory
+Spiral Stalling Anklet	Chaîne de blocage	accessory
+Dekunda Anklet	Chaîne de Dekunda	accessory
+Calming Anklet	Chaîne apaisante	accessory
+Empowering Anklet	Chaîne d'émancipation	accessory
+Concentration Anklet	Chaîne concentration	accessory
+Rebellion Anklet	Chaîne de rébellion	accessory
+Revolution Anklet	Chaîne de révolution	accessory
+Magic Mirror Charm	Talisman miroir	accessory
+Phys Mirror Charm	Talisman miroir phys.	accessory
+Immortal Charm	Talisman d'immortalité	accessory
+Wall Break Charm	Talisman de brise-mur	accessory
+Barrier Break Charm	Talism. anti-barrière	accessory
+Anti-Fire Choker	Ras-de-cou anti-feu	accessory
+Anti-Ice Choker	Ras-de-cou anti-glace	accessory
+Anti-Elec Choker	Ras-de-cou anti-élec.	accessory
+Anti-Wind Choker	Ras-de-cou anti-vent	accessory
+Fire Breaker Bell	Cloche Stop feu	accessory
+Ice Breaker Bell	Cloche Stop glace	accessory
+Wind Breaker Bell	Cloche Stop Vent	accessory
+Elec Breaker Bell	Cloche Stop électrique	accessory
+Anti-Nuke Choker	Ras-de-cou anti-nuc.	accessory
+Anti-Psy Choker	Ras-de-cou anti-psy	accessory
+Nuke Breaker Bell	Cloche Stop nucléaire	accessory
+Psy Breaker Bell	Cloche Stop psy	accessory
+0x1E2	0x1E2	accessory
+Regent R	Régent R	accessory
+Queen's Necklace R	Collier de la reine R	accessory
+Stone of Scone R	Pierre du destin R	accessory
+Koh-i-Noor R	Koh-i-Noor R	accessory
+Orlov R	Orlov R	accessory
+Emperor's Charm R	Talisman Empereur R	accessory
+Hope Diamond R	Diamant de l'Espoir R	accessory
+Crystal Skull R	Crâne de cristal R	accessory
+Orichalcum	Orichalque	accessory
+Orichalcum R	Orichalque R	accessory
+Gambler's Ring	Anneau de combat	accessory
+Dazzling Netsuke	Netsuke éblouissant	accessory
+Nuke Brooch	Broche nucléaire	accessory
+Starlight Glove	Gant Starlight	accessory
+Moonlight Phones	Écouteurs lunaires	accessory
+Warden's Baton	Matraque de gardienne	accessory
+Feather Cape	Cape de plumes	accessory
+Demonica Device	Terminal Demonica	accessory
+Camera Strap	Sangle de caméra	accessory
+Unused Item	Objet non utilisé	accessory
+0x1F7	0x1F7	accessory
+0x1F8	0x1F8	accessory
+0x1F9	0x1F9	accessory
+0x1FA	0x1FA	accessory
+0x1FB	0x1FB	accessory
+0x1FC	0x1FC	accessory
+0x1FD	0x1FD	accessory
+0x1FE	0x1FE	accessory
+0x1FF	0x1FF	accessory
+BLANK (Unusable)	VIDE (inutilisable)	armor
+RESERVE	RESERVE	armor
+Dark Undershirt	Maillot sombre	armor
+Print T-Shirt	T-shirt imprimé	armor
+Neckerchief	Foulard	armor
+Baseball Jacket	Blouson de baseball	armor
+Dress Shirt	Chemise de soirée	armor
+Turtleneck	Col roulé	armor
+Pink Top	Haut rose	armor
+Loose Cutsew	Cutsew ample	armor
+Formal Shirt	Chemise formelle	armor
+Light Undershirt	Maillot de corps léger	armor
+Chaos Undershirt	Maillot du chaos	armor
+Sooty Ghastly Gear	Équipement sinistre	armor
+Shoulder Pads	Épaulettes	armor
+Confident Camisole	Caraco de confiance	armor
+Lynx Camo Vest	Gilet treillis lynx	armor
+Memorial Collar	Collier commémoratif	armor
+Old Cat Collar	Vieux collier de chat	armor
+Cat Knight's Collar	Collier chat servant	armor
+Old Duke's Coat	Vieux manteau de duc	armor
+Duke's Coat	Manteau de duc	armor
+Cat Sweater	Pull chat	armor
+Old Angels' Cape	Vieille cape des anges	armor
+Angel's Cape	Cape des anges	armor
+Old Pajamas	Vieux pyjama	armor
+Succubus Pajamas	Pyjama de succube	armor
+Saint's Tunic	Tunique du Saint	armor
+Robust Apron	Tablier robuste	armor
+Amulet Shirt	Chemise à amulette	armor
+Breeze Scarf	Écharpe de brise	armor
+Silk Dress	Robe en soie	armor
+Fine Silk Dress	Belle robe en soie	armor
+Frost Hood	Capuche de Jack Frost	armor
+Frost Ace Hood	Capuche de Frost Ace	armor
+Survival Vest	Gilet de survie	armor
+Lady's Dress	Robe de Dame	armor
+Zen Outfit	Tenue zen	armor
+Cone Collar	Collerette	armor
+Old Ghastly Dress	Vieille robe sinistre	armor
+Shikigami Dress	Robe de Shikigami	armor
+Old Cheongsam	Vieux Cheongsam	armor
+Fairy Cheongsam	Cheongsam magique	armor
+Old Mythical Scarf	Écharpe mythique usée	armor
+Mythical Scarf	Écharpe mythique	armor
+Cosmic Undies	Caleçon cosmique	armor
+Lightning Blouse	Blouse de foudre	armor
+Night Shift Haori	Haori travail de nuit	armor
+Rubber Scarf	Écharpe caoutchouc	armor
+Heavensent Dress	Robe du Paradis	armor
+Godsent Dress	Robe divine	armor
+Athletic Shirt	Maillot d'athlétisme	armor
+Power Camisole	Caraco de puissance	armor
+Hard Scarf	Écharpe rigide	armor
+Old Haori	Vieux Haori	armor
+Dishonored Haori	Haori déshonoré	armor
+Old Coat	Vieux manteau	armor
+Nekomata Coat	Manteau de Nekomata	armor
+Old Fiery Apron	Vieux tablier ardent	armor
+Fiery Apron	Tablier ardent	armor
+Blood Red Capote	Manteau rouge sang	armor
+Bloodied Capote	Manteau ensanglanté	armor
+Mandala Vest	Gilet de Mandala	armor
+Elysian Robe	Robe de l'Élisée	armor
+Papal Robes	Robes de pape	armor
+Id Collar	Collier du Ça	armor
+Army Vest	Gilet militaire	armor
+Hard Corset	Corset rigide	armor
+Sparkly Collar	Collier étincelant	armor
+Old Shroud	Vieux voile	armor
+Royal Holy Shroud	Voile sacré royal	armor
+Old Robe	Vieille robe	armor
+Arcane Robe	Robe obscure	armor
+Old Snakeskin Scarf	Éch. de serpent usée	armor
+Snakeskin Scarf	Écharpe de serpent	armor
+Fairy Knight Armor	Armure magique	armor
+Fairy Hero Armor	Armure héros magique	armor
+Cool Vest	Gilet sympa	armor
+Titanium Corset	Corset en titane	armor
+Hope Shirt	Chemise de l'espoir	armor
+Morose Collar	Collier morose	armor
+Tapsuan	Tapsuan	armor
+Fine Tapsuan	Joli Tapsuan	armor
+Gigas Vest	Giga-gilet	armor
+Maillot	Maillot	armor
+Armada Collar	Collier d'armada	armor
+Old Undershirt	Vieux maillot de corps	armor
+Lil Devil Undershirt	Maillot de diablotin	armor
+Old Shocking Scarf	Écharpe électro usée	armor
+Shocking Scarf	Écharpe électro.	armor
+Old Ghillie Vest	Vieux gilet de Ghillie	armor
+Ghillie Vest	Gilet de Ghillie	armor
+Austere Haori	Haori austère	armor
+Yama Dress	Robe Yama	armor
+Rune Vest	Gilet runique	armor
+Brave Scarf	Écharpe de courage	armor
+Lucky Robe	Robe de chance	armor
+Super Lucky Robe	Robe de super chance	armor
+Fluted Guard	Protection cannelée	armor
+Panzer Dress	Robe de Panzer	armor
+Measure Collar	Collier de mesure	armor
+Old Vest	Vieux gilet	armor
+Leopard Print Vest	Gilet au motif léopard	armor
+Old Pure Collar	Collier de pureté usé	armor
+Pure Collar	Collier de pureté	armor
+Old Tights	Vieux collants	armor
+Divine Black Tights	Collants noirs divins	armor
+Fireman Happi	Happi de pompier	armor
+Glaring Cape	Cape furieuse	armor
+Egoist Shirt	Chemise d'égoïsme	armor
+Water Crown	Couronne aquatique	armor
+King Frost Cape	Cape de King Frost	armor
+King Frost Cape EX	Cape de King Frost EX	armor
+Kaiser Vest	Gilet de Kaiser	armor
+Tomoe's Doumaru	Doumaru de Tomoe	armor
+Kampff Collar	Collier Kampff	armor
+Old Wild Lion Scarf	Écharpe du vieux lion	armor
+Wild Lion Scarf	Écharpe du lion	armor
+Old Khamrai Tao	Vieux Khamrai Tao	armor
+Khamrai Tao	Khamrai Tao	armor
+Old Primate Vest	Vieux gilet primate	armor
+Primate Vest	Gilet primate	armor
+Demon's Jacket	Blouson du démon	armor
+Cozy Dress	Robe confortable	armor
+Akashic Shirt	Chemise akashique	armor
+Lyrical Scarf	Écharpe lyrique	armor
+Karna's Robe	Robe de Karna	armor
+Haten Robe	Robe Haten	armor
+Sublime Collar	Sublime collier	armor
+Old Sinful Bikini	Vieux bikini immoral	armor
+Sinful Bikini	Bikini immoral	armor
+Old Underwear	Vieux sous-vêtements	armor
+Lucky Underwear	Sous-vêt. fétiches	armor
+Old Infinity Scarf	Vieille écharpe d'infinité	armor
+Bottomless Scarf	Écharpe sans limites	armor
+Scarf of Mercy	Écharpe miséricorde	armor
+Immortal Vest	Gilet immortel	armor
+Old Black Tights	Vieux collants noirs	armor
+Death's Black Tights	Collants de la mort	armor
+Old Witch's Robe	Robe de sorcière usée	armor
+Lovely Witch's Robe	Jolie robe de sorcière	armor
+Old Scale Scarf	Écharpe écailles usée	armor
+Dragon Scale Scarf	Écharpe draconique	armor
+Tantric Oath	Serment tantrique	armor
+Black Jacket	Blouson noir	armor
+Official's Robe	Robe d'officier	armor
+Tantric Oath R	Serment tantrique R	armor
+Archangel Bra	Bustier d'archange	armor
+High Archangel Bra	Bustier d'archange sup.	armor
+Black Wing Robe	Robe ailée noire	armor
+Black Wing Robe R	Robe ailée noire R	armor
+Dark Jacket	Blouson sombre	armor
+Official's Robe R	Robe d'officier R	armor
+Black Robe	Robe noire	armor
+Moonlight Robe R	Robe lunaire R	armor
+Weird Wrap	Châle étrange	armor
+Moonlight Robe	Robe lunaire	armor
+Sirius Armor	Armure Sirius	armor
+Sirius Armor EX	Armure Sirius EX	armor
+Sooty Ladies' Armor	Armure sale pour femme	armor
+Sooty Boots	Bottes sales	armor
+Sooty Heavy Armor	Armure lourde sale	armor
+Sooty Yorishiro	Yorishiro sale	armor
+Sooty Elder's Armor	Armure d'Ancien sale	armor
+Sooty Cheongsam	Cheongsam sale	armor
+Sooty Man's Armor	Armure sale d'homme	armor
+Sooty Cat's Armor	Armure sale pour chat	armor
+Sooty Ogress' Gear	Équip. d'ogresse sale	armor
+Sooty Wolf's Coat	Manteau de loup sale	armor
+Sooty Divine Armor	Armure divine sale	armor
+Sooty Snakeskin	Peau de serpent sale	armor
+Sooty Astro Armor	Armure astrale sale	armor
+Sooty Feather Coat	Manteau plumes sale	armor
+Sooty Black Armor	Armure noire sale	armor
+Sooty Spotted Fur	Fourrure tachetée sale	armor
+Sooty Horn	Corne sale	armor
+Sooty Grifter's Garb	Tenue d'escroc sale	armor
+Sooty Lion's Mane	Crinière de lion sale	armor
+Sooty Monkey Fur	Fourrure de singe sale	armor
+Sooty Regalia	Insigne sale	armor
+Sooty Rogue's Garb	Tenue de fripouille sale	armor
+Sooty Bolt Armor	Armure à boulon sale	armor
+Sooty Gilded Collar	Collier doré sale	armor
+Sooty Dancer's Garb	Tenue de danseur sale	armor
+Sooty Dark Armor	Armure sombre sale	armor
+Sooty Scale Armor	Armure d'écailles sale	armor
+Shining Vest	Gilet brillant	armor
+Tao Robe	Robe Tao	armor
+Philosophical Scarf	Écharpe philosophique	armor
+Bodhi Haori	Haori Bodhi	armor
+Divine Guard	Protection divine	armor
+Unio Dress	Robe Unio	armor
+Pleroma Collar	Collier de Plérôme	armor
+Gambler's Shirt	Chemise du parieur	armor
+Immovable Shirt	Chemise immuable	armor
+Vest of Life	Gilet de vie	armor
+Nightwatch Armor	Armure de veilleur	armor
+Golden Vest	Gilet doré	armor
+Robe of Hatred	Robe de la haine	armor
+Space Suit	Combinaison spatiale	armor
+Golden Dress	Robe dorée	armor
+Starry Wisdom Vest	Gilet du savoir étoilé	armor
+0x120	0x120	armor
+0x121	0x121	armor
+0x122	0x122	armor
+0x123	0x123	armor
+0x124	0x124	armor
+0x125	0x125	armor
+0x126	0x126	armor
+0x127	0x127	armor
+0x128	0x128	armor
+0x129	0x129	armor
+0x12A	0x12A	armor
+0x12B	0x12B	armor
+0x12C	0x12C	armor
+Devil Fruit	Fruit du Diable	item
+Recov-R: 50 mg	Restau-R : 50 mg	item
+Recov-R: 100 mg	Restau-R : 100 mg	item
+Takemedic	Pana-CT	item
+Life Stone	Pierre de vie	item
+Bead	Perle	item
+Takemedic-All	Pana-CT : tout	item
+Takemedic-All V	Pana-CT V	item
+Takemedic-All Z	Pana-CT Z	item
+Bead Chain	Chaîne de perles	item
+Soul Drop	Goutte d'âme	item
+Snuff Soul	Âme à priser	item
+Chewing Soul	Mâche-âme	item
+Soul Food	Nourriture de l'âme	item
+Revival Bead	Perle de renaissance	item
+Balm of Life	Baume de vie	item
+RESERVE	RESERVE	item
+Nohar-M	Nohar-M	item
+Relax Gel	Gel relaxant	item
+Alert Capsule	Capsule d'alerte	item
+Vanish Ball	Balle de disparition	item
+Soma	Soma	item
+Amrita Soda	Soda Amrita	item
+Hiranya	Hiranya	item
+Muscle Drink	Boisson protéinée	item
+Odd Morsel	Morceau étrange	item
+Rancid Gravy	Sauce rance	item
+Magic Ointment	Pommade magique	item
+Physical Ointment	Pommade physique	item
+Rasetsu Ofuda	Rasetsu Ofuda	item
+Idaten Ofuda	Idaten Ofuda	item
+Kongou Ofuda	Kongou Ofuda	item
+Kajaclear-R	Kajaclear-R	item
+Kundaclear-R	Kundaclear-R	item
+Molotov Cocktail	Cocktail molotov	item
+Blowtorch	Chalumeau	item
+Freeze Spray	Spray gelant	item
+Dry Ice	Glace sèche	item
+Air Cannon	Canon à air	item
+Vacuum Cutter	Couteau du néant	item
+Stun Gun	Pistolet paralysant	item
+Magneto Coil	Bobine magnétique	item
+Megido Bomb	Megido bombe	item
+Sacramental Bread	Pain sacramentel	item
+Straw Doll	Poupée en paille	item
+Hell Magatama	Magatama infernal	item
+Cyclone Magatama	Cyclone de Magatama	item
+Frost Magatama	Magatama de givre	item
+Arc Magatama	Éclair de Magatama	item
+Psycho Bomb	Bombe psy	item
+Psy-Wheel	Roue psychique	item
+Atom Match	Bombe atomique	item
+Nuke Cracker	Pétard nucléaire	item
+Happy Bomb	Bombe joyeuse	item
+Segaki Rice	Riz Segaki	item
+Curse Bomb	Bombe maudite	item
+Five-inch Nail	Clou de cinq pouces	item
+Revivadrin	Revitaliseur	item
+Medicine	Médicament	item
+Life Ointment	Pommade de vie	item
+Homunculus	Homuncule	item
+Reviv-All	Multi-ranim	item
+Renew-All	Multi-renouv	item
+Recover Oil	Huile de récupération	item
+DVD Player	Lecteur DVD	item
+Garden Energy	Stimulants botaniques	item
+Bio Nutrients	Nutriments bio	item
+Mega Fertilizer	Méga-engrais	item
+Godly Magatama	Magatama divin	item
+Blast Magatama	Magatama explosif	item
+Holy Magatama	Magatama sacré	item
+Grudge Magatama	Magatama rancunier	item
+PC Tool Set	Outils informatiques	item
+Glass Vase	Vase en verre	item
+Star Mirror	Miroir étoile	item
+Snack Pack	Sac à casse-croute	item
+Musty Pages	Pages moisies	item
+Homemaker Hero	Héros au foyer	item
+Heart Ring	Anneau du cœur	item
+Heart Necklace	Collier du cœur	item
+Designer Perfume	Parfum de marque	item
+Luxury Aroma Set	Parfums de luxe	item
+Mini Cactus	Cactus miniature	item
+Flower Basket	Panier de fleurs	item
+Bath of Roses	Bain de roses	item
+Black Mug	Tasse noire	item
+Sakura Fan	Éventail Sakura	item
+Fountain Pen	Stylo plume	item
+Robot Vacuum	Robot-aspirateur	item
+Motorbike Figure	Figurine de moto	item
+Local Mascot Set	Lot de mascottes	item
+Spotlight	Projecteur	item
+Goho-M	Eva-D	item
+Smokescreen	Écran de fumée	item
+Hypno Mist	Brume hypnotique	item
+Calming Aroma	Parfum apaisant	item
+Covertizer	Dissimulateur	item
+Silk Yarn	Fil de soie	item
+Thick Parchment	Parchemin épais	item
+Tin Clasp	Boucle en étain	item
+Plant Balm	Baume végétal	item
+Cork Bark	Écorce de liège	item
+Iron Sand	Sable de fer	item
+Condenser Lens	Lentille convergente	item
+Aluminum Sheet	Feuille d'aluminium	item
+Tanned Leather	Cuir tanné	item
+Red Phosphorus	Phosphore rouge	item
+Liquid Mercury	Mercure liquide	item
+Wise Men's Words	La parole des sages	item
+Ghost Encounters	Rencontres spectrales	item
+Tidying the Heart	Ordonner son cœur	item
+Buchiko's Story	L'histoire de Buchiko	item
+Punch Ouch	Punch Ouch	item
+Starvicks	Starvicks	item
+Udagawa Water	Eau Udagawa	item
+CRT Television	Télé CRT	item
+Master Swordsman	Maître épéiste	item
+Flowerpedia	Encyclopédie fleurie	item
+Heroic Revelations	Révélations héroïques	item
+Call Me Chief	Appelez-moi Chef	item
+The Art of Automata	Notice des Karakuri	item
+Reckless Casanova	Casanova téméraire	item
+Rubbish	Déchets	item
+Money Distributor	Guichet automatique	item
+Item Distributor	Distributeur d'objets	item
+Jagariko	Jagariko	item
+Broken Rock Salt	Sel de roche brisé	item
+Movie Ticket	Billet de film	item
+Movie 02 Ticket	Billet de film 02	item
+Movie 03 Ticket	Billet de film 03	item
+Movie 04 Ticket	Billet de film 04	item
+Summer Lotto S	Loterie estivale S	item
+Autumn Bread	Pain d'automne	item
+Element Set	Ensemble d'élément	item
+Forces Set	Ensemble de force	item
+Shitamachi Reborn	Shitamachi reborn	item
+Star Forneus	Star Forneus	item
+Weekend Parks	Weekend Parks	item
+Train of Life	Train of Life	item
+Power Intuition	Power Intuition	item
+Bonehead	Bonehead	item
+Crime Lab Squad	Crime Lab Squad	item
+Not-so-hot Betsy	Not-so-hot Betsy	item
+Bubbly Hills, 90210	Bubbly Hills, 90210	item
+ICU	ICU	item
+Drizzled Natto	Fine pluie de natto	item
+Squid Tri-Pack	Trio de calamars	item
+Idol Pins	Broches d'idol	item
+Tokyo Shrines	Sanctuaires de Tokyo	item
+Fishpond Spotter	Le guide de pêche	item
+Yoncha Walker 04	Découverte de Yoncha	item
+Night Skies	Ciels nocturnes	item
+Jack Frost Doll	Poupée de Jack Frost	item
+Burger-kun Doll	Poupée de Burger-kun	item
+Wanna-kun Doll	Poupée de Wanna-kun	item
+Lexy Doll	Poupée de Lexy	item
+Uji Matcha Flan	Flan au matcha d'Uji	item
+Truffles	Truffes	item
+Limelight	Feu des projecteurs	item
+Amateur Coffee	Café d'amateur	item
+Harsh Coffee	Café corsé	item
+Baptismal Water	Eau de baptême	item
+Exorcism Water	Eau d'exorcisme	item
+Wine of Grace	Vin de grâce	item
+Repentance Ashes	Cendres de repentance	item
+Dipped Katsu Sando	Katsu sando et sauce	item
+Book Cover	Couverture de livre	item
+Castella	Castella	item
+Crimson Lipstick	Rouge à lèvres carmin	item
+Tetra Hammer	Marteau Tetra	item
+Makara Hammer	Marteau Makara	item
+Casual Rod	Canne décontractée	item
+Powerful Rod	Canne puissante	item
+Miracle Rod	Canne miraculeuse	item
+Arginade	Arginade	item
+Dr. Salt NEO	Dr. Salt NEO	item
+Joylent	Joylent	item
+MRE Ration	Ration MRE	item
+Oatmeal Ration	Ration de gruau	item
+Torimeshi Ration	Ration de torimeshi	item
+Fruit Ration	Ration de fruits	item
+Seafood Aojiru	Aojiru fruit de mer	item
+Beauty Aojiru	Aojiru beauté	item
+Vitality Aojiru	Aojiru de vitalité	item
+Nasty Aojiru	Aojiru infecte	item
+Onsen Aojiru	Aojiru onsen	item
+Fulfiller	Combleur d'appétit	item
+Summer Lotto R	Loterie estivale R	item
+Happy Pop	Bonheur instantané	item
+Thaw Stone	Pierre de dégel	item
+Douse Orb	Orbe d'aspersion	item
+Discharge Crystal	Cristal de décharge	item
+Second Maid	Second Maid	item
+Sandwich	Sandwich	item
+Fruit Danish	Pâtisserie aux fruits	item
+Yakisoba Pan	Pain au yakisoba	item
+Creature	Créature	item
+Earl Green	Earl Green	item
+Raw Punch	Punch nature	item
+Muscle Tea	Thé énergisant	item
+Manta	Manta	item
+Nastea	Nastea	item
+1UP	1UP	item
+Gambla Goemon	Gambla Goemon	item
+Golfer Sarutahiko	Golfer Sarutahiko	item
+Calling Postcard	Carte postale	item
+Refresh Aroma	Arôme rafraichissant	item
+Protein	Protéines	item
+Moist Protein	Protéines humides	item
+Fried Bread	Pain frit	item
+Expert	Expert	item
+Insane	Dément	item
+Beginner	Débutant	item
+Intermediate	Intermédiaire	item
+Advanced	Avancé	item
+Surprise Sando	Sando surprise	item
+Nostalgic Steak	Steak nostalgique	item
+Frui-Tea	Fruit-Thé	item
+Totem Pole	Totem	item
+Relaxing Coffee	Café relaxant	item
+Oo-hot Tea	Thé chaud-oo	item
+Love★Pancake	Pancake de l'amour★	item
+Sincere Omelette	Omelette sincère	item
+Small Boilie	Petite bouillette	item
+Medium Boilie	Bouillette moyenne	item
+Large Boilie	Grande bouillette	item
+Top-class Boilie	Bouillette de luxe	item
+Guardian Boilie	Bouillette gardienne	item
+Big Bang Burger	Big Bang Burger	item
+Saturn Fries	Frites Saturne	item
+Earth Burger	Earth Burger	item
+Moon Burger	Moon Burger	item
+Supernova Burger	Supernova Burger	item
+Karaage King	Karaage King	item
+Spring Fruit Pack	Fruits du printemps	item
+Foreign Nikuman	Nikuman étranger	item
+Phantom Wafers	Gaufrettes au chocolat	item
+Soothing Soba	Soba apaisant	item
+Agodashi Oden	Agodashi Oden	item
+Party in a Can	Canette de fête	item
+Digital Camera	Appareil photo	item
+Face Beautifier	Enjoliveur de visage	item
+Laptop	Ordinateur portable	item
+Mini Dominion	Domination miniature	item
+Die-soujou	Die-soujou	item
+Decked Decarabia	Decarabia décoré	item
+Gear Girimehkala	Girimehkala équipé	item
+Kinky Kin-Ki	Kin-Ki coquin	item
+Mossy Mothman	Homme-phalène moussu	item
+Movie 16 Ticket	Billet de film 16	item
+Lockpick	Kit de crochetage	item
+Perma-Pick	Perma-crochet	item
+Reserve Ammo	Munitions de rechange	item
+Treasure Trap	Piège à trésor	item
+Red Fish	Poisson rouge	item
+Rough Carp	Carpe rugueuse	item
+Tokyo Bitterling	Bouvière de Tokyo	item
+Seven-Color Trout	Truite arc-en-ciel	item
+White Carp	Carpe blanche	item
+Treasure Trout	Truite au trésor	item
+Delish Bitterling	Bouvière délicieuse	item
+Peerless Carp	Carpe incomparable	item
+Ichigaya Guardian	Gardien d'Ichigaya	item
+Adhesive Bandage	Bandage adhésif	item
+Rejuvenating IV	IV 100	item
+Leblanc Coffee	Café du Leblanc	item
+Master Coffee	Café de maître	item
+Decent Curry	Curry convenable	item
+Leblanc Curry	Curry Leblanc	item
+Master Curry	Curry de maître	item
+Shooting Card	Carte de tir	item
+Healing IV	IV 50	item
+Railroad Card	Carte de voie ferrée	item
+Fighting Card	Carte de combat	item
+Boxing Card	Carte de boxe	item
+Gambling Card	Carte de jeux d'argent	item
+Golf Card	Carte de golf	item
+Social Thought	La pensée sociale	item
+Batting Science	La science du baseball	item
+Essence of Fishing	L'essence du pêcheur	item
+Speed Reader	Lecteur intrépide	item
+The Craft of Cinema	L'âme cinématique	item
+Chinese Sweets	Douceurs chinoises	item
+Theme Park Escort	Guide parc d'attractions	item
+The Great Thief	Le maître voleur	item
+Pirate Legend	Pirate de légende	item
+Zorro, the Outlaw	Zorro, le hors-la-loi	item
+The Alluring Dancer	La danse attrayante	item
+The Gallant Rogue	La galante fripouille	item
+The Illusory Popess	La papesse illusoire	item
+Cry of Cthulhu	Le cri de Chthulhu	item
+Woman in the Dark	Une femme dans la nuit	item
+The Hero with a Bow	L'archer héroïque	item
+Medjed Menace	La menace Medjed	item
+The Art of Charm	L'art de séduire	item
+Game Secrets	Secrets de jeux	item
+Lotto R	Loterie R	item
+Lotto S	Loterie S	item
+Scratch Lottery	Loterie	item
+Rakugo Collection	Collection Rakugo	item
+Classical Hits	Tubes incontournables	item
+Best of KGB49	Le best of de KGB49	item
+Wraith	Wraith	item
+Jail Break	Jail Break	item
+Guy McVer	Guy McVer	item
+The Running Dead	The Running Dead	item
+The X Folders	The X Folders	item
+Vague	Vague	item
+Nightlife Hotspots	Guide des rendez-vous	item
+Nofeever Sheet	Drap fraîcheur	item
+Hand Warmalizer	Chauffe-main	item
+Venus Salad	Salade de Vénus	item
+Sikkenine	Sikkenine	item
+Sikkenine A	Sikkenine A	item
+Sikkenine EX	Sikkenine EX	item
+Wide Eye Drops	Gouttes ahuries	item
+Donut-Worry	Donut panique	item
+Mental Floss	Fil mental	item
+Hot and Sour Tea	Thé chaud et amer	item
+Balloons	Ballons	item
+Kommissbrot	Kommissbrot	item
+Beef Patty Ration	Ration de steak haché	item
+D Ration	Ration D	item
+Veg. Stew Ration	Ration de ragoût végé	item
+Durian Au Lait	Durian au lait	item
+Oh! Shiruko	Oh! Shiruko	item
+Chunky Potage	Potage Chunky	item
+Ultimate Amazake	Amazake ultime	item
+Udagawa Soda	Soda Udagawa	item
+Water of Rebirth	Eau de réincarnation	item
+Strawberry Curry	Curry à la fraise	item
+Mayo Locust	Mayo à la locuste	item
+Miso Starfish	Étoile de mer au miso	item
+Mystery Stew	Ragoût mystère	item
+Bitter Coffee	Café amer	item
+Acidic Coffee	Café acide	item
+Fire Curry	Curry de feu	item
+Blaze Curry	Curry incendiaire	item
+Inferno Curry	Curry de fournaise	item
+Ramen Bowl	Ramens	item
+Night Pennant	Fanion de nuit	item
+Nude Statue	Statue nue	item
+Swan Boat	Bateau cygne	item
+Skytree Lamp	Lampe Skytree	item
+Giant Spatula	Spatule géante	item
+Idol Poster	Poster d'idol	item
+Star Stickers	Autocollants étoiles	item
+King Piece	Pièce de roi	item
+Hero Figure	Figurine héroïque	item
+Hamaya	Hamaya	item
+I <3 Tokyo Shirt	T-shirt "I Love Tokyo"	item
+Non-Static Gum	Bonbon anti-statique	item
+Kawakami's Chocolate	Chocolat de Kawakami	item
+Takemi's Chocolate	Chocolat de Takemi	item
+Chihaya's Chocolate	Chocolat de Chihaya	item
+Ohya's Chocolate	Chocolat d'Ohya	item
+Hifumi's Chocolate	Chocolat d'Hifumi	item
+Makoto's Chocolate	Chocolat de Makoto	item
+Haru's Chocolate	Chocolat de Haru	item
+Ann's Chocolate	Chocolat d'Ann	item
+Futaba's Chocolate	Chocolat de Futaba	item
+Ryuji's Chocolate	Chocolat de Ryuji	item
+Sojiro's Chocolate	Chocolat de Sojiro	item
+Kumade	Kumade	item
+Shumai Cushion	Coussin Shumai	item
+Gi-Nyant Doll	Poupée Gi-Nyant	item
+Sushi Teacup	Tasse à thé motif sushis	item
+Choco Fountain	Fontaine à chocolat	item
+Famidrive	Famidrive	item
+Sheep Man Doll	Poupée homme-mouton	item
+Jam Bread	Pain avec confiture	item
+Melon Pan	Pain melon	item
+Angel Tart	Tarte angélique	item
+Moon Dango	Tsukimi Dango	item
+Mixed Nuts	Mélange de noix	item
+Beni-Azuma	Beni-Azuma	item
+Legendary Yaki-Imo	Yaki-Imo légendaire	item
+Moonlight Carrot	Carotte lunaire	item
+Sun Tomato	Tomate solaire	item
+Earth Beans	Haricots terrestres	item
+Star Onion	Oignon stellaire	item
+Ann Cream Puffs	Chou à la crème d'Ann	item
+Makoto Donuts	Donuts de Makoto	item
+Sakura Amezaiku	Amezaiku Sakura	item
+Sadayo Taiyaki	Taiyaki Sadayo	item
+Ryuji Dog	Hot-dog de Ryuji	item
+Amateur Curry	Curry d'amateur	item
+Broken Laptop	Ordinateur cassé	item
+Imported Protein	Protéines importées	item
+Aquarium-a-Day	Un aquarium par jour	item
+Nakano Walker	Découverte de Nakano	item
+Incense ST	Encens FO	item
+Incense MA	Encens MA	item
+Incense EN	Encens EN	item
+Incense AG	Encens AG	item
+Incense LU	Encens CH	item
+Ambergris ST	Ambre gris FO	item
+Ambergris MA	Ambre gris MA	item
+Ambergris EN	Ambre gris EN	item
+Ambergris AG	Ambre gris AG	item
+Ambergris LU	Ambre gris CH	item
+Nirvana ST	Nirvana FO	item
+Nirvana MA	Nirvana MA	item
+Nirvana EN	Nirvana EN	item
+Nirvana AG	Nirvana AG	item
+Nirvana LU	Nirvana CH	item
+Chunky Katsu	Katsu charnu	item
+Stronger Lift S	Muscles d'acier S	item
+Harder Core S	Noyau endurci S	item
+Accu-Speed S	Vitesse accrue S	item
+Sakura Mochi	Mochi Sakura	item
+Oil Painting Set	Kit de peinture à l'huile	item
+Watercolor Postcard	Carte postale aquarelle	item
+Leather Pen Case	Étui à stylo en cuir	item
+Cup Noodle Set	Nouilles instantanées	item
+Omni-Vitamin	Omni-vitamine	item
+Silver Bangle	Bracelet en argent	item
+Wrist Weights	Bracelet à poids	item
+Sports Sunglasses	Lunettes de sport	item
+Kitchen Tools Set	Kit d'outils de cuisine	item
+48-Sided 3D Puzzle	Puzzle 3D à 48 côtés	item
+Dizzy Vial S	Fiole étourdissement S	item
+Dizzy Vial L	Fiole étourdissement L	item
+Confuse Vial S	Fiole de confusion S	item
+Confuse Vial L	Fiole de confusion L	item
+Fear Vial S	Fiole de peur S	item
+Fear Vial L	Fiole de peur L	item
+Forget Vial S	Fiole d'amnésie S	item
+Forget Vial L	Fiole d'amnésie L	item
+Sleep Vial S	Fiole de sommeil S	item
+Sleep Vial L	Fiole de sommeil L	item
+Rage Vial S	Fiole de rage S	item
+Rage Vial L	Fiole de rage L	item
+Despair Vial S	Fiole de désespoir S	item
+Despair Vial L	Fiole de désespoir L	item
+Brainwash Vial S	Fiole de lobotomie S	item
+Brainwash Vial L	Fiole de lobotomie L	item
+Musk ST-MA	Musc FO-MA	item
+Musk ST-EN	Musc FO-EN	item
+Musk ST-AG	Musc FO-AG	item
+Musk ST-LU	Musc FO-CH	item
+Musk MA-EN	Musc MA-EN	item
+Musk MA-AG	Musc MA-AG	item
+Musk MA-LU	Musc MA-CH	item
+Musk EN-AG	Musc EN-AG	item
+Musk EN-LU	Musc EN-CH	item
+Rasta Sandalwood	Bois de santal rasta	item
+Featherman Seeker	Featherman Seeker	item
+Feather Card	Carte Phoenix Ranger	item
+Batting Coupon	Coupon cage de frap.	item
+Salvation S	Salut S	item
+Ichigaya Kingpin	Chef d'Ichigaya	item
+Black Frost Doll	Poupée de Black Frost	item
+Buchimaru Doll	Poupée de Buchimaru	item
+Jagao Doll	Poupée de Jagao	item
+Suspicious Boilie	Bouillette suspicieuse	item
+Hi-Tech Rod	Canne high-tech	item
+Sea Slug Doll	Poupée nudibranche	item
+Feathermen Dolls	Poupées Featherman	item
+Sumire's Chocolate	Chocolat de Sumire	item
+Ann's Giri-Choco	Giri-choco d'Ann	item
+Makoto's Giri-Choco	Giri-choco de Makoto	item
+Haru's Giri-Choco	Giri-choco de Haru	item
+Futaba's Giri-Choco	Giri-choco de Futaba	item
+Takemi's Giri-Choco	Giri-choco de Takemi	item
+Chihaya's Giri-Choco	Giri-choco de Chihaya	item
+Kawakami's Giri-Choco	Giri-choco de Kawakami	item
+Ohya's Giri-Choco	Giri-choco d'Ohya	item
+Hifumi's Giri-Choco	Giri-choco de Hifumi	item
+Sumire's Giri-Choco	Giri-choco de Sumire	item
+Sae's Giri-Choco	Giri-choco de Sae	item
+Makoto's Candy	Friandise de Makoto	item
+Haru's Candy	Friandise de Haru	item
+Ann's Candy	Friandise d'Ann	item
+Futaba's Candy	Friandise de Futaba	item
+Chihaya's Candy	Friandise de Chihaya	item
+Takemi's Candy	Friandise de Takemi	item
+Kawakami's Candy	Friandise de Kawakami	item
+Ohya's Candy	Friandise de Ohya	item
+Hifumi's Candy	Friandise de Hifumi	item
+Sumire's Candy	Friandise de Sumire	item
+Scarlet Rose	Rose écarlate	item
+Yellow Gerbera	Gerbera jaune	item
+Blue Hyacinth	Jacinthe bleue	item
+Stamina Kit S	Kit d'énergie S	item
+Stamina Kit L	Kit d'énergie L	item
+Dart Set	Kit de fléchettes	item
+Jump Cue	Queue de saut	item
+Royal Jelly R	Gelée royale R	item
+Strawberry Daifuku	Daifuku à la fraise	item
+Learn Pro Darts	Fléchettes : guide ultime	item
+Expert Billiards	Billard : devenir un pro	item
+D. Housewives	Disparate Housewives	item
+Mouse M.D.	Docteur Mouse	item
+Tee	Tee	item
+Stamp Card	Carte de tampons	item
+Photo of Clara	Photo de Clara	item
+Bland Cheese	Fromage insipide	item
+Sharp Cheese	Fromage au goût fort	item
+Rich Cheese	Fromage au goût riche	item
+Pumpkin Soup	Soupe à la citrouille	item
+Puzzle Rings	Puzzle pour adultes	item
+Mochi Cushion	Coussin mochi	item
+Electric Toothbrush	Brosse à dents élec.	item
+Blaring Alarm Clock	Réveil très bruyant	item
+Aroma Machine	Diffuseur de parfum	item
+Katana Keychain	Porte-clés Katana	item
+Factorization Guide	Guide pour les révisions	item
+Hustle S	Agitation S	item
+Viennese Jelly	Gelée viennoise	item
+Weakener Spray	Spray affaiblissant	item
+Cleaning Spray	Spray nettoyant	item
+Quick Spray	Spray de rapidité	item
+Ultimate Spray	Spray ultime	item
+Awake Incense	Encens d'éveil	item
+Awakening Incense	Super encens d'éveil	item
+Unused	Unused	item
+Dressed in Ashes	Robe de cendres	item
+Hogyoku Apple	Pomme Hogyoku	item
+Band-Ace	Band-Ace	item
+Holy Shroud	Voile sacré	item
+Ouija Board	Table de Ouija	item
+Empowering Ofuda	Augmentation Ofuda	item
+Debilitator Ofuda	Débilitateur Ofuda	item
+Fire Magatama	Magatama de feu	item
+Gale Magatama	Magatama de vent	item
+Shock Magatama	Magatama de foudre	item
+Ice Magatama	Magatama de glace	item
+Nuke Magatama	Magatama nucléaire	item
+Psy Magatama	Magatama psy.	item
+Bless Magatama	Magatama béni	item
+Curse Magatama	Magatama maudit	item
+Invincible Ofuda	Ofuda invincible	item
+Strength Up Ofuda	Ofuda de force	item
+Magic Up Ofuda	Ofuda de magie	item
+Seeker's Tools	Outils recherche	item
+ABCs of Crafting	Les bases de l'artisanat	item
+Juicy Nikuman	Nikuman juteux	item
+Napolitan Nikuman	Nikuman napolitain	item
+Peppery Nikuman	Nikuman poivré	item
+Corned Beef Special	Corned-beef spécial	item
+Cereal Multi-Pack	Paquets de céréales	item
+Popcorn Bomb	Bombe de pop-corn	item
+Clothing Grab Bag	Sac de vêtements	item
+Osechi Ration	Ration d'Osechi	item
+Mont Blanc Ration	Ration de Mont-Blanc	item
+Kebab Ration	Ration de kébab	item
+Special Chimaki	Chimaki spécial	item
+Osechi Chocolate	Chocolat Osechi	item
+Knowing the Heart	Comprendre le cœur	item
+The Fader	L'Effaceur	item
+Old Man's Elixir	Élixir de l'ancien	item
+Billiards Magician	Les magiciens du billard	item
+Musk AG-LU	Musc AG-CH	item
+RESERVE	RESERVE	key item
+Unused	Unused	key item
+Key to Leblanc	Clé du Leblanc	key item
+Paper Bag	Sac en papier	key item
+Old Key	Vieille clé	key item
+Evil Snow Crystal	Cristal de neige du mal	key item
+Sticky Hairball	Boule de poil collante	key item
+Double Bookmark	Double marque-page	key item
+Pen Case	Étui à stylo	key item
+Muffler	Cache-col	key item
+Cologne	Eau de Cologne	key item
+Camera	Caméra	key item
+Gloves	Gants	key item
+Wristwatch	Montre	key item
+Hat	Chapeau	key item
+Earmuffs	Cache-oreilles	key item
+Headphones	Écouteurs	key item
+Buchi Calculator	Calculatrice Buchimaru	key item
+Dyed Handkerchief	Mouchoir teinté	key item
+Fashion Magazine	Magazine de mode	key item
+Promise List	Liste de promesses	key item
+Unlimited Service	Service illimité	key item
+Dog Tag	Plaque d'identité	key item
+Fortune Tarot Card	Carte bonne aventure	key item
+Interview Notes	Notes d'interview	key item
+Kosha Piece	Pièce de Kosha	key item
+Sports Watch	Montre de sport	key item
+Morgana's Scarf	Écharpe de Morgana	key item
+Recipe Notes	Notes de recette	key item
+Documentary Plans	Plans du documentaire	key item
+Gecko Pin	Badge de gecko	key item
+Cell Key	Clé de cellule	key item
+Desire and Hope	Désir et Espoir	key item
+Fountain Pen	Stylo plume	key item
+Gun Controller	Contrôleur d'arme	key item
+Business Card	Carte de visite	key item
+Leather Gloves	Gants en cuir	key item
+Gymnastics Baton	Bâton de gymnastique	key item
+Research Notebook	Carnet de recherche	key item
+Castle Map	Carte du château	key item
+Tower Map	Carte de la tour	key item
+Kamoshida's Medal	Médaille de Kamoshida	key item
+The King Book	Le livre du roi	key item
+The Queen Book	Le livre de la reine	key item
+The Slave Book	Le livre de l'esclave	key item
+Green Key	Clé verte	key item
+Red Key	Clé rouge	key item
+Randy Right Eye	Œil droit agité	key item
+Lustful Left Eye	Œil gauche lubrique	key item
+Right Key	Clé droite	key item
+Left Key	Clé gauche	key item
+Kaneshiro's Journal	Journal de Kaneshiro	key item
+Torn Page 1	Page déchirée 1	key item
+Torn Page 2	Page déchirée 2	key item
+Torn Page 3	Page déchirée 3	key item
+Torn Page 4	Page déchirée 4	key item
+Torn Page 5	Page déchirée 5	key item
+Torn Page 6	Page déchirée 6	key item
+Abyss Gem	Gemme de l'abysse	key item
+Rejection Gem	Gemme de rejet	key item
+Guilt Gem	Gemme de culpabilité	key item
+Sanctuary Gem	Gemme de sanctuaire	key item
+Member's Card	Carte de membre	key item
+Stolen Papyrus	Papyrus volé	key item
+Pyramid Sketch	Dessin de pyramide	key item
+Members Floor Map	Carte étage membres	key item
+High Limit Floor Map	Carte de l'étage VIP	key item
+Basement Blueprint	Plan du sous-sol	key item
+High Limit Card	Carte de joueur VIP	key item
+Spaceport Map	Carte du spatioport	key item
+Chief Clerk ID	ID de responsable	key item
+Section Chief ID	ID de chef de service	key item
+Chief Director ID	ID de directeur	key item
+Museum Brochure 1	Brochure du musée 1	key item
+Museum Brochure 2	Brochure du musée 2	key item
+Bank Blueprint	Plan de la banque	key item
+Bank Keycard	Carte accès banque	key item
+Casino Map	Carte du casino	key item
+Security Keycard	Carte accès sécurité	key item
+Cruise Ship Map	Carte du paquebot	key item
+Membership Card	Carte de membre	key item
+VIP Invitation	Invitation VIP	key item
+Vermilion Disk	Disque vermillon	key item
+Grappling Hook	Grappin	key item
+Building Blueprint	Plan du bâtiment	key item
+Lab Blueprint	Plan du labo	key item
+Personnel ID	Carte du personnel	key item
+Old Videotape	Vieille cassette	key item
+The Beefcake Book	Le livre de la muscu	key item
+Stamp Book	Carnet de tampon	key item
+Star Lilina's New CD	CD de Star Lilina	key item
+Small Key	Petite clé	key item
+Jose's Star	Jose est une star	key item
+Intricate Bookmark	Marque-page élaboré	key item
+Star Water Tray	Bac à eau en étoile	key item
+Letter from Royalty	Lettre de la royauté	key item
+Free Darts Ticket	Ticket de fléchettes	key item
+Red Lust Seed	Graine de luxure rouge	key item
+Green Lust Seed	Graine de luxure verte	key item
+Blue Lust Seed	Graine de luxure bleue	key item
+Red Vanity Seed	Graine de vanité rouge	key item
+Green Vanity Seed	Graine de vanité verte	key item
+Blue Vanity Seed	Graine de vanité bleue	key item
+Red Gluttony Seed	Graine gourmandise R	key item
+Green Gluttony Seed	Graine gourmandise V	key item
+Blue Gluttony Seed	Graine gourmandise B	key item
+Red Wrath Seed	Graine de colère rouge	key item
+Green Wrath Seed	Graine de colère verte	key item
+Blue Wrath Seed	Graine de colère bleue	key item
+Red Greed Seed	Graine d'avarice rouge	key item
+Green Greed Seed	Graine d'avarice verte	key item
+Blue Greed Seed	Graine d'avarice bleue	key item
+Red Jealousy Seed	Graine de jalousie rouge	key item
+Green Jealousy Seed	Graine de jalousie verte	key item
+Blue Jealousy Seed	Graine de jalousie bleue	key item
+Red Pride Seed	Graine d'orgueil rouge	key item
+Green Pride Seed	Graine d'orgueil verte	key item
+Blue Pride Seed	Graine d'orgueil bleue	key item
+Red Sorrow Seed	Graine de chagrin rouge	key item
+Green Sorrow Seed	Graine de chagrin verte	key item
+Blue Sorrow Seed	Graine de chagrin bleue	key item
+RESERVE	RESERVE	treasure
+Glory Staff	Bâton de gloire	treasure
+Blessed Trumpet	Trompette bénie	treasure
+Victor Laurel	Lauriers de la victoire	treasure
+Porcelain Teacup	Tasse à thé	treasure
+Silver Cutlery	Couverts en argent	treasure
+Strange Lantern	Lanterne étrange	treasure
+Nude Candle Stand	Bougeoir simple	treasure
+Shackles	Chaînes	treasure
+Locked Collar	Collier verrouillé	treasure
+Dull Sword	Épée émoussée	treasure
+Holey Helmet	Casque plein de trous	treasure
+Crushed Shield	Bouclier écrasé	treasure
+Rusted Handcuffs	Menottes rouillées	treasure
+Chipped Glass	Verre ébréché	treasure
+Ukiyo-e	Ukiyo-e	treasure
+Ink Wash Art	Peinture à l'encre	treasure
+Hanging Scroll	Rouleau suspendu	treasure
+Picture Scroll	Rouleau peint	treasure
+Hannya Mask	Masque Hannya	treasure
+Animal Brush	Brosse pour animaux	treasure
+Fine Washi	Joli Washi	treasure
+Loose Sash	Écharpe ample	treasure
+Cracked Vase	Vase ébréché	treasure
+Sooty Kettle	Bouilloire ancienne	treasure
+Unsigned Mug	Tasse sans étiquette	treasure
+Plastic Frame	Cadre en plastique	treasure
+Crappy Portrait	Portrait raté	treasure
+Bad Sculpture	Mauvaise sculpture	treasure
+Gold Coin	Pièce en or	treasure
+Stock Certificate	Certificat d'actions	treasure
+Amber Stamp	Tampon en ambre	treasure
+Precious Bill	Billet de valeur	treasure
+Rare Coin	Pièce rare	treasure
+Old Coin	Vieille pièce	treasure
+Leather Case	Étui en cuir	treasure
+Safe Dial	Cadran du coffre	treasure
+Money Counter	Compteur de billets	treasure
+Office Calculator	Calculatrice de bureau	treasure
+Inkless Pen	Stylo vide	treasure
+Unopenable Lock	Verrou bloqué	treasure
+Worn Stamp	Tampon abîmé	treasure
+Tattered Wallet	Portefeuille usé	treasure
+Jewel Mummy	Bijou momie	treasure
+Gold Uraeus	Uraeus en or	treasure
+Canopic Jar	Vase canope	treasure
+Bastet Statue	Statue de Bastet	treasure
+Scarab Charm	Charme de scarabée	treasure
+Mummy Mask	Masque de momie	treasure
+Scratched Sword	Épée rayée	treasure
+Rusted Ankh	Ankh rouillé	treasure
+Torn Papyrus	Papyrus déchiré	treasure
+Ra Mural	Fresque de Râ	treasure
+Sekhmet Mural	Fresque de Sekhmet	treasure
+Sarcophagus Bit	Morceau de sarcophage	treasure
+Bent Staff	Bâton plié	treasure
+Pillar Piece	Pièce de pilier	treasure
+Moon Stone	Pierre de lune	treasure
+Rare Metal	Métal rare	treasure
+Sage Astrolabe	Astrolabe de sage	treasure
+UFO Drone	Drone non identifié	treasure
+Blade Flashlight	Torche à lame	treasure
+Rainbow Diode	Diode multicolore	treasure
+Spaceship Stick	Barre d'astronef	treasure
+Robot Arm	Bras robotique	treasure
+Radar Antenna	Antenne radar	treasure
+Broken Telescope	Télescope cassé	treasure
+Space Food	Nourriture spatiale	treasure
+Punctured PCB	PCB troué	treasure
+Dead Solar Panel	Panneau solaire cassé	treasure
+Warped Wheel	Roue déformée	treasure
+Luxury Watch	Montre de luxe	treasure
+Gold Earrings	Boucles d'oreilles en or	treasure
+Damascene Cane	Canne incrustée	treasure
+Silver Monocle	Monocle en argent	treasure
+Ivory Dice	Dé en ivoire	treasure
+Dealer Ring	Anneau de dealer	treasure
+Magician Bowtie	Nœud papillon	treasure
+Pro Dart	Fléchette pro	treasure
+Card Shuffler	Mélangeur de cartes	treasure
+Dice Shaker	Mélangeur de dés	treasure
+Gray Cufflinks	Boutons de manchettes	treasure
+Faded Silk Hat	Chapeau en soie délavé	treasure
+Smoked Cigar	Cigare usagé	treasure
+Incomplete Deck	Paquet incomplet	treasure
+Coral Pendant	Pendentif en corail	treasure
+Pearl Necklace	Collier de perles	treasure
+Ebony Box	Boîte en ébène	treasure
+Marble Chessboard	Échiquier en marbre	treasure
+Tortoise Hairpin	Épingle à cheveux	treasure
+Cameo Brooch	Camée	treasure
+Raden Plate	Assiette décorée	treasure
+Peacock Fan	Éventail paon	treasure
+Bronze Compass	Boussole en bronze	treasure
+Brass Pocket Watch	Montre à gousset	treasure
+Music Box	Boîte à musique	treasure
+Old Kaleidoscope	Vieux kaléidoscope	treasure
+Mirror Ball	Boule à facettes	treasure
+Masquerade Mask	Masque de mascarade	treasure
+Huge Gold Lump	Énorme morceau d'or	treasure
+Large Gold Lump	Gros morceau d'or	treasure
+Small Gold Lump	Petit morceau d'or	treasure
+Grooved Silver	Argent rainuré	treasure
+Hole Silver	Argent troué	treasure
+Thin Silver	Argent fin	treasure
+Grooved Copper	Cuivre rainuré	treasure
+Hole Copper	Cuivre troué	treasure
+Thin Copper	Cuivre fin	treasure
+Onyx	Onyx	treasure
+Pearl	Perle	treasure
+Amethyst	Améthyste	treasure
+Turquoise	Turquoise	treasure
+Opal	Opale	treasure
+Topaz	Topaze	treasure
+Garnet	Grenat	treasure
+Aquamarine	Aigue-marine	treasure
+Ruby	Rubis	treasure
+Emerald	Émeraude	treasure
+Sapphire	Saphir	treasure
+Diamond	Diamant	treasure
+Jade	Jade	treasure
+Platinum	Platine	treasure
+Dead Surgical Light	Lampe chirurgicale	treasure
+Loose Magnetic Tape	Bande magnétique libre	treasure
+Tangled USB Cord	Câble USB emmêlé	treasure
+Misprinted Poster	Affiche mal imprimée	treasure
+Voice Recorder	Enregistreur vocal	treasure
+Laser Pointer	Pointeur laser	treasure
+Voltage Converter	Convertisseur électrique	treasure
+Broken Meter Panel	Panneau de compteur	treasure
+Distorted Lens	Lentille déformée	treasure
+Old Projector	Vieux projecteur	treasure
+Mini Sound Sensor	Mini capteur de son	treasure
+Broken Thermostat	Thermomètre cassé	treasure
+Silent Horn	Klaxon en panne	treasure
+Ripped Uniform Cap	Chapeau d'uniforme	treasure
+Broken Baton	Baguette cassée	treasure
+Broken Handcuffs	Menottes cassées	treasure
+Lustrous Iron Ball	Boule en fer lustrée	treasure
+Tidy Prison Uniform	Habits de détenu	treasure
+Prison Officer Badge	Badge d'agent	treasure
+Hi-Fi Megaphone	Mégaphone hi-fi	treasure
+Sharp Barbed Wire	Fil barbelé coupant	treasure
+Gold Emblem	Emblème en or	treasure
+Golden Cap Badge	Badge de chapeau doré	treasure
+Silver Arm Band	Brassard argenté	treasure
+Copper Lump	Morceau de cuivre	treasure
+Copper Chain	Chaîne de cuivre	treasure
+Copper Hand	Main de cuivre	treasure
+Copper Heart	Cœur de cuivre	treasure
+Copper Star	Étoile de cuivre	treasure
+Copper Moon	Lune de cuivre	treasure
+Copper Mist	Brume de cuivre	treasure
+Silver Lump	Morceau d'argent	treasure
+Silver Chain	Chaîne d'argent	treasure
+Silver Hand	Main d'argent	treasure
+Silver Heart	Cœur d'argent	treasure
+Silver Star	Étoile d'argent	treasure
+Silver Moon	Lune d'argent	treasure
+Silver Mist	Brume d'argent	treasure
+Gold Lump	Morceau d'or	treasure
+Gold Chain	Chaîne d'or	treasure
+Gold Hand	Main d'or	treasure
+Gold Heart	Cœur d'or	treasure
+Gold Star	Étoile d'or	treasure
+Gold Moon	Lune d'or	treasure
+Gold Mist	Brume d'or	treasure
+Platinum Lump	Morceau de platine	treasure
+Diamond Lump	Morceau de diamant	treasure
+Unused	Unused	melee weapon
+Rebel Knife	Couteau de rebelle	melee weapon
+Kukri	Kukri	melee weapon
+Arsène's Cane	Canne d'Arsène	melee weapon
+Blizz Dagger	Dague blizz	melee weapon
+Athame	Athamé	melee weapon
+RESERVE	RESERVE	melee weapon
+Skinning Knife	Couteau à dépecer	melee weapon
+Stun Dagger	Dague paralysante	melee weapon
+Killing Scalpel	Scalpel de tueur	melee weapon
+Helper Knife	Couteau d'appoint	melee weapon
+Pro Skinning Knife	Couteau à dépecer pro	melee weapon
+Mega Knife	Méga couteau	melee weapon
+Royal Dagger	Dague royale	melee weapon
+Machete	Machette	melee weapon
+Baselard	Baselarde	melee weapon
+Frenzy Dagger	Dague frénétique	melee weapon
+Pro Parrying Dagger	Dague de parade pro	melee weapon
+Misericorde	Miséricorde	melee weapon
+Parrying Dagger	Dague de parade	melee weapon
+Kopis	Kopis	melee weapon
+Igniter	Igniteur	melee weapon
+Paradise Lost	Paradis perdu	melee weapon
+Normal Rod	Canne ordinaire	melee weapon
+Hell Slugger	Cogneur des enfers	melee weapon
+Judge Mace	Masse de Juge	melee weapon
+Heavy Steel Pipe	Tuyau lourd en acier	melee weapon
+Battle Hammer	Marteau de bataille	melee weapon
+Wicked Iron Pipe	Tuyau en fer sup.	melee weapon
+Heavy Mace	Masse lourde	melee weapon
+Spike Rod	Canne à pointes	melee weapon
+Bush Hammer	Marteau rustique	melee weapon
+Demon Pipe	Tuyau démoniaque	melee weapon
+Boss Bush Hammer	Marteau boss rustique	melee weapon
+Gaea Presser	Presseur de Gaea	melee weapon
+Big Sleep Stick	Bâton grand sommeil	melee weapon
+Stun Baton	Bâtonnet paralysant	melee weapon
+Dragon God Pole	Perche du dieu dragon	melee weapon
+Grand Presser	Grand presseur	melee weapon
+Armageddon Rod	Canne Armageddon	melee weapon
+Super Megido Rod	Canne super Megido	melee weapon
+Fervent Bat	Batte fervente	melee weapon
+Ruyi Jingu Bang	Ruyi Jingu Bang	melee weapon
+Sleep Stick	Barre de sommeil	melee weapon
+Gang Star	Gang Star	melee weapon
+Mjolnir	Mjölnir	melee weapon
+Bandit Sword	Épée bandit	melee weapon
+Headhunter Ladle	Louche de mercenaire	melee weapon
+Lunar Cutlass	Coutelas lunaire	melee weapon
+Sonic Blade	Lame sonique	melee weapon
+Scimitar	Cimeterre	melee weapon
+Talwar	Talvar	melee weapon
+Sleeper Blade	Lame de dormeur	melee weapon
+Shamshir	Shamshir	melee weapon
+Blood Scimitar	Cimeterre sanglant	melee weapon
+Resting Sword	Épée de repos	melee weapon
+Chief's Cutlass	Coutelas de chef	melee weapon
+Cosmic Sword	Épée cosmique	melee weapon
+Damascus Sword	Épée de Damas	melee weapon
+Hot-Blooded Sword	Épée de sang chaud	melee weapon
+Heavy Saber	Sabre lourd	melee weapon
+Panic Sword	Épée de panique	melee weapon
+Bright Sword	Épée chatoyante	melee weapon
+Answerer	Répondeur	melee weapon
+Claiomh Solais	Claiomh Solais	melee weapon
+God Saber	Sabre divin	melee weapon
+Leather Whip	Fouet en cuir	melee weapon
+Skin Ripper	Déchire-chair	melee weapon
+Heat Whip	Fouet de chaleur	melee weapon
+Warrior Whip	Fouet de guerrier	melee weapon
+Decorative Whip	Fouet décoratif	melee weapon
+Burn Whip	Fouet brûlant	melee weapon
+Hero Whip	Fouet de héros	melee weapon
+Whip Sword	Épée-fouet	melee weapon
+Electromag Whip	Fouet électromag	melee weapon
+Mirage Whip	Fouet de mirage	melee weapon
+Strike Tail	Frappe-queue	melee weapon
+Great Whip Sword	Grande épée-fouet	melee weapon
+Chain Whip	Fouet de chaînes	melee weapon
+Fear of Pain	Peur de souffrance	melee weapon
+Spike Whip	Fouet à pointes	melee weapon
+Hard Branch	Branche dure	melee weapon
+Guilty Whip	Fouet de culpabilité	melee weapon
+Goat Leather Whip	Fouet peau de chèvre	melee weapon
+Snow Queen's Whip	Fouet reine de glace	melee weapon
+Naraka Whip	Fouet Naraka	melee weapon
+Katana	Katana	melee weapon
+Gunto	Gunto	melee weapon
+Zandouto	Zandouto	melee weapon
+Yuibitachi	Yuibitachi	melee weapon
+Murasame	Murasame	melee weapon
+Antique Gunto	Gunto antique	melee weapon
+Seishiki Sword	Seishiki	melee weapon
+Koedo Sword	Épée Koedo	melee weapon
+Jagato	Jagato	melee weapon
+Gekkou	Gekkou	melee weapon
+Iai Katana	Iai Katana	melee weapon
+Orochito	Orochito	melee weapon
+Wakizashi	Wakizashi	melee weapon
+Masamune	Masamune	melee weapon
+Master's Iai Katana	Iai Katana de maître	melee weapon
+Red Demon Blade	Lame du démon rouge	melee weapon
+Kaito Ranma	Kaito Ranma	melee weapon
+Usumidori	Usumidori	melee weapon
+Shikomi Kiseru	Shikomi Kiseru	melee weapon
+Senryou Yakusha	Senryou Yakusha	melee weapon
+Brass Knuckles	Poing de cuivre	melee weapon
+Hell Knuckles	Poing infernal	melee weapon
+Metal Duster	Plumeau en métal	melee weapon
+Old Man's Fist	Poing de l'ancien	melee weapon
+Iron Fist	Poing de fer	melee weapon
+Mach Punch	Mach-coup	melee weapon
+Demon Fist	Poing du démon	melee weapon
+Flash Punch	Coup aveuglant	melee weapon
+Omega Knuckle	Poing oméga	melee weapon
+Bout Gloves	Gants de boxe	melee weapon
+Sanction	Sanction	melee weapon
+Bear Gloves	Pattes d'ours	melee weapon
+Clenched Fist	Poing serré	melee weapon
+Sabazios	Sabazios	melee weapon
+Vajra	Vajra	melee weapon
+Disciplinary Whip	Fouet disciplinaire	melee weapon
+Iron Pipe	Tuyau en fer	melee weapon
+Axe	Hache	melee weapon
+Mega Axe	Méga hache	melee weapon
+Crescent Axe	Hache incurvée	melee weapon
+Ice Axe	Hache de glace	melee weapon
+Celtis	Celtis	melee weapon
+Kintaro Axe	Hache Kintaro	melee weapon
+Amazon Axe	Hache d'amazone	melee weapon
+Big Bang Axe	Hache du Big Bang	melee weapon
+Gilgamesh Axe	Hache de Gilgamesh	melee weapon
+Fleurs du Mal	Fleurs du Mal	melee weapon
+Knuckle Duster	Poing américain	melee weapon
+Delta Knuckle	Poing delta	melee weapon
+Heavy Grip	Poigne lourde	melee weapon
+Lumina Saber	Sabre lumina	melee weapon
+Hinokagutsuchi	Hinokagutsuchi	melee weapon
+Quasar Saber	Sabre quasar	melee weapon
+Hinokagutsuchi II	Hinokagutsuchi II	melee weapon
+Falchion	Fauchon	melee weapon
+Masquerade Ribbon	Ruban de mascarade	melee weapon
+Fundo-Kusari	Fundo-Kusari	melee weapon
+Death Axe	Hache de la mort	melee weapon
+Bardiche	Bardiche	melee weapon
+Death Contract	Contrat de mort	melee weapon
+Black Kogatana	Kogatana noir	melee weapon
+Envy Chain	Chaîne de jalousie	melee weapon
+Prophet's Hand	Main du prophète	melee weapon
+Venture Saber	Sabre hasardeux	melee weapon
+Silver Dagger	Dague en argent	melee weapon
+Saw Saber	Sabre scie	melee weapon
+Kasumi Awaken Rapier	Rapière de Kasumi lors de son éveil	melee weapon
+Kasumi Aid Rapier	Rapière de Kasumi lors de son aide	melee weapon
+Rapier	Rapière	melee weapon
+Sword of Sinai	Épée divine du Sinaï	melee weapon
+Sword of Sinai II	Épée divine de Sinaï II	melee weapon
+The Great Thief Stick	Bâton maître voleur	melee weapon
+Paradise Lost R	Paradis perdu R	melee weapon
+Imprisoned Mjolnir	Mjölnir d'oppression	melee weapon
+Fine Ruyi Jingu Bang	Ruyi Jingu Bang sup.	melee weapon
+Headhunter Ladle EX	Louche mercenaire sup.	melee weapon
+Claiomh Solais R	Claiomh Solais R	melee weapon
+Masquerade Ribbon R	Ruban de mascarade R	melee weapon
+Snow Queen's Whip II	Fouet reine de glace II	melee weapon
+Dainaraka Whip	Fouet Dainaraka	melee weapon
+Senryou Yakusha R	Senryou Yakusha R	melee weapon
+Usumidori R	Usumidori Shinuchi	melee weapon
+Big Bear Gloves	Grandes pattes d'ours	melee weapon
+Gordios	Gordios	melee weapon
+Unparalleled Vajra	Vajra incomparable	melee weapon
+Death Promise	Promesse mortelle	melee weapon
+Fleurs du Mal R	Fleurs du Mal R	melee weapon
+Plasma Knife	Couteau plasma	melee weapon
+Arc Mace	Masse éclair	melee weapon
+Megistos Sword	Épée de Megistos	melee weapon
+Barog Whip	Fouet de Barog	melee weapon
+Kaketsushinto	Kaketsushinto	melee weapon
+Meteor Knuckle	Poing météore	melee weapon
+Taiji Axe	Hache de Taiji	melee weapon
+Dread Saber	Sabre de l'effroi	melee weapon
+White Snow Rapier	Rapière neige blanche	melee weapon
+Punish Dagger	Dague punitive	melee weapon
+Last Hammer	Dernier marteau	melee weapon
+Vertical Edge	Lame verticale	melee weapon
+Grapnel	Grappin	melee weapon
+Ten Ichimonji	Ten Ichimonji	melee weapon
+Champion	Champion	melee weapon
+Crusader	Croisé	melee weapon
+Guillotine Saber	Sabre guillotine	melee weapon
+Zirah Bouk	Zirah Bouk	melee weapon
+Dark Cutlass	Coutelas sombre	melee weapon
+Mut Cutlass	Coutelas de Mout	melee weapon
+Baccarat Knuckle	Poing de destitution	melee weapon
+Victory Beam	Faisceau de victoire	melee weapon
+Decisive Rapier	Rapière décisive	melee weapon
+Infini-saber	Sabre de l'infini	melee weapon
+Starter Clothes	Habits de débutant	outfit
+Shujin Uniform	Uniforme de Shujin	outfit
+Dark Suit	Costume sombre	outfit
+Phantom Suit	Tenue de fantôme	outfit
+Pirate Armor	Armure de pirate	outfit
+Morgana Classic	Morgana classique	outfit
+Red Latex Suit	Combi. en latex rouge	outfit
+Outlaw's Attire	Tenue de hors-la-loi	outfit
+Metal Rider	Cavalier en métal	outfit
+Musketeer Suit	Tenue mousquetaire	outfit
+Cyber Gear	Attirail cybernétique	outfit
+Prince Suit	Tenue de prince	outfit
+Black Leotard	Justaucorps noir	outfit
+Summer Uniform	Uniforme d'été	outfit
+Winter Uniform	Uniforme d'hiver	outfit
+Summer Clothes	Habits d'été	outfit
+Winter Clothes	Habits d'hiver	outfit
+Tracksuit	Survêtement	outfit
+Swimsuit	Maillot de bain	outfit
+Loungewear	Tenue décontractée	outfit
+Gekkoukan High	Gekkoukan	outfit
+Aigis Costume	Costume d'Aigis	outfit
+Yasogami High	Yasogami	outfit
+Teddie Costume	Costume de Teddie	outfit
+St. Hermelin High	St Hermelin	outfit
+Trish Costume v1	Costume v. 1 de Trish	outfit
+Seven Sisters High	Seven Sisters	outfit
+Trish Costume v2	Costume v. 2 de Trish	outfit
+Kasugayama High	Kasugayama	outfit
+Vincent's Outfit	Tenue de Vincent	outfit
+Orlando's Fashion	Mode d'Orlando	outfit
+Stray Sheep Suit	La brebis égarée	outfit
+Catherine's Cami	Caraco de Catherine	outfit
+Johnny's Coat	Manteau de Johnny	outfit
+Katherine's Outfit	Tenue de Katherine	outfit
+Erica's Uniform	Uniforme d'Erica	outfit
+Toby's Overalls	Combinaison de Toby	outfit
+Boss's Suit	Tenue du patron	outfit
+Rin's One Piece	Uniforme de Rin	outfit
+Karukozaka High	Karukozaka	outfit
+Hazama's Uniform	Uniforme d'Hazama	outfit
+Butler Suit	Tenue de majordome	outfit
+Maid Uniform	Tenue de soubrette	outfit
+Christmas Outfit	Tenue de Noël	outfit
+Dancewear	Habits de danse	outfit
+Shadow Ops Uniform	Uni. forc. des Ombres	outfit
+Samurai Garb	Tenue de samurai	outfit
+Burroughs Costume	Costume de Burroughs	outfit
+Yumizuki High	Lycée Yumizuki	outfit
+Gouto Costume	Costume de Gouto	outfit
+Ouran High	Ouran	outfit
+Imperial Uniform	Uniforme impérial	outfit
+Starlight Outfit	Tenue Starlight	outfit
+Moonlight Outfit	Tenue lunaire	outfit
+Ultramarine Outfit	Tenue bleu outremer	outfit
+Long Nose Outfit	Tenue long nez	outfit
+Featherman Suit	Combi Featherman	outfit
+Demonica Head	Tête Demonica	outfit
+Demonica Suit	Combi Demonica	outfit
+New Cinema Outfit	Tenue Nouveau ciné	outfit
+Unused	Unused	ranged weapon
+Tkachev	Tkachev	ranged weapon
+Governance	Gouvernance	ranged weapon
+RESERVE	RESERVE	ranged weapon
+Riot Police	Police anti-émeute	ranged weapon
+Makaronov	Makaronov	ranged weapon
+Nataraja EX	Nataraja EX	ranged weapon
+Jig 227	Jig 227	ranged weapon
+Tyrant Pistol EX	Pistolet de tyran EX	ranged weapon
+Model Gun	Réplique d'arme	ranged weapon
+Levinson M31	Levinson M31	ranged weapon
+Granelli M3	Granelli M3	ranged weapon
+Bianchi SBAS	Bianchi SBAS	ranged weapon
+Fireworks	Feux d'artifice	ranged weapon
+Pumpkin Buster	Explosion citrouille	ranged weapon
+Megido Blaster	Megido bombe	ranged weapon
+Pumpkin Bomb	Bombe citrouille	ranged weapon
+Masterkey	Passe-partout	ranged weapon
+Reversion	Réversion	ranged weapon
+Hellfire	Feu de l'enfer	ranged weapon
+Slingshot	Fronde	ranged weapon
+Shrike	Pie-grièche	ranged weapon
+Cat Buster	Explosion chat	ranged weapon
+Comet 3	Comète 3	ranged weapon
+Sudarshana EX	Sudarshana EX	ranged weapon
+Dreamstone	Pierre de rêve	ranged weapon
+Falcon	Faucon	ranged weapon
+Catnap	Sieste de chat	ranged weapon
+Northern Light	Aurore boréale	ranged weapon
+Shooting Star	Étoile filante	ranged weapon
+Star Slayer	Tueur d'étoiles	ranged weapon
+Replica SMG	Réplique mitraillette	ranged weapon
+Trooper	Arme de police	ranged weapon
+Blitz MG	Mitraillette éclair	ranged weapon
+No Mercy	Impitoyable	ranged weapon
+Western SMG	Mitrail. occidentale	ranged weapon
+H. Renhappou	H. Renhappou	ranged weapon
+Balalaika	Balalaïka	ranged weapon
+Sterlidge	Sterlidge	ranged weapon
+Brain Shot	Explose-cervelle	ranged weapon
+Pink Buster	Explosion rose	ranged weapon
+Gungnir	Gungnir	ranged weapon
+Tarantula	Tarantula	ranged weapon
+Replica AR	Réplique AR	ranged weapon
+Black Assault	Fusil d'assaut noir	ranged weapon
+Heavy Assault	Fusil d'assaut lourd	ranged weapon
+Annihilator	Annihilator	ranged weapon
+AR-X	AR-X	ranged weapon
+Hizutsu	Hizutsu	ranged weapon
+K. Gouhou EX	K. Gouhou EX	ranged weapon
+Providence	Providence	ranged weapon
+K. Gouhou	K. Gouhou	ranged weapon
+Rebel Rifle	Fusil rebelle	ranged weapon
+Star-H	Star-H	ranged weapon
+Ryuraihou	Ryuraihou	ranged weapon
+Heaven's Gate	Porte du paradis	ranged weapon
+Replica Revolver	Réplique de revolver	ranged weapon
+Peacemaker	Pacificateur	ranged weapon
+Ling Xing	Ling Xing	ranged weapon
+Mirrirmina EX	Mirrirmina EX	ranged weapon
+Judge End	Marque de Juge	ranged weapon
+Unlimited	Illimité	ranged weapon
+Mirrirmina	Mirrirmina	ranged weapon
+Wildborn	Sauvageon	ranged weapon
+Baptism	Baptême	ranged weapon
+Orochi	Orochi	ranged weapon
+Twilight	Crépuscule	ranged weapon
+Judge of Hell	Juge de l'Enfer	ranged weapon
+Fury	Furie	ranged weapon
+Calamity Gun	Calamité	ranged weapon
+Kiraihou	Kiraihou	ranged weapon
+Megido Fire	Megido feu	ranged weapon
+GL Replica	Réplique de LG	ranged weapon
+Pawzooka	Pattezooka	ranged weapon
+Scorcher	Incinérateur	ranged weapon
+Paw-omber	Fronronde	ranged weapon
+Eraser	Dévastateur	ranged weapon
+Milkor	Milkor	ranged weapon
+Yagrush EX	Yagrush EX	ranged weapon
+Town Burner	Brûle-ville	ranged weapon
+Pandemonium	Pandemonium	ranged weapon
+Yagrush	Yagrush	ranged weapon
+Phantom Killer	Tueur fantôme	ranged weapon
+Wild Hunt	Chasse sauvage	ranged weapon
+Moebius	Moebius	ranged weapon
+Sirius	Sirius	ranged weapon
+Red Five	Cinq rouge	ranged weapon
+Slingbow	Lance-flèches	ranged weapon
+Utopia	Utopie	ranged weapon
+Sudarshana	Sudarshana	ranged weapon
+From Heaven	Paradisiaque	ranged weapon
+Doomsday	Jugement dernier	ranged weapon
+Ancient Day	Fête antique	ranged weapon
+R.I.Pistol	Pistolet R.I.	ranged weapon
+Casino Start	Début du casino	ranged weapon
+Sahasrara	Sahasrara	ranged weapon
+Sahasrara EX	Sahasrara EX	ranged weapon
+Nataraja	Nataraja	ranged weapon
+Sand Hawk	Faucon de sable	ranged weapon
+Eliminator	Eliminator	ranged weapon
+Crimson Gun	Pistolet cramoisi	ranged weapon
+Mauser	Mauser	ranged weapon
+Yellow Girl	Yellow Girl	ranged weapon
+Cocytus	Cocytus	ranged weapon
+Tyrant Pistol	Pistolet de tyran	ranged weapon
+W Rifle Replica	Faux fusil W	ranged weapon
+Casino Battle Gun	Arme lors du combat au casino	ranged weapon
+Roosevelt	Roosevelt	ranged weapon

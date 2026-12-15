@@ -1,0 +1,4 @@
+# E145_003 - the diner: Ann opens up, then leaves (in-engine, 24 s of its own time; 21 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). Follows E145_001 in the same booth; the choices are the game's.
+@head home => Ann gets up from the booth and picks up her bag.
+@Well... thanks => She gives a small wave and walks off past the table.

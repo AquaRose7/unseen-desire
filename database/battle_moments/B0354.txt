@@ -1,0 +1,11 @@
+# B0354 - Sumire's battle (encounter 852): event script 0x354. Written 2026-11-30 from its cutscenes played by a test script in the real
+# battle (battle_live\0354_<n>). Named "Sumire" as the battle's own lines name her.
+
+== BTL_0354_BTLSTART
+^I can't stop this... I refuse to live as Kasumi's killer => On a pale stage under rows of seats and floating screens, Sumire faces the party from the far end, a slim red-haired figure in a long black coat.
+
+== BTL_0354_AISTART
+^Why are you doing this to me => She stands with one hand on her hip, a black mask with silver swirls over her eyes, a black bodysuit under her long black coat and a thin rapier at her side.
+
+== BTL_0354_BTLEND
+^Why...? => Sumire bows her head, her rapier hanging at her side.

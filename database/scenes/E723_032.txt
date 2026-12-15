@@ -1,0 +1,7 @@
+# E723_032 - the counselor's office: Dr. Maruki talks about the students he has seen since Kamoshida, then about his research,
+# pain felt in the heart, and asks him about it; then his mental training (in-engine, ~26 s of its own time; 62 lines and
+# choices; CORP023, Councillor rank 3). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line, "@" after it.
+^I've been getting a lot of students coming in => The counselor's office, pink curtains and a cluttered desk behind them: Dr. Maruki, in his white coat, sits in an armchair; [{player}|the boy] sits on the brown sofa beside a low table with two cups.
+^Why do I feel like I'm forgetting something => Maruki has stood up, a question mark over his head.
+@how about something like this today => The room goes dark.

@@ -1,0 +1,13 @@
+// The mod's tutorial "Sounds and Auto Walk" (Haru's text, 2026-10-25, cleaned): SYSTEM entry 18, opened at the first free walk
+// in Yongen-Jaya's backstreets (field 9_2: April 9, right after the game's own camera tutorial, DAILY 100, and DAILY 79)
+// (Components\ModTutorial.cs). Built by build_tutorial.py.
+import("walking.msg");
+
+void tutorial_disp()
+{
+    MSG_WND_DSP();
+    MSG_TUTORIAL(WALKING_01, 0, 0);
+    MSG_TUTORIAL(WALKING_02, 0, 0);
+    MSG_TUTORIAL(WALKING_03, 0, 0);
+    MSG_WND_CLS();
+}

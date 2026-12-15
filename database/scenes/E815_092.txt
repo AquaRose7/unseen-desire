@@ -1,0 +1,5 @@
+# E815_092 - Inokashira Park with Futaba, a later visit: the calm of nature soothes her (in-engine, ~8 s of its own time; 3 lines;
+@My batteries are all charged up thanks to you => A gray picture of a crowded train car.
+# a Confidant hangout spot, CORP009, after E815_091). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by
+# visit, so the cue is timed (the scene's own clock).
+0:00.6 Inokashira Park: a path among tall trees beside the pond, a low log fence along the water; Futaba and [{player}|the boy] stand by the fence.

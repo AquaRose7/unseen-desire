@@ -1,0 +1,13 @@
+# The controller's words for the mod's own tutorials' pages (English), SYSTEM entry and page: read instead of the page while a pad
+# is used (ModTutorial.PadPage, through the generated GameTutorialPages.cs). Moved here from ModTutorial.cs's PadPages, 2026-12-10;
+# the other languages' are in lang\<CODE>\pages.txt. A page with no key has none.
+15 1	To walk, use the left stick, and hold RT while you walk to run. The right stick turns the camera.
+15 2	LT and the right stick up turns the camera to face north, and LT and the right stick left or right turn it 90 degrees to the next direction.
+15 3	Push LT and the right stick up twice to lock the camera facing north, so it stays there while you walk. LT and the right stick down unlocks it again.
+15 5	You also have the wall sounds (RT and B turns them on and off), and other sounds that help you while you play.
+15 7	You also have the pathfinder: hold LT, then the d-pad left and right change the category, and up and down move through it. LT and Y on an action plays a beacon to guide you there.
+16 1	While you walk, you hear the places you walk into. Hold LT and press B to hear the place's description, with its ways out and its actions.
+17 1	Hold RT and click the right stick to open the map cursor, north up. Joker holds still, and the right stick moves the cursor a meter north, west, south or east.
+17 3	The scanner works inside it, with LT and the d-pad. LT and A bring the cursor back to you, and B closes it.
+18 2	Hold LT and RT and press Start at any time to open the mod menu, with all of the mod's settings and its help.
+18 3	Hold LT and click the left stick to walk to the selected entry by yourself. It goes up to 20 meters of walking; the mod menu can turn this limit off, under General.

@@ -1,0 +1,8 @@
+# E249_101 - Central Street: Makoto walks up to Kaneshiro's men, her phone on a call (in-engine, ~19 s of its own time; ~15 lines;
+# June 20). Recorded 2026-10-20 night (frida\scene_capture.py). "Menacing Man", "Pierced Man" stay unnamed. "^fragment => text" =
+# said BEFORE that line.
+^There are way too many people here => On crowded Central Street the four search the crowd; Morgana runs ahead along the pavement.
+^Hello? It's me... Makoto Niijima => [{player}|The boy]'s phone rings; he answers it.
+^She's being too rash => They break into a run down the street.
+^What're you getting at => In a backstreet by a graffitied wall of lockers, Makoto faces two men: one in a black tracksuit, one in a dark jacket, his hand on his neck.
+@he'd better agree => The man in the black tracksuit steps toward Makoto.

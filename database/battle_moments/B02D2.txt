@@ -1,0 +1,6 @@
+# B02D2 - Shadow Oda in Mementos (encounter 722): event script 0x2D2. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02D2_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02D2_BTLSTART
+^Anyone who tries to get in my way... should die => In a red-lit tunnel, a golden figure with a crown of skulls swings a curved sword in a blaze of fire, a second blade in its other hand.

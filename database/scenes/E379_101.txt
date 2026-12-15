@@ -1,0 +1,6 @@
+# E379_101 - Sae's Palace: the courthouse is a casino; Akechi becomes Crow (in-engine, ~23 s of its own time; 29 lines; October 29).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.2 The friends walk up through tall gates into a glittering plaza.
+^The courthouse is a casino => Before them towers a casino blazing with neon, a giant golden crown over its sign; they stand in their uniforms, looking up.
+^The police station, yes => Across the way, an ordinary office block, its windows lit.

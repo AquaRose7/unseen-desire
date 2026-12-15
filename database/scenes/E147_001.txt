@@ -1,0 +1,13 @@
+# E147_001 - class on a gray day: Shiho on the roof (in-engine, 45 s of its own time; 22 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The teacher is "Mr. Ushimaru" by his label; the chat is read by the mod's own
+# chat reader; the choices are the game's.
+^So, I assume all of you know => A classroom on a rainy afternoon: a stern teacher in glasses, a white shirt and suspenders lectures at the blackboard.
+^Have you made up your mind => Morgana peeks out of the desk beside [{player}|the boy].
+@She's going to jump => The class leaps to its feet; students crowd toward the windows.
+@......! => Behind the students at the windows, a teacher in a white shirt and suspenders stands in the hallway, then walks toward them.
+0:17 Ann pushes away from her desk and runs for the door; [{player}|the boy] follows.
+0:24 Out in the hallway, students press against the windows facing the courtyard; Ann squeezes in among them.
+0:27 On the edge of the school roof, a pair of white sneakers stands on the ledge.
+0:30.1 Shiho stands on the ledge against the gray sky, head bowed, her ponytail stirring in the wind.
+0:33.6 She falls from the ledge.
+@No... Why => Ann breaks away from the window and runs off down the hall.

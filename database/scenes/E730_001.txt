@@ -1,0 +1,7 @@
+# E730_001 - the first biology class: Mr. Hiruta and the optical illusion (in-engine, 10.8 s of its own time; 18 lines with a
+# class answer; April 19). Recorded 2026-10-20 night (frida\scene_capture.py). NAMES as the game gives them: "Young Teacher" until
+# he names himself (same line) — his LOOK here, his first class. "^fragment => text" = said BEFORE that line.
+^I'm Mr. Hiruta, your biology teacher => At the blackboard stands a young teacher with chin-length brown hair, a smirk, a dark jacket and a white cravat.
+^Is the line extending from A => A diagram on the board: a rectangle, a line going into it from A at the top right, and two lines, B and C, coming out at the bottom left.
+^The correct answer is it connects to Line C => The diagram again, now with the line drawn straight through the rectangle: from A it comes out at C.
+0:00.6 A classroom: [{player}|the boy] slumps at his desk among the students.

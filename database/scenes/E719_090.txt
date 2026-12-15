@@ -1,0 +1,8 @@
+# E719_090 - Shibuya, the stage Matsushita set up: before a big crowd Yoshida speaks for the Phantom Thieves and of his own
+# failures, but does not accuse Kuramoto; Matsushita, moved, promises to back his candidacy (in-engine, ~23 s of its own time;
+# 59 lines and choices; CORP019, Sun rank 9). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^The stage is set => Shibuya Station Square, by the old green train car: Yoshida and Matsushita stand together; [{player}|the boy] stands by the car.
+^The reason they're causing such a stir => A large crowd fills the square; Yoshida speaks from a wooden stage before a row of green party banners.
+^So you have no intention of accusing => After the speech, Yoshida, Matsushita and [{player}|the boy] stand together by the train car.
+@...Goodbye. => Matsushita walks off.

@@ -1,0 +1,5 @@
+# E355_301 - the classroom, the next exam day: two girls argue about the Phantom Thieves (in-engine, ~7 s of its own time; 8 lines;
+# October, exam days). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.5 The classroom: [{player}|the boy] sits at his desk by the window; two girls stand arguing at the front of the room.
+^That's enough. If you don't => Ms. Usami, the teacher in glasses, has come in and stands at the front.

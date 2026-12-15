@@ -1,0 +1,7 @@
+# E740_121 - a day off in Kichijoji with Ann, Ryuji and Morgana: they line up for a famous fried-food shop's ground meat cutlet -
+# Ann gets the last one and shares it; then a ten-layer pancake beats Ryuji; Ann gives them Healing Augite power stones from a shop
+# near the darts venue (in-engine, ~20 s of its own time; 47 lines and choices; a friends' day-off outing). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^Whoa, what's with the crowd => A narrow shopping street, a fried-food shop's glass counter lit up; Ryuji, Ann and [{player}|the boy] walk up to the line.
+^Yup, this was definitely worth the wait => By a row of coin lockers, they stand eating from paper wrappers.
+^Phew, that was so good => Outside a lit shop on a busy corner.

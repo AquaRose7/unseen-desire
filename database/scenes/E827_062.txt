@@ -1,0 +1,4 @@
+# E827_062 - the Shibuya Wilton Hotel's buffet with Ann, a later visit: the sweets satisfy her (in-engine, ~6 s of its own time;
+# 3 lines; a Confidant hangout spot, CORP006, after E827_061). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines
+# differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 The Shibuya Wilton Hotel's buffet: Ann and [{player}|the boy] sit at a table in the dining room, plates before them, the buffet tables behind.

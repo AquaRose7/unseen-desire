@@ -1,0 +1,7 @@
+# E511_480 - Leblanc after hours, the team decides: they can't accept this reality - they will change Dr. Maruki's heart, not to
+# reform society but to win back their own reality; how can he bend reality? Lavenza calls - meet at Shujin tomorrow, friends
+# too; they agree to team up with Akechi again (in-engine, ~29 s of its own time; 68 lines and 4 choices). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@All right, let's head home for now => The café fades to black.
+0:00.6 In Leblanc, the friends gather around the table, [{player}|the boy] standing by the counter.
+0:15.1 A voice comes from his phone: Lavenza's.

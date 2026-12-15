@@ -1,0 +1,5 @@
+# E731_002 - Kawakami's class: "My country, right or wrong" — he is asked (in-engine, 6.8 s of its own time; 16 lines with an
+# answer; April 30). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I was reading the essays you turned in => In the classroom, Kawakami talks from the front by the blackboard; [{player}|the boy] sits by the window.
+^He's pretty smart => The students around him murmur.
+0:00.6 A classroom full of students.

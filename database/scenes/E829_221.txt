@@ -1,0 +1,6 @@
+# E829_221 - Shinagawa Aquarium with Kasumi, the first visit: the creatures' will to survive shows in every move, if only she could
+# perform like that; she picks a show with him - dolphins or sea lions - and gives him a Sea Slug Doll from the gift shop, then
+# the show: "They're so graceful!" (in-engine, ~7 s of its own time; 16 lines and two choices; a Confidant hangout spot, CORP022).
+# Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" =
+# said BEFORE that line.
+^It's been ages since I've visited an aquarium => Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside, visitors along the glass; Kasumi and [{player}|the boy] stand at the tank.

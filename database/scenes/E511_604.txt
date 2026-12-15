@@ -1,0 +1,26 @@
+# E511_604 - the last blow against Maruki: his giant's fist comes down; Futaba - its head is the weak spot, open only when it
+# strikes; the team holds back the giant's fist with all their strength; Joker leaps across its arm and fires into its eye -
+# "Checkmate" (in-engine with pre-rendered shots, ~145 s of its own time; 18 lines, voiced; the same shots as MOV253, the
+# theater's copy, retimed to this scene's clock). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The red-and-gold giant draws back a burning fist.
+0:04.4 The fist smashes down on the thieves in a burst of fire and white light.
+0:08.1 Futaba, inside her glowing screens, reads the giant.
+0:14.0 The thieves brace, Ryuji and Ann among them.
+0:22.7 Joker crouches by the giant's foot.
+0:27.5 Morgana runs across the floor toward the others; Akechi watches from behind.
+0:40.6 The thieves stand their ground as beams of fire rain down around them.
+0:43.7 A fist of fire crashes down; a blinding flash, then white.
+0:50.2 Joker braces, his arm across his face.
+0:56.0 Lightning tears across the ground; the thieves throw themselves against the giant's fist.
+0:58.5 In a blaze of blue fire and chains, Ryuji strains with all his strength.
+1:03.1 Ann, then the others, fight against the giant's weight.
+1:30.5 Futaba in her glowing screens, the chains flying apart around her.
+1:35.6 Morgana strains, his paws raised.
+1:37.9 Joker lifts his head, smiling.
+1:40.5 He springs from the wreckage, leaping across the giant's arm.
+1:51.8 He stands high above the burning city, his gloved hand raised.
+1:55.5 Upside down in the air, he dives at the giant's head.
+2:00.8 He aims his pistol, the giant's eye right before him.
+2:06.5 The shot: a flash, a ball of pink light bursting in its eye.
+2:09.3 Maruki, inside the giant, recoils in a flash; his gold helmet cracks.
+2:17.6 The giant sags among the burning towers, fire pouring from it.

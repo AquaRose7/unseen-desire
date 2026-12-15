@@ -1,0 +1,5 @@
+# E129_002 - the safe room: Morgana explains Palaces (in-engine, 24 s of its own time; 50 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+^It's a model gun though => Ryuji pulls a toy pistol out of his bag and hands it over.
+0:01.3 They duck into a dim room of stone walls and long wooden tables.
+0:06.2 For an instant the room flickers into an ordinary classroom: desks, a blackboard, yellow curtains.

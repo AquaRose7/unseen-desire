@@ -1,0 +1,5 @@
+# E373_001 - back on the gym stage: Akechi ends the panel early; the friends in the gallery (in-engine, ~8 s of its own time; 19 lines;
+# October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it.
+0:01.0 On the gym stage beside a spray of lilies, Akechi stands at the microphone, Makoto behind him.
+@Let's have a big round of applause => In the gallery above the seats, the friends watch from the rail.

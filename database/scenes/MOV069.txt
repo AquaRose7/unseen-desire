@@ -1,0 +1,17 @@
+# MOV069 - the ending: on the bullet train home (49 s; March, the last day; the variant of MOV068 the calendar picks by a
+# Confidant's rank). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots; the USM decrypted
+# offline, RE_FINDINGS section 77). No subtitle stream: short lines at the shot changes. [named|unnamed] = once the player has
+# named the protagonist | before. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s.
+0:02 On a train window ledge lies a phone; outside, a station platform. A message lights its screen, and a hand picks it up.
+0:03.7 [{player}|The boy] sits by the window, gazing out, and smiles faintly; beyond the glass, someone stands on the platform.
+0:10.7 Facing forward in his blue seat, he looks ahead.
+0:12.7 From behind: he sits alone by the window of the empty carriage.
+0:14.7 Outside, the long white train at the platform, his face in one of its windows.
+0:17.8 His reflection in the glass, over the platform; slowly it becomes his masked face as Joker, then his own again.
+0:25.8 Close on his eye, wide; then it closes.
+0:30.8 In the window, a reflection flickers past, and then his own again.
+0:32.8 He lifts off his glasses.
+0:35.8 Glasses in hand, he looks back with a sly smile.
+0:41.8 He raises two fingers to his brow in a little salute, and the light washes everything white.
+0:45.3 On black: "Fin."

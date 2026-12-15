@@ -1,0 +1,6 @@
+# B02E8 - Shadow Naguri in Mementos (encounter 744): event script 0x2E8. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02E8_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02E8_BTLSTART
+^It's too late... You can't escape your demise => In a green-lit tunnel, a hulking golden warrior with a tall crested head and red armored legs squares up to the party.

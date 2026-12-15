@@ -1,0 +1,10 @@
+# E752_070 - Valentine's Day on the third-semester path with Ohya, at Leblanc: Sojiro leaves them the store; the reformatory without telling her, no call after; her chocolate, as they make up; her publisher wants her on the political desk, thanks to his help; he tells her he's going home - long distance, a hard choice that did him good; she has someone as important as her work, and she'll always be with him (in-engine, ~50 s of its own time; 51 lines and choices;
+# February 14 evening with Ohya as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Sorry. Are you busy => Ohya comes in through the front door.
+@Sorry. Are you busy => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^So. Been a while => Ohya and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@Can I sit next to you => Ohya sits down beside him on the booth seat.

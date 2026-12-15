@@ -1,0 +1,9 @@
+# E511_020 - New Year's morning at Leblanc: Sojiro has the boy help; elderly regulars; a young man the boy doesn't know acts like
+# family ("Who am I? Still half-asleep?"); Futaba shows off her kimono - picked out with her MOM; the old couple has no wishes
+# left; Kasumi is early at the shrine; Sojiro lets him go - where is Morgana? (in-engine, ~23 s of its own time; 39 lines and 5
+# choices). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Sorry to make work your first activity => Leblanc on New Year's morning: an elderly couple eats at a booth; Sojiro and [{player}|the boy], in aprons, work behind the counter.
+^That's what you say today => A young man with dark, curly hair, in a cream sweater, stands behind the counter beside Sojiro, smiling at [{player}|the boy].
+@don't forget to dress warm => After a fade, [{player}|the boy], now in a gray coat, stands in front of the counter.
+@I need to head over to Meiji Shrine => A crowd of gray silhouettes packs the way to the shrine. A gray picture of a crowded train car.
+0:10.7 Futaba stands in the middle of the café in a bright lime-green kimono with red and orange flowers.

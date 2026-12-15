@@ -1,0 +1,5 @@
+# E719_001 - Shibuya, by the old green train car: Yoshida's street speech, heckled by passers-by, then a word with him (in-engine,
+# ~11 s of its own time; 30 lines and choices; CORP019, a Sun hangout). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^The lines of what is considered right and wrong => Beside the old green train car on display in Shibuya, Yoshida, a balding man in a suit with a green sash, speaks to a few passers-by. A helper holds up a sign reading "Street speech in progress".
+@That is all for today => The crowd drifts off; Yoshida stands by the train car with [{player}|the boy].

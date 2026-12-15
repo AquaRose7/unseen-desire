@@ -1,0 +1,6 @@
+# E187_001 - the school stairwell: requests on the website, doubts in the hall (in-engine, 16 s of its own time; 21 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The girls are labelled "Long-Haired Student" and
+# "Short-Haired Student".
+^It ain't much => At the top of a school stairwell, Ann, Ryuji and [{player}|the boy] stand by the railing, Ryuji reading his phone.
+@I wanna make my friend apologize => Two schoolgirls come along the hallway behind them.
+@Hey, those girls => The two girls stop nearby, chatting.

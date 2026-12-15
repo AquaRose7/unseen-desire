@@ -1,0 +1,15 @@
+# E754_023 - White Day (March 14, the third-semester path) with Ann, part 2 of 2: "this place is crazy"; she steps out; the staff's finishing touch for the special day - the night view - and his gift: "the perfect gift, with the perfect timing" (in-engine, ~31 s of its own time; 35 lines and
+# choices; her own Valentine value in count 352 - another value adds a thought naming the girl he spent Valentine's with;
+# RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 20"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+# When another girl gave him chocolate on Valentine's (COUNT 352 neither hers nor 90: check_0214_state -> local 47), she
+# phones while Ann is away - frames 159 - 333, jumped over otherwise; recorded 2026-12-03 (E754_023_f1, F9 "count 352 10").
+# Its lines stop more than 1 s before the other path lands.
+0:07.0 His phone buzzes on the seat beside him.
+0:08.6 A startle mark pops over his head.
+0:09.9 Ann walks back to the table.
+^This place is crazy => A restaurant high above the city: Ann and [{player}|the boy] sit at a candlelit table, a vase of yellow flowers between them, red curtains drawn behind.
+^When should I give her the gift => She has left the table; he waits alone.
+^Okay, all set! => She walks back to the table and sits down.
+@What? Hold on => The red curtains part: behind them, a wall of windows over the glittering night city, the Skytree lit in the distance.
+0:20.5 He holds out a bouquet of red roses to her.

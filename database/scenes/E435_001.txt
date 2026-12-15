@@ -1,0 +1,13 @@
+# E435_001 - the attic, the night before the last job: Morgana's thanks, the Magician at max rank, Zorro's second awakening (in-engine,
+# ~48 s of its own time; 27 lines and choices; December 23). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line, "@" after it. The Confidant card is read by the mod; the new Persona is named
+# by the game's own Progress line, not here.
+^...Hey. => The attic at night: [{player}|the boy] lies in bed under the quilt; Morgana sits on the bed by his feet.
+@I can sense Morgana's strong trust => Blue sparks begin to glitter over Morgana's fur.
+@They're being too hard on him => Close on [{player}|the boy], asleep, his hands behind his head.
+0:13.0 The sparks thicken around Morgana as the view rushes in.
+0:14.6 A white flash; in a blue void, Zorro, the caped, muscled swordsman, glows.
+0:19.4 Zorro bursts apart in light.
+0:22.4 In his place rises a slender winged figure in blue and gold armor, sword raised.
+0:24.8 He slashes; blue light swirls around him.
+0:30.4 A white flash; back in the attic, Morgana sits on the bed.

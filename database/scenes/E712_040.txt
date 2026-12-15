@@ -1,0 +1,6 @@
+# E712_040 - a row of coin lockers in a Shibuya back street: an informant, a homeless man, tells him of a Hong Kong mafia
+# executive's 100-million-yen deal around New Year's (in-engine, ~7 s of its own time; 14 lines and a choice; CORP012, before
+# Hanged Man rank 4's E712_041). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^So you wanna know about some underground => A row of graffiti-covered coin lockers on a dim street: [{player}|the boy] stands with a man in a dark cap and a navy padded jacket.
+@All right, we're done here. Go => The man shuffles off.

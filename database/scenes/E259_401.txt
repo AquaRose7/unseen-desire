@@ -1,0 +1,4 @@
+# E259_401 - Kaneshiro's bank: from a glass lift, the thieves see a vast hall of vaults (in-engine, ~8 s of its own time; 10 lines;
+# FHIT_154_014). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.5 In a glass-walled lift, Panther, Queen, Joker, Skull and Fox look out; Mona at their feet.
+@Hey, look => Below them spreads an enormous circular hall stacked ring upon ring with silver vaults.

@@ -1,0 +1,5 @@
+# E384_001 - Sae's Palace: Shadow Sae, on the hanging screens, calls trials a gamble (in-engine, ~11 s of its own time; 16 lines with a
+# choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+0:01.0 Under the casino's high ceiling, the team looks up at a cluster of hanging screens as cards drift down.
+^She thinks the trials which shape => The team stands together on the red checkered carpet, Mona in front.

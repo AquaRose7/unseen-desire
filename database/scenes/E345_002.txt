@@ -1,0 +1,5 @@
+# E345_002 - Okumura's Palace: the escape by van through a burning corridor (in-engine, ~10 s of its own time; 3 lines; the heist).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:00.6 Smoke drifts across a launch bay by a great saucer; the team runs in and stops.
+@We're countin' on ya, Mona => In a puff of pink smoke Mona turns into the van; it races off down a smoky corridor through a burst of flame, into white.

@@ -1,0 +1,8 @@
+# E269_002 - the interrogation room: Sae learns her sister is a Phantom Thief; the Judgement Confidant (in-engine, ~32 s of its own
+# time; ~35 lines with choices; told from the interrogation, late June). Recorded 2026-10-20 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+0:00.5 The interrogation room: [{player}|the boy] sits hunched over the table, his hand pressed to his head.
+^Don't be ridiculous => Sae stands over the table, glaring down at him.
+^We're running out of time => Seen from above: Sae sits across the long table from him, a black file at her elbow.
+@The identity of your opponent => She opens the file and lays it before him: a page with a green emblem.
+@Tell me everything => The room fades to black.

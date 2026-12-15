@@ -1,0 +1,5 @@
+# E709_205 - the third semester, Leblanc: Futaba comes in while he eats at the counter and asks to talk sometime (in-engine,
+# ~6 s of its own time; 5 lines and a choice; CORP009, before E709_200). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^...'Sup. => Leblanc: [{player}|the boy] sits at the counter over a plate of curry, Sojiro behind it; Futaba, in a black beanie and a green hoodie, her headphones round her neck, has come in by the door.
+@Thanks... See ya later => Futaba turns and leaves.

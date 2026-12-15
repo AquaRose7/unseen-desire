@@ -1,0 +1,6 @@
+# B02AE - the Chief Clerk Robot in Okumura's Palace (encounter 686): event script 0x2AE. Written 2026-11-30 from its cutscenes played by a
+# test script in the real battle (battle_live\02AE_<n>).
+
+== BTL_02AE_BTLSTART
+^IT'S ALL BECAUSE OF SLACKERS LIKE YOU => In a teal factory hall, a tall, thin robot in red and orange, its segmented arms dangling and a pale spike for a head, stands among small round robot workers in purple and yellow.
+^ARGH, DAMMIT! I COULD GET RID OF THE SECTION CHIEF => The tall red robot throws its arms up and wrings them.

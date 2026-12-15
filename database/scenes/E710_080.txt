@@ -1,0 +1,4 @@
+# E710_080 - Chihaya's table: she is afraid of what the ADP's chairman is doing (in-engine, ~10 s of its own time; 34 lines and
+# choices; CORP010, the Fortune Mementos request). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line.
+^the chairman's pushing me as hard as ever => At Chihaya's purple-draped table in the Shinjuku back street, she sits across from [{player}|the boy], her arms folded, looking down.

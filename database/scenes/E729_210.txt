@@ -1,0 +1,5 @@
+# E729_210 - the art museum with the twin wardens, arguing over what counts as art (in-engine, ~34 s of its own time; 54 lines and
+# choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line.
+@This requires further study => The picture goes dark for a moment; then the twins stand before another painting, a branch of blossoms with a small bird.
+0:00.6 A gallery of golden walls hung with framed paintings, a green landscape and a branch of blossoms: the twin wardens stand before them beside [{player}|the boy].

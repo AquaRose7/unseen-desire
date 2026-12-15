@@ -1,0 +1,9 @@
+# E752_040 - Valentine's Day on the third-semester path with Chihaya, at Leblanc: Sojiro leaves them the store; his imprisonment scared her though her readings said he'd come home - then she fears she's tempting fate; her chocolate; fortunes without the chairman, customers who rely on her, but he comes first; he tells her he's going home - she'll support him wherever he goes; his aura has changed; there's one person whose happiness she wants above all, and with him she can overcome any fate (in-engine, ~49 s of its own time; 58 lines and choices;
+# February 14 evening with Chihaya as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Excuse me... => Chihaya comes in through the front door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^It's been a while. How have you been => Chihaya and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@I'd like to sit next to you => Chihaya sits down beside him on the booth seat.

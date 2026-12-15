@@ -1,0 +1,6 @@
+# E499_010 - the underground mall's flower shop: a little boy in white sniffs and tastes the flowers - this one's tasty, but not
+# what he was told; he sizes up the boy - if it's not here, he'll search "the other side"; thanks for the flower, and for the hint
+# (in-engine, ~15 s of its own time; 14 lines; the boy is "Boy in White"; out of order F8 stalled after its last line, the scene
+# already whole). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^How about this one => The flower shop in the underground mall, buckets of bouquets on colorful stands: a little boy in a green plaid shirt and denim shorts stands among the flowers; [{player}|the boy] watches nearby, Morgana's head out of his bag.
+0:13.6 The little boy walks back toward [{player}|the boy]; a question mark pops up over his head.

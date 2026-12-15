@@ -1,0 +1,5 @@
+# E137_002 - the Velvet Room: Igor on bonds, the Fool Confidant (in-engine, 28 s of its own time; 36 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The tutorials and the Confidant card are read by the mod's own readers.
+0:00.8 In his cell, [{player}|the boy] lies on a hard cot, eyes closed; then he wakes.
+0:05 Seen from above: Igor at his desk on the round blue carpet, and [{player}|the boy] walking up to the bars between the twin wardens.
+@Get lost, Inmate => [{player}|The boy] stands gripping the bars as the room fades to black.

@@ -1,0 +1,5 @@
+# E826_173 - the Ferris wheel in Odaiba with Hifumi: the world is a shogi board that changes with the player's heart; twisted by
+# the adults around her, she changed through their games - he showed her a bright new view - and she loves him from the depths of
+# her heart (in-engine, ~8 s of its own time; 12 lines and a choice; a Confidant hangout spot, CORP017). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^When I gaze at the city from up here => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Hifumi sits beside [{player}|the boy].

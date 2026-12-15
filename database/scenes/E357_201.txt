@@ -1,0 +1,6 @@
+# E357_201 - Leblanc, alone: Sojiro watches the news about the calling cards and understands about Futaba (in-engine, ~9 s of its own
+# time; 9 lines; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+0:01.0 The empty café: Sojiro stands behind the counter with his arms crossed, watching the news on the TV; a small red card lies on the counter.
+^Why did Futaba have something like this => The card on the counter: one of the Phantom Thieves' red calling cards.
+@Oh god... => Sojiro hangs his head, a hand over his face.

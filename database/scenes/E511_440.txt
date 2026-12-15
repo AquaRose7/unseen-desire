@@ -1,0 +1,5 @@
+# E511_440 - Leblanc at night, back from the Palace: Futaba almost asks Sojiro about her mom - he was thinking of Wakaba too; he
+# heads home; Futaba: Mom really is gone again; she tells how the others came to rescue him (in-engine, ~11 s of its own time; 21
+# lines). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Yo, welcome back => Leblanc at night: Sojiro behind the counter; Futaba sits at it in her green jacket.
+@get to bed at a reasonable time => Sojiro has gone; Futaba sits in a booth across from [{player}|the boy].

@@ -1,0 +1,7 @@
+# E807_021 - Suidobashi Dome Town with Makoto, the first visit: she shyly wonders if this counts as a date; her first roller
+# coaster leaves her knees shaking but wins her over to thrill rides, and she gives him the baseball souvenir she was handed, a
+# Gi-Nyant Doll (in-engine, ~12 s of its own time; 16 lines and a choice; a Confidant hangout spot, CORP002). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that
+# line.
+^Wow, this place really has everything => Suidobashi Dome Town: a roller coaster loops through the hub of a giant Ferris wheel above a busy plaza, office towers beyond; Makoto and [{player}|the boy] stand among the crowd.
+^I never knew roller coasters were that amazing => Makoto and [{player}|the boy] stand in the plaza before the rides.

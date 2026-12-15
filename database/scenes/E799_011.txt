@@ -1,0 +1,3 @@
+# E799_011 - the attic: lying awake (in-engine, 5 s of its own time; no lines; after E267_002, the night Kaneshiro's heart is
+# stolen: a calendar "if"). Recorded 2026-10-22 night (frida\scene_capture.py).
+0:00.6 From above: [{player}|the boy] lies in bed under the blanket, eyes open, looking up at the ceiling.

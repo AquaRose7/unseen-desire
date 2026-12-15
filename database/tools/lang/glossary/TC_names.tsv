@@ -1,0 +1,3638 @@
+# The game's names of things in TC (NAME.TBL): English <TAB> TC <TAB> kind (desc_glossary.py)
+Fool	愚者	arcana
+Magician	魔術師	arcana
+High Priestess	女教皇	arcana
+Empress	女皇	arcana
+Emperor	皇帝	arcana
+Hierophant	教皇	arcana
+Lovers	戀愛	arcana
+Chariot	戰車	arcana
+Justice	正義	arcana
+Hermit	隱士	arcana
+Fortune	命運	arcana
+Strength	力量	arcana
+Hanged Man	倒懸者	arcana
+Death	死神	arcana
+Temperance	節制	arcana
+Devil	惡魔	arcana
+Tower	塔	arcana
+Star	星星	arcana
+Moon	月亮	arcana
+Sun	太陽	arcana
+Judgement	審判	arcana
+Aeon	永劫	arcana
+???	？？？	arcana
+World	世界	arcana
+Faith	信念	arcana
+Councillor	顧問官	arcana
+Attack	攻擊	skill
+Agi	亞基	skill
+Agilao	亞基拉歐	skill
+Agidyne	亞基達因	skill
+Maragi	瑪哈拉基	skill
+Maragion	瑪哈拉基翁	skill
+Maragidyne	瑪哈拉基達因	skill
+Fire Ball	火焰珠	skill
+Raging Flames	強勢珠	skill
+Bufu	布芙	skill
+Bufula	布芙拉	skill
+Bufudyne	布芙達因	skill
+Mabufu	瑪哈布芙	skill
+Mabufula	瑪哈布芙拉	skill
+Mabufudyne	瑪哈布芙達因	skill
+Snow Ball	冰凍珠	skill
+Megidolaon	米吉多拉翁	skill
+Garu	加爾	skill
+Garula	加爾拉	skill
+Garudyne	加爾達因	skill
+Magaru	瑪哈加爾	skill
+Magarula	瑪哈加爾拉	skill
+Magarudyne	瑪哈加爾達因	skill
+Gale Ball	疾風珠	skill
+Bless Ball	祝福珠	skill
+Curse Ball	咒怨珠	skill
+Zio	吉歐	skill
+Zionga	吉歐加	skill
+Ziodyne	吉歐達因	skill
+Mazio	瑪哈吉歐	skill
+Mazionga	瑪哈吉歐加	skill
+Maziodyne	瑪哈吉歐達因	skill
+Volt Ball	電擊珠	skill
+Make it Rain	錢雨	skill
+Hama	哈瑪	skill
+Hamaon	哈瑪翁	skill
+Mahama	瑪翰瑪	skill
+Mahamaon	瑪翰瑪翁	skill
+Kouha	克哈	skill
+Kouga	克加	skill
+Kougaon	克加翁	skill
+Makouha	瑪哈克哈	skill
+Makouga	瑪哈克加	skill
+Makougaon	瑪哈克加翁	skill
+Mudo	姆多	skill
+Mudoon	姆多翁	skill
+Mamudo	瑪哈姆多	skill
+Mamudoon	瑪哈姆多翁	skill
+Eiha	耶哈	skill
+Eiga	耶加	skill
+Eigaon	耶加翁	skill
+Maeiha	瑪哈耶哈	skill
+Maeiga	瑪哈耶加	skill
+Maeigaon	瑪哈耶加翁	skill
+Megido	米吉多	skill
+Megidola	米吉多拉	skill
+Frei	芙雷	skill
+Freila	芙雷拉	skill
+Freidyne	芙雷達因	skill
+Mafrei	瑪哈芙雷	skill
+Mafreila	瑪哈芙雷拉	skill
+Mafreidyne	瑪哈芙雷達因	skill
+Nuke Ball	核熱珠	skill
+Dazzler	致盲	skill
+Nocturnal Flash	黑夜閃光	skill
+Pulinpa	普林帕	skill
+Tentarafoo	顛塔拉弗	skill
+Evil Touch	惡魔之觸	skill
+Evil Smile	惡魔微笑	skill
+Makajama	瑪卡加瑪	skill
+Makajamaon	瑪卡加瑪翁	skill
+Famine's Breath	飢餓氣息	skill
+Famine's Scream	飢餓吼叫	skill
+Dormina	永眠	skill
+Lullaby	搖籃曲	skill
+Taunt	挑釁	skill
+Wage War	宣戰布告	skill
+Ominous Words	不吉的話語	skill
+Abysmal Surge	深淵的波動	skill
+Marin Karin	馬琳卡琳	skill
+Brain Jack	精神汙染	skill
+Trapped Rat	袋中鼠	skill
+Psy Ball	念動珠	skill
+Self-destruct	自爆	skill
+Life Drain	吸血	skill
+Spirit Drain	吸魔	skill
+Life Leech	超吸血	skill
+Spirit Leech	超吸魔	skill
+NOT USED	卡加奪取 未實作	skill
+Foul Breath	汙穢吐息	skill
+Stagnant Air	汙穢空氣	skill
+Reverse Rub	狂怒	skill
+Ghastly Wail	亡者喟嘆	skill
+Drain	吸收	skill
+Launch	煙火	skill
+Special Fireworks	特大煙火	skill
+Drift	甩尾	skill
+Inferno	煉獄	skill
+Blazing Hell	大燃燒	skill
+Low Burn	低機率附加燃燒	skill
+Med Burn	中機率附加燃燒	skill
+High Burn	高機率附加燃燒	skill
+Low Freeze	低機率附加凍結	skill
+Med Freeze	中機率附加凍結	skill
+High Freeze	高機率附加凍結	skill
+Low Shock	低機率附加觸電	skill
+Med Shock	中機率附加觸電	skill
+Diamond Dust	鑽石星塵	skill
+Ice Age	大冰河時期	skill
+High Shock	高機率附加觸電	skill
+Low Dizzy	低機率附加暈眩	skill
+Med Dizzy	中機率附加暈眩	skill
+High Dizzy	高機率附加暈眩	skill
+Low Confuse	低機率附加混亂	skill
+Med Confuse	中機率附加混亂	skill
+High Confuse	高機率附加混亂	skill
+Low Fear	低機率附加恐懼	skill
+Panta Rhei	萬物流轉	skill
+Vacuum Wave	真空波	skill
+Med Fear	中機率附加恐懼	skill
+High Fear	高機率附加恐懼	skill
+Low Forget	低機率附加遺忘	skill
+Med Forget	中機率附加遺忘	skill
+High Forget	高機率附加遺忘	skill
+Low Brainwash	低機率附加洗腦	skill
+Med Brainwash	中機率附加洗腦	skill
+High Brainwash	高機率附加洗腦	skill
+Thunder Reign	真理之雷	skill
+Wild Thunder	崇高聖戰	skill
+Low Sleep	低機率附加睡眠	skill
+Med Sleep	中機率附加睡眠	skill
+High Sleep	高機率附加睡眠	skill
+Low Rage	低機率附加狂怒	skill
+Med Rage	中機率附加狂怒	skill
+High Rage	高機率附加狂怒	skill
+Low Despair	低機率附加絕望	skill
+Med Despair	中機率附加絕望	skill
+Divine Judgment	神之審判	skill
+Samsara	迴轉講道	skill
+High Despair	高機率附加絕望	skill
+Low All Ail	罕見附加全異常狀態效果	skill
+Med All Ail	偶爾附加全異常狀態效果	skill
+High All Ail	頻繁附加全異常狀態效果	skill
+Adam Skill 1	亞當技能１	skill
+Revitalize Soul	靈魂活性	skill
+Grand Palm	宏偉大掌	skill
+Full Force	渾身一擊	skill
+Demonic Decree	惡魔審判	skill
+Die For Me!	可以為我而死嗎？	skill
+Support Plus 3	支援ＰＬＵＳ３	skill
+Support Plus 2	支援ＰＬＵＳ２	skill
+Support Plus 1	支援ＰＬＵＳ１	skill
+Support Rate Up	支援頻率ＵＰ	skill
+Atomic Flare	原子火焰	skill
+Cosmic Flare	宇宙火焰	skill
+Mindfulness	正念療法	skill
+Wakefulness	清醒療法	skill
+Black Viper	漆黑之蛇	skill
+Morning Star	拂曉明星	skill
+Abyssal Eye	深淵之眼	skill
+Champion's Cup	王者之杯	skill
+Bleeding Dry Brush	剝削的假畫	skill
+Vault Guardian	金庫看守者	skill
+Wings of Wisdom	才智的羽翼	skill
+President's Insight	社長的訣竅	skill
+Gambler's Foresight	賭徒的預測	skill
+Tyrant's Will	幕後黑手的威令	skill
+Psi	賽	skill
+Psio	賽歐	skill
+Psiodyne	賽達因	skill
+Mapsi	瑪哈賽	skill
+Mapsio	瑪哈賽歐	skill
+Mapsiodyne	瑪哈賽達因	skill
+Attack Position	攻擊姿態	skill
+Psycho Force	念動波	skill
+Psycho Blast	念動力	skill
+Universal Power	萬象之力	skill
+Lunge	突擊	skill
+Assault Dive	俯衝突擊	skill
+Megaton Raid	百萬噸襲擊	skill
+God's Hand	神之手	skill
+Lucky Punch	幸運拳	skill
+Miracle Punch	奇蹟拳	skill
+Kill Rush	殺戮突襲	skill
+Gatling Blow	加特林重擊	skill
+Piercing Strike	貫徹的魔手	skill
+Cleave	斬擊	skill
+Giant Slice	大斬斷	skill
+Brave Blade	勇氣之擊	skill
+Sword Dance	劍之舞	skill
+Holy Benevolence	聖母的慈愛	skill
+Hassou Tobi	八艘跳躍	skill
+Ayamur	巴力神矛	skill
+Death Scythe	死神大鐮斬	skill
+UNUSED	曲解的防禦弱化	skill
+Cornered Fang	窮鼠之牙	skill
+Rising Slash	加倍斬擊	skill
+Deadly Fury	死亡遊戲	skill
+Nuclear Crush	核熱爆碎	skill
+Snap	指彈	skill
+Triple Down	三連倒	skill
+One-shot Kill	一槍斃命	skill
+Riot Gun	至高魔彈	skill
+Double Shot	雙重射擊	skill
+Origin Light	初始之光	skill
+Vajra Blast	金剛發破	skill
+Vorpal Blade	空間殺法	skill
+Vicious Strike	烈風波	skill
+Heat Wave	灼熱波浪	skill
+Gigantomachia	巨人之戰	skill
+Swirling Psychokinesis	翻騰的念動	skill
+Tyrant's Purge	霸王肅清	skill
+Mass Ball	搶錢珠	skill
+Rampage	橫衝直撞	skill
+Swift Strike	電光石火	skill
+Deathbound	死亡界限	skill
+Agneyastra	火神之擊	skill
+Regeneration	自我再生	skill
+Tyrant's Judgement	霸王審判	skill
+Double Fangs	二連牙	skill
+Power Slash	威力斬擊	skill
+Shapeless Guard	無形守護	skill
+Tempest Slash	五月雨斬	skill
+Myriad Slashes	剎那五月雨斬	skill
+Amplify Force	蠻力增幅	skill
+Amplify Magic	魔性增幅	skill
+Raining Seeds	天降種子	skill
+Energy Stream	活力灌注	skill
+Flow	心境	skill
+Sledgehammer	烈擊巨鎚	skill
+Skull Cracker	倒栽痛擊	skill
+Terror Claw	駭鴉	skill
+Headbutt	頭錘	skill
+Stomach Blow	胃部拳擊	skill
+Dream Needle	織夢針	skill
+Hysterical Slap	歇斯底里掌摑	skill
+Negative Pile	負面意識堆疊	skill
+Brain Shake	頭腦震撼	skill
+Flash Bomb	閃光炸彈	skill
+Mind Slice	心念切斷	skill
+Bloodbath	血祭	skill
+Memory Blow	忘殺突襲	skill
+Insatiable Strike	無窮飢渴	skill
+Dormin Rush	永眠突襲	skill
+Oni-Kagura	鬼神樂	skill
+Bad Beat	絕望敲打	skill
+Brain Buster	碎腦擊	skill
+Laevateinn	勝利之劍	skill
+Handgun	手槍	skill
+Shotgun	散彈槍	skill
+Slingshot	彈弓	skill
+Machine Gun	機關槍	skill
+Assault Rifle	突擊步槍	skill
+Revolver	左輪手槍	skill
+Grenade Launcher	榴彈槍	skill
+Laser Gun	雷射槍	skill
+Antique Rifle	古董步槍	skill
+Tyrant Stance	萬魔之勢	skill
+Fighting Spirit	鬥魂灌注	skill
+Miracle Rush	奇蹟突襲	skill
+Checkmate	棋高一著	skill
+Hyakka Ryouran	百花撩亂	skill
+High Energy	血脈賁張	skill
+Ultimate Support	究極支援	skill
+Life Wall	生命障壁	skill
+Rebellion Blade	反抗之刃	skill
+Masquerade	化妝舞會	skill
+Guiding Tendril	先行的觸手	skill
+Dia	迪亞	skill
+Diarama	迪亞拉瑪	skill
+Diarahan	迪亞拉翰	skill
+Brave Step	勇氣步伐	skill
+Maruki Punch	丸喜鐵拳	skill
+Media	梅迪亞	skill
+Mediarama	梅迪拉瑪	skill
+Mediarahan	梅迪亞拉翰	skill
+Brutal Impact	無情衝擊	skill
+Cursed Strike	咒擊刑	skill
+Recarm	利卡姆	skill
+Samarecarm	薩瑪利卡姆	skill
+Recarmdra	利卡姆多拉	skill
+Sleuthing Instinct	偵探的具眼	skill
+Sleuthing Mastery	名偵探的慧眼	skill
+Amrita Drop	甘露水滴	skill
+Amrita Shower	甘露之雨	skill
+Holy Strike	光擊刑	skill
+Salvation	救世主之癒	skill
+Nuclear Strike	核擊刑	skill
+Psychokinesis Strike	念擊刑	skill
+Taunting Aura	喧嘩	skill
+Storm Punishment	暴風刑	skill
+Concealment	潛伏	skill
+Lightning Punishment	電擊刑	skill
+Patra	帕特拉	skill
+Punishing Hail	冰殺刑	skill
+Energy Shower	能量浴	skill
+Energy Drop	能量水滴	skill
+Baisudi	拜斯堤	skill
+Me Patra	梅帕特拉	skill
+Mabaisudi	瑪哈拜斯堤	skill
+Charge Ball	蓄力珠	skill
+Concentrated Ball	專心致志珠	skill
+Inferno Punishment	業火刑	skill
+Tarukaja	塔爾卡加	skill
+Rakukaja	拉庫卡加	skill
+Sukukaja	斯庫卡加	skill
+Heat Riser	灼熱奮起	skill
+Gunfire Punishment	槍殺刑	skill
+Matarukaja	瑪哈塔爾卡加	skill
+Marakukaja	瑪哈拉庫卡加	skill
+Masukukaja	瑪哈斯庫卡加	skill
+Thermopylae	熾熱之門	skill
+Guillotine Punishment	斬首刑	skill
+Tarunda	塔倫達	skill
+Rakunda	拉坤達	skill
+Sukunda	斯坤達	skill
+Debilitate	女巫詛咒	skill
+Quadruple Summon	召喚４名	skill
+Matarunda	瑪哈塔倫達	skill
+Marakunda	瑪哈拉坤達	skill
+Masukunda	瑪哈斯坤達	skill
+Analysis	分析	skill
+Dekunda	迪坤達	skill
+Dekaja	迪卡加	skill
+Explosion!	彈飛啦！	skill
+Sphinx Swipe	獅身女壞腕	skill
+Charge	蓄力	skill
+Concentrate	專心致志	skill
+Nose Dive	急速俯衝	skill
+Kill Reward Up	完成報酬增加	skill
+Guard Reward Up	護衛報酬增加	skill
+Rebellion	反叛	skill
+Revolution	革命	skill
+Special Guards	特別護衛契約	skill
+Fake Artist's Grace	虛榮的日本畫世界	skill
+Tetrakarn	提特拉康	skill
+Makarakarn	瑪卡拉康	skill
+Tetraja	提特拉加	skill
+Taste of Wrath	怒意的品鑑	skill
+True Fake	真跡的贗品	skill
+Tetra Break	提特拉破壞	skill
+Makara Break	瑪卡拉破壞	skill
+Killshot of Love	愛的調教尖刺	skill
+Fire Wall	防炎之壁	skill
+Ice Wall	防冰之壁	skill
+Elec Wall	防電之壁	skill
+Wind Wall	防嵐之壁	skill
+Fire Break	消除火焰防禦	skill
+Ice Break	消除冰凍防禦	skill
+Wind Break	消除疾風防禦	skill
+Elec Break	消除電擊防禦	skill
+Trafuri	特拉芙里	skill
+Traesto	特拉埃斯特	skill
+Active Barrier	主動護罩	skill
+Nuke Wall	防核之壁	skill
+Psy Wall	防念之壁	skill
+Nuke Break	消除核熱防禦	skill
+Psy Break	消除念動防禦	skill
+All-out Lv 1	總攻擊.Ｌｖ１	skill
+All-out Lv 2	總攻擊.Ｌｖ２	skill
+All-out Lv 3	總攻擊.Ｌｖ３	skill
+Emergency Escape	緊急脫離	skill
+Down Shot	一槍倒地	skill
+Summon	召喚	skill
+Call for Backup	救援請求	skill
+Outlaw Attack	非法攻擊	skill
+Barrage	散播	skill
+Follow Crush	衝撞追擊	skill
+Follow Claw	爪追擊	skill
+Follow Whip	鞭追擊	skill
+Follow Blade	刀追擊	skill
+Follow Knuckle	拳追擊	skill
+Follow Axe	戰斧追擊	skill
+Follow Saber	軍刀追擊	skill
+Dispose Item	丟棄道具	skill
+Heal Enemy	恢復敵方	skill
+Death (Despair)	死亡（絕望）	skill
+Member 1 Pursue Up	夥伴１.強化追擊用	skill
+Member 2 Pursue Up	夥伴２.強化追擊用	skill
+Member 3 Pursue Up	夥伴３.強化追擊用	skill
+Member 4 Pursue Up	夥伴４.強化追擊用	skill
+Member 5 Pursue Up	夥伴５.強化追擊用	skill
+Member 6 Pursue Up	夥伴６.強化追擊用	skill
+Member 7 Pursue Up	夥伴７.強化追擊用	skill
+Power Up Enemy	強化敵方	skill
+Steal Info	奪取情報	skill
+Sup Matarukaja	支援瑪哈塔爾卡加	skill
+Sup Marakukaja	支援瑪哈拉庫卡加	skill
+Sup Masukukaja	支援瑪哈斯庫卡加	skill
+Sup All Kaja	支援全卡加	skill
+Sup Charge	支援蓄力	skill
+Sup HP +30%	支援恢復全員３成ＨＰ	skill
+Sup SP +10%	支援恢復全員１成ＳＰ	skill
+Sup Escape Route	支援確保脫逃路線	skill
+Sup Third Eye	支援第三隻眼	skill
+Subrecover HP	輔助恢復ＨＰ	skill
+Subrecover SP	輔助恢復ＳＰ	skill
+Deep Analysis	高階分析	skill
+Full Analysis	徹底分析	skill
+All-Out Attack	總攻擊	skill
+Dust Flurry	風塵	skill
+Tongue Whip	舌頭甩擊	skill
+Whip Strike	鞭打	skill
+Lustful Slurp	舔舐杏人偶	skill
+Libido Boost	增強精力	skill
+Golden Knife	金小刀	skill
+Lick	舌頭舔舐	skill
+Gold Medal Spike	金牌殺球	skill
+Volleyball Assault	排球攻擊	skill
+Maelstrom	旋風	skill
+Flame Dance	炎舞	skill
+Silent Snowscape	雪音	skill
+Thunderclap	迅雷	skill
+Hunger All	全體飢餓魔法	skill
+Ocular Vulcan	對人火神砲	skill
+Missile Party	飛彈派對	skill
+Fear Gas	恐懼瓦斯	skill
+Super VIP Form	超Ｖ.Ｉ.Ｐ形態	skill
+March of the Piggy	大怪球行進	skill
+Wing Blast	羽翼攻擊	skill
+Rapid Ascent	急速上升	skill
+Sphinx Dive	獅身女猛擊	skill
+Dreadful Scream	戰慄尖叫	skill
+Bite	咬嚙	skill
+Restore	修復	skill
+The Artist's Grace	美麗的日本畫世界	skill
+Work Order	出勤命令	skill
+Sacrifice Order	自爆指令	skill
+Selfless Devotion	滅私奉公	skill
+Penalty	懲罰	skill
+Coin Attack	全體硬幣攻擊	skill
+Severing Slash	一刀兩斷	skill
+Gatling Gun	加特林炮	skill
+Berserker Dance	狂戰士之舞	skill
+Roulette: HP	輪盤：ＨＰ	skill
+Roulette: SP	輪盤：ＳＰ	skill
+Roulette: Money	輪盤：錢	skill
+Roulette: Support 1	輪盤：輔助１	skill
+Roulette: Support 2	輪盤：輔助２	skill
+Roulette: Support 3	輪盤：輔助３	skill
+Beast King's Wrath	王獸一擊	skill
+Hunting Stance	狩獵姿態	skill
+Arm of Destruction	王獸壞腕	skill
+Gryphon's Breath	翼獸呼吸	skill
+Royal Wing Beam	王翼吐光	skill
+Cannon Fire	砲擊	skill
+Cannon Barrage	砲彈之雨	skill
+Unholy Convergence	魔光聚集	skill
+Pyramid Blast	王墓魔砲	skill
+Tyrant's Fist	霸王拳	skill
+Tyrant's Glare	霸王眼光	skill
+Tyrant's Wave	霸王波動	skill
+Fig Seed	無花果果實	skill
+Medicine	傷藥	skill
+Ointment	軟膏藥	skill
+Antibiotic Gel	治療果凍	skill
+Life Stone	魔石	skill
+Bead	寶玉	skill
+Value Medicine	超值傷藥組合	skill
+Medical Kit	緊急醫療包	skill
+Maka Leaf	馬卡葉	skill
+Bead Chain	寶玉環	skill
+Soul Drop	靈魂糖果	skill
+Snuff Soul	靈魂鼻煙壺	skill
+Chewing Soul	靈魂口香糖	skill
+Soul Food	靈魂食品	skill
+Revival Bead	返地玉	skill
+Balm of Life	返魂香	skill
+Royal Jelly	蜂王漿	skill
+Organic Herb	有機草藥	skill
+Disclose	揭露丸	skill
+Tranquilizer	精神安定劑	skill
+Kopi Luwak	索.麝香貓	skill
+Goho-M	回家軌道	skill
+Vanish Ball	遁逃彈	skill
+Soma	蘇摩	skill
+Amrita Soda	甘露汽水	skill
+Hiranya	六芒星	skill
+Muscle Drink	肌肉飲料	skill
+Odd Morsel	神秘食品	skill
+Rancid Gravy	香氣滷汁	skill
+Plume of Dusk	黃昏羽翼	skill
+Magic Mirror	魔反鏡	skill
+Physical Mirror	物反鏡	skill
+Universe Ring	乾坤圈	skill
+Sleipnir	斯雷普尼爾	skill
+Obsidian Mirror	黑曜石之鏡	skill
+Purifying Water	清淨之水	skill
+Purifying Salt	清淨之鹽	skill
+Firecracker	沖天炮	skill
+San-zun Tama	三吋玉	skill
+Ice Cube	冰塊	skill
+Dry Ice	乾冰	skill
+Pinwheel	風車	skill
+Yashichi	彌七	skill
+Ball Lightning	波浪鼓	skill
+Tesla Coil	特斯拉線圈	skill
+Smart Bomb	氣球炸彈	skill
+Segami Rice	施餓鬼米	skill
+Curse Paper	咒殺紙	skill
+Flame Magatama	猛火勾玉	skill
+Wind Magatama	暴風勾玉	skill
+Freeze Magatama	極寒勾玉	skill
+Bolt Magatama	萬雷勾玉	skill
+Homunculus	人造人	skill
+Removal Potion	解除藥	skill
+Kouga Ball	假克加彈	skill
+Makouha Ball	假瑪哈克哈彈	skill
+Eiga Ball	假傑卡彈	skill
+Maeiga Ball	假瑪哈傑多彈	skill
+Psio Ball	假賽歐彈	skill
+Mapsi Ball	假瑪哈賽彈	skill
+Freila Ball	假芙雷拉彈	skill
+Mafrei Ball	假瑪哈芙雷彈	skill
+Nuke Magatama	核熱勾玉	skill
+Psy Magatama	念動勾玉	skill
+Bless Magatama	祝福勾玉	skill
+Curse Magatama	咒怨勾玉	skill
+Cooking	料理	skill
+Snack	零食	skill
+Juice 1	果汁１	skill
+Juice 2	果汁２	skill
+Juice 3	果汁３	skill
+Juicer Bar 1	果汁吧檯１	skill
+Juicer Bar 2	果汁吧檯２	skill
+Juicer Bar 3	果汁吧檯３	skill
+Juicer Bar 4	果汁吧檯４	skill
+Health Drink 1	營養飲料１	skill
+Health Drink 2	營養飲料２	skill
+Health Drink 3	營養飲料３	skill
+Canned Juice 1	罐裝果汁１	skill
+Canned Juice 2	罐裝果汁２	skill
+Canned Juice 3	罐裝果汁３	skill
+Canned Juice 4	罐裝果汁４	skill
+Military Food 1	軍糧１	skill
+Military Food 2	軍糧２	skill
+Military Food 3	軍糧３	skill
+Drug Store 1	藥局１	skill
+Drug Store 2	藥局２	skill
+Drug Store 3	藥局３	skill
+Drug Store 4	藥局４	skill
+Drug Store 5	藥局５	skill
+Drug Store 6	藥局６	skill
+Drug Store 7	藥局７	skill
+Drug Store 8	藥局８	skill
+Drug Store 9	藥局９	skill
+Drug Store 10	藥局１０	skill
+Drug Store 11	藥局１１	skill
+Drug Store 12	藥局１２	skill
+Special Coffee 1	特殊咖啡１	skill
+Special Coffee 2	特殊咖啡２	skill
+Twins Down Attack	雙胞胎專用全倒技	skill
+Caro Rod	卡蘿.杖	skill
+Caro Attack	卡蘿.攻擊	skill
+Rays of Control	統制之光	skill
+Arrow of Light	光之箭	skill
+Diffraction Arrow	漫射光箭	skill
+Light Edge	橫劈光刃	skill
+Gathering Light	終結無盡光	skill
+Eternal Light	聖杯無盡光	skill
+Holy Change	聖光轉生	skill
+Distortion Wave	扭曲的波動	skill
+Tough Law	強韌之法	skill
+Frail Law	脆弱之法	skill
+New Creation	嶄新創造	skill
+Distortion Surge	真.扭曲的波動	skill
+Manifest Sword	劍創造	skill
+Manifest Gun	槍創造	skill
+Manifest Bell	鐘創造	skill
+Sword of Judgment	斷罪之劍	skill
+Capital Punishment	槍刑	skill
+Manifest Book	書創造	skill
+Distorted Lust	扭曲的色慾	skill
+Gospel	福音	skill
+Distorted Wrath	扭曲的憤怒	skill
+Distorted Vanity	扭曲的虛榮	skill
+Song of Salvation	救濟之詩	skill
+Wrath of God	神怒槌	skill
+Distorted Gluttony	扭曲的暴食	skill
+Distorted Envy	扭曲的嫉妒	skill
+Song of Placation	鎮撫之詩	skill
+Divine Apex	神意高潮	skill
+Distorted Avarice	扭曲的貪婪	skill
+Will of the People	民意	skill
+Moral Support	士氣支援	skill
+Active Support	動態支援	skill
+Mental Hack	心靈入侵	skill
+Emergency Shift	緊急狀態	skill
+Final Guard	終極防禦	skill
+Position Hack	位置入侵	skill
+Fitness Talk	熱血運動交涉	skill
+Treasure Skimmer	寶物探知	skill
+Subrecover HP EX	輔助恢復ＨＰ改	skill
+Subrecover SP EX	輔助恢復ＳＰ改	skill
+Big Bang Treat	超級大爆炸優惠	skill
+Big Bang Order	大爆炸.點單	skill
+Roulette Time	輪盤時間	skill
+Trip-Upper	滾軸猛擊	skill
+Shot of Lust	色慾的剛球	skill
+Down Shot 2	一槍倒地２	skill
+Down Shot 3	一槍倒地３	skill
+Down Shot 4	一槍倒地４	skill
+Electro Attack	電子音樂攻擊	skill
+Sinful Shell	大罪穿甲彈	skill
+Madara-Megido	目偽怒	skill
+Curry Raku	咖哩防升	skill
+Enemy Benefit	利敵行為	skill
+Curry Suku	咖哩速升	skill
+Decoy Ball	誘捕彈	skill
+Super Decoy Ball	超誘捕彈	skill
+Metabolic Wave	肥胖波動	skill
+Desperation	死亡行進	skill
+Call of Chaos	失控的邀請	skill
+Big Bang Challenge	大爆炸挑戰	skill
+Grail Light 2	聖杯無盡光２	skill
+Rage Transmission	憤怒傳播	skill
+Hundred Slaps	百裂巴掌	skill
+Distorted Pride	扭曲的傲慢	skill
+Divine Punishment	神罰	skill
+Wind Cutter	真空刃	skill
+Shoot Up	掃射	skill
+Executive Punch	董事鐵拳	skill
+Big Bang Burger	大爆炸漢堡	skill
+Earth Burger	春日地球漢堡	skill
+Mars Burger	夏日火星漢堡	skill
+Moon Burger	秋日月球漢堡	skill
+Saturn Burger	冬日土星漢堡	skill
+Justine Attack	芮絲的攻擊	skill
+Caroline Attack	卡蘿的攻擊	skill
+Curry Makara	咖哩魔反	skill
+Curry Tetra	咖哩物反	skill
+Curry Endure	咖哩死防	skill
+Curry Charge	咖哩氣勢	skill
+Curry Concentrate	咖哩集中	skill
+Curry Heat Riser	咖哩全升	skill
+Magic Wall	魔法障壁	skill
+Cadenza	華彩樂段	skill
+Cross Slash	十文字斬	skill
+Door of Hades	冥府之門	skill
+Magatsu Mandala	禍津曼荼羅	skill
+Shining Arrows	輝箭	skill
+Beast Weaver	弦藝猛獸	skill
+Titanomachia	泰坦之戰	skill
+Abyssal Wings	煉獄之翼	skill
+Oratario	聖譚曲	skill
+Myriad Truths	數萬真言	skill
+Neo Cadenza	新華彩樂段	skill
+Akashic Arts	虛無藝術	skill
+Phantom Show	幻影秀	skill
+Confuse Ball	混亂珠	skill
+Baptism Ball	洗禮珠	skill
+Exorcism Ball	除靈珠	skill
+Slam	毆打	skill
+Eternal Radiance	萬劫燐光	skill
+Tyrant Chaos	萬魔混沌	skill
+New Curry 1	新咖哩１	skill
+New Curry 2	新咖哩２	skill
+Reviv-All	武見全甦藥	skill
+Reviv-All Z	武見全甦藥Ｚ	skill
+Dark Akechi・For pursuing	黑化明智.追擊用	skill
+Dark Akechi・For Gun pursuing	黑化明智.槍追擊用	skill
+Wild Talk	不羈交涉	skill
+Baton Pass	換手	skill
+Punk Talk	不良少年交涉	skill
+Pickpocket	強奪祕寶	skill
+Harisen Recovery	紙扇恢復	skill
+Protect	掩護	skill
+Girl Talk	女子交涉	skill
+Crocodile Tears	假哭	skill
+Sexy Technique	色誘術	skill
+Smooth Talk	超凡交涉	skill
+Art Talk	藝術交涉	skill
+Diplomacy	交涉術	skill
+Fundraising	募集經費	skill
+Manipulation	印象操作術	skill
+Mind Control	人心掌握術	skill
+Charismatic Speech	魅力演講術	skill
+Black Belt Talk	黑帶交涉	skill
+Koma Sabaki	運子帷幄	skill
+Kakoi Kuzushi	圍崩	skill
+Touryou	投子	skill
+Togo System	東鄉系統	skill
+Bullet Hail	隨意開火	skill
+Warning Shot	威嚇射擊	skill
+Celeb Talk	上流交涉	skill
+Kitty Talk	貓咪交涉	skill
+Womanizing	花花公子的奧義	skill
+Indignant Revenge	加倍奉還的憤慨	skill
+Healing Power	治癒之力漏出來了！	skill
+Iridescent Change	玉蟲顏色變化	skill
+Adam Skill 5	亞當技能５	skill
+Adam Skill 6	亞當技能６	skill
+Mona/Ryuji Unison Attack	摩納.龍司合體技	skill
+Mona/Ann Unison Attack	摩納.杏合體技	skill
+Mona/Haru Unison Attack	摩納.春合體技	skill
+Yusuke/Ann Unison Attack	祐介.杏合體技	skill
+Ryuji/Yusuke Unison Attack	龍司.祐介合體技	skill
+Ryuji/Makoto Unison Attack	龍司.真合體技	skill
+Protag/Akechi Unison Attack	主人公.明智合體技	skill
+Makoto/Haru Unison Attack	真.春合體技	skill
+UNUSED: Akechi Unison Attack	未使用：明智合體技	skill
+Protag/Kasumi Unison Attack	主人公.霞合體技	skill
+Unused: Akechi Unison Attack	未使用：明智合體技	skill
+Counter	反擊	skill
+Counterstrike	重反擊	skill
+High Counter	超反擊	skill
+Resist Burn	燃燒耐性	skill
+Null Burn	燃燒無效	skill
+Endure	強忍	skill
+Enduring Soul	不屈鬥志	skill
+Resist Freeze	凍結耐性	skill
+Null Freeze	凍結無效	skill
+Survival Trick	生還把戲	skill
+Dodge Fire	火焰識破	skill
+Evade Fire	極.火焰識破	skill
+Dodge Ice	冰凍識破	skill
+Evade Ice	極.冰凍識破	skill
+Dodge Wind	疾風識破	skill
+Evade Wind	極.疾風識破	skill
+Dodge Elec	電擊識破	skill
+Evade Elec	極.電擊識破	skill
+Dodge Phys	物理識破	skill
+Evade Phys	極.物理識破	skill
+Fire Boost	火焰強化	skill
+Fire Amp	高級火焰強化	skill
+Ice Boost	冰凍強化	skill
+Ice Amp	高級冰凍強化	skill
+Wind Boost	疾風強化	skill
+Wind Amp	高級疾風強化	skill
+Elec Boost	電擊強化	skill
+Elec Amp	高級電擊強化	skill
+Angelic Grace	大天使的庇佑	skill
+Divine Grace	諸神庇佑	skill
+Regenerate 1	小治癒促進	skill
+Regenerate 2	中治癒促進	skill
+Regenerate 3	大治癒促進	skill
+Dodge Bless	祝福識破	skill
+Dodge Curse	咒怨識破	skill
+Invigorate 1	小氣功	skill
+Invigorate 2	中氣功	skill
+Invigorate 3	大氣功	skill
+Evade Bless	極.祝福識破	skill
+Evade Curse	極.咒怨識破	skill
+Attack Master	攻擊訣竅	skill
+Auto-Mataru	自動瑪哈塔爾卡	skill
+Resist Shock	觸電耐性	skill
+Defense Master	防禦訣竅	skill
+Auto-Maraku	自動瑪哈拉庫卡	skill
+Null Shock	觸電無效	skill
+Speed Master	敏捷訣竅	skill
+Auto-Masuku	自動瑪哈斯庫卡	skill
+Resist Hunger	飢餓耐性	skill
+Null Hunger	飢餓無效	skill
+Fast Heal	急速恢復	skill
+Insta-Heal	瞬間恢復	skill
+Arms Master	武道的訣竅	skill
+Spell Master	魔術的資質	skill
+Rage Atk Up	狂怒時攻擊力ＵＰ	skill
+Sharp Student	教練	skill
+Apt Pupil	建言	skill
+Ali Dance	蟻之舞	skill
+Firm Stance	不動如山	skill
++50% EXP	經驗值１.５倍	skill
+Life Aid	勝利氣息	skill
+Victory Cry	勝利咆哮	skill
+Growth 1	初級成長	skill
+Growth 2	中級成長	skill
+Growth 3	高級成長	skill
+Unshaken Will	不動心	skill
+Null Bless Insta-kill	祝福即死無效	skill
+Soul Touch Unused	未使用靈魂接觸	skill
+Resist Fire	火焰耐性	skill
+Null Fire	火焰無效	skill
+Repel Fire	火焰反彈	skill
+Drain Fire	火焰吸收	skill
+Null Curse Insta-kill	咒怨即死無效	skill
+Resist Ice	冰凍耐性	skill
+Null Ice	冰凍無效	skill
+Repel Ice	冰凍反彈	skill
+Drain Ice	冰凍吸收	skill
++15% EXP	經驗值１５％ＵＰ	skill
+Resist Wind	疾風耐性	skill
+Null Wind	疾風無效	skill
+Repel Wind	疾風反彈	skill
+Drain Wind	疾風吸收	skill
+All-Out Attack Boost	總攻擊威力ＵＰ	skill
+Resist Elec	電擊耐性	skill
+Null Elec	電擊無效	skill
+Repel Elec	電擊反彈	skill
+Drain Elec	電擊吸收	skill
+Money Boost	獲得金錢ＵＰ	skill
+Resist Bless	祝福耐性	skill
+Null Bless	祝福無效	skill
+Repel Bless	祝福反彈	skill
+Drain Bless	祝福吸收	skill
+Hide	隱身術	skill
+Resist Curse	咒怨耐性	skill
+Null Curse	咒怨無效	skill
+Repel Curse	咒怨反彈	skill
+Drain Curse	咒怨吸收	skill
+Life Boost	肉體強化	skill
+Resist Phys	物理耐性	skill
+Null Phys	物理無效	skill
+Repel Phys	物理反彈	skill
+Drain Phys	物理吸收	skill
+Null Bless/Curse	祝福咒怨無效	skill
+Ailment Boost	異常狀態成功率ＵＰ	skill
+Hama Boost	哈瑪成功率ＵＰ	skill
+Mudo Boost	姆多成功率ＵＰ	skill
+Gun Accuracy +5%	槍擊命中率５％ＵＰ	skill
+Samurai Spirit	武士的訣竅	skill
+Dizzy Boost	暈眩機率ＵＰ	skill
+Confuse Boost	混亂機率ＵＰ	skill
+Fear Boost	恐懼機率ＵＰ	skill
+Forget Boost	遺忘機率ＵＰ	skill
+Sleep Boost	睡眠機率ＵＰ	skill
+Rage Boost	狂怒機率ＵＰ	skill
+Despair Boost	絕望機率ＵＰ	skill
+Kuzunoha Emblem	葛葉的勳章	skill
+Brainwash Boost	洗腦機率ＵＰ	skill
+Critical Rate Up (High)	暴擊率大ＵＰ	skill
+Resist Dizzy	暈眩耐性	skill
+Resist Confuse	混亂耐性	skill
+Resist Fear	恐懼耐性	skill
+Resist Forget	遺忘耐性	skill
+Resist Sleep	睡眠耐性	skill
+Resist Rage	狂怒耐性	skill
+Resist Despair	絕望耐性	skill
+Fusion Accident Up	合體意外發生率ＵＰ	skill
+Resist Brainwash	洗腦耐性	skill
+Tyrant's Mind	魔王的境界	skill
+Null Dizzy	暈眩無效	skill
+Null Confuse	混亂無效	skill
+Null Fear	恐懼無效	skill
+Null Forget	遺忘無效	skill
+Null Sleep	睡眠無效	skill
+Null Rage	狂怒無效	skill
+Null Despair	絕望無效	skill
+Holy Whisper	聖母的呢喃	skill
+Null Brainwash	洗腦無效	skill
+Holy Embrace	聖母的擁抱	skill
+Burn Boost	燃燒機率ＵＰ	skill
+Freeze Boost	凍結機率ＵＰ	skill
+Shock Boost	觸電機率ＵＰ	skill
+Fortified Moxy	高壓電流	skill
+Adverse Resolve	逆境的覺悟	skill
+Last Stand	背水一戰	skill
+Heat Up	亢奮	skill
+Touch n' Go	一觸即發	skill
+Climate Decorum	雨歌	skill
+Ambient Aid	天公不作美	skill
+RESERVE	預備欄	skill
+Gun Boost	槍擊強化	skill
+Gun Amp	高級槍擊強化	skill
+Trigger Happy	槍彈狂熱	skill
+Resist Nuke	核熱耐性	skill
+Null Nuke	核熱無效	skill
+Repel Nuke	核熱反彈	skill
+Drain Nuke	核熱吸收	skill
+Resist Psy	念動耐性	skill
+Null Psy	念動無效	skill
+Repel Psy	念動反彈	skill
+Drain Psy	念動吸收	skill
+Nuke Boost	核熱強化	skill
+Nuke Amp	高級核熱強化	skill
+Psy Boost	念動強化	skill
+Psy Amp	高級念動強化	skill
+Dodge Nuke	核熱識破	skill
+Evade Nuke	極.核熱識破	skill
+Detox	心靈排毒	skill
+Dodge Psy	念動識破	skill
+Evade Psy	極.念動識破	skill
+Bless Boost	祝福強化	skill
+Bless Amp	高級祝福強化	skill
+Curse Boost	咒怨強化	skill
+Curse Amp	高級咒怨強化	skill
+Not Found by Enemy	不會被敵人發現	skill
+Magic Ability	魔導才能	skill
+Fortify Spirit	精神耐性	skill
+Almighty Boost	萬能強化	skill
+Almighty Amp	高級萬能強化	skill
+Zenith Defense	殲滅一切	skill
+Soul Chain	靈魂連結	skill
+Vanity Copy	虛榮的複製	skill
+Gluttonous Snuff	暴食鼻煙壺（暫）	skill
+Sloth Defense	怠惰的防禦	skill
+Brush of Vanity	虛榮的贗畫	skill
+Life Rise	四分活泉	skill
+Mana Rise	四分魔脈	skill
+Soul Touch	靈魂換手	skill
+Trait DLC for Bitedown	特性ＤＬＣ強忍用	skill
+Ailment Effect Up	對異常狀態傷害ＵＰ	skill
+Ailment Effect Up+	對異常狀態傷害大ＵＰ	skill
+Instakill SP Heal Low	造成即死時ＳＰ少量恢復	skill
+Instakill SP Heal Mid	造成即死時ＳＰ中量恢復	skill
+Instakill SP Heal High	造成即死時ＳＰ大量恢復	skill
+Technical Effect Up	ＴＥＣＨＮＩＣＡＬ時威力ＵＰ	skill
+Technical Effect Up+	ＴＥＣＨＮＩＣＡＬ時威力大ＵＰ	skill
+Low HP Attack Up	瀕死時攻擊ＵＰ	skill
+Low HP Attack Up+	瀕死時攻擊大ＵＰ	skill
+WEAK Hit Effect Up	ＷＥＡＫ時威力ＵＰ	skill
+WEAK Hit Effect Up+	ＷＥＡＫ時威力大ＵＰ	skill
+Null Insta-kill	即死無效	skill
+HP Cost Down 10%	ＨＰ消耗減少１０％	skill
+HP Cost Down 25%	ＨＰ消耗減少２５％	skill
+SP Cost Down 10%	ＳＰ消耗減少１０％	skill
+SP Cost Down 25%	ＳＰ消耗減少２５％	skill
+Heal Magic Up 10%	恢復魔法效果１０％ＵＰ	skill
+Heal Magic Up 25%	恢復魔法效果２５％ＵＰ	skill
+Chance of 0 HP Cost	罕見發生ＨＰ零消耗	skill
+Chance of 0 SP Cost	罕見發生ＳＰ零消耗	skill
+Target ATK Up	單體攻擊時威力ＵＰ	skill
+Target ATK Up+	單體攻擊時威力大ＵＰ	skill
+All Crits, No Evasion	攻擊必中但失去回避能力	skill
+Heal Cost Down 25%	恢復消耗減少２５％	skill
+Heal Cost Down 10%	恢復消耗減少１０％	skill
+ATK Up, Aim Down	物理命中減半威力加倍	skill
+Ailment Success Up	異常狀態成功率小ＵＰ	skill
+4-Affinity Boost	擁有４屬性時威力大ＵＰ	skill
+3-Affinity Light Boost	擁有３屬性時威力ＵＰ	skill
+Support Turn Extend	輔助回合數延長	skill
+Insta-kill Up	即死機率ＵＰ	skill
+Insta-kill Up+	即死機率大ＵＰ	skill
+Life Bonus	一分活泉	skill
+Life Gain	二分活泉	skill
+Life Surge	三分活泉	skill
+Mana Bonus	一分魔脈	skill
+Mana Gain	二分魔脈	skill
+Mana Surge	三分魔脈	skill
+Critical Effect Up	暴擊威力ＵＰ	skill
+Critical Effect Up+	暴擊威力大ＵＰ	skill
+Hit Damage Doubled	承受傷害加倍	skill
+All Target ATK Up	全體攻擊時威力ＵＰ	skill
+All Target ATK Up+	全體攻擊時威力大ＵＰ	skill
+Auto Barrier	自動護罩	skill
+Backup Support	情報支援	skill
+Absolute Escape	絕對逃脫	skill
+Shield of Loyalty	忠誠之盾	skill
+All Amp	高級全屬性強化	skill
+Not Used	禁止使用	enemy
+Shadow of God	神的黑暗陰影	enemy
+Fly of the Dead	死葬之蠅	enemy
+Spear-Wielding General	揮舞魔槍的猛將	enemy
+Crypt-dwelling Pyromaniac	地下室的提燈男	enemy
+Mocking Snowman	譏笑的雪人	enemy
+Beguiling Girl	誘入迷途的少女	enemy
+Guard Dog of Hades	冥府的看門狗	enemy
+Woman Who Brings Ruin	引發毀滅的惡女	enemy
+War-Hungry Horseman	等待戰亂的騎兵	enemy
+Hero-Gathering Tyrant	想要英靈的暴君	enemy
+Girl of the Hanging Tree	絞首的花少女	enemy
+Vicious Pentagram	悽慘的五芒星	enemy
+Throbbing King of Desire	挺立的煩惱大王	enemy
+Cruel Leopard	殘忍的雄豹	enemy
+Thunder Emperor	暗夜的雷帝	enemy
+Expressionless Beast	面無表情的獨角獸	enemy
+Herald of Death	死刑的宣告者	enemy
+Strumming Veena Player	冒冷汗的琵琶女	enemy
+Funerary Warrior	送葬的女騎士	enemy
+Human-eating Lady	吃人的女鬼	enemy
+Auspicious Pachyderm	奇運的象神	enemy
+Bearer of the Scales	亡魂裁量者	enemy
+Coffin-borne God	於石棺長眠的王侯	enemy
+Cleanser of Heaven	潔癖掃蕩者	enemy
+The Shadowed One	統率暗影的咒術師	enemy
+Prankster Leader	喜歡惡作劇的少女隊長	enemy
+Dancing Lion	發高燒的獅子	enemy
+Rebellious Elephant	反抗的黑象	enemy
+Monarch of Snow	冰雪的霸主	enemy
+Self-Infatuated Star	自戀的明星	enemy
+She of Life and Death	生死輪迴的女神	enemy
+Slithering Snakewoman	盤據迴廊的蛇女	enemy
+Fused Ghost	融合邪惡的靈魂	enemy
+Battle Fiend	無賴戰鬥狂	enemy
+Night-Walking Warrior	夜間踱步的怪戰士	enemy
+Rhetorician of the Sea	善辯的海洋怪魚	enemy
+Vicious Young Warrior	恐怖的兒童騎士	enemy
+Scandalous Queen	緋聞宴席上的女王	enemy
+Bedside Brute	床上的精鬼	enemy
+Chivalrous Fiend	遊俠獄卒	enemy
+Harlot of Desire	遠古本能的大淫婦	enemy
+Dancing Witch	黑暗舞蹈的魔女	enemy
+Hunting Wolf Spirit	伺機而動的狼靈	enemy
+Destructive Beauty	映出滅亡的美女	enemy
+Declarer of Anguish	苦難的告示者	enemy
+Angry Warrior	怒髮衝冠的武者	enemy
+Mysterious Little Girl	來自異界的少女	enemy
+The Blackened Fury	憤怒發狂的黑女王	enemy
+Monk of the Valley	幽谷的怪僧	enemy
+Unfaithful Dream-King	出軌的夢境之王	enemy
+Bringer of Misfortune	招來災厄的依附體	enemy
+Drunken Serpents	爛醉的多頭蛇	enemy
+Equine Sage	知曉破產的馬男	enemy
+Nimble Monkey King	狂躁的猴王子	enemy
+Heavenly Punisher	天界的判官	enemy
+Piggyback Demon	求人背的小鬼	enemy
+Midnight Queen	在永夜大笑的女英豪	enemy
+Prison Master	監獄總督	enemy
+Abyssal King of Avarice	深淵中的貪婪之王	enemy
+Rooftop Lion	閣樓裡的小獅子	enemy
+Envoy of Slumber	帶著夢沙的男子	enemy
+Missionary of Depravity	墮落的傳教士	enemy
+Jealous Lover	令人又愛又恨的才女	enemy
+Bloody Goddess	鮮血大母神	enemy
+The Black Avenger	漆黑的復仇者	enemy
+RESERVE	ＲＥＳＥＲＶＥ	enemy
+Embittered Blacksmith	苦惱的鐵匠	enemy
+Twin-headed Guardian	祕密金庫的雙頭犬	enemy
+Twilight Prostitute	黃昏的女娼	enemy
+Vampire Moth	逼近的吸血蛾	enemy
+Merciless Inquisitor	無赦的審問官	enemy
+Ascended Feline	青春的老貓	enemy
+Evil Snowman	極惡的雪人	enemy
+Awakened God	從墓中覺醒的始祖神	enemy
+Zealous Messenger	盲信的使者	enemy
+Quaking Lady of Shadow	地動的影女	enemy
+Mountain Girl	離別坡的山女	enemy
+Divine Warrior	穿梭生死的神兵	enemy
+Possessing Dog Ghost	附身的犬靈	enemy
+Wandering Reviver	流浪的招魂師	enemy
+Viscid Rotting Meat	瀕死的沾黏肉	enemy
+Thief of Tablets	雕刻墓碑的怪鳥	enemy
+Grudging Warrior Arisen	咒怨的落敗武士	enemy
+Defeated Avenger	復仇的落敗者	enemy
+Captivating Dancer	忘卻世俗的舞孃	enemy
+Lamenting Sacrifice	感嘆命運的梳篦女	enemy
+Life-Draining Spirit	吸食精氣的鄰人	enemy
+Shadowy Ninja	藏身暗處的密探	enemy
+Samurai Killer	虐殺武士的戰鬼	enemy
+Raging Water Demon	在激流戲水的怪童	enemy
+Tornado Devil	身纏旋風的惡漢	enemy
+Arrogant Vulture	桀驁不馴的禿鷹	enemy
+Wishless Star	無所求的星星	enemy
+Mad Marsh Horse	無底沼澤的狂馬	enemy
+Chanting Baboon	詠唱咒語的狒狒	enemy
+Hedonistic Braggart	豪言壯語的醉漢	enemy
+Waterside Nymph	水邊的藝妓	enemy
+Menacing Owlman	殺氣騰騰的貓頭鷹男	enemy
+Torn King of Desire	斷裂的煩惱大王	enemy
+Leafy Old Man	藏身草叢的長老	enemy
+Foolish Monk	滑稽的山林修行者	enemy
+Regent	攝政王	enemy
+Queen's Necklace	王后的項鍊	enemy
+Stone of Scone	命運之石	enemy
+Koh-i-Noor	光之山	enemy
+Orlov	奧爾洛夫	enemy
+Emperor's Amulet	大帝的護符	enemy
+Hope Diamond	希望鑽石	enemy
+Crystal Skull	水晶骷髏	enemy
+Orichalcum	王者金屬	enemy
+Gallows-Flower	死刑台的人面花	enemy
+Reviled Dictator	不祥的獨裁者	enemy
+Bloodthirsty Demoness	喜歡血祭的戰女	enemy
+Troublesome Housemaid	造成不和的傭人	enemy
+Killer Teddy Bear	絕子絕孫的熊玩偶	enemy
+Pulsing Mud	汙泥的脈動	enemy
+Dirty Two-horned Beast	汙穢的雙角獸	enemy
+Dark Sun	闇穴的太陽	enemy
+Noisy Mountain Spirit	吵鬧的山精	enemy
+Wavering Tree Spirit	蹣跚的木精	enemy
+Apprentice in a Jug	瓶子裡的學徒	enemy
+Corpse Bird	低吟的屍鳥	enemy
+Night Chimera	夜鳴的合成獸	enemy
+Corpse-eating Corpse	食屍鬼	enemy
+Pagan Savior	異端的救世主	enemy
+Heretic Goat	邪教的山羊導師	enemy
+Snake King	狡猾的蛇王	enemy
+Cavern Snakeman	洞中的蛇男	enemy
+Raging Bird God	狂暴的鳥神	enemy
+Sacrificial Pyrekeeper	焚燒活祭品的牛頭鬼	enemy
+Final Assessor	測定終焉之人	enemy
+Ambassador of Filth	不潔的魔神	enemy
+Brutal Cavalryman	暴虐的重騎兵	enemy
+Gathering Devil	群聚的邪靈	enemy
+Apocalyptic Guide	終焉的領路人	enemy
+Execurobo MDL-ED	董事機器人.TYPE執行董事	enemy
+Corporobo MDL-?	社畜機器人.TYPE？	enemy
+Corporobo MDL-CH	社畜機器人.TYPE主任	enemy
+Corporobo MDL-WKR	社畜機器人.TYPE社員	enemy
+Shadow Takanashi	陰影高梨	enemy
+Shadow Nakanohara	陰影中野原	enemy
+The Reaper	獵殺者	enemy
+Incubus	男夢魔	enemy
+Justine	芮絲汀娜	enemy
+Caroline	卡蘿莉娜	enemy
+Holy Grail Tentacle A	聖杯無觸手Ａ	enemy
+Holy Grail Tentacle B	聖杯無觸手Ｂ	enemy
+Holy Grail Tentacle C	聖杯無觸手Ｃ	enemy
+Suguru Asmodeus Kamoshida	鴨志田.阿斯摩太.卓	enemy
+Trophy of Obsession	執迷的獎盃	enemy
+Teacher Boss Post Aff Change	耐性變化後的老師ＢＯＳＳ	enemy
+Weak Tomb of Human Sacrifice	弱化.人柱的王墓	enemy
+Holy Grail	聖杯	enemy
+Painter's Right Eye	大畫家的右眼	enemy
+Painter's Left Eye	大畫家的左眼	enemy
+Painter's Nose	大畫家的鼻樑	enemy
+Painter's Mouth	大畫家的口腔	enemy
+Ichiryusai Azazel Madarame	斑目.阿薩謝勒.一流齋	enemy
+Museum Boss All Weakness	美術館ＢＯＳＳ全弱點	enemy
+Treasure of Mementos?	印象空間的祕寶？	enemy
+Junya Bael Kaneshiro	金城.巴爾.潤矢	enemy
+Piggytron	豬特隆	enemy
+Beast That Rules the Palace	支配殿堂的魔物	enemy
+Goro Akechi	明智 吾郎	enemy
+Cognitive Wakaba Isshiki	認知存在『一色 若葉』	enemy
+Kunikazu Mammon Okumura	奧村.瑪門.邦和	enemy
+Corporobo MDL-GM	社畜機器人.TYPE部長	enemy
+Corporobo MDL-DM	社畜機器人.TYPE科長	enemy
+Corporobo MDL-AM	社畜機器人.TYPE股長	enemy
+Shadow Sae	陰影冴	enemy
+Sae Leviathan Niijima	新島.利維坦.冴	enemy
+Beast of Human Sacrifice	人柱的王獸	enemy
+Wings of Human Sacrifice	人柱的王翼	enemy
+Tomb of Human Sacrifice	人柱的王墓	enemy
+Masayoshi Samael Shido	獅童.薩麥爾.正義	enemy
+True Masayoshi Samael Shido	真.獅童.薩麥爾.正義	enemy
+God of Control Yaldabaoth	統制神亞爾達拜特	enemy
+Sword of Conviction	斷罪之劍	enemy
+Gun of Execution	處刑之槍	enemy
+Bell of Declaration	告知之鐘	enemy
+Book of Commandments	律法之書	enemy
+Haru's Fiancé	春的未婚夫	enemy
+Museum Boss, Right Eye	美術館ＢＯＳＳ.右眼	enemy
+Museum Boss, Left Eye	美術館ＢＯＳＳ.左眼	enemy
+Museum Boss, Nose	美術館ＢＯＳＳ.鼻	enemy
+Museum Boss, Mouth	美術館ＢＯＳＳ.口	enemy
+Shadow TV President	特異陰影.ＴＶ社長	enemy
+Shadow Cleaner	特異陰影.善後者	enemy
+Guard Captain	警衛隊長	enemy
+Shadow Mr. Takase	陰影鷹瀨	enemy
+Shadow Mrs. Magario	陰影曲尾夫人	enemy
+Shadow Oyamada	陰影大山田	enemy
+Shadow Mr. Magario	陰影曲尾	enemy
+Shadow Nejima	陰影根島	enemy
+Shadow Uchimura	陰影內村	enemy
+Shadow Akitsu	陰影秋津	enemy
+Security Shadow	陰影警衛	enemy
+Shadow Wakasa	陰影若狹	enemy
+Shadow Politician	政治家.大江	enemy
+Shadow Shimizu	陰影清水	enemy
+Shadow IT President	特異陰影.ＩＴ社長	enemy
+Shadow Honjo	陰影本庄	enemy
+Shadow Jochi	陰影上智	enemy
+Shadow Fukurai	陰影福來	enemy
+Shadow Oda	陰影織田	enemy
+Shadow Sakoda	陰影左右田	enemy
+Shadow Mrs. Takase	陰影鷹瀨夫人	enemy
+Shadow Mogami	陰影最上	enemy
+Shadow Togo	陰影東鄉	enemy
+Shadow Tsuda	陰影津田	enemy
+Shadow Isazuka	陰影伊佐塚	enemy
+Shadow Hashisato	陰影橋里	enemy
+Shadow Isshiki	陰影一色	enemy
+Shadow Asakura	陰影麻倉	enemy
+Shadow Arita	陰影有田	enemy
+Shadow Shimomi	陰影下見	enemy
+Shadow Kishi	陰影岸	enemy
+Shadow Takena	陰影武名	enemy
+Shadow Naguri	陰影名栗	enemy
+Shadow Yoshioka	陰影吉岡	enemy
+Shadow Odo	陰影小戶	enemy
+Shadow Mrs. Togo	陰影東鄉夫人	enemy
+Shadow Tsuboi	陰影坪井	enemy
+Shadow Former Noble	特異陰影.舊華族	enemy
+Shadow Kiritani	陰影桐谷	enemy
+Shadow Makigami	陰影卷上	enemy
+Dancer of Death	與死同樂的舞者	enemy
+Decadent False God	頹廢的偶像	enemy
+Storm-Invoking Ptarmigan	召喚風暴的雷鳥	enemy
+Evil Voracious Dragon	貪得無厭的邪龍	enemy
+Evil Synthetic Organism	膜拜邪惡的合成物	enemy
+Warped Abyss	扭曲的深淵	enemy
+Trembling Fairy Knight	戰慄的妖精騎士	enemy
+Fire Assassin	火焰環繞的刺客	enemy
+Burning Giant	燒盡萬物的巨人	enemy
+Dream-Dwelling Skull	棲身幻境的骷髏	enemy
+Deformed Lion God	奇形怪狀的獅神	enemy
+Infuriated Wisdom King	怒髮衝冠的明王	enemy
+Hunting Puss in Boots	獵頭的靴子貓	enemy
+Dragon-slaying Genius	屠龍的鬼才	enemy
+ラヴェ専用ケルピー	拉雯妲專用凱爾皮	enemy
+ラヴェ専用ベリス	拉雯妲專用比利士	enemy
+ラヴェ専用イヌガミ	拉雯妲專用犬神	enemy
+ラヴェ専用ヌエ	拉雯妲專用鵺	enemy
+ラヴェ専用オニ	拉雯妲專用鬼	enemy
+ラヴェ専用アヌビス	拉雯妲專用阿努比斯	enemy
+ラヴェ専用ミトラス	拉雯妲專用米特拉斯	enemy
+ラヴェ専用オセ	拉雯妲專用歐賽	enemy
+ラヴェ専用アタバク	拉雯妲專用大元帥明王	enemy
+ラヴェ専用トール	拉雯妲專用托爾	enemy
+ラヴェ専用ルシファー	拉雯妲專用路西法	enemy
+P3 Orpheus	Ｐ３專用俄耳甫斯	enemy
+P4 Izanagi	Ｐ４專用伊邪那岐	enemy
+P3 Thanatos	Ｐ３專用塔納托斯	enemy
+P3 Messiah	Ｐ３專用彌賽亞	enemy
+P3 Attis	Ｐ３專用阿提斯	enemy
+P3 Siegfried	Ｐ３專用齊格菲	enemy
+P4 Kohryu	Ｐ４專用黃龍	enemy
+P4 Kaguya	Ｐ４專用輝夜	enemy
+P4 Sraosha	Ｐ４專用斯拉歐加	enemy
+P4 Yoshitsune	Ｐ４專用義經	enemy
+P4 Izanagi-no-Okami	Ｐ４專用伊邪那岐大神	enemy
+Lavenza	拉雯妲	enemy
+Maruki	丸喜 拓人	enemy
+Cendrillon	灰姑娘	enemy
+Kasumi	霞	enemy
+Ersatz Sorrow	哀之贗品：斑目	enemy
+Ersatz Fury	怒之贗品：斑目	enemy
+Ersatz Mirth	樂之贗品：斑目	enemy
+Ersatz Joy	喜之贗品：斑目	enemy
+Sumire	芳澤 菫	enemy
+Azathoth	阿撒托斯	enemy
+Adam Kadmon	亞當卡蒙	enemy
+Additional Employee	追加職員	enemy
+Azathoth 2	阿撒托斯２	enemy
+EX Kamoshida Color Change	ＥＸ鴨志田換色	enemy
+Cognitive Yuuki Mishima	認知存在『三島 由輝』	enemy
+Cognitive Shiho Suzui	認知存在『鈴井 志帆』	enemy
+Pisaca	畢舍遮	enemy
+Hitman-For-Hire	持財揮霍者	enemy
+Bodyguard-For-Hire	持財防守者	enemy
+EXカネシロ攻略用踏み台	ＥＸ金城攻略用踏板	enemy
+Shadow Nagata	陰影永田	enemy
+Cognitive Kyoto Nagata	認知存在『永田教徒』	enemy
+Adam Target 1	亞當目標１	enemy
+Adam Target 2	亞當目標２	enemy
+Dirty Two-Horned Beast	汙穢的雙角獸	enemy
+Tentacle of Assistance	輔助的觸手	enemy
+Tentacle of Protection	防護的觸手	enemy
+Tentacle of Healing	治癒的觸手	enemy
+Lilith's Eldest Daughter	莉莉絲的長女	enemy
+Lilith's Second Daughter	莉莉絲的次女	enemy
+Lilith's Third Daughter	莉莉絲的三女	enemy
+Lilith's Fourth Daughter	莉莉絲的四女	enemy
+Azatoth Tendril Second Half 1	阿撒托斯觸手後半１	enemy
+Azatoth Tendril Second Half 2	阿撒托斯觸手後半２	enemy
+Azatoth Tendril Second Half 3	阿撒托斯觸手後半３	enemy
+Azatoth Tendril Second Half 4	阿撒托斯觸手後半４	enemy
+Azatoth Tendril Second Half 5	阿撒托斯觸手後半５	enemy
+Azatoth Tendril Second Half 6	阿撒托斯觸手後半６	enemy
+Blazing Giant	熊熊燃燒的巨人	enemy
+Maruki Second Half	後半丸喜	enemy
+Adam Kadmon Second Half	後半亞當卡蒙	enemy
+Oni	鬼	enemy
+Cognitive Haru Okumura	認知存在『奧村 春』	enemy
+Jose	約瑟	enemy
+Girl Enthralled by a Dream	沉迷於空想的少女	enemy
+Hallucinating Captain	沉溺於幻象的少女隊長	enemy
+Daydreaming Queen	在白日夢中歌唱的皇后	enemy
+Laughing Snow King	在王座上訕笑的冰雪王	enemy
+Pleasant Snowman	享樂的雪人	enemy
+Snowman Living an Evil Life	活得邪惡的雪人	enemy
+Joyful Snake King	愉悅的蛇王	enemy
+Snakeman in an Ominous Place	盤據魔境的蛇男	enemy
+Militant Elephant	邁向霸道的黑象	enemy
+Wealth-Cultivating Pachyderm	家財萬貫的象神	enemy
+Insolent Cavalryman	不可一世的重騎兵	enemy
+Night Guard Horseman	駐守不夜城的騎兵	enemy
+Delusive Leopard	蒙蔽理性的雄豹	enemy
+Omniscient Fish of the Sea	陶醉於全知的怪魚	enemy
+Shadowless Pentagram	無影的五芒星	enemy
+Light Guardian	侍奉光芒的雙頭犬	enemy
+Guard Dog of Paradise	死守樂園的看門狗	enemy
+Immortal Feline	長生不死的貓	enemy
+Playful Puss in Boots	不停玩樂的靴子貓	enemy
+Endless Pulsing Mud	不死汙泥的脈動	enemy
+Bloated Rotting Meal	肥大化的沾黏肉	enemy
+Satiated Bird God	飽餐的鳥神	enemy
+Ecstatic Vulture	狂喜的禿鷹	enemy
+Light-Indulgent Messenger	沉溺光明的使者	enemy
+Shining Punisher	光輝滿溢的判官	enemy
+Sacred Warrior	聖域的神兵	enemy
+Entranced Dancer	渾然忘我的舞孃	enemy
+Raptured Mountain Girl	心醉神迷的山女	enemy
+Jade Comb Wielder	活得唯美的梳篦女	enemy
+Blood-Thirsty Ogress	陶醉於殺戮的女鬼	enemy
+Debaucherous Demoness	酒池肉林的戰女	enemy
+The Blackened Bloom	狂亂綻放的黑女王	enemy
+Inviting Pyromaniac	邀賓赴宴的提燈男	enemy
+会話クエ1相性変更用	會話任務１契合度變更用	enemy
+会話クエ2相性変更用	會話任務２契合度變更用	enemy
+会話クエ3相性変更用	會話任務３契合度變更用	enemy
+会話クエ4相性変更用	會話任務４契合度變更用	enemy
+会話クエ6相性変更用	會話任務６契合度變更用	enemy
+会話クエ7相性変更用	會話任務７契合度變更用	enemy
+会話クエ8相性変更用	會話任務８契合度變更用	enemy
+会話クエ9相性変更用	會話任務９契合度變更用	enemy
+会話クエ10相性変更用	會話任務１０契合度變更用	enemy
+Cait Sith	貓妖精	enemy
+Archangel	大天使	enemy
+Succubus	女夢魔	enemy
+Kelpie	凱爾皮	enemy
+High Pixie	高等皮克希	enemy
+Berith	比利士	enemy
+Yaksini	母夜叉	enemy
+Eligor	埃力格	enemy
+Ippon-Datara	一本踏鞴	enemy
+Shiki-Ouji	式王子	enemy
+Nekomata	貓妖	enemy
+Shiisaa	獅爺	enemy
+Rakshasa	羅剎	enemy
+S.E.E.S. Boy	特別課外活動部的少年	enemy
+Investigation Team Boy	自稱特別搜查隊的少年	enemy
+Shadow Kaneshiro	陰影金城	enemy
+Shadow Aino	陰影愛野	enemy
+Shadow Yatagai	陰影八谷	enemy
+Shadow Arihara	陰影在原	enemy
+Shadow Ono	陰影王野	enemy
+Shadow Amasaki	陰影天崎	enemy
+Shadow Saeki	陰影佐伯	enemy
+Shadow Amai	陰影甘井	enemy
+Shadow Kagami	陰影加賀美	enemy
+Shadow Oi	陰影大井	enemy
+Shadow Chiyo	陰影千代	enemy
+Shadow Ushiwata	陰影牛腸	enemy
+Shadow Saburi	陰影佐分利	enemy
+Shadow Fuwa	陰影不破	enemy
+Shadow Minamoto	陰影源	enemy
+会話クエ12パラ変更	會話任務１２能力值變更	enemy
+Pixie	皮克希	enemy
+Arahabaki	荒霸吐	enemy
+Jack Frost	傑克霜精	enemy
+Koppa Tengu	木葉天狗	enemy
+Jack-o'-Lantern	傑克燈籠	enemy
+Bicorn	雙角獸	enemy
+Decarabia	單卡拉比	enemy
+Kaiwan	迦溫	enemy
+Mini Mara	迷你魔羅	enemy
+Dakini	荼吉尼	enemy
+Thoth	圖特	enemy
+Scathach	斯卡哈	enemy
+Cu Chulainn	庫夫林	enemy
+Setanta	瑟坦特	enemy
+Koropokguru	克魯波克魯	enemy
+Ongyo-Ki	隱形鬼	enemy
+Raja Naga	那伽之王	enemy
+Angry Wisdom King	怒髮衝冠的明王	enemy
+Skadi	絲卡蒂	enemy
+Loa	羅瓦	enemy
+Dionysus	狄俄尼索斯	enemy
+Yamata-no-Orochi	八岐大蛇	enemy
+Titania	蒂妲妮亞	enemy
+000	000	Persona
+Metatron	梅塔特隆	Persona
+Beelzebub	別西卜	Persona
+Cu Chulainn	庫夫林	Persona
+Jack-o'-Lantern	傑克燈籠	Persona
+Jack Frost	傑克霜精	Persona
+Pixie	皮克希	Persona
+Cerberus	克魯貝洛斯	Persona
+Lilim	莉莉姆	Persona
+Eligor	埃力格	Persona
+Odin	奧汀	Persona
+Hua Po	花魄	Persona
+Decarabia	單卡拉比	Persona
+Mara	魔羅	Persona
+Ose	歐賽	Persona
+Thor	托爾	Persona
+Unicorn	獨角獸	Persona
+Uriel	尤利爾	Persona
+Sarasvati	妙音天女	Persona
+Valkyrie	女武神	Persona
+Yaksini	母夜叉	Persona
+Ganesha	象頭神	Persona
+Anubis	阿努比斯	Persona
+Mot	莫特	Persona
+Raphael	拉斐爾	Persona
+Scathach	斯卡哈	Persona
+High Pixie	高等皮克希	Persona
+Barong	巴隆	Persona
+Girimehkala	基力梅卡拉	Persona
+King Frost	霜精之王	Persona
+Narcissus	納西瑟斯	Persona
+Isis	伊西絲	Persona
+Lamia	拉彌亞	Persona
+Legion	惡靈軍團	Persona
+Rakshasa	羅剎	Persona
+Mokoi	惡靈	Persona
+Forneus	佛鈕司	Persona
+Setanta	瑟坦特	Persona
+Titania	蒂妲妮亞	Persona
+Incubus	男夢魔	Persona
+Oni	鬼	Persona
+Lilith	莉莉絲	Persona
+Rangda	蘭達	Persona
+Makami	真神	Persona
+Parvati	帕爾瓦蒂	Persona
+Gabriel	加百列	Persona
+Zaou-Gongen	藏王權現	Persona
+Alice	愛麗絲	Persona
+Kali	迦梨	Persona
+Kurama Tengu	鞍馬天狗	Persona
+Oberon	奧伯隆	Persona
+Shiki-Ouji	式王子	Persona
+Yamata-no-Orochi	八岐大蛇	Persona
+Orobas	歐若博司	Persona
+Hanuman	哈奴曼	Persona
+Archangel	大天使	Persona
+Obariyon	背負怪	Persona
+Queen Mab	妖精女王	Persona
+Sandalphon	聖達芬	Persona
+Abaddon	阿巴頓	Persona
+Shiisaa	獅爺	Persona
+Sandman	睡魔	Persona
+Belial	貝利亞	Persona
+Leanan Sidhe	菈南希	Persona
+Cybele	西布莉	Persona
+Chernobog	切爾諾伯格	Persona
+Flauros	佛勞洛斯	Persona
+Ippon-Datara	一本踏鞴	Persona
+Orthrus	歐特魯斯	Persona
+Succubus	女夢魔	Persona
+Mothman	天蛾人	Persona
+RESERVE	ＲＥＳＥＲＶＥ	Persona
+Dominion	主天使	Persona
+Nekomata	貓妖	Persona
+Black Frost	邪惡霜精	Persona
+Arahabaki	荒霸吐	Persona
+Angel	天使	Persona
+Skadi	絲卡蒂	Persona
+Kikuri-Hime	菊理媛	Persona
+Chi You	蚩尤	Persona
+Power	能天使	Persona
+Inugami	犬神	Persona
+Nebiros	奈比洛斯	Persona
+Slime	軟泥怪	Persona
+Anzu	安祖	Persona
+Yatagarasu	八咫烏	Persona
+Yoshitsune	義經	Persona
+Take-Minakata	建御名方	Persona
+Ame-no-Uzume	天鈿女命	Persona
+Kushinada	奇稻田姬	Persona
+Kumbhanda	鳩槃荼	Persona
+Ongyo-Ki	隱形鬼	Persona
+Kin-Ki	金鬼	Persona
+Sui-Ki	水鬼	Persona
+Fuu-Ki	風鬼	Persona
+Jatayu	佳塔由	Persona
+Kaiwan	迦溫	Persona
+Kelpie	凱爾皮	Persona
+Thoth	圖特	Persona
+Dionysus	狄俄尼索斯	Persona
+Apsaras	飛天	Persona
+Andras	安德拉斯	Persona
+Koropokguru	克魯波克魯	Persona
+Koppa Tengu	木葉天狗	Persona
+Regent	攝政王	Persona
+Queen's Necklace	王后的項鍊	Persona
+Stone of Scone	命運之石	Persona
+Koh-i-Noor	光之山	Persona
+Orlov	奧爾洛夫	Persona
+Emperor's Amulet	大帝的護符	Persona
+Hope Diamond	希望鑽石	Persona
+Crystal Skull	水晶骷髏	Persona
+Orichalcum	王者金屬	Persona
+Mandrake	曼陀羅	Persona
+Baal	巴力	Persona
+Dakini	荼吉尼	Persona
+Silky	希路奇	Persona
+Bugs	巴古斯	Persona
+Black Ooze	黑軟泥怪	Persona
+Bicorn	雙角獸	Persona
+Mithras	米特拉斯	Persona
+Sudama	山靈	Persona
+Kodama	木靈	Persona
+Agathion	阿珈席翁	Persona
+Onmoraki	陰魔羅鬼	Persona
+Nue	鵺	Persona
+Pisaca	畢舍遮	Persona
+Melchizedek	默基瑟德	Persona
+Baphomet	巴風特	Persona
+Raja Naga	那伽之王	Persona
+Naga	那伽	Persona
+Garuda	迦樓羅	Persona
+Moloch	摩洛	Persona
+Norn	諾倫	Persona
+Belphegor	貝爾芬格	Persona
+Berith	比利士	Persona
+Choronzon	克倫佐	Persona
+Nigi Mitama	和魂	Persona
+Kushi Mitama	奇魂	Persona
+Ara Mitama	荒魂	Persona
+Saki Mitama	幸魂	Persona
+Shiva	濕婆	Persona
+Michael	米迦勒	Persona
+Asura	阿修羅王	Persona
+Mada	摩陀	Persona
+Mother Harlot	巴比倫大淫婦	Persona
+Clotho	可羅索	Persona
+Lachesis	拉克西斯	Persona
+Atropos	阿特羅波斯	Persona
+Ardha	阿爾達	Persona
+Vishnu	毗濕奴	Persona
+Hariti	訶梨帝母	Persona
+Yurlungur	虹蛇	Persona
+Hecatoncheires	百臂巨人	Persona
+Satanael	撒坦耶爾	Persona
+Orpheus	俄耳甫斯	Persona
+Thanatos	塔納托斯	Persona
+Izanagi	伊邪那岐	Persona
+Magatsu-Izanagi	禍津伊邪那岐	Persona
+Kaguya	輝夜	Persona
+Ariadne	阿里亞德涅	Persona
+Asterius	亞斯泰利歐斯	Persona
+Tsukiyomi	月讀命	Persona
+Messiah	彌賽亞	Persona
+Messiah Picaro	彌賽亞.賊神	Persona
+Orpheus Picaro	俄耳甫斯.賊神	Persona
+Thanatos Picaro	塔納托斯.賊神	Persona
+Izanagi Picaro	伊邪那岐.賊神	Persona
+M. Izanagi Picaro	禍津伊邪那岐.賊神	Persona
+Kaguya Picaro	輝夜.賊神	Persona
+Ariadne Picaro	阿里亞德涅.賊神	Persona
+Asterius Picaro	亞斯泰利歐斯.賊神	Persona
+Tsukiyomi Picaro	月讀命.賊神	Persona
+???	？？？	Persona
+Arsène	亞森	Persona
+Captain Kidd	船長基德	Persona
+Zorro	蘇洛	Persona
+Carmen	卡門	Persona
+Goemon	五右衛門	Persona
+Johanna	瓊安	Persona
+Milady	米萊迪	Persona
+Necronomicon	死靈之書	Persona
+Robin Hood	羅賓漢	Persona
+Loki	洛基	Persona
+Seiten Taisei	齊天大聖	Persona
+Mercurius	莫丘利	Persona
+Hecate	黑卡蒂	Persona
+Kamu Susano-o	神須佐之男命	Persona
+Anat	阿娜迪	Persona
+Astarte	阿斯塔爾塔	Persona
+Prometheus	普羅米修斯	Persona
+Lucifer	路西法	Persona
+Cendrillon	灰姑娘	Persona
+Vanadis	凡娜迪絲	Persona
+William	威廉	Persona
+Diego	狄亞哥	Persona
+Célestine	賽萊斯廷	Persona
+Gorokichi	五郎吉	Persona
+Agnes	艾格尼絲	Persona
+Lucy	露西	Persona
+Al Azif	阿爾阿吉夫	Persona
+Hereward	赫里沃德	Persona
+Ella	艾拉	Persona
+Satan	撒旦	Persona
+Kohryu	黃龍	Persona
+Okuninushi	大國主	Persona
+Futsunushi	經津主	Persona
+Seth	賽特	Persona
+Ishtar	伊絲塔	Persona
+Surt	斯爾特	Persona
+元ジークフリード	原齊格菲	Persona
+Lakshmi	吉祥天	Persona
+Ex-Belphegor	元貝爾芬格	Persona
+Fortuna	福圖娜	Persona
+Suzaku	朱雀	Persona
+Seiryu	青龍	Persona
+Genbu	玄武	Persona
+Byakko	白虎	Persona
+Bishamonten	毘沙門天	Persona
+Koumokuten	廣目天	Persona
+Jikokuten	持國天	Persona
+Zouchouten	增長天	Persona
+Hell Biker	地獄天使	Persona
+Daisoujou	大僧正	Persona
+Trumpeter	吹號者	Persona
+White Rider	白騎士	Persona
+Matador	鬥牛士	Persona
+Pale Rider	蒼白騎士	Persona
+Horus	荷魯斯	Persona
+Attis	阿提斯	Persona
+Sraosha	斯拉歐加	Persona
+Mitra	密特拉	Persona
+Phoenix	鳳凰	Persona
+Principality	權天使	Persona
+Neko Shogun	貓將軍	Persona
+Vasuki	婆蘇吉	Persona
+Ananta	阿難陀	Persona
+Throne	座天使	Persona
+Quetzalcoatl	羽蛇神	Persona
+Red Rider	紅騎士	Persona
+Black Rider	黑騎士	Persona
+Ex-Moloch	元摩洛	Persona
+Pazuzu	帕祖祖	Persona
+タイマン用シンデレラ	單挑用灰姑娘	Persona
+Asmodeus	阿斯摩太	Persona
+Azazel	阿薩謝勒	Persona
+Tithoes	提圖艾斯	Persona
+Mammon	瑪門	Persona
+Leviathan	利維坦	Persona
+Samael	薩麥爾	Persona
+Maria	馬利亞	Persona
+Vohu Manah	瓦胡.馬納	Persona
+Cait Sith	貓妖精	Persona
+Mishaguji	御社宮司神	Persona
+チャレンジ用フロスト	挑戰用霜精	Persona
+チャレンジ用エンジェル	挑戰用天使	Persona
+P5 Unused	Ｐ５未使用	Persona
+P6 Unused	Ｐ６未使用	Persona
+Izanagi-no-Okami	伊邪那岐大神	Persona
+Psyche	賽姬	Persona
+Athena	雅典娜	Persona
+Raoul	勞爾	Persona
+Orpheus Telos	俄耳甫斯.改	Persona
+Izanagi-no-Okami Pic.	伊邪那岐大神.賊神	Persona
+Psyche Picaro	賽姬.賊神	Persona
+Athena Picaro	雅典娜.賊神	Persona
+Neo Arsène Picaro	亞森.摩登.賊神	Persona
+Orpheus Telos Picaro	俄耳甫斯.改.賊神	Persona
+Macabre	馬卡布	Persona
+Alilat	威靈	Persona
+Thunderbird	閃電鳥	Persona
+Fafnir	法夫納	Persona
+Byakhee	拜亞基	Persona
+Hastur	哈斯塔	Persona
+Tam Lin	塔姆林	Persona
+Loa	羅瓦	Persona
+Chimera	奇美拉	Persona
+Atavaka	大元帥明王	Persona
+Siegfried	齊格菲	Persona
+ラヴェ専用ケルピー	拉雯妲專用凱爾皮	Persona
+ラヴェ専用ベリス	拉雯妲專用比利士	Persona
+ラヴェ専用イヌガミ	拉雯妲專用犬神	Persona
+ラヴェ専用ヌエ	拉雯妲專用鵺	Persona
+ラヴェ専用オニ	拉雯妲專用鬼	Persona
+ラヴェ専用アヌビス	拉雯妲專用阿努比斯	Persona
+ラヴェ専用ミトラス	拉雯妲專用米特拉斯	Persona
+ラヴェ専用オセ	拉雯妲專用歐賽	Persona
+ラヴェ専用アタバク	拉雯妲專用大元帥明王	Persona
+ラヴェ専用トール	拉雯妲專用托爾	Persona
+ラヴェ専用ルシファー	拉雯妲專用路西法	Persona
+P3専用オルフェウ	Ｐ３專用俄耳甫斯	Persona
+P4専用イザナギ	Ｐ４專用伊邪那岐	Persona
+P3用タナトス	Ｐ３用タナトス	Persona
+P3用メサイア	Ｐ３用メサイア	Persona
+P3用アティス	Ｐ３用アティス	Persona
+P3用ジークフリード	Ｐ３專用齊格菲	Persona
+P4用コウリュウ	Ｐ４用コウリュウ	Persona
+P4用カグヤ	Ｐ４用カグヤ	Persona
+P4用スラオシャ	Ｐ４用スラオシャ	Persona
+P4用ヨシツネ	Ｐ４用ヨシツネ	Persona
+P4用イザナギノオオカミ	Ｐ４用イザナギノオオカミ	Persona
+RESERVE	ＲＥＳＥＲＶＥ	trait
+Relentless	窮追的本性	trait
+Savior Bloodline	救星的血統	trait
+Grace of Mother	地母神的恩惠	trait
+Relief Bloodline	支援的血統	trait
+Ave Maria	聖母頌	trait
+Foul Stench	沉靜靈氣	trait
+Static Electricity	禍不單行的帶電體質	trait
+Ghost Nest	穢靈的巢穴	trait
+Cold-Blooded	冷血追蹤者	trait
+Allure of Wisdom	智慧的誘惑	trait
+Frenzied Bull	暴怒的公牛	trait
+Intense Focus	個別集中的眼神	trait
+Mighty Gaze	萬夫莫敵的眼神	trait
+Striking Weight	超乎常理的重量	trait
+Undying Fury	究極不滅的怒髮衝冠	trait
+Retaliating Body	報復的身軀	trait
+Inviolable Beauty	不容侵犯的美貌	trait
+Pagan Allure	異常的魅力	trait
+Rare Antibody	卓越的抗體	trait
+Immunity	鐵壁的抗體	trait
+Skillful Combo	連鎖詭計	trait
+Linked Bloodline	相連的血脈	trait
+Foul Odor	傳染性悶臭	trait
+Thermal Conduct	導熱的指尖	trait
+Pinch Anchor	逆轉的王牌	trait
+Vitality of the Tree	松的生命力	trait
+Gloomy Child	壞天氣的寵兒	trait
+Skillful Technique	巧妙詭計	trait
+Universal Law	森羅萬象的真理	trait
+Ailment Hunter	瘟疫之瞳	trait
+Hollow Jester	虛無的小丑	trait
+Deathly Illness	致命絕症	trait
+Omen	斷罪宣告者	trait
+Explosive Scheme	奔騰的運算力	trait
+Infinite Scheme	高深莫測的運算力	trait
+Raging Temper	狂暴天性	trait
+Eccentric Temper	空前絕後的天性	trait
+Proud Presence	清高的風範	trait
+Majestic Presence	威風凜凜的風範	trait
+Mastery of Magic	魔性的精髓	trait
+Pinnacle of Magic	魔性的極致	trait
+Scoundrel Eyes	惡棍的眼力	trait
+Unparalleled Eyes	國士無雙的眼力	trait
+Gaia Pact	萬物的安排	trait
+Gaia Blessing	萬物的恩寵	trait
+Icy Glare	冷酷的本性	trait
+Cool Customer	泰然自若的本性	trait
+Tactical Spirit	軍師的氣魄	trait
+Ingenious Spirit	謀略的氣魄	trait
+Flawless Spirit	足智多謀的氣魄	trait
+Veil of Midnight	深夜的面紗	trait
+Veil of Sunrise	黎明的面紗	trait
+Heated Bloodline	拜火的血統	trait
+Drunken Passion	必至酩酊的熱情	trait
+Frigid Bloodline	冰寒的血統	trait
+Cocytus	悲嘆冥河	trait
+Electric Bloodline	召雷的血統	trait
+Bargain Bolts	狩獵月的預感	trait
+Wind Bloodline	流浪的血統	trait
+Vahana's Wings	神之坐騎的振翅	trait
+Psychic Bloodline	念視的血統	trait
+Chi You's Blessing	兵主神的異能	trait
+Atomic Bloodline	熱病的血統	trait
+Atomic Hellscape	熾熱的修羅道	trait
+Blessed Bloodline	被祝福的血統	trait
+Martyr's Gift	代理人的恩惠	trait
+Cursed Bloodline	被詛咒的血統	trait
+Mother's Lament	豐穰神的冤屈	trait
+Gluttonmouth	貪吃的嘴巴	trait
+Demon's Bite	鬼的一口	trait
+Mouth of Savoring	品嚐的嘴巴	trait
+Naranari	雌雄同體	trait
+Hallowed Spirit	被聖別的靈魂	trait
+Potent Hypnosis	卓越的暗示力	trait
+Wealth of Lotus	蓮華帶來的富貴	trait
+Internal Hypnosis	無與倫比的自我暗示力	trait
+Positive Thoughts	良善思維	trait
+Draining Mouth	汲取殆盡的嘴巴	trait
+Tag Team	最快捷徑的導引	trait
+Iron Heart	鋼鐵之心	trait
+Crisis Control	天性的危機管理	trait
+Bloodstained Eyes	沾滿鮮血的雙瞳	trait
+Will of the Sword	劍神的意念	trait
+Circle of Sadness	悲痛的輪迴	trait
+Bolstering Force	桂的由來	trait
+God Maker	如造神之舉	trait
+Hazy Presence	無形的存在感	trait
+Country Maker	如產國之舉	trait
+Grace of the Olive	橄欖的庇佑	trait
+Just Die	快去死吧	trait
+Blessed Spirit	被聖別的靈魂	trait
+Ultimate Vessel	極致的英才	trait
+Hip Glasses	時尚眼鏡	accessory
+Suspenders	吊帶	accessory
+Fanny Pack	腰包	accessory
+Hairpin	髮夾	accessory
+Silver Key Ring	白銀鑰匙環	accessory
+Black Tights	黑色褲襪	accessory
+Dotted Tights	網點褲襪	accessory
+Headphones	耳機	accessory
+Black Necktie	正裝領帶	accessory
+RESERVE	ＲＥＳＥＲＶＥ	accessory
+Breath Ring	氣息戒指	accessory
+Energy Ring	毅力戒指	accessory
+Ring of Vitality	活力戒指	accessory
+Chakra Choker	脈輪項圈	accessory
+Mind Choker	思維項圈	accessory
+Soul Choker	靈魂項圈	accessory
+Red Band	朱色手鍊	accessory
+Blue Band	蒼色手鍊	accessory
+Green Band	綠色手鍊	accessory
+Yellow Band	黃色手鍊	accessory
+Lantern Necklace	提燈項鍊	accessory
+Star Bracelet	星型手鍊	accessory
+Circular Band	圓形手鍊	accessory
+White Band	純白手鍊	accessory
+Black Band	漆黑手鍊	accessory
+Raging Wristband	怒火腕帶	accessory
+Eccentric Belt	破天荒腰帶	accessory
+Magnetic Necklace	休息磁氣項鍊	accessory
+Pick-Me-Up Tie	不屈不撓領帶	accessory
+Sturdy Suspenders	不動吊帶	accessory
+Strength Belt	頑強腰帶	accessory
+Wood Clappers	拍子木	accessory
+Hot Water Pouch	肩頸熱水袋	accessory
+Rubber Gloves	橡膠手套	accessory
+Shield Goggles	護目鏡	accessory
+Calming Mask	鎮定口罩	accessory
+Wooden Clogs	粗獷的木屐	accessory
+Notebook	備忘錄	accessory
+Well-Fed Cape	飽腹斗篷	accessory
+Sleepless Gem	覺醒紫水晶	accessory
+Calming Cape	息怒斗篷	accessory
+Cape of Hope	希望斗篷	accessory
+Brain Guard	護腦器	accessory
+Burn Charm	避火護身符	accessory
+Freeze Charm	祛寒護身符	accessory
+Grand Slam Charm	強打護身符	accessory
+Shockproof Charm	防麻護身符	accessory
+Fearless Cape	無畏斗篷	accessory
+Despair Charm	希望護身符	accessory
+Revenge Mirror	報復的鏡子	accessory
+Reprisal Mirror	復仇的鏡子	accessory
+Retribution Mirror	天罰的鏡子	accessory
+Caffeine Patch	咖啡因貼片	accessory
+Peaceful Potpourri	薰衣草百花香	accessory
+Positivity Calendar	積極日曆	accessory
+Designer Shades	高級墨鏡	accessory
+Clarity Cape	不亂斗篷	accessory
+Oil Pack	燃燒油包	accessory
+Cooling Pack	保冷袋	accessory
+Portable Battery	電池組	accessory
+Dizzy Mask	眩目面具	accessory
+Mysterious Mask	亂心面具	accessory
+Sinister Mask	驚悚面具	accessory
+Forgetful Mask	遺忘面具	accessory
+Drowsy Mask	催眠面具	accessory
+Clown Mask	小丑面具	accessory
+Corrupting Mask	世紀末面具	accessory
+Occult Mask	教祖面具	accessory
+Ring of Lust	色慾的戒指	accessory
+Ring of Vanity	虛榮的戒指	accessory
+Ring of Gluttony	暴食的戒指	accessory
+Ring of Wrath	憤怒的戒指	accessory
+Ring of Greed	貪婪的戒指	accessory
+Ring of Envy	嫉妒的戒指	accessory
+Ring of Pride	傲慢的戒指	accessory
+Ring of Sorrow	悲嘆的戒指	accessory
+Crystal of Lust	色慾的結晶	accessory
+Crystal of Vanity	虛榮的結晶	accessory
+Crystal of Gluttony	暴食的結晶	accessory
+Crystal of Wrath	憤怒的結晶	accessory
+Crystal of Greed	貪婪的結晶	accessory
+Crystal of Envy	嫉妒的結晶	accessory
+Crystal of Pride	傲慢的結晶	accessory
+Crystal of Sorrow	悲嘆的結晶	accessory
+Rakshasa Belt	羅剎衣帶	accessory
+Vajra Belt	金剛衣帶	accessory
+Skanda Belt	韋馱天衣帶	accessory
+Ace Cap	王牌棒球帽	accessory
+Willful Belt	頑強的纏腰	accessory
+Lure Keychain	魚餌鑰匙圈	accessory
+Bravery Sash	英勇背帶	accessory
+Magic Misanga	魔導幸運手環	accessory
+Hades Harp	冥府的豎琴	accessory
+Hades Harp R	冥府的豎琴Ｒ	accessory
+Darkness Ring	黑闇之輪	accessory
+Darkness Ring R	黑闇之輪Ｒ	accessory
+White Headband	純白的頭帶	accessory
+White Headband R	純白的頭帶Ｒ	accessory
+Black Headband	漆黑的頭帶	accessory
+Black Headband R	漆黑的頭帶Ｒ	accessory
+Red String	紅絲線球	accessory
+Red String R	紅絲線球Ｒ	accessory
+Blazing Horns	雷光角	accessory
+Inferno Horns	雷光角Ｒ	accessory
+Black Moon	黑月	accessory
+Black Moon R	黑月Ｒ	accessory
+Graceful Harp	優美的豎琴	accessory
+Graceful Harp R	優美的豎琴Ｒ	accessory
+Kugelbein	子彈鞋	accessory
+Kugelbein R	子彈鞋Ｒ	accessory
+Shiny Belt	光明的頭帶	accessory
+Shiny Belt R	光明的頭帶Ｒ	accessory
+Picaresque Hat	怪盜紳士禮帽	accessory
+Picaresque Crown	大怪盜禮帽	accessory
+Bold Eyepatch	武士眼罩	accessory
+Compression Socks	高級.壓力襪	accessory
+Fireproof Choker	防火項圈	accessory
+Fireproof Bracelet	防焰手鐲	accessory
+Iceproof Choker	防冰項圈	accessory
+Iceproof Bracelet	防冰雪手鐲	accessory
+Elecproof Choker	雷神護符	accessory
+Elecproof Bracelet	防紫電手鐲	accessory
+Windproof Choker	風神護符	accessory
+Windproof Bracelet	防強風手鐲	accessory
+Nukeproof Choker	防熱項圈	accessory
+Nukeproof Bracelet	防熱浪手鐲	accessory
+Psyproof Choker	防精神力項圈	accessory
+Psyproof Bracelet	防念力手鐲	accessory
+Blessproof Choker	防光項圈	accessory
+Blessproof Bracelet	防威嚴手鐲	accessory
+Curseproof Choker	防詛咒項圈	accessory
+Apotropaic Hairpin	消災髮簪	accessory
+Angel Badge	大天使紋章	accessory
+Expedite Ring	縮時戒指	accessory
+Regent	攝政王	accessory
+Queen's Necklace	王后的項鍊	accessory
+Stone of Scone	命運之石	accessory
+Koh-i-Noor	光之山	accessory
+Orlov	奧爾洛夫	accessory
+Emperor's Charm	大帝的護符	accessory
+Hope Diamond	希望鑽石	accessory
+Crystal Skull	水晶骷髏	accessory
+Cross-Shaped Charm	十字架吊飾	accessory
+Umi Sachihiko's Belt	海幸彥腰帶	accessory
+Idaten's Belt	韋馱天腰帶	accessory
+Hall of Fame Belt	殿堂腰帶	accessory
+Thief Mask	怪盜面具	accessory
+Black Rock	黑之石	accessory
+Skull Charm	骷髏吊飾	accessory
+Crimson Necklace	紅蓮項鍊	accessory
+Silver Ice Necklace	銀冰項鍊	accessory
+Jade Wind Necklace	綠風項鍊	accessory
+Purple Bolt Necklace	紫電項鍊	accessory
+Atom Necklace	原子項鍊	accessory
+Psy Necklace	念波項鍊	accessory
+Heavenly Necklace	聖天項鍊	accessory
+Night Necklace	闇夜項鍊	accessory
+Menehune Dolls	梅內胡內鏈子	accessory
+Hawaiian Ring	夏威夷鮮花戒指	accessory
+Forneus Badge	佛鈕司徽章	accessory
+Train Badge	垢鐵徽章	accessory
+PI Badge	豪血寺徽章	accessory
+Punch Badge	神拳ｄｅ徽章	accessory
+Gambla Badge	招搖撞騙徽章	accessory
+Golfer Badge	高爾夫徽章	accessory
+Tough Belt	鐵人腰帶	accessory
+Dandy Mirror	帥哥手鏡	accessory
+Leblanc Charm	盧布朗的護身符	accessory
+Boss Undies	老闆嚴選內褲	accessory
+2nd Mate Badge	二等領航員徽章	accessory
+1st Mate Badge	一等領航員徽章	accessory
+Captain Badge	艦長徽章	accessory
+Regen Patch 1	小治癒促進貼片	accessory
+Regen Patch 2	中治癒促進貼片	accessory
+Regen Patch 3	大治癒促進貼片	accessory
+SP Adhesive 1	貼貼小氣功	accessory
+SP Adhesive 2	貼貼中氣功	accessory
+SP Adhesive 3	貼貼大氣功	accessory
+The Victory Cup	勝利的祝酒杯	accessory
+Fish God's Badge	魚神徽章	accessory
+Omnipotent Orb	全能真球	accessory
+Divine Pillar	完全神柱	accessory
+Invisible Veil	看不見的面紗	accessory
+Attachment Pearl	執著珍珠	accessory
+Nuisance Belt	擴災束腰	accessory
+Holy Stone	神聖之石	accessory
+Team Glasses	自稱特別搜查隊眼鏡	accessory
+S.E.E.S. Armband	特別課外活動部臂章	accessory
+Sevens Emblem	七姐妹紋章	accessory
+St. Hermelin Badge	聖艾露敏學園校徽	accessory
+ARM PC	攜帶型電腦	accessory
+Midnight Bandana	深夜頭巾	accessory
+Evoker	攜帶用.召喚槍	accessory
+Honu Charm	海龜吊飾	accessory
+Tiki Keychain	堤基鑰匙圈	accessory
+Beast Headphones	ｂｅａｓｔ耳機	accessory
+Babel Headphones	巴貝耳機	accessory
+Lambs' Pillow	小羊枕頭	accessory
+Gauntlet	儀式護手	accessory
+Kuzunoha Tubes	葛葉的封魔管	accessory
+Featherman Badge	翔羽俠徽章	accessory
+Fire Augite	火紋輝石	accessory
+Ice Augite	冰紋輝石	accessory
+Lightning Augite	雷紋輝石	accessory
+Wind Augite	風紋輝石	accessory
+Psy Augite	念紋輝石	accessory
+Nuclear Augite	核紋輝石	accessory
+Cross Augite	聖十字輝石	accessory
+Skeleton Augite	骸骨紋輝石	accessory
+Healing Augite	療癒輝石	accessory
+Ultimate Augite	究極輝石	accessory
+Wing Ring	羽翼戒指	accessory
+Engraved Dog Tag	高手的兵籍牌	accessory
+Red Ribbon	紅色緞帶	accessory
+Ember Ring	星火戒指	accessory
+Flame Ring	紅蓮戒指	accessory
+Inferno Ring	大紅蓮戒指	accessory
+Spiral Ember Ring	星火螺旋戒指	accessory
+Spiral Flame Ring	紅蓮螺旋戒指	accessory
+Spiral Inferno Ring	大紅蓮螺旋戒指	accessory
+Frost Ring	細雪戒指	accessory
+Snow Ring	零度戒指	accessory
+Blizzard Ring	絕對零度戒指	accessory
+Spiral Frost Ring	細雪螺旋戒指	accessory
+Spiral Snow Ring	零度螺旋戒指	accessory
+Spiral Blizzard Ring	絕對零度螺旋戒指	accessory
+Breeze Ring	微風戒指	accessory
+Wind Ring	暴風戒指	accessory
+Gale Ring	大暴風戒指	accessory
+Spiral Breeze Ring	微風螺旋戒指	accessory
+Spiral Wind Ring	暴風螺旋戒指	accessory
+Spiral Gale Ring	大暴風螺旋戒指	accessory
+Static Ring	帶電戒指	accessory
+Spark Ring	雷電戒指	accessory
+Thunder Ring	大雷電戒指	accessory
+Spiral Static Ring	帶電螺旋戒指	accessory
+Spiral Spark Ring	雷電螺旋戒指	accessory
+Spiral Thunder Ring	大雷電螺旋戒指	accessory
+Holy Ring	昇天戒指	accessory
+Hallowed Ring	超昇天戒指	accessory
+Spiral Holy Ring	昇天螺旋戒指	accessory
+Spiral Hallowed Ring	超昇天螺旋戒指	accessory
+Prayer Ring	祝福戒指	accessory
+Blessing Ring	祝賀戒指	accessory
+Divine Ring	大祝賀戒指	accessory
+Spiral Prayer Ring	祝福螺旋戒指	accessory
+Spiral Blessing Ring	祝賀螺旋戒指	accessory
+Spiral Divine Ring	大祝賀螺旋戒指	accessory
+Death Ring	咒殺戒指	accessory
+Hell Ring	大咒殺戒指	accessory
+Spiral Death Ring	咒殺螺旋戒指	accessory
+Spiral Hell Ring	大咒殺螺旋戒指	accessory
+Grudge Ring	詛咒戒指	accessory
+Curse Ring	咒縛戒指	accessory
+Hex Ring	大咒縛戒指	accessory
+Spiral Grudge Ring	詛咒螺旋戒指	accessory
+Spiral Curse Ring	咒縛螺旋戒指	accessory
+Spiral Hex Ring	大咒縛螺旋戒指	accessory
+Mighty Ring	萬能戒指	accessory
+Almighty Ring	大萬能戒指	accessory
+Supreme Ring	極大萬能戒指	accessory
+Atom Ring	核熱戒指	accessory
+Nuclear Ring	極熱戒指	accessory
+Reactor Ring	大極熱戒指	accessory
+Spiral Atom Ring	核熱螺旋戒指	accessory
+Spiral Nuclear Ring	極熱螺旋戒指	accessory
+Spiral Reactor Ring	大極熱螺旋戒指	accessory
+Dizzy Bangle	眩暈手環	accessory
+Spiral Dizzy Bangle	眩暈螺旋手環	accessory
+Addle Bangle	混亂手環	accessory
+Spiral Addle Bangle	混亂螺旋手環	accessory
+Fear Bangle	恐懼手環	accessory
+Retail Smile Mask	陪笑面具	accessory
+Forget Bangle	遺忘手環	accessory
+Spiral Forget Bangle	遺忘螺旋手環	accessory
+Sleep Bangle	睡眠手環	accessory
+Spiral Sleep Bangle	睡眠螺旋手環	accessory
+Rage Bangle	狂怒手環	accessory
+Spiral Rage Bangle	狂怒螺旋手環	accessory
+Gloom Bangle	絕望手環	accessory
+Spiral Gloom Bangle	絕望螺旋手環	accessory
+Brainwash Bangle	洗腦手環	accessory
+Agitation Crown	煽動之冠	accessory
+Life Sapping Mask	吸血面具	accessory
+Spirit Sapping Mask	吸魔面具	accessory
+Spirit Sense Mirror	靈異手鏡	accessory
+Dark Spirit Mirror	邪靈手鏡	accessory
+Spirit Camera	靈異相機	accessory
+Dark Flame Band	大邪炎項圈	accessory
+Ardhanari Band	阿爾達手鐲	accessory
+Diamond Dust Lily	碎冰百合	accessory
+Frozen Crown	冰河之冠	accessory
+Storm Sculpture	暴風邪神像	accessory
+Vacuum Crown	真空波之冠	accessory
+Goddess Horn	女神的大雷角	accessory
+Thunder Charm	雷神的誓願	accessory
+Judgment Cross	審判十字架	accessory
+Spinning Crown	迴轉講道之冠	accessory
+Cursed Ribbon	被詛咒的白緞帶	accessory
+Crown of Death	可以為我而死嗎？之冠	accessory
+Fire Dragon Horn	灼熱龍角	accessory
+Atomic Crown	宇宙火焰之冠	accessory
+Black Viper Crown	漆黑之蛇冠	accessory
+Astral Crown	拂曉明星之冠	accessory
+Psy Ring	念力戒指	accessory
+Karma Ring	業念戒指	accessory
+Mystic Ring	大業念戒指	accessory
+Spiral Psy Ring	念力螺旋戒指	accessory
+Spiral Karma Ring	業念螺旋戒指	accessory
+Spiral Mystic Ring	大業念螺旋戒指	accessory
+Dragon's Heart	龍神的念動石	accessory
+Psycho Blast Crown	念動力之冠	accessory
+Lunge Belt	突擊腰帶	accessory
+Assault Belt	衝鋒腰帶	accessory
+Megaton Belt	百萬噸腰帶	accessory
+God's Hand Belt	神手腰帶	accessory
+Lucky Belt	幸運腰帶	accessory
+Miracle Belt	奇蹟腰帶	accessory
+Rush Belt	突襲腰帶	accessory
+Gatling Belt	加特林腰帶	accessory
+Cleave Belt	斬擊腰帶	accessory
+Giant Slice Belt	大斬斷腰帶	accessory
+Brave Belt	勇氣腰帶	accessory
+Sword Dance Belt	劍舞腰帶	accessory
+Hassou Tobi Belt	八艘跳躍腰帶	accessory
+Ayamur Belt	巴力神矛腰帶	accessory
+Cornered Belt	窮鼠腰帶	accessory
+Rising Slash Belt	加倍腰帶	accessory
+Deadly Fury Belt	死亡遊戲腰帶	accessory
+Snap Belt	指彈腰帶	accessory
+Triple Shot Belt	三連彈腰帶	accessory
+Special Shot Belt	必殺彈腰帶	accessory
+Magic Bullet Belt	魔彈腰帶	accessory
+Double Shot Belt	二連彈腰帶	accessory
+Vajra Blast Belt	金剛發破腰帶	accessory
+Vorpal Blade Belt	空間殺法腰帶	accessory
+Vicious Strike Belt	烈風腰帶	accessory
+Heat Wave Belt	灼熱腰帶	accessory
+Gigantomachia Belt	巨人腰帶	accessory
+Brawler Belt	狂暴腰帶	accessory
+Swift Strike Belt	電光石火腰帶	accessory
+Deathbound Belt	界限腰帶	accessory
+Agneyastra Belt	火神腰帶	accessory
+Double Fangs Belt	二連牙腰帶	accessory
+Power Slash Belt	力量腰帶	accessory
+Tempest Slash Belt	五月雨腰帶	accessory
+Myriad Slash Belt	剎那五月雨腰帶	accessory
+Sledgehammer Belt	戰鎚腰帶	accessory
+Skull Cracker Belt	倒栽腰帶	accessory
+Terror Claw Belt	恐懼腰帶	accessory
+Headbutt Belt	失憶腰帶	accessory
+Dream Needle Belt	織夢腰帶	accessory
+Hysterical Slap Belt	歇斯底里腰帶	accessory
+Negative Pile Belt	消極腰帶	accessory
+Brain Shaker Belt	腦髓腰帶	accessory
+Flash Bomb Belt	閃光腰帶	accessory
+Mind Slice Belt	亂心腰帶	accessory
+Bloodbath Belt	血祭腰帶	accessory
+Memory Blow Belt	忘殺腰帶	accessory
+Dormin Rush Belt	昏睡腰帶	accessory
+Oni-Kagura Belt	神樂腰帶	accessory
+Bad Beat Belt	絕望敲打腰帶	accessory
+Brain Buster Belt	大腦髓腰帶	accessory
+Aid Charm	療癒吊飾	accessory
+Cure Charm	治癒吊飾	accessory
+Heal Charm	痊癒吊飾	accessory
+Spiral Aid Charm	療癒螺旋吊飾	accessory
+Spiral Cure Charm	治癒螺旋吊飾	accessory
+Spiral Heal Charm	痊癒螺旋吊飾	accessory
+Revival Charm	復甦吊飾	accessory
+Rejuvenate Charm	大復甦吊飾	accessory
+Rosary of Purity	純潔的玫瑰念珠	accessory
+Amrita Charm	甘露吊飾	accessory
+Spiral Amrita Charm	甘露螺旋吊飾	accessory
+Salvation Crown	救世之冠	accessory
+Alluring Belt	注目戒指	accessory
+Hidden Ring	潛伏戒指	accessory
+Alarm Charm	覺醒吊飾	accessory
+Spiral Energy Charm	能量螺旋吊飾	accessory
+Energy Charm	能量吊飾	accessory
+Baisudi Charm	寧息吊飾	accessory
+Spiral Alarm Charm	覺醒螺旋吊飾	accessory
+Spiral Baisudi Charm	寧息螺旋吊飾	accessory
+Rasetsu Anklet	羅剎腳環	accessory
+Vajra Anklet	金剛腳環	accessory
+Cat Brooch	貓胸針	accessory
+Heat Riser Anklet	激昂腳環	accessory
+Spiral Rasetsu Anklet	羅剎螺旋腳環	accessory
+Spiral Vajra Anklet	金剛螺旋腳環	accessory
+Spiral Idaten Anklet	韋馱天螺旋腳環	accessory
+Savior Brooch	絕路胸針	accessory
+Weak Anklet	乏力腳環	accessory
+Feeble Anklet	防弱腳環	accessory
+Stalling Anklet	失速腳環	accessory
+Debilitate Anklet	隨機腳環	accessory
+Spiral Weak Anklet	乏力螺旋腳環	accessory
+Spiral Feeble Anklet	防弱螺旋腳環	accessory
+Spiral Stalling Anklet	失速螺旋腳環	accessory
+Dekunda Anklet	除靈腳環	accessory
+Calming Anklet	洗禮腳環	accessory
+Empowering Anklet	瞬間強化腳環	accessory
+Concentration Anklet	聚精會神腳環	accessory
+Rebellion Anklet	反叛腳環	accessory
+Revolution Anklet	大革命腳環	accessory
+Magic Mirror Charm	魔反鏡護符	accessory
+Phys Mirror Charm	物反鏡護符	accessory
+Immortal Charm	不滅護符	accessory
+Wall Break Charm	破鐵壁護符	accessory
+Barrier Break Charm	破魔鏡護符	accessory
+Anti-Fire Choker	抗火盾飾	accessory
+Anti-Ice Choker	抗冰盾飾	accessory
+Anti-Elec Choker	抗雷盾飾	accessory
+Anti-Wind Choker	抗風盾飾	accessory
+Fire Breaker Bell	召火鈴	accessory
+Ice Breaker Bell	召冰鈴	accessory
+Wind Breaker Bell	召風鈴	accessory
+Elec Breaker Bell	召雷鈴	accessory
+Anti-Nuke Choker	抗熱盾飾	accessory
+Anti-Psy Choker	抗念力盾飾	accessory
+Nuke Breaker Bell	召核熱鈴	accessory
+Psy Breaker Bell	召念力鈴	accessory
+0x1E2	0x1E2	accessory
+Regent R	攝政王Ｒ	accessory
+Queen's Necklace R	王后的項鍊Ｒ	accessory
+Stone of Scone R	命運之石Ｒ	accessory
+Koh-i-Noor R	光之山Ｒ	accessory
+Orlov R	奧爾洛夫Ｒ	accessory
+Emperor's Charm R	大帝的護符Ｒ	accessory
+Hope Diamond R	希望鑽石Ｒ	accessory
+Crystal Skull R	水晶骷髏Ｒ	accessory
+Orichalcum	王者金屬	accessory
+Orichalcum R	王者金屬Ｒ	accessory
+Gambler's Ring	決勝戒指	accessory
+Dazzling Netsuke	幻視根付	accessory
+Nuke Brooch	核子胸針	accessory
+Starlight Glove	星夜手套	accessory
+Moonlight Phones	月夜耳機	accessory
+Warden's Baton	看守的警棍	accessory
+Feather Cape	翔羽俠披風	accessory
+Demonica Device	惡魔裝置	accessory
+Camera Strap	電影掛繩	accessory
+Unused Item	繼承技能飾品	accessory
+0x1F7	0x1F7	accessory
+0x1F8	0x1F8	accessory
+0x1F9	0x1F9	accessory
+0x1FA	0x1FA	accessory
+0x1FB	0x1FB	accessory
+0x1FC	0x1FC	accessory
+0x1FD	0x1FD	accessory
+0x1FE	0x1FE	accessory
+0x1FF	0x1FF	accessory
+BLANK (Unusable)	空欄（禁止使用）	armor
+RESERVE	ＲＥＳＥＲＶＥ	armor
+Dark Undershirt	闇黑內搭衣	armor
+Print T-Shirt	印刷Ｔ恤	armor
+Neckerchief	領巾	armor
+Baseball Jacket	運動外套	armor
+Dress Shirt	禮服襯衫	armor
+Turtleneck	修身高領衫	armor
+Pink Top	粉色上衣	armor
+Loose Cutsew	寬鬆針織衫	armor
+Formal Shirt	正裝襯衫	armor
+Light Undershirt	輕薄內搭衣	armor
+Chaos Undershirt	混沌內搭衣	armor
+Sooty Ghastly Gear	精鬼的老舊防具	armor
+Shoulder Pads	肩墊	armor
+Confident Camisole	背誦的小背心	armor
+Lynx Camo Vest	山貓迷彩背心	armor
+Memorial Collar	回憶圍領	armor
+Old Cat Collar	老舊的貓騎士項圈	armor
+Cat Knight's Collar	貓騎士項圈	armor
+Old Duke's Coat	老舊的公爵大衣	armor
+Duke's Coat	公爵大衣	armor
+Cat Sweater	貓用針織外套	armor
+Old Angels' Cape	老舊的天使披肩	armor
+Angel's Cape	天使披肩	armor
+Old Pajamas	老舊的夢魔睡衣	armor
+Succubus Pajamas	夢魔睡衣	armor
+Saint's Tunic	聖人的羅馬袍	armor
+Robust Apron	多功能圍裙	armor
+Amulet Shirt	護符襯衫	armor
+Breeze Scarf	微風領巾	armor
+Silk Dress	絲綢禮服	armor
+Fine Silk Dress	頂級絲綢禮服	armor
+Frost Hood	霜精頭巾	armor
+Frost Ace Hood	王牌霜精頭巾	armor
+Survival Vest	生存背心	armor
+Lady's Dress	淑女禮服	armor
+Zen Outfit	無心作務衣	armor
+Cone Collar	伊麗莎白圍領	armor
+Old Ghastly Dress	老舊的式神服	armor
+Shikigami Dress	式神服	armor
+Old Cheongsam	老舊的妖精旗袍	armor
+Fairy Cheongsam	妖精旗袍	armor
+Old Mythical Scarf	老舊的神威領巾	armor
+Mythical Scarf	神威領巾	armor
+Cosmic Undies	宇宙內搭衣	armor
+Lightning Blouse	雷霆罩衫	armor
+Night Shift Haori	熬夜羽織	armor
+Rubber Scarf	橡膠圍巾	armor
+Heavensent Dress	顯靈禮服	armor
+Godsent Dress	尊貴不凡的顯靈禮服	armor
+Athletic Shirt	運動服	armor
+Power Camisole	強化小背心	armor
+Hard Scarf	硬質領巾	armor
+Old Haori	老舊的不義羽織	armor
+Dishonored Haori	不義羽織	armor
+Old Coat	老舊的貓妖盔甲	armor
+Nekomata Coat	貓妖盔甲	armor
+Old Fiery Apron	老舊的野蠻老婆圍裙	armor
+Fiery Apron	野蠻老婆圍裙	armor
+Blood Red Capote	血紅鬥牛士披肩	armor
+Bloodied Capote	鮮血鬥牛士披肩	armor
+Mandala Vest	曼荼羅背心	armor
+Elysian Robe	極樂淨土袍	armor
+Papal Robes	教皇的內搭衣	armor
+Id Collar	本我的項圈	armor
+Army Vest	軍隊背心	armor
+Hard Corset	硬質束腹馬甲	armor
+Sparkly Collar	閃亮圍領	armor
+Old Shroud	老舊的皇家聖衣	armor
+Royal Holy Shroud	皇家聖衣	armor
+Old Robe	老舊的祕密儀式袍	armor
+Arcane Robe	祕密儀式袍	armor
+Old Snakeskin Scarf	老舊的蛇皮領巾	armor
+Snakeskin Scarf	蛇皮領巾	armor
+Fairy Knight Armor	妖精騎士的護胸	armor
+Fairy Hero Armor	幻魔的護胸	armor
+Cool Vest	涼爽背心	armor
+Titanium Corset	鈦金束腹馬甲	armor
+Hope Shirt	希望襯衫	armor
+Morose Collar	沉靜項圈	armor
+Tapsuan	荒霸吐項鍊	armor
+Fine Tapsuan	頂級荒霸吐項鍊	armor
+Gigas Vest	巨人背心	armor
+Maillot	高叉內搭衣	armor
+Armada Collar	無敵圍領	armor
+Old Undershirt	老舊的小惡魔內搭衣	armor
+Lil Devil Undershirt	小惡魔內搭衣	armor
+Old Shocking Scarf	老舊的帶電領巾	armor
+Shocking Scarf	帶電領巾	armor
+Old Ghillie Vest	老舊的吉利迷彩背心	armor
+Ghillie Vest	吉利迷彩背心	armor
+Austere Haori	刻露羽織	armor
+Yama Dress	邪馬禮服	armor
+Rune Vest	盧恩符文背心	armor
+Brave Scarf	勇氣領巾	armor
+Lucky Robe	幸運長袍	armor
+Super Lucky Robe	超幸運長袍	armor
+Fluted Guard	輕鋼板護具	armor
+Panzer Dress	裝甲禮服	armor
+Measure Collar	魯班尺項圈	armor
+Old Vest	老舊的豹紋背心	armor
+Leopard Print Vest	豹紋背心	armor
+Old Pure Collar	老舊的純潔項圈	armor
+Pure Collar	純潔項圈	armor
+Old Tights	老舊的地母神黑褲襪	armor
+Divine Black Tights	地母神黑褲襪	armor
+Fireman Happi	消防員的號衣	armor
+Glaring Cape	銳光披肩	armor
+Egoist Shirt	自我主義內搭衣	armor
+Water Crown	清水皇冠	armor
+King Frost Cape	霜精之王斗篷	armor
+King Frost Cape EX	超級霜精之王斗篷	armor
+Kaiser Vest	凱薩背心	armor
+Tomoe's Doumaru	巴御前的甲冑	armor
+Kampff Collar	戰鬥圍領	armor
+Old Wild Lion Scarf	老舊的舞獅領巾	armor
+Wild Lion Scarf	舞獅領巾	armor
+Old Khamrai Tao	老舊的迦梨腳環	armor
+Khamrai Tao	迦梨腳環	armor
+Old Primate Vest	老舊的靈長背心	armor
+Primate Vest	靈長背心	armor
+Demon's Jacket	惡魔夾克	armor
+Cozy Dress	燃火禮服	armor
+Akashic Shirt	阿卡西襯衫	armor
+Lyrical Scarf	熱情領巾	armor
+Karna's Robe	迦爾納的黃金甲	armor
+Haten Robe	破天薄衣	armor
+Sublime Collar	輝煌圍領	armor
+Old Sinful Bikini	老舊的陷罪比基尼	armor
+Sinful Bikini	陷罪比基尼	armor
+Old Underwear	老舊的破壞神決勝內褲	armor
+Lucky Underwear	破壞神決勝內褲	armor
+Old Infinity Scarf	老舊的無底洞領巾	armor
+Bottomless Scarf	無底洞領巾	armor
+Scarf of Mercy	慈悲領巾	armor
+Immortal Vest	永生背心	armor
+Old Black Tights	老舊的黑死褲襪	armor
+Death's Black Tights	黑死褲襪	armor
+Old Witch's Robe	老舊的美魔女黑衣	armor
+Lovely Witch's Robe	美魔女黑衣	armor
+Old Scale Scarf	老舊的龍皮領巾	armor
+Dragon Scale Scarf	龍皮領巾	armor
+Tantric Oath	弘誓之鎧	armor
+Black Jacket	黑夾克	armor
+Official's Robe	國造之衣	armor
+Tantric Oath R	弘誓之鎧Ｒ	armor
+Archangel Bra	大天使胸罩	armor
+High Archangel Bra	超天使胸罩	armor
+Black Wing Robe	黑羽之衣	armor
+Black Wing Robe R	黑羽之衣Ｒ	armor
+Dark Jacket	闇黑夾克	armor
+Official's Robe R	國造之衣Ｒ	armor
+Black Robe	黑布	armor
+Moonlight Robe R	月光之衣Ｒ	armor
+Weird Wrap	笨拙的纏胸布	armor
+Moonlight Robe	月光之衣	armor
+Sirius Armor	明星之鎧	armor
+Sirius Armor EX	極.明星之鎧	armor
+Sooty Ladies' Armor	神使的老舊防具	armor
+Sooty Boots	靴子貓的老舊防具	armor
+Sooty Heavy Armor	重騎士的老舊防具	armor
+Sooty Yorishiro	依附體的老舊防具	armor
+Sooty Elder's Armor	長老的老舊防具	armor
+Sooty Cheongsam	花少女的老舊防具	armor
+Sooty Man's Armor	落敗者的老舊防具	armor
+Sooty Cat's Armor	老貓的老舊防具	armor
+Sooty Ogress' Gear	女鬼的老舊防具	armor
+Sooty Wolf's Coat	狼人的老舊防具	armor
+Sooty Divine Armor	女神的老舊防具	armor
+Sooty Snakeskin	蛇男的老舊防具	armor
+Sooty Astro Armor	惡女的老舊防具	armor
+Sooty Feather Coat	雷鳥的老舊防具	armor
+Sooty Black Armor	黑象的老舊防具	armor
+Sooty Spotted Fur	雄豹的老舊防具	armor
+Sooty Horn	獨角獸的老舊防具	armor
+Sooty Grifter's Garb	影女的老舊防具	armor
+Sooty Lion's Mane	獅子的老舊防具	armor
+Sooty Monkey Fur	猴王的老舊防具	armor
+Sooty Regalia	黑女王的老舊防具	armor
+Sooty Rogue's Garb	大淫婦的老舊防具	armor
+Sooty Bolt Armor	雷帝的老舊防具	armor
+Sooty Gilded Collar	貪婪之王的老舊防具	armor
+Sooty Dancer's Garb	舞者的老舊防具	armor
+Sooty Dark Armor	咒術師的老舊防具	armor
+Sooty Scale Armor	邪龍的老舊防具	armor
+Shining Vest	光輝背心	armor
+Tao Robe	道教長袍	armor
+Philosophical Scarf	理想領巾	armor
+Bodhi Haori	菩提羽織	armor
+Divine Guard	神聖護具	armor
+Unio Dress	纖合禮服	armor
+Pleroma Collar	完滿圍領	armor
+Gambler's Shirt	賭徒的素色襯衫	armor
+Immovable Shirt	堅定襯衫	armor
+Vest of Life	生命背心	armor
+Nightwatch Armor	夜哨的護胸	armor
+Golden Vest	金色防彈背心	armor
+Robe of Hatred	怨念長袍	armor
+Space Suit	太空防護衣	armor
+Golden Dress	黃衣禮服	armor
+Starry Wisdom Vest	星之智慧背心	armor
+0x120	0x120	armor
+0x121	0x121	armor
+0x122	0x122	armor
+0x123	0x123	armor
+0x124	0x124	armor
+0x125	0x125	armor
+0x126	0x126	armor
+0x127	0x127	armor
+0x128	0x128	armor
+0x129	0x129	armor
+0x12A	0x12A	armor
+0x12B	0x12B	armor
+0x12C	0x12C	armor
+Devil Fruit	惡魔果實	item
+Recov-R: 50 mg	傷復錠５０ｍｇ	item
+Recov-R: 100 mg	傷復錠１００ｍｇ	item
+Takemedic	武見特療藥	item
+Life Stone	魔石	item
+Bead	寶玉	item
+Takemedic-All	武見全療藥	item
+Takemedic-All V	武見全療藥Ｖ	item
+Takemedic-All Z	武見全療藥Ｚ	item
+Bead Chain	寶玉環	item
+Soul Drop	靈魂糖果	item
+Snuff Soul	靈魂鼻煙壺	item
+Chewing Soul	靈魂口香糖	item
+Soul Food	靈魂食品	item
+Revival Bead	返地玉	item
+Balm of Life	返魂香	item
+RESERVE	ＲＥＳＥＲＶＥ	item
+Nohar-M	寧息軟膏	item
+Relax Gel	舒心凝膠	item
+Alert Capsule	定神膠囊	item
+Vanish Ball	遁逃彈	item
+Soma	蘇摩	item
+Amrita Soda	甘露汽水	item
+Hiranya	六芒星	item
+Muscle Drink	肌肉飲料	item
+Odd Morsel	神秘食品	item
+Rancid Gravy	香氣滷汁	item
+Magic Ointment	魔法軟膏	item
+Physical Ointment	物理軟膏	item
+Rasetsu Ofuda	羅剎符咒	item
+Idaten Ofuda	韋馱天符咒	item
+Kongou Ofuda	金剛符咒	item
+Kajaclear-R	卡加消除液	item
+Kundaclear-R	坤達消除液	item
+Molotov Cocktail	汽油彈	item
+Blowtorch	火焰噴槍	item
+Freeze Spray	凍結噴霧	item
+Dry Ice	乾冰	item
+Air Cannon	空氣炮	item
+Vacuum Cutter	真空刀	item
+Stun Gun	電擊棒	item
+Magneto Coil	發電線圈	item
+Megido Bomb	米吉多炸彈	item
+Sacramental Bread	聖體麵包	item
+Straw Doll	芻靈	item
+Hell Magatama	業火勾玉	item
+Cyclone Magatama	狂風勾玉	item
+Frost Magatama	烈寒勾玉	item
+Arc Magatama	紫電勾玉	item
+Psycho Bomb	精神炸彈	item
+Psy-Wheel	念力轉輪	item
+Atom Match	原子火柴	item
+Nuke Cracker	核熱鞭炮	item
+Happy Bomb	紅色炸彈	item
+Segaki Rice	施餓鬼米	item
+Curse Bomb	詛咒炸彈	item
+Five-inch Nail	五寸釘	item
+Revivadrin	藥賦活	item
+Medicine	傷藥	item
+Life Ointment	回魂軟膏	item
+Homunculus	人造人	item
+Reviv-All	武見全甦藥	item
+Renew-All	武見強效全甦藥	item
+Recover Oil	限定修護精油	item
+DVD Player	ＤＶＤ播放機	item
+Garden Energy	花園能量	item
+Bio Nutrients	植物營養劑	item
+Mega Fertilizer	天然植物營養劑	item
+Godly Magatama	神通勾玉	item
+Blast Magatama	爆熱勾玉	item
+Holy Magatama	聖天勾玉	item
+Grudge Magatama	怨念勾玉	item
+PC Tool Set	電腦專用工具組	item
+Glass Vase	玻璃花瓶	item
+Star Mirror	星型手鏡	item
+Snack Pack	妙味棒超值包	item
+Musty Pages	逛逛古書店	item
+Homemaker Hero	家電.秘傳購物術	item
+Heart Ring	心型戒指	item
+Heart Necklace	心型項鍊	item
+Designer Perfume	名牌香水	item
+Luxury Aroma Set	高級精油組合	item
+Mini Cactus	桌上型迷你仙人掌	item
+Flower Basket	花籃	item
+Bath of Roses	玫瑰浴禮盒	item
+Black Mug	黑漆馬克杯	item
+Sakura Fan	櫻花扇	item
+Fountain Pen	復刻版鋼筆	item
+Robot Vacuum	最新型掃地機器人	item
+Motorbike Figure	機車模型	item
+Local Mascot Set	當地吉祥物周邊	item
+Spotlight	聚光燈	item
+Goho-M	回家軌道	item
+Smokescreen	煙幕	item
+Hypno Mist	催眠迷霧	item
+Calming Aroma	鎮定精油	item
+Covertizer	存在消除劑	item
+Silk Yarn	生絲捆	item
+Thick Parchment	厚羊皮紙	item
+Tin Clasp	馬口鐵的金屬扣	item
+Plant Balm	植物香油	item
+Cork Bark	軟木橡樹皮	item
+Iron Sand	鐵礦砂	item
+Condenser Lens	聚光透鏡	item
+Aluminum Sheet	鋁板	item
+Tanned Leather	加工皮革	item
+Red Phosphorus	紅磷粉	item
+Liquid Mercury	水銀	item
+Wise Men's Words	極譯.賢人們的名言	item
+Ghost Encounters	傳說中的靈異體驗	item
+Tidying the Heart	身心舒暢收納法	item
+Buchiko's Story	忠犬斑公	item
+Punch Ouch	神拳ｄｅ痛擊	item
+Starvicks	極小咖啡	item
+Udagawa Water	宇多川名水	item
+CRT Television	映像管電視	item
+Master Swordsman	劍豪武勇談	item
+Flowerpedia	花卉知識大全	item
+Heroic Revelations	偉人異聞錄	item
+Call Me Chief	叫我首領	item
+The Art of Automata	機關解析新書	item
+Reckless Casanova	美男蠻勇錄	item
+Rubbish	廢物垃圾	item
+Money Distributor	撒錢	item
+Item Distributor	撒道具	item
+Jagariko	長頸鹿薯條	item
+Broken Rock Salt	粉碎的岩鹽	item
+Movie Ticket	電影票	item
+Movie 02 Ticket	電影０２的票	item
+Movie 03 Ticket	電影０３的票	item
+Movie 04 Ticket	電影０４的票	item
+Summer Lotto S	夏季彩券連號１０張	item
+Autumn Bread	名產.秋境麵包	item
+Element Set	火冰風雷攻擊組合	item
+Forces Set	念核祝咒攻擊組合	item
+Shitamachi Reborn	重生的小鎮	item
+Star Forneus	星戰佛鈕司	item
+Weekend Parks	週末公園訪問	item
+Train of Life	垢太郎鐵道	item
+Power Intuition	豪血寺一夥	item
+Bonehead	識骨循跡	item
+Crime Lab Squad	探罪現場	item
+Not-so-hot Betsy	餓女貝蒂	item
+Bubbly Hills, 90210	飛越佛彼利	item
+ICU	急診室的陰天	item
+Drizzled Natto	名菓.蜜納豆	item
+Squid Tri-Pack	魷魚三昧	item
+Idol Pins	偶像胸章	item
+Tokyo Shrines	ＴＯＫＹＯ神社通	item
+Fishpond Spotter	釣場推薦指南	item
+Yoncha Walker 04	閒逛四茶４月號	item
+Night Skies	星空博物館	item
+Jack Frost Doll	傑克霜精玩偶	item
+Burger-kun Doll	漢堡君玩偶	item
+Wanna-kun Doll	顫抖君玩偶	item
+Lexy Doll	蕾西玩偶	item
+Uji Matcha Flan	宇治抹茶布丁	item
+Truffles	松露巧克力	item
+Limelight	高亮聚光燈	item
+Amateur Coffee	業餘咖啡	item
+Harsh Coffee	極苦咖啡	item
+Baptismal Water	洗禮水	item
+Exorcism Water	除靈水	item
+Wine of Grace	恩典之酒	item
+Repentance Ashes	悔悟之灰	item
+Dipped Katsu Sando	名產.濕炸豬排三明治	item
+Book Cover	和風花紋書衣	item
+Castella	長崎蛋糕	item
+Crimson Lipstick	深紅的口紅	item
+Tetra Hammer	提特拉戰鎚	item
+Makara Hammer	瑪卡拉戰鎚	item
+Casual Rod	簡易釣竿	item
+Powerful Rod	威力釣竿	item
+Miracle Rod	奇蹟釣竿	item
+Arginade	精胺酸飲料	item
+Dr. Salt NEO	胡椒博士ＮＥＯ	item
+Joylent	熱量好夥伴	item
+MRE Ration	軍糧ＭＲＥ	item
+Oatmeal Ration	軍糧燕麥片	item
+Torimeshi Ration	軍糧雞肉飯	item
+Fruit Ration	軍糧水果	item
+Seafood Aojiru	魚貝青汁	item
+Beauty Aojiru	美肌青汁	item
+Vitality Aojiru	活性青汁	item
+Nasty Aojiru	極苦青汁	item
+Onsen Aojiru	溫泉青汁	item
+Fulfiller	充實卡路里	item
+Summer Lotto R	夏季彩券散號１０張	item
+Happy Pop	快樂棒棒糖	item
+Thaw Stone	融冰石	item
+Douse Orb	淨火玉	item
+Discharge Crystal	除電晶	item
+Second Maid	中元節果汁	item
+Sandwich	三明治	item
+Fruit Danish	水果丹麥	item
+Yakisoba Pan	炒麵麵包	item
+Creature	異獸	item
+Earl Green	２４６茶	item
+Raw Punch	莫樂蜜Ｇ	item
+Muscle Tea	剛健美茶	item
+Manta	奔達	item
+Nastea	後光的紅茶	item
+1UP	１ＵＰ	item
+Gambla Goemon	招搖撞騙五右衛門	item
+Golfer Sarutahiko	高爾夫玩童猿田彥	item
+Calling Postcard	預告信明信片	item
+Refresh Aroma	限定清新精油	item
+Protein	蛋白粉	item
+Moist Protein	潮濕的蛋白粉	item
+Fried Bread	昭和炸麵包	item
+Expert	超高級難度	item
+Insane	破天荒難度	item
+Beginner	初級難度	item
+Intermediate	中級難度	item
+Advanced	高級難度	item
+Surprise Sando	驚奇三明治	item
+Nostalgic Steak	奶奶漢堡排	item
+Frui-Tea	ＱＱ水果茶	item
+Totem Pole	圖騰柱	item
+Relaxing Coffee	暖心咖啡	item
+Oo-hot Tea	情熱紅茶	item
+Love★Pancake	注入★鬆餅	item
+Sincere Omelette	醬繪歐姆蛋	item
+Small Boilie	小型混合餌	item
+Medium Boilie	中型混合餌	item
+Large Boilie	大型混合餌	item
+Top-class Boilie	頂級混合餌	item
+Guardian Boilie	魚王混合餌	item
+Big Bang Burger	大爆炸漢堡	item
+Saturn Fries	土星薯條	item
+Earth Burger	限定地球漢堡	item
+Moon Burger	限定月球漢堡	item
+Supernova Burger	超新星堡	item
+Karaage King	炸雞先生	item
+Spring Fruit Pack	春季水果籃	item
+Foreign Nikuman	異國肉包	item
+Phantom Wafers	怪盜威化巧克力	item
+Soothing Soba	夏季限定中華療麵	item
+Agodashi Oden	冬季限定飛魚高湯關東煮	item
+Party in a Can	派對罐頭組	item
+Digital Camera	最新型數位相機	item
+Face Beautifier	最新型美顏器	item
+Laptop	筆記型電腦	item
+Mini Dominion	迷你主天使	item
+Die-soujou	大僧正（大）	item
+Decked Decarabia	巨型單卡拉比	item
+Gear Girimehkala	勉勉強強基力梅卡拉	item
+Kinky Kin-Ki	閃亮亮金鬼	item
+Mossy Mothman	毛茸茸天蛾人	item
+Movie 16 Ticket	電影１６的票	item
+Lockpick	開鎖工具	item
+Perma-Pick	無限開鎖工具	item
+Reserve Ammo	備用子彈	item
+Treasure Trap	寶魔誘餌	item
+Red Fish	紅魚	item
+Rough Carp	糙鱗鯽魚	item
+Tokyo Bitterling	風雅鱊	item
+Seven-Color Trout	七彩鱒魚	item
+White Carp	史郎鯉魚	item
+Treasure Trout	稀寶鱒魚	item
+Delish Bitterling	美味鱊魚	item
+Peerless Carp	無雙鯽魚	item
+Ichigaya Guardian	市谷魚王	item
+Adhesive Bandage	ＯＫ繃	item
+Rejuvenating IV	痊癒點滴袋	item
+Leblanc Coffee	盧布朗的咖啡	item
+Master Coffee	盧布朗的極致咖啡	item
+Decent Curry	普普通通的咖哩	item
+Leblanc Curry	盧布朗的咖哩	item
+Master Curry	盧布朗的極致咖哩	item
+Shooting Card	射擊遊戲抽獎明信片	item
+Healing IV	點滴袋	item
+Railroad Card	鐵路遊戲抽獎明信片	item
+Fighting Card	格鬥遊戲抽獎明信片	item
+Boxing Card	拳擊遊戲抽獎明信片	item
+Gambling Card	賭博遊戲抽獎明信片	item
+Golf Card	高爾夫遊戲抽獎明信片	item
+Social Thought	現代社會思想考察	item
+Batting Science	打擊的神髓	item
+Essence of Fishing	釣魚的奧妙	item
+Speed Reader	圖解.頓悟速讀術	item
+The Craft of Cinema	震撼人心的攝影技巧	item
+Chinese Sweets	中華甜點指南	item
+Theme Park Escort	遊樂園嚮導	item
+The Great Thief	大怪盜.亞森	item
+Pirate Legend	海盜傳說	item
+Zorro, the Outlaw	大盜.蘇洛	item
+The Alluring Dancer	艷麗的舞孃	item
+The Gallant Rogue	傳奇俠盜	item
+The Illusory Popess	夢幻的女教皇	item
+Cry of Cthulhu	克蘇魯的嘆息	item
+Woman in the Dark	暗中活躍的女人	item
+The Hero with a Bow	攜弓者	item
+Medjed Menace	梅吉多的威脅	item
+The Art of Charm	魅惑的交談術	item
+Game Secrets	遊戲密技寶典	item
+Lotto R	散號１０張	item
+Lotto S	連號１０張	item
+Scratch Lottery	刮刮樂	item
+Rakugo Collection	四茶亭軒助的落語全集	item
+Classical Hits	古典樂全集豪華版	item
+Best of KGB49	ＫＧＢ４９精選	item
+Wraith	第七感生死愛	item
+Jail Break	逃獄風暴	item
+Guy McVer	百戰天王	item
+The Running Dead	奔屍路	item
+The X Folders	Ｘ文件夾	item
+Vague	酷派ＧＩＲＬ	item
+Nightlife Hotspots	成熟的約會	item
+Nofeever Sheet	冰涼貼	item
+Hand Warmalizer	熱呼呼暖暖包	item
+Venus Salad	維納斯沙拉	item
+Sikkenine	啊嘶砒磷	item
+Sikkenine A	啊嘶砒磷α	item
+Sikkenine EX	啊嘶砒磷ＥＸ	item
+Wide Eye Drops	明目眼藥水	item
+Donut-Worry	安心甜甜圈	item
+Mental Floss	記憶線索	item
+Hot and Sour Tea	酸辣茶	item
+Balloons	氣球	item
+Kommissbrot	軍糧黑麥麵包	item
+Beef Patty Ration	軍糧牛肉餅	item
+D Ration	軍糧Ｄ口糧	item
+Veg. Stew Ration	軍糧蔬菜濃湯	item
+Durian Au Lait	榴槤歐蕾	item
+Oh! Shiruko	哇！紅豆湯	item
+Chunky Potage	粗濾濃湯	item
+Ultimate Amazake	極甘酒	item
+Udagawa Soda	宇多川名水.碳酸	item
+Water of Rebirth	胎盤素精華水	item
+Strawberry Curry	草莓咖哩罐頭	item
+Mayo Locust	美乃滋蝗蟲罐頭	item
+Miso Starfish	味增燉海星罐頭	item
+Mystery Stew	黑暗火鍋罐頭	item
+Bitter Coffee	盧布朗超苦咖啡	item
+Acidic Coffee	盧布朗極苦咖啡	item
+Fire Curry	普普通通的超辣咖哩	item
+Blaze Curry	盧布朗超辣咖哩	item
+Inferno Curry	盧布朗極辣咖哩	item
+Ramen Bowl	大碗公拉麵	item
+Night Pennant	夜景三角旗	item
+Nude Statue	裸女的雕像	item
+Swan Boat	天鵝船	item
+Skytree Lamp	晴空塔燈光模型	item
+Giant Spatula	巨大煎鏟	item
+Idol Poster	偶像海報	item
+Star Stickers	星座貼紙	item
+King Piece	王將的擺飾	item
+Hero Figure	英雄模型	item
+Hamaya	破魔箭	item
+I <3 Tokyo Shirt	ＩＬＯＶＥ東京襯衫	item
+Non-Static Gum	輕鬆口香糖	item
+Kawakami's Chocolate	川上的真情巧克力	item
+Takemi's Chocolate	武見的真情巧克力	item
+Chihaya's Chocolate	千早的真情巧克力	item
+Ohya's Chocolate	大宅的真情巧克力	item
+Hifumi's Chocolate	一二三的真情巧克力	item
+Makoto's Chocolate	真的真情巧克力	item
+Haru's Chocolate	春的真情巧克力	item
+Ann's Chocolate	杏的真情巧克力	item
+Futaba's Chocolate	雙葉的真情巧克力	item
+Ryuji's Chocolate	龍司的友情巧克力	item
+Sojiro's Chocolate	惣治郎的同情巧克力	item
+Kumade	吉祥竹耙	item
+Shumai Cushion	燒賣抱枕	item
+Gi-Nyant Doll	杰喵玩偶	item
+Sushi Teacup	壽司茶杯	item
+Choco Fountain	巧克力噴泉	item
+Famidrive	ＦａｍｉｌｙＤｒｉｖｅ	item
+Sheep Man Doll	迷途羊男玩偶	item
+Jam Bread	果醬麵包	item
+Melon Pan	限定蜜瓜麵包	item
+Angel Tart	名產.天使烤塔	item
+Moon Dango	名產.滿月糰子	item
+Mixed Nuts	綜合堅果	item
+Beni-Azuma	紅番薯	item
+Legendary Yaki-Imo	傳說中的烤番薯	item
+Moonlight Carrot	月光紅蘿蔔	item
+Sun Tomato	太陽番茄	item
+Earth Beans	大地鮮豆	item
+Star Onion	星辰洋蔥	item
+Ann Cream Puffs	杏的手工小泡芙	item
+Makoto Donuts	真的手工甜甜圈	item
+Sakura Amezaiku	櫻花藝術糖	item
+Sadayo Taiyaki	川上的手工鯛魚燒	item
+Ryuji Dog	龍司熱狗	item
+Amateur Curry	業餘咖哩	item
+Broken Laptop	壞掉的筆記型電腦	item
+Imported Protein	外國製蛋白粉	item
+Aquarium-a-Day	天天水族館	item
+Nakano Walker	中野散散步	item
+Incense ST	力之末香	item
+Incense MA	魔之末香	item
+Incense EN	耐之末香	item
+Incense AG	速之末香	item
+Incense LU	運之末香	item
+Ambergris ST	力之龍涎香	item
+Ambergris MA	魔之龍涎香	item
+Ambergris EN	耐之龍涎香	item
+Ambergris AG	速之龍涎香	item
+Ambergris LU	運之龍涎香	item
+Nirvana ST	力之涅槃香	item
+Nirvana MA	魔之涅槃香	item
+Nirvana EN	耐之涅槃香	item
+Nirvana AG	速之涅槃香	item
+Nirvana LU	運之涅槃香	item
+Chunky Katsu	滾滾炸肉餅	item
+Stronger Lift S	強肌營養品	item
+Harder Core S	壯肌營養品	item
+Accu-Speed S	快肌營養品	item
+Sakura Mochi	職人特製櫻餅	item
+Oil Painting Set	油畫組合	item
+Watercolor Postcard	水彩畫明信片	item
+Leather Pen Case	牛皮筆袋	item
+Cup Noodle Set	地方名產泡麵組合包	item
+Omni-Vitamin	萬能維他命劑	item
+Silver Bangle	白銀手環	item
+Wrist Weights	負重腕帶	item
+Sports Sunglasses	運動墨鏡	item
+Kitchen Tools Set	廚房工具組	item
+48-Sided 3D Puzzle	４８面魔術方塊	item
+Dizzy Vial S	暈眩小瓶子	item
+Dizzy Vial L	暈眩大瓶子	item
+Confuse Vial S	混亂小瓶子	item
+Confuse Vial L	混亂大瓶子	item
+Fear Vial S	恐懼小瓶子	item
+Fear Vial L	恐懼大瓶子	item
+Forget Vial S	遺忘小瓶子	item
+Forget Vial L	遺忘大瓶子	item
+Sleep Vial S	睡眠小瓶子	item
+Sleep Vial L	睡眠大瓶子	item
+Rage Vial S	狂怒小瓶子	item
+Rage Vial L	狂怒大瓶子	item
+Despair Vial S	絕望小瓶子	item
+Despair Vial L	絕望大瓶子	item
+Brainwash Vial S	洗腦小瓶子	item
+Brainwash Vial L	洗腦大瓶子	item
+Musk ST-MA	力魔之麝香	item
+Musk ST-EN	力耐之麝香	item
+Musk ST-AG	力速之麝香	item
+Musk ST-LU	力運之麝香	item
+Musk MA-EN	魔耐之麝香	item
+Musk MA-AG	魔速之麝香	item
+Musk MA-LU	魔運之麝香	item
+Musk EN-AG	耐速之麝香	item
+Musk EN-LU	耐運之麝香	item
+Rasta Sandalwood	三色檀香	item
+Featherman Seeker	追蹤翔羽俠	item
+Feather Card	不死鳥戰隊的抽獎明信片	item
+Batting Coupon	打擊場招待券	item
+Salvation S	激昂營養品	item
+Ichigaya Kingpin	市谷的魚王之王	item
+Black Frost Doll	邪惡霜精玩偶	item
+Buchimaru Doll	布琪丸君玩偶	item
+Jagao Doll	脆薯爸玩偶	item
+Suspicious Boilie	成分不明的混合餌	item
+Hi-Tech Rod	高科技釣竿	item
+Sea Slug Doll	海蛞蝓玩偶	item
+Feathermen Dolls	翔羽俠玩偶	item
+Sumire's Chocolate	菫的真情巧克力	item
+Ann's Giri-Choco	杏的人情巧克力	item
+Makoto's Giri-Choco	真的人情巧克力	item
+Haru's Giri-Choco	春的人情巧克力	item
+Futaba's Giri-Choco	雙葉的人情巧克力	item
+Takemi's Giri-Choco	武見的人情巧克力	item
+Chihaya's Giri-Choco	千早的人情巧克力	item
+Kawakami's Giri-Choco	川上的人情巧克力	item
+Ohya's Giri-Choco	大宅的人情巧克力	item
+Hifumi's Giri-Choco	一二三的人情巧克力	item
+Sumire's Giri-Choco	菫的人情巧克力	item
+Sae's Giri-Choco	冴的人情巧克力	item
+Makoto's Candy	跟真一起挑選的零食	item
+Haru's Candy	跟春一起挑選的零食	item
+Ann's Candy	跟杏一起挑選的零食	item
+Futaba's Candy	跟雙葉一起挑選的零食	item
+Chihaya's Candy	跟千早一起挑選的零食	item
+Takemi's Candy	跟武見一起挑選的零食	item
+Kawakami's Candy	跟川上一起挑選的零食	item
+Ohya's Candy	跟大宅一起挑選的零食	item
+Hifumi's Candy	跟一二三一起挑選的零食	item
+Sumire's Candy	跟菫一起挑選的零食	item
+Scarlet Rose	深紅色玫瑰	item
+Yellow Gerbera	黃色非洲菊	item
+Blue Hyacinth	藍色風信子	item
+Stamina Kit S	氣力補給包Ｓ	item
+Stamina Kit L	氣力補給包Ｌ	item
+Dart Set	御用飛鏢	item
+Jump Cue	跳桿	item
+Royal Jelly R	回魂蜂王漿	item
+Strawberry Daifuku	飯屋特製草莓大福	item
+Learn Pro Darts	跟職業選手學飛鏢技巧	item
+Expert Billiards	撞球技巧大開竅	item
+D. Housewives	激情師奶	item
+Mouse M.D.	怪醫毛斯	item
+Tee	歡樂高球團	item
+Stamp Card	集點卡	item
+Photo of Clara	庫菈菈的特別照片	item
+Bland Cheese	清淡起司	item
+Sharp Cheese	濃醇起司	item
+Rich Cheese	極濃起司	item
+Pumpkin Soup	南瓜湯即溶包	item
+Puzzle Rings	成人智慧環	item
+Mochi Cushion	懶骨頭坐墊	item
+Electric Toothbrush	高性能電動牙刷	item
+Blaring Alarm Clock	超級噪音鬧鐘	item
+Aroma Machine	桌上型薰香機	item
+Katana Keychain	纏龍刀鑰匙圈	item
+Factorization Guide	因式分解學習法	item
+Hustle S	鬥志營養品	item
+Viennese Jelly	香腸果凍	item
+Weakener Spray	虛弱性消毒噴霧	item
+Cleaning Spray	柔軟性消毒噴霧	item
+Quick Spray	速效性消毒噴霧	item
+Ultimate Spray	究極消毒噴霧	item
+Awake Incense	覺醒芳香劑	item
+Awakening Incense	超覺醒芳香劑	item
+Unused	未使用	item
+Dressed in Ashes	灰姑娘童話	item
+Hogyoku Apple	寶玉蘋果	item
+Band-Ace	返地ＡＣＥ	item
+Holy Shroud	聖骸布	item
+Ouija Board	通靈板	item
+Empowering Ofuda	瞬間強化符咒	item
+Debilitator Ofuda	壯烈弱體符咒	item
+Fire Magatama	火之勾玉	item
+Gale Magatama	風之勾玉	item
+Shock Magatama	雷之勾玉	item
+Ice Magatama	冰之勾玉	item
+Nuke Magatama	核熱勾玉	item
+Psy Magatama	念動勾玉	item
+Bless Magatama	祝福勾玉	item
+Curse Magatama	咒怨勾玉	item
+Invincible Ofuda	不滅符咒	item
+Strength Up Ofuda	力量強化符咒	item
+Magic Up Ofuda	精神強化符咒	item
+Seeker's Tools	求道者的工具	item
+ABCs of Crafting	物品製作入門	item
+Juicy Nikuman	多汁肉包	item
+Napolitan Nikuman	拿坡里義麵肉包	item
+Peppery Nikuman	山椒肉包	item
+Corned Beef Special	特選醃牛肉	item
+Cereal Multi-Pack	麥片大補帖	item
+Popcorn Bomb	炸彈爆米花	item
+Clothing Grab Bag	古著福袋組	item
+Osechi Ration	軍糧年菜	item
+Mont Blanc Ration	軍糧蒙布朗	item
+Kebab Ration	軍糧沙威瑪	item
+Special Chimaki	限定包樂粽	item
+Osechi Chocolate	新春限定年菜巧克力	item
+Knowing the Heart	解心新書.亂	item
+The Fader	神隱魔球難度	item
+Old Man's Elixir	老爸的妙藥	item
+Billiards Magician	撞球魔術師	item
+Musk AG-LU	速運之麝香	item
+RESERVE	ＲＥＳＥＲＶＥ	key item
+Unused	未使用	key item
+Key to Leblanc	盧布朗咖啡店的鑰匙	key item
+Paper Bag	裝了模型槍的紙袋	key item
+Old Key	陳舊鑰匙	key item
+Evil Snow Crystal	邪惡的雪晶	key item
+Sticky Hairball	黏性毛球	key item
+Double Bookmark	雙重巧製書籤	key item
+Pen Case	川上送的筆盒	key item
+Muffler	武見送的圍巾	key item
+Cologne	千早送的香水	key item
+Camera	大宅送的相機	key item
+Gloves	一二三送的手套	key item
+Wristwatch	真送的手錶	key item
+Hat	春送的帽子	key item
+Earmuffs	杏送的暖耳罩	key item
+Headphones	雙葉送的耳機	key item
+Buchi Calculator	布琪丸君的計算機	key item
+Dyed Handkerchief	咖啡染的手帕	key item
+Fashion Magazine	杏上封面的雜誌	key item
+Promise List	約定筆記	key item
+Unlimited Service	無限指名券	key item
+Dog Tag	兵籍牌	key item
+Fortune Tarot Card	命運的塔羅牌	key item
+Interview Notes	機密採訪記錄	key item
+Kosha Piece	香車棋子	key item
+Sports Watch	運動手錶	key item
+Morgana's Scarf	摩爾加納的領巾	key item
+Recipe Notes	食譜筆記	key item
+Documentary Plans	採訪紀實大綱	key item
+Gecko Pin	壁虎領針	key item
+Cell Key	牢房的鑰匙	key item
+Desire and Hope	慾望與希望的畫作	key item
+Fountain Pen	高級鋼筆	key item
+Gun Controller	槍型控制器	key item
+Business Card	律師名片	key item
+Leather Gloves	黑色皮手套	key item
+Gymnastics Baton	韻律體操棒	key item
+Research Notebook	研究筆記	key item
+Castle Map	古城的地圖	key item
+Tower Map	塔的地圖	key item
+Kamoshida's Medal	鴨志田金牌	key item
+The King Book	王之書	key item
+The Queen Book	王妃之書	key item
+The Slave Book	奴隸之書	key item
+Green Key	綠色啟動鑰匙	key item
+Red Key	紅色啟動鑰匙	key item
+Randy Right Eye	色慾的右眼	key item
+Lustful Left Eye	情慾的左眼	key item
+Right Key	啟動鑰匙.右	key item
+Left Key	啟動鑰匙.左	key item
+Kaneshiro's Journal	陰影金城的筆記本？	key item
+Torn Page 1	被撕掉的內頁１	key item
+Torn Page 2	被撕掉的內頁２	key item
+Torn Page 3	被撕掉的內頁３	key item
+Torn Page 4	被撕掉的內頁４	key item
+Torn Page 5	被撕掉的內頁５	key item
+Torn Page 6	被撕掉的內頁６	key item
+Abyss Gem	深淵的寶玉	key item
+Rejection Gem	拒絕的寶玉	key item
+Guilt Gem	自責的寶玉	key item
+Sanctuary Gem	庇護的寶玉	key item
+Member's Card	會員卡	key item
+Stolen Papyrus	被偷走的莎草紙	key item
+Pyramid Sketch	金字塔的結構圖	key item
+Members Floor Map	會員樓層專用導覽圖	key item
+High Limit Floor Map	高注樓層專用導覽圖	key item
+Basement Blueprint	銀行地下層的設計圖	key item
+High Limit Card	高注卡	key item
+Spaceport Map	宇宙基地的地圖	key item
+Chief Clerk ID	股長的職員證	key item
+Section Chief ID	科長的職員證	key item
+Chief Director ID	部長的職員證	key item
+Museum Brochure 1	美術館的結構圖.上	key item
+Museum Brochure 2	美術館的結構圖.下	key item
+Bank Blueprint	銀行內部的設計圖	key item
+Bank Keycard	銀行的鑰匙卡	key item
+Casino Map	賭場的導覽圖	key item
+Security Keycard	保全鑰匙	key item
+Cruise Ship Map	船艙的導覽圖	key item
+Membership Card	餐廳的會員證	key item
+VIP Invitation	ＶＩＰ的介紹信	key item
+Vermilion Disk	朱紅色圓盤	key item
+Grappling Hook	勾繩	key item
+Building Blueprint	建築物的藍圖	key item
+Lab Blueprint	研究所的設計圖	key item
+Personnel ID	工作人員識別證	key item
+Old Videotape	老舊的錄影帶	key item
+The Beefcake Book	現代鍊肌術	key item
+Stamp Book	印章集點卡	key item
+Star Lilina's New CD	明星璃璃奈的新歌ＣＤ	key item
+Small Key	小巧的鑰匙	key item
+Jose's Star	約瑟的星石	key item
+Intricate Bookmark	拼木工藝書籤	key item
+Star Water Tray	星形水盤	key item
+Letter from Royalty	來自貴人的信函	key item
+Free Darts Ticket	飛鏢招待券	key item
+Red Lust Seed	色慾的紅色慾石	key item
+Green Lust Seed	色慾的綠色慾石	key item
+Blue Lust Seed	色慾的藍色慾石	key item
+Red Vanity Seed	虛榮的紅色慾石	key item
+Green Vanity Seed	虛榮的綠色慾石	key item
+Blue Vanity Seed	虛榮的藍色慾石	key item
+Red Gluttony Seed	暴食的紅色慾石	key item
+Green Gluttony Seed	暴食的綠色慾石	key item
+Blue Gluttony Seed	暴食的藍色慾石	key item
+Red Wrath Seed	憤怒的紅色慾石	key item
+Green Wrath Seed	憤怒的綠色慾石	key item
+Blue Wrath Seed	憤怒的藍色慾石	key item
+Red Greed Seed	貪婪的紅色慾石	key item
+Green Greed Seed	貪婪的綠色慾石	key item
+Blue Greed Seed	貪婪的藍色慾石	key item
+Red Jealousy Seed	嫉妒的紅色慾石	key item
+Green Jealousy Seed	嫉妒的綠色慾石	key item
+Blue Jealousy Seed	嫉妒的藍色慾石	key item
+Red Pride Seed	傲慢的紅色慾石	key item
+Green Pride Seed	傲慢的綠色慾石	key item
+Blue Pride Seed	傲慢的藍色慾石	key item
+Red Sorrow Seed	悲嘆的紅色慾石	key item
+Green Sorrow Seed	悲嘆的綠色慾石	key item
+Blue Sorrow Seed	悲嘆的藍色慾石	key item
+RESERVE	ＲＥＳＥＲＶＥ	treasure
+Glory Staff	榮光權杖	treasure
+Blessed Trumpet	祝福號角	treasure
+Victor Laurel	勝利者的月桂冠	treasure
+Porcelain Teacup	磁器茶杯	treasure
+Silver Cutlery	銀色餐具	treasure
+Strange Lantern	怪火提燈	treasure
+Nude Candle Stand	裸女燭台	treasure
+Shackles	鐵球腳鐐	treasure
+Locked Collar	鐵鎖項圈	treasure
+Dull Sword	刃面受損的劍	treasure
+Holey Helmet	破洞頭盔	treasure
+Crushed Shield	受損的盾	treasure
+Rusted Handcuffs	生鏽的鎖鍊手銬	treasure
+Chipped Glass	破損的酒杯	treasure
+Ukiyo-e	美女浮世繪	treasure
+Ink Wash Art	山水的水墨畫	treasure
+Hanging Scroll	花鳥畫的掛軸	treasure
+Picture Scroll	戲畫的繪卷	treasure
+Hannya Mask	般若面具	treasure
+Animal Brush	獸毛畫筆	treasure
+Fine Washi	優質和紙	treasure
+Loose Sash	脫線的衣帶	treasure
+Cracked Vase	龜裂的花瓶	treasure
+Sooty Kettle	發黑的鐵瓶	treasure
+Unsigned Mug	無銘的茶碗	treasure
+Plastic Frame	塑膠畫框	treasure
+Crappy Portrait	難看的自畫像	treasure
+Bad Sculpture	歪掉的自刻像	treasure
+Gold Coin	紀念金幣	treasure
+Stock Certificate	大企業的股票	treasure
+Amber Stamp	琥珀印章	treasure
+Precious Bill	貴重的古紙幣	treasure
+Rare Coin	珍奇的古錢	treasure
+Old Coin	老舊的硬幣	treasure
+Leather Case	皮革印章盒	treasure
+Safe Dial	金庫轉盤鎖	treasure
+Money Counter	點鈔機	treasure
+Office Calculator	業務用計算機	treasure
+Inkless Pen	墨水用盡的鋼筆	treasure
+Unopenable Lock	打不開的掛鎖	treasure
+Worn Stamp	磨損的橡皮印章	treasure
+Tattered Wallet	老舊的錢包	treasure
+Jewel Mummy	掛著寶玉的木乃伊	treasure
+Gold Uraeus	蛇形黃金紀念章	treasure
+Canopic Jar	王族的卡諾卜罈	treasure
+Bastet Statue	小巧的芭絲苔特像	treasure
+Scarab Charm	聖甲蟲護符	treasure
+Mummy Mask	木乃伊面具	treasure
+Scratched Sword	受損的寶劍	treasure
+Rusted Ankh	生鏽的生命之符	treasure
+Torn Papyrus	破損的莎草紙文書	treasure
+Ra Mural	破碎的太陽神壁畫	treasure
+Sekhmet Mural	破碎的塞赫麥特壁畫	treasure
+Sarcophagus Bit	腐朽棺材的碎片	treasure
+Bent Staff	彎曲的杖	treasure
+Pillar Piece	崩塌的柱子碎塊	treasure
+Moon Stone	發光的月之石	treasure
+Rare Metal	未知的稀有金屬	treasure
+Sage Astrolabe	賢者的星盤	treasure
+UFO Drone	ＵＦＯ型無人機	treasure
+Blade Flashlight	光劍型手電筒	treasure
+Rainbow Diode	七彩二極體	treasure
+Spaceship Stick	太空船的方向盤	treasure
+Robot Arm	機器人的手臂	treasure
+Radar Antenna	雷達的天線	treasure
+Broken Telescope	損壞的穿戴型望遠鏡	treasure
+Space Food	冷凍太空食品	treasure
+Punctured PCB	破洞的基板	treasure
+Dead Solar Panel	破裂的太陽能板	treasure
+Warped Wheel	歪掉的輪	treasure
+Luxury Watch	名牌手錶	treasure
+Gold Earrings	黃金耳飾	treasure
+Damascene Cane	巧製的象眼杖	treasure
+Silver Monocle	銀框的單片眼鏡	treasure
+Ivory Dice	象牙骰子	treasure
+Dealer Ring	發牌員的戒指	treasure
+Magician Bowtie	魔術師的領結	treasure
+Pro Dart	職業規格的飛鏢	treasure
+Card Shuffler	洗牌機	treasure
+Dice Shaker	自動骰盅	treasure
+Gray Cufflinks	深灰色的袖扣	treasure
+Faded Silk Hat	變色的大禮帽	treasure
+Smoked Cigar	吸到一半的雪茄	treasure
+Incomplete Deck	不齊全的撲克牌	treasure
+Coral Pendant	寶石珊瑚墜飾	treasure
+Pearl Necklace	黑珍珠項鍊	treasure
+Ebony Box	黑檀化妝盒	treasure
+Marble Chessboard	大理石西洋棋棋盤	treasure
+Tortoise Hairpin	玳瑁髮簪	treasure
+Cameo Brooch	浮雕胸針	treasure
+Raden Plate	巧製的螺鈿盤子	treasure
+Peacock Fan	孔雀羽扇	treasure
+Bronze Compass	青銅羅盤	treasure
+Brass Pocket Watch	黃銅懷錶	treasure
+Music Box	發條音樂盒	treasure
+Old Kaleidoscope	古風的萬花筒	treasure
+Mirror Ball	鏡球	treasure
+Masquerade Mask	喬裝用的面具	treasure
+Huge Gold Lump	特大金塊	treasure
+Large Gold Lump	大金塊	treasure
+Small Gold Lump	小金塊	treasure
+Grooved Silver	粗糙的銀幣	treasure
+Hole Silver	開孔的銀幣	treasure
+Thin Silver	虛薄的銀幣	treasure
+Grooved Copper	粗糙的銅幣	treasure
+Hole Copper	開孔的銅幣	treasure
+Thin Copper	虛薄的銅幣	treasure
+Onyx	縞瑪瑙	treasure
+Pearl	珍珠	treasure
+Amethyst	紫水晶	treasure
+Turquoise	綠松石	treasure
+Opal	蛋白石	treasure
+Topaz	黃玉	treasure
+Garnet	石榴石	treasure
+Aquamarine	海藍寶石	treasure
+Ruby	紅寶石	treasure
+Emerald	祖母綠	treasure
+Sapphire	藍寶石	treasure
+Diamond	鑽石	treasure
+Jade	翡翠	treasure
+Platinum	白金	treasure
+Dead Surgical Light	打不開的手術燈	treasure
+Loose Magnetic Tape	脫落的磁帶	treasure
+Tangled USB Cord	糾纏不清的ＵＳＢ線	treasure
+Misprinted Poster	印刷錯誤的海報	treasure
+Voice Recorder	空白的錄音筆	treasure
+Laser Pointer	雷射筆	treasure
+Voltage Converter	型號老舊的變壓器	treasure
+Broken Meter Panel	被拆除的儀表板	treasure
+Distorted Lens	扭曲的凸透鏡	treasure
+Old Projector	舊型投影機	treasure
+Mini Sound Sensor	微型聲音探測器	treasure
+Broken Thermostat	失控的溫度調節器	treasure
+Silent Horn	不會響的警哨	treasure
+Ripped Uniform Cap	破洞的警帽	treasure
+Broken Baton	折斷的警棍	treasure
+Broken Handcuffs	壞掉的手銬	treasure
+Lustrous Iron Ball	散發光澤的鐵球鎖	treasure
+Tidy Prison Uniform	漂亮整齊的囚服	treasure
+Prison Officer Badge	監獄官的徽章	treasure
+Hi-Fi Megaphone	高音質大聲公	treasure
+Sharp Barbed Wire	尖銳的刺鐵絲	treasure
+Gold Emblem	金色的紀念章	treasure
+Golden Cap Badge	黃金帽徽	treasure
+Silver Arm Band	銀色臂章	treasure
+Copper Lump	銅塊	treasure
+Copper Chain	銅鎖鍊	treasure
+Copper Hand	銅手印	treasure
+Copper Heart	銅心	treasure
+Copper Star	銅星	treasure
+Copper Moon	銅月	treasure
+Copper Mist	銅霧	treasure
+Silver Lump	銀塊	treasure
+Silver Chain	銀鎖鍊	treasure
+Silver Hand	銀手印	treasure
+Silver Heart	銀心	treasure
+Silver Star	銀星	treasure
+Silver Moon	銀月	treasure
+Silver Mist	銀霧	treasure
+Gold Lump	金塊	treasure
+Gold Chain	金鎖鍊	treasure
+Gold Hand	金手印	treasure
+Gold Heart	金心	treasure
+Gold Star	金星	treasure
+Gold Moon	金月	treasure
+Gold Mist	金霧	treasure
+Platinum Lump	白金塊	treasure
+Diamond Lump	鑽石塊	treasure
+Unused	未使用	melee weapon
+Rebel Knife	進擊小刀	melee weapon
+Kukri	廓爾喀刀	melee weapon
+Arsène's Cane	怪盜紳士手杖	melee weapon
+Blizz Dagger	冰封匕首	melee weapon
+Athame	儀式小刀	melee weapon
+RESERVE	ＲＥＳＥＲＶＥ	melee weapon
+Skinning Knife	剝皮小刀	melee weapon
+Stun Dagger	電擊匕首	melee weapon
+Killing Scalpel	奪命手術刀	melee weapon
+Helper Knife	月牙鐮刀	melee weapon
+Pro Skinning Knife	專業級剝皮小刀	melee weapon
+Mega Knife	超級小刀	melee weapon
+Royal Dagger	皇家匕首	melee weapon
+Machete	開山刀	melee weapon
+Baselard	巴賽拉德短劍	melee weapon
+Frenzy Dagger	狂怒匕首	melee weapon
+Pro Parrying Dagger	名人的格擋匕首	melee weapon
+Misericorde	慈悲短劍	melee weapon
+Parrying Dagger	格擋匕首	melee weapon
+Kopis	科皮斯彎刀	melee weapon
+Igniter	熾火刀	melee weapon
+Paradise Lost	失樂園	melee weapon
+Normal Rod	普通棍棒	melee weapon
+Hell Slugger	地獄強棒	melee weapon
+Judge Mace	審判釘錘	melee weapon
+Heavy Steel Pipe	重鋼管	melee weapon
+Battle Hammer	戰鎚	melee weapon
+Wicked Iron Pipe	高級鐵管	melee weapon
+Heavy Mace	重型釘錘	melee weapon
+Spike Rod	尖刺棍棒	melee weapon
+Bush Hammer	玄翁	melee weapon
+Demon Pipe	鬼鐵管	melee weapon
+Boss Bush Hammer	工頭專用玄翁	melee weapon
+Gaea Presser	蓋亞鎮壓者	melee weapon
+Big Sleep Stick	永眠的昏睡棒	melee weapon
+Stun Baton	電擊棍	melee weapon
+Dragon God Pole	龍神棒	melee weapon
+Grand Presser	大地鎮壓者	melee weapon
+Armageddon Rod	末日棍棒	melee weapon
+Super Megido Rod	超百萬噸棍棒	melee weapon
+Fervent Bat	熱血球棒	melee weapon
+Ruyi Jingu Bang	如意棒	melee weapon
+Sleep Stick	昏睡棒	melee weapon
+Gang Star	暴徒之星	melee weapon
+Mjolnir	妙爾尼爾	melee weapon
+Bandit Sword	劫匪之劍	melee weapon
+Headhunter Ladle	獵頭勺	melee weapon
+Lunar Cutlass	雨月彎刀	melee weapon
+Sonic Blade	音速刀	melee weapon
+Scimitar	短彎刀	melee weapon
+Talwar	塔爾瓦刀	melee weapon
+Sleeper Blade	安眠刀	melee weapon
+Shamshir	新月刀	melee weapon
+Blood Scimitar	弒血短彎刀	melee weapon
+Resting Sword	夜須禮之劍	melee weapon
+Chief's Cutlass	首領的彎刀	melee weapon
+Cosmic Sword	宇宙電漿劍	melee weapon
+Damascus Sword	大馬士革劍	melee weapon
+Hot-Blooded Sword	熱血之劍	melee weapon
+Heavy Saber	重型軍刀	melee weapon
+Panic Sword	慌亂之劍	melee weapon
+Bright Sword	靈光劍	melee weapon
+Answerer	應答者	melee weapon
+Claiomh Solais	光之劍	melee weapon
+God Saber	神威軍刀	melee weapon
+Leather Whip	皮鞭	melee weapon
+Skin Ripper	裂膚者	melee weapon
+Heat Whip	熾紅鞭	melee weapon
+Warrior Whip	戰士鞭	melee weapon
+Decorative Whip	伴手禮的裝飾鞭	melee weapon
+Burn Whip	燃火鞭	melee weapon
+Hero Whip	女英豪之鞭	melee weapon
+Whip Sword	蛇腹劍	melee weapon
+Electromag Whip	電磁鞭	melee weapon
+Mirage Whip	幻象鞭	melee weapon
+Strike Tail	強襲之尾	melee weapon
+Great Whip Sword	大蛇腹劍	melee weapon
+Chain Whip	鎖鍊鞭	melee weapon
+Fear of Pain	痛楚之畏	melee weapon
+Spike Whip	尖刺鞭	melee weapon
+Hard Branch	堅椏	melee weapon
+Guilty Whip	罪惡鞭	melee weapon
+Goat Leather Whip	山羊皮鞭	melee weapon
+Snow Queen's Whip	冰雪女王鞭	melee weapon
+Naraka Whip	深淵之鞭	melee weapon
+Katana	日本刀	melee weapon
+Gunto	軍刀	melee weapon
+Zandouto	斬銅刀	melee weapon
+Yuibitachi	唯美太刀	melee weapon
+Murasame	村雨	melee weapon
+Antique Gunto	古董軍刀	melee weapon
+Seishiki Sword	制式刀	melee weapon
+Koedo Sword	小江戶刀	melee weapon
+Jagato	蛇牙刀	melee weapon
+Gekkou	月光	melee weapon
+Iai Katana	居合刀	melee weapon
+Orochito	大蛇刀	melee weapon
+Wakizashi	大脇差	melee weapon
+Masamune	夢想正宗	melee weapon
+Master's Iai Katana	名匠的居合刀	melee weapon
+Red Demon Blade	濺血魔刀	melee weapon
+Kaito Ranma	快刀.亂麻	melee weapon
+Usumidori	薄綠	melee weapon
+Shikomi Kiseru	煙管刀	melee weapon
+Senryou Yakusha	豪刀『千兩名角』	melee weapon
+Brass Knuckles	黃銅拳套	melee weapon
+Hell Knuckles	地獄拳套	melee weapon
+Metal Duster	重金掃蕩者	melee weapon
+Old Man's Fist	人父之拳	melee weapon
+Iron Fist	鐵拳	melee weapon
+Mach Punch	馬赫拳套	melee weapon
+Demon Fist	魔鬼霸拳	melee weapon
+Flash Punch	閃光拳套	melee weapon
+Omega Knuckle	終極拳套	melee weapon
+Bout Gloves	競賽拳套	melee weapon
+Sanction	制裁	melee weapon
+Bear Gloves	小熊手套	melee weapon
+Clenched Fist	霸拳	melee weapon
+Sabazios	薩巴茲烏斯	melee weapon
+Vajra	金剛杵	melee weapon
+Disciplinary Whip	統制之鞭	melee weapon
+Iron Pipe	鐵管	melee weapon
+Axe	戰斧	melee weapon
+Mega Axe	超級戰斧	melee weapon
+Crescent Axe	新月戰斧	melee weapon
+Ice Axe	寒冰戰斧	melee weapon
+Celtis	鑿斧	melee weapon
+Kintaro Axe	金太郎印的斧頭	melee weapon
+Amazon Axe	亞馬遜戰斧	melee weapon
+Big Bang Axe	大爆炸戰斧	melee weapon
+Gilgamesh Axe	基加美修戰斧	melee weapon
+Fleurs du Mal	惡之華戰斧	melee weapon
+Knuckle Duster	手指虎	melee weapon
+Delta Knuckle	三角拳套	melee weapon
+Heavy Grip	重擊拳套	melee weapon
+Lumina Saber	輝光軍刀	melee weapon
+Hinokagutsuchi	火之迦具土	melee weapon
+Quasar Saber	類星體軍刀	melee weapon
+Hinokagutsuchi II	火之迦具土.改	melee weapon
+Falchion	彎刃大刀	melee weapon
+Masquerade Ribbon	虛幻緞帶	melee weapon
+Fundo-Kusari	分銅鎖	melee weapon
+Death Axe	瀕死之斧	melee weapon
+Bardiche	半月斧	melee weapon
+Death Contract	死亡契約	melee weapon
+Black Kogatana	黑色小刀	melee weapon
+Envy Chain	嫉妒鎖鍊	melee weapon
+Prophet's Hand	教祖之手	melee weapon
+Venture Saber	博運軍刀	melee weapon
+Silver Dagger	白銀匕首	melee weapon
+Saw Saber	鋸齒軍刀	melee weapon
+Kasumi Awaken Rapier	霞覺醒時刺劍	melee weapon
+Kasumi Aid Rapier	霞援助時刺劍	melee weapon
+Rapier	細劍	melee weapon
+Sword of Sinai	西奈神劍	melee weapon
+Sword of Sinai II	西奈神劍.改	melee weapon
+The Great Thief Stick	大怪盜手杖	melee weapon
+Paradise Lost R	失樂園Ｒ	melee weapon
+Imprisoned Mjolnir	扼殺的妙爾尼爾	melee weapon
+Fine Ruyi Jingu Bang	破天如意棒	melee weapon
+Headhunter Ladle EX	獵頭巨勺	melee weapon
+Claiomh Solais R	光之劍Ｒ	melee weapon
+Masquerade Ribbon R	虛幻緞帶Ｒ	melee weapon
+Snow Queen's Whip II	冰雪女王鞭.改	melee weapon
+Dainaraka Whip	大深淵之鞭	melee weapon
+Senryou Yakusha R	『千兩名角』.真打	melee weapon
+Usumidori R	薄綠.真打	melee weapon
+Big Bear Gloves	大熊手套	melee weapon
+Gordios	戈耳狄俄斯	melee weapon
+Unparalleled Vajra	無雙金剛杵	melee weapon
+Death Promise	死亡承諾	melee weapon
+Fleurs du Mal R	惡之華戰斧Ｒ	melee weapon
+Plasma Knife	電漿小刀	melee weapon
+Arc Mace	始祖釘錘	melee weapon
+Megistos Sword	莫吉斯堤斯之劍	melee weapon
+Barog Whip	炎魔鞭	melee weapon
+Kaketsushinto	化結心刀	melee weapon
+Meteor Knuckle	流星拳套	melee weapon
+Taiji Axe	太極之斧	melee weapon
+Dread Saber	駭人軍刀	melee weapon
+White Snow Rapier	白雪細劍	melee weapon
+Punish Dagger	懲治匕首	melee weapon
+Last Hammer	最終之鎚	melee weapon
+Vertical Edge	矗鋒銳劍	melee weapon
+Grapnel	縛狼鎖	melee weapon
+Ten Ichimonji	天一文字	melee weapon
+Champion	拳王	melee weapon
+Crusader	十字軍	melee weapon
+Guillotine Saber	斷頭軍刀	melee weapon
+Zirah Bouk	穿甲刺劍	melee weapon
+Dark Cutlass	暗黑彎刀	melee weapon
+Mut Cutlass	姆特彎刀	melee weapon
+Baccarat Knuckle	百家樂拳套	melee weapon
+Victory Beam	勝利之光	melee weapon
+Decisive Rapier	決意細劍	melee weapon
+Infini-saber	無限軍刀	melee weapon
+Starter Clothes	無服裝	outfit
+Shujin Uniform	秀盡學園高校制服.冬	outfit
+Dark Suit	暗黑裝	outfit
+Phantom Suit	幻影裝	outfit
+Pirate Armor	海盜護甲	outfit
+Morgana Classic	摩爾加納套裝	outfit
+Red Latex Suit	紅色橡膠緊身衣	outfit
+Outlaw's Attire	盜賊服	outfit
+Metal Rider	金屬騎士裝	outfit
+Musketeer Suit	火槍手的正裝	outfit
+Cyber Gear	電子裝	outfit
+Prince Suit	王子裝	outfit
+Black Leotard	黑色體操服	outfit
+Summer Uniform	反抗的制服.夏	outfit
+Winter Uniform	反抗的制服.冬	outfit
+Summer Clothes	反抗的便服.夏	outfit
+Winter Clothes	反抗的便服.冬	outfit
+Tracksuit	反抗的運動服	outfit
+Swimsuit	反抗的泳裝	outfit
+Loungewear	反抗的居家服	outfit
+Gekkoukan High	月光館學園制服	outfit
+Aigis Costume	埃癸斯服裝	outfit
+Yasogami High	八十神高校制服	outfit
+Teddie Costume	小熊服裝	outfit
+St. Hermelin High	聖艾露敏學園制服	outfit
+Trish Costume v1	翠西服裝１	outfit
+Seven Sisters High	七姐妹學園制服	outfit
+Trish Costume v2	翠西服裝２	outfit
+Kasugayama High	春日山高校制服	outfit
+Vincent's Outfit	文森特的日常服	outfit
+Orlando's Fashion	奧蘭德的時尚服	outfit
+Stray Sheep Suit	羔羊的布偶裝	outfit
+Catherine's Cami	凱薩琳的白色小背心	outfit
+Johnny's Coat	強尼的大衣	outfit
+Katherine's Outfit	凱薩琳的日常服	outfit
+Erica's Uniform	艾莉卡的餐廳制服	outfit
+Toby's Overalls	托比的工作服	outfit
+Boss's Suit	酒吧老闆的西裝	outfit
+Rin's One Piece	琳的連身洋裝	outfit
+Karukozaka High	輕子坂高校制服	outfit
+Hazama's Uniform	魔神皇的正裝	outfit
+Butler Suit	管家服	outfit
+Maid Uniform	女僕裝	outfit
+Christmas Outfit	聖誕節慶服	outfit
+Dancewear	舞蹈服	outfit
+Shadow Ops Uniform	陰影行者制服	outfit
+Samurai Garb	武士眾服裝	outfit
+Burroughs Costume	柏洛茲服裝	outfit
+Yumizuki High	高級師範學校制服	outfit
+Gouto Costume	業斗童子服裝	outfit
+Ouran High	櫻爛女子學院制服	outfit
+Imperial Uniform	帝國陸軍軍服	outfit
+Starlight Outfit	星夜服	outfit
+Moonlight Outfit	月夜服	outfit
+Ultramarine Outfit	群青色服裝	outfit
+Long Nose Outfit	長鼻子服裝	outfit
+Featherman Suit	翔羽俠戰鬥服	outfit
+Demonica Head	含頭部的惡魔兵裝	outfit
+Demonica Suit	不含頭部的惡魔兵裝	outfit
+New Cinema Outfit	新電影服裝	outfit
+Unused	未使用	ranged weapon
+Tkachev	托卡其夫	ranged weapon
+Governance	蓋巴南斯	ranged weapon
+RESERVE	ＲＥＳＥＲＶＥ	ranged weapon
+Riot Police	瘋狂警察	ranged weapon
+Makaronov	馬卡羅福	ranged weapon
+Nataraja EX	極.破壞神皇	ranged weapon
+Jig 227	西格.２２７	ranged weapon
+Tyrant Pistol EX	極.萬魔槍	ranged weapon
+Model Gun	黑色模擬槍	ranged weapon
+Levinson M31	雷賓森Ｍ３１	ranged weapon
+Granelli M3	格拉尼利Ｍ３	ranged weapon
+Bianchi SBAS	法蘭克薩巴斯	ranged weapon
+Fireworks	煙火	ranged weapon
+Pumpkin Buster	南瓜炸裂彈	ranged weapon
+Megido Blaster	米吉多爆能槍	ranged weapon
+Pumpkin Bomb	南瓜炸彈	ranged weapon
+Masterkey	萬能鑰匙	ranged weapon
+Reversion	逆轉	ranged weapon
+Hellfire	地獄之火	ranged weapon
+Slingshot	彈弓	ranged weapon
+Shrike	伯勞鳥	ranged weapon
+Cat Buster	瞌睡破壞者	ranged weapon
+Comet 3	彗星３	ranged weapon
+Sudarshana EX	極.善見神輪	ranged weapon
+Dreamstone	夜夢岩弩	ranged weapon
+Falcon	隼鷹	ranged weapon
+Catnap	瞌睡蟲	ranged weapon
+Northern Light	北極光	ranged weapon
+Shooting Star	流星	ranged weapon
+Star Slayer	巨星落砲	ranged weapon
+Replica SMG	仿製機關槍	ranged weapon
+Trooper	騎兵	ranged weapon
+Blitz MG	閃雷ＭＧ	ranged weapon
+No Mercy	冷血	ranged weapon
+Western SMG	衛斯坦ＳＭＧ	ranged weapon
+H. Renhappou	飛燕連發砲	ranged weapon
+Balalaika	巴拉萊卡	ranged weapon
+Sterlidge	斯塔利吉	ranged weapon
+Brain Shot	粉紅射手	ranged weapon
+Pink Buster	粉紅炸彈客	ranged weapon
+Gungnir	永恆之槍	ranged weapon
+Tarantula	捕鳥蛛	ranged weapon
+Replica AR	仿製突擊步槍	ranged weapon
+Black Assault	黑色突擊	ranged weapon
+Heavy Assault	重型突擊	ranged weapon
+Annihilator	殲滅者	ranged weapon
+AR-X	ＡＲ─Ｘ	ranged weapon
+Hizutsu	火筒	ranged weapon
+K. Gouhou EX	九頭龍大豪砲	ranged weapon
+Providence	天帝	ranged weapon
+K. Gouhou	九頭龍豪砲	ranged weapon
+Rebel Rifle	反叛步槍	ranged weapon
+Star-H	ＳＴＡＲ－Ｈ	ranged weapon
+Ryuraihou	龍雷砲	ranged weapon
+Heaven's Gate	天堂之門	ranged weapon
+Replica Revolver	仿製左輪	ranged weapon
+Peacemaker	和平使者	ranged weapon
+Ling Xing	鈴星迴轉手槍	ranged weapon
+Mirrirmina EX	極.米利亞那	ranged weapon
+Judge End	審判終結	ranged weapon
+Unlimited	無限	ranged weapon
+Mirrirmina	米利亞那	ranged weapon
+Wildborn	野角	ranged weapon
+Baptism	浸禮	ranged weapon
+Orochi	大蛇	ranged weapon
+Twilight	暮光	ranged weapon
+Judge of Hell	地獄審判	ranged weapon
+Fury	怒髮衝冠	ranged weapon
+Calamity Gun	瘟神槍	ranged weapon
+Kiraihou	鬼雷砲	ranged weapon
+Megido Fire	米吉多之火	ranged weapon
+GL Replica	仿製ＧＬ	ranged weapon
+Pawzooka	貓拳火箭砲	ranged weapon
+Scorcher	酷熱	ranged weapon
+Paw-omber	貓拳炸彈	ranged weapon
+Eraser	消除槍	ranged weapon
+Milkor	米爾科姆	ranged weapon
+Yagrush EX	極.巴力雷棍	ranged weapon
+Town Burner	燃城	ranged weapon
+Pandemonium	魔窟	ranged weapon
+Yagrush	巴力雷棍	ranged weapon
+Phantom Killer	幻影殺手	ranged weapon
+Wild Hunt	狂野狩獵	ranged weapon
+Moebius	梅比烏斯	ranged weapon
+Sirius	天狼星	ranged weapon
+Red Five	紅五	ranged weapon
+Slingbow	彈弓槍	ranged weapon
+Utopia	烏托邦	ranged weapon
+Sudarshana	善見神輪	ranged weapon
+From Heaven	源天	ranged weapon
+Doomsday	毀滅日	ranged weapon
+Ancient Day	亙古常在者	ranged weapon
+R.I.Pistol	Ｒ.Ｉ.手槍	ranged weapon
+Casino Start	開頭賭場用	ranged weapon
+Sahasrara	千瓣蓮花	ranged weapon
+Sahasrara EX	極.千瓣蓮花	ranged weapon
+Nataraja	破壞神皇	ranged weapon
+Sand Hawk	沙漠之鷹	ranged weapon
+Eliminator	艾米尼塔	ranged weapon
+Crimson Gun	深紅之槍	ranged weapon
+Mauser	毛瑟槍	ranged weapon
+Yellow Girl	黃毛丫頭	ranged weapon
+Cocytus	悲嘆冥河	ranged weapon
+Tyrant Pistol	萬魔槍	ranged weapon
+W Rifle Replica	仿製雙管步槍	ranged weapon
+Casino Battle Gun	霞賭場戰槍	ranged weapon
+Roosevelt	羅斯福	ranged weapon

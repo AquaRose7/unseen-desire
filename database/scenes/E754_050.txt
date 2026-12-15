@@ -1,0 +1,5 @@
+# E754_050 - White Day (March 14, the third-semester path) with Takemi, part 1 of 2 (then E754_053): aquariums relieve anxiety, studies say; aquarium dates at her age - kind of nice, a feeling she gets a lot with him; his return, and "we're just getting started" (in-engine, ~9 s of its own
+# time; 16 lines and choices; with Takemi as his lover and her own Valentine value in count 352 - another value plays the two-timing
+# variant; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py; F9 "count 352 50"). Clothes are not described.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^I met up with Takemi at the aquarium => The Shinagawa Aquarium: a dim hall beside a huge glowing tank, schools of silver fish swirling inside; Takemi and [{player}|the boy] stand at the glass, other visitors along it.

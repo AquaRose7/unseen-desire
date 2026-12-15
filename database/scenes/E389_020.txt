@@ -1,0 +1,9 @@
+# E389_020 - the police station corridor: Sae comes to see the suspect; the SIU Director's call (in-engine, ~17 s of its own time;
+# 22 lines; November 20). The prologue's E102_001 again, as November plays it. Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 High heels click down a gray corridor; Sae, in black, walks toward a guarded door.
+^this area's off => A detective in glasses holds out a hand to stop her; a uniformed guard stands at the door.
+^Are you Prosecutor Sae Niijima => An older detective in a dark suit comes up the corridor; she stands her ground.
+@you're being an inconvenience => Sae takes out her phone and holds it to her ear.
+@I won't be expecting much => Sae lowers her phone, frowning, a hand at her temple.
+@I understand => Sae walks past the guards through the door.

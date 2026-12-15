@@ -1,0 +1,17 @@
+# E722_082 - a clothing shop in Shibuya: Sumire tries a loud leopard-print outfit to be seen, changes back, then picks a dress
+# because she wants HIM to see her in it, and buys it (in-engine, ~49 s of its own time; 89 lines and choices; CORP022, Faith
+# rank 8; a Guts check decides whether he walks up to her first). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Ooh. This is... => A crowded clothing shop of racks and pink-and-red heart walls: [{player}|the boy] walks in; across the shop a shop girl fusses over a customer.
+^Is that... Sumire => The customer is Sumire, dressed loud: pink cat-eye sunglasses with brown lenses, a purple leopard-print scarf, a long leopard-print shirt with a big snarling cat's face and pink lettering on it over black-and-gray striped sleeves, yellow leopard-print leggings, green socks and pink sandals.
+^Wow... It's like I'm a totally different person => She looks herself over, her mouth open in wonder.
+^I wanted to surprise you => Among the racks Sumire, still in the leopard print, faces [{player}|the boy].
+^I thought this might help me find some answers => Sumire, back in her own clothes and glasses, stands by the racks, her hands folded before her, her shoulders drooping.
+^Y-You're right. I can't just let my pessimism win => She looks up, determined.
+@I think I'll try on... this one => She steps into the fitting room and draws the red curtain.
+^R-Really!? Well... I'll try to believe that => Her eyes go wide behind her glasses.
+^*giggle* ...I'm really happy to hear that => She giggles, her eyes closed in a smile.
+^I'm so glad I found something good => Out on the shop floor by a Shibuya Fashion Collection sign, Sumire, in her own clothes again, a bag in hand, stands with [{player}|the boy].
+^I wanted to see that side of you => She smiles, her eyes closed.
+^You could always try on that savannah ensemble => She gives him a teasing wink.
+0:34.6 Sumire stands in the fitting room in a long-sleeved violet dress - a white collar, a cream front with a row of small buttons down a golden strip, white cuffs, and a full skirt falling below her knees - her hands clasped shyly before her, her long red hair loose over her shoulders.

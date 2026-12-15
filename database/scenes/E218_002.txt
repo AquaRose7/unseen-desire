@@ -1,0 +1,3 @@
+# E218_002 - the attic at night: Morgana wonders who he was (in-engine, 14 s of its own time; 33 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choices and the Confidant card are read by the game's / the mod's readers.
+^Not only have we dealt with => [{player}|The boy] sits on the edge of his bed by the dark window; Morgana pads along the blanket beside him.

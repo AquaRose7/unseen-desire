@@ -1,0 +1,11 @@
+# E750_002 - Valentine's Day on the old path (no third semester) with Ann, at Leblanc: Sojiro leaves them the store; her chocolate, "filled with love"; he should have told her he planned to turn himself in; she won't go home tonight; next month he leaves - long-distance is nothing after waiting for his release, though he kept her waiting too long (in-engine, ~60 s of its own time; 37 lines and
+# choices; February 14 evening after the phone E750_101, "Spend time with Ann."; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^...Hi there! => Ann comes in through the front door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+@*sigh* => Morgana trots off across the floor; the picture goes dark.
+^It's been a while since we've had some alone time => Ann and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@can I sit next to you => Ann sits down beside him on the booth seat.
+@I already waited this long for you to get released => She leans her head on his shoulder.

@@ -1,0 +1,9 @@
+# E713_013 - Takemi's clinic: he wakes on the exam bed after passing out from her medicine; their deal is struck, then the
+# interrogation (in-engine, ~35 s of its own time; 38 lines and choices; CORP013, after E713_011). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+# Cue times: the scene's own clock.
+0:01 In the exam room, [{player}|the boy] lies sprawled face down across the exam bed; Takemi sits cross-legged at her desk, reading.
+^Good evening => He sits up on the edge of the bed, facing her.
+0:15 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^Considering all the actions you've taken => Sae, in a black suit, sits across the table from him.
+^when can you come back for the next clinical trial => Back in the clinic, Takemi sits facing him from her desk.

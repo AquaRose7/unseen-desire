@@ -1,0 +1,6 @@
+# E707_050 - the gym: Ryuji runs into his old track senpai, Ikeda; the team is coming back (in-engine, ~20 s of its own time; 65
+# lines and choices; CORP007, Chariot rank 5). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^*cough* *wheeze* => A small gym of treadmills, mats and dumbbell racks: Ryuji, in gym clothes, doubles over panting; [{player}|the boy] stands beside him.
+^Ikeda-senpai! What's bonkin' => A young man in a red T-shirt and black shorts has walked up.
+^So the track team's comin' back => Ikeda has gone; Ryuji and [{player}|the boy] stand alone among the machines.

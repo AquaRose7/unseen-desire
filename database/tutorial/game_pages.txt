@@ -1,0 +1,142 @@
+# THE PAGES WE ADD TO THE GAME'S OWN TUTORIALS (Haru's final text, 2026-11-26; database\tutorial\game_tutorials_draft.txt).
+# build_tutorial.py appends them after each tutorial's own pages: KIND NUMBER (the game's SCRIPTTUTORIAL_<KIND>_<NNN>.BF), then
+# "- " a page (the keyboard's words, shown and read), "  pad: " the controller's words for the page above (read instead while a pad is used).
+# {Confirm} / {Dash} = the game's key pictures (said as the player's keys). A page wraps to at most 4 lines of 50 letters.
+# <minus>, <P>, <brackets> ... = a key named by its US place (keys by place, 2026-12-10; p5r.accessibility\Input\KeyWords.cs): drawn as a US
+# keyboard's key, said with what the player's keyboard prints there. <Minus> starts a sentence. Every key a page names is a token.
+# Never "the mod" in a page: "you'll hear" (Haru, 2026-11-26).
+DUNGEON 2   # Special Actions (1 page)
+- Every action you can reach, like a climb or a jump, plays the action sound from where it is: walk toward it. When you reach it, you'll hear its name, like Jump.
+
+DUNGEON 8   # Attacking Enemies (2 pages)
+- Press <O> to select the nearest Shadow, and <O> twice to target it: you'll hear when it turns, when it spots you, and Behind it when a strike would be an ambush.
+  pad: Press LT and RB to select the nearest Shadow, and twice to target it: you'll hear when it turns, when it spots you, and Behind it when a strike would be an ambush.
+- When the game offers an ambush, the ambush sound plays: press {Confirm} at once.
+
+DUNGEON 10   # Third Eye (1 page)
+- Holding Third Eye also lets you hear more while you walk: the Shadows and the treasures near you, from where they are, and the way to your next turn.
+
+DUNGEON 11   # Hiding Behind Cover (4 pages)
+- While you hide, you'll hear where you can jump, like Jump: cover, south west, 6 meters. Left and Right pick another; {Confirm} jumps.
+
+DUNGEON 12   # Enemy Strength (2 pages)
+- While you hold Third Eye, you'll hear each Shadow's color first in the scanner.
+
+DUNGEON 25   # Dashing (2 pages)
+- While you target a Shadow, you'll hear Don't dash when dashing would give you away.
+
+DUNGEON 14   # Palace Map (1 page)
+- In the map a cursor starts on you: <I>, <J>, <K> and <L> move it a square, and you'll hear what is in each square. Shift and a key go through the nearest door that way.
+  pad: In the map a cursor starts on you: the right stick moves it a square, and you'll hear what is in each square. LT and the right stick go through the nearest door that way.
+- Tab zooms in to one meter steps. Backspace leaves your bookmark where the cursor is.
+  pad: Y zooms in to one meter steps. LT and the left stick click leave your bookmark where the cursor is.
+
+DUNGEON 7   # Safe Rooms (1 page)
+- Once the map shows a Safe Room, the scanner lists it under Exits.
+
+DUNGEON 16   # Infrared Lasers (2 pages)
+- The lasers are in the scanner's Hazards list, so you know where they are before you reach them.
+
+DUNGEON 28   # Using the Grappling Hook (3 pages)
+- When the hook can be used, you'll hear its key and where its target is, like Grapple: V. North east, 14 meters, 13 meters up.
+- The target must be on screen: turn the camera toward it, then press the key.
+
+DUNGEON 17   # Treasure Demons (2 pages)
+- A Treasure Demon has its own sound, so you know it from the other Shadows.
+
+DUNGEON 34   # Will Seeds (3 pages)
+- The Will Seeds still to take are in the scanner's Treasures list, with the chests.
+
+DUNGEON 26   # Mementos Navigation (2 pages)
+- Mementos is a track of pieces. On each piece you drive onto you'll hear its shape and what lies on it, like Bend: north, east. Flower, Shadow. Press <slash> to hear it again.
+  pad: Mementos is a track of pieces. On each piece you drive onto you'll hear its shape and what lies on it, like Bend: north, east. Flower, Shadow. Hold LT and press B to hear it again.
+- The scanner lists the items, the chests, the Shadows and the way down. In the map, the cursor moves a square of track at a time.
+- While you drive, lock the camera north: press Shift and <I> twice. North then stays ahead, and the directions stay the same as the car turns.
+  pad: While you drive, lock the camera north: hold LT and push the right stick up twice. North then stays ahead, and the directions stay the same as the car turns.
+- Press <U>, and you'll hear where to go next: a part you haven't explored, or the way down, with a beacon to lead you there. Press it again for the next one.
+  pad: Hold LT and click the right stick, and you'll hear where to go next: a part you haven't explored, or the way down, with a beacon to lead you there. Again for the next one.
+
+DUNGEON 22   # Targets in Mementos (1 page)
+- Once the map marks a target, the scanner lists it under Bookmarks.
+
+DUNGEON 23   # The Reaper (2 pages)
+- The Reaper takes twice as long to come, to give you time to find your way.
+
+BATTLE 2   # Weaknesses and 1 More (3 pages)
+- While you point at a target, <I> and <K> move between its rows: its name, HP and the game's mark, like weak; then down and its ailments; then its buffs. <J> and <L> read a row item by item.
+  pad: While you point at a target, the right stick up and down moves between its rows: its name, HP and the game's mark, like weak; then down and its ailments; then its buffs. Left and right read a row item by item.
+- Press F2 to hear the battle keys, and <O> to hear whose turn it is.
+  pad: Click both sticks together to hear the battle keys, and the right stick to hear whose turn it is.
+- 1 to 4 tell you about each party member. <Semicolon> and <apostrophe> choose what they tell you: everything, HP, SP, or buffs and debuffs.
+  pad: Hold LT and press the d-pad, right, down, left or up, to hear about each party member. LT and X or B choose what you hear: everything, HP, SP, or buffs and debuffs.
+
+BATTLE 3   # Gun Attacks (2 pages)
+- When you ready your gun, you'll hear how much ammo is left, like Gun, 8 ammo, and after every shot what is left.
+
+BATTLE 45   # Challenge Battle (4 pages)
+- Here a target has a fourth row: the score, the next reward and the actions left for the bonus. After every action that scores, you'll hear its points, like Plus 156 points.
+
+SYSTEM 2   # Menu (1 page)
+- When a screen opens, you'll hear its keys, as the game shows them at the bottom. Press F2 to hear them again.
+  pad: When a screen opens, you'll hear its keys, as the game shows them at the bottom. Hold RT and click the left stick to hear them again.
+- On a long screen, <I> and <K> move between its rows, and <J> and <L> read a row item by item: a member's stats, an item's details, a Persona's page.
+  pad: On a long screen, the right stick up and down moves between its rows, and left and right read a row item by item.
+
+SYSTEM 3   # Checking Messages (2 pages)
+- In a chat, <I> goes back through the messages one at a time, and <K> comes forward again. <J> and <L> read the sender, then the message.
+  pad: In a chat, the right stick up goes back through the messages one at a time, and down comes forward again. Left and right read the sender, then the message.
+
+SYSTEM 10   # Third Eye (real world, 2 pages)
+- Hold Third Eye while you walk, and you'll hear various hints.
+
+DAILY 64   # Activity Log (3 pages)
+- You'll hear each category with its percentage. <I> and <K> go through the categories, <J> and <L> through a category's activities.
+  pad: You'll hear each category with its percentage. The right stick up and down goes through the categories, left and right through a category's activities.
+
+DAILY 100   # Rotating the Camera (3 pages)
+- As you turn, each direction you pass is said, like North north east. Shift and <I> turns the camera to north; Shift and <J> or <L> to the next direction.
+  pad: As you turn, each direction you pass is said, like North north east. LT and the right stick up turn the camera to north; LT and left or right to the next direction.
+
+DAILY 79   # Talking to People (1 page)
+- People near you make a short sound from where they are, and the scanner's N P Cs list holds them.
+
+DAILY 6   # Quick Travel (city, 2 pages)
+- Beside the list of places, a cursor starts on you over the drawing of where you are: <I>, <J>, <K> and <L> move it, and it names the doors and exits there.
+  pad: Beside the list of places, a cursor starts on you over the drawing of where you are: the right stick moves it, and it names the doors and exits there.
+- On the station map, <minus> and <equals> pick City spots or Hangout spots, <brackets> a station: you'll hear the way there, like 2 up, 1 right. <P> starts a route.
+  pad: On the station map, LT and the d-pad pick City spots or Hangout spots and a station: you'll hear the way there, like 2 up, 1 right. LT and Y start a route.
+
+DAILY 25   # Making Infiltration Tools (3 pages)
+- <I> and <K> go through a tool's rows: how many you have, its materials with what each needs and what you have, and the crafts left.
+  pad: The right stick up and down goes through a tool's rows: how many you have, its materials with what each needs and what you have, and the crafts left.
+
+DAILY 32   # Batting Cage Controls (2 pages)
+- At each pitch, you'll hear where the ball comes: Low ball, bat down; High ball, bat up; or Middle. Move the bat until its tone goes steady.
+- When it is time to swing, you'll hear a tick: swing with it.
+
+DAILY 34   # Fishing Controls Part 1 (3 pages)
+- When the arrow points at a fish, you'll hear it, like Small fish, 4 meters. <I> and <K> go through all the fish you can see.
+  pad: When the arrow points at a fish, you'll hear it, like Small fish, 4 meters. The right stick up and down goes through all the fish you can see.
+- On the power gauge, you'll hear a tick: press with it, and the bait lands by that fish.
+
+DAILY 81   # Fishing Controls Part 2 (3 pages)
+- When a fish bites, you'll hear a tick: press at once. While you reel, a tone follows the bobber: low and steady in the red zone, higher toward the ends.
+
+DAILY 42   # Crossword Puzzles (1 page)
+- You'll hear the question and its number of letters. <I> and <K> go through the puzzle's words with their clues and letters, then the letters left.
+  pad: You'll hear the question and its number of letters. The right stick up and down goes through the puzzle's words with their clues and letters, then the letters left.
+
+DAILY 94   # How to Play Darts (keyboard pages)
+- Choose your target: <minus> and <equals> change its ring, <brackets> its number. You'll hear where it is from the oval: move the oval until you hear on target.
+  pad: Choose your target: hold LT, then the d-pad left and right change its ring, up and down its number. You'll hear where it is from the oval: move the oval until you hear on target.
+- Hold {Dash} to aim: the dot sweeps through the oval. When it is on your target, you'll hear a tick: throw with it.
+
+DAILY 40   # Playing Video Games (2 pages)
+- You'll hear each challenge: the key to mash and how many times, or the moves to press in order. When it is time to press, you'll hear a tick, and a miss plays a sound.
+
+MYPALACE 4   # Tycoon (Thieves Den, 3 pages)
+- You'll hear the others' moves as they happen, like Ann plays a pair of 4s, or Morgana passes, then Your turn, with the card you are on.
+
+COMBINE 1   # Persona Fusion (2 pages)
+- <I> and <K> read the Persona you are on row by row, and <J> and <L> item by item. A Persona's page ends with what it looks like.
+  pad: The right stick up and down reads the Persona you are on row by row, and left and right item by item. A Persona's page ends with what it looks like.

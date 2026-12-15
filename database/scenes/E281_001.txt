@@ -1,0 +1,7 @@
+# E281_001 - a sushi bar: the celebration; is Boss really abusive? (in-engine, ~25 s of its own time; ~40 lines with choices;
+# July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 A warm-lit sushi bar: Yusuke, Makoto, [{player}|the boy], Ryuji and Ann sit along the wooden counter before plates of sushi.
+^Man, the flounder => Seen from behind, the five sit in a row at the counter while the chefs work behind it.
+@all thanks to us bein' the Phantom Thieves => Exclamation marks flash over the others.
+@My apologies for bringing up Boss again. We s => A gray picture of a crowded train car.
+0:23.9 Seen from behind again, the five sit in a row at the counter, lit warm.

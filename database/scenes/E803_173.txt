@@ -1,0 +1,6 @@
+# E803_173 - Jinbocho's used bookstore with Hifumi: she hunts for a book analyzing a shogi game and plans the search like a match;
+# afterwards the clerk gives her a king-piece ornament, which she gives to him (in-engine, ~8 s of its own time; 15 lines and a
+# choice; a Confidant hangout spot, CORP017). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so
+# they are not described. "^fragment => text" = said BEFORE that line.
+^I'm looking for a book that contains an analysis => Jinbocho, a used bookstore's open front, books piled high on carts and shelves: Hifumi stands browsing beside [{player}|the boy].
+^The clerk gave me a gift => The two stand again at the front of the store.

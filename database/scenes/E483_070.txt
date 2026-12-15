@@ -1,0 +1,4 @@
+# E483_070 - the attic at night: Ryuji calls about the summer festival (in-engine, ~7 s of its own time; ~12 lines with a choice;
+# July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Sorry for callin' so late => He lifts a hand to his ear.
+0:00.6 In the attic, [{player}|the boy] sits on the edge of his bed; Morgana lies curled up beside him.

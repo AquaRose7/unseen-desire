@@ -1,0 +1,6 @@
+# E714_080 - the attic, Becky's last visit: Kawakami means to quit both jobs; he calls it running away, and she remembers why
+# she teaches, resolving to stop paying the Takases and be the teacher she meant to be (in-engine, ~20 s of its own time; 55
+# lines and choices; CORP014, Temperance rank 8). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^I actually really like the antique feel => Leblanc's attic: Kawakami, in her maid outfit, stands by the old table; [{player}|the boy] sits on the old sofa.
+^But you're right... I'm just running away => [{player}|the boy] has stood up from the sofa and faces her.

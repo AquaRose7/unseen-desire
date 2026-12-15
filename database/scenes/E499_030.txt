@@ -1,0 +1,5 @@
+# E499_030 - Mementos: Jose shows how he changes Mementos, striking its "pressure points" with a big hammer (in-engine, ~19 s of its
+# own time; 10 lines and a choice; FINI_191_001, the first time he alters Mementos). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^You want me to change Mementos => In the dark of the Mementos tunnels, Jose, a small boy in a white coat, hops about with a big orange and blue hammer; Joker stands watching.
+@Hah! => Jose swings the hammer high and brings it down; the tunnel's colors flicker and shift.

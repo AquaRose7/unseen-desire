@@ -1,0 +1,6 @@
+# E710_070 - the red bench by the vending machines: Chihaya tells everything, her village turning on her predictions and burning
+# her house, Fukurai finding her in Tokyo and naming her the Maiden of Relief; she resolves to expose him (in-engine, ~11 s of its
+# own time; 43 lines and choices; CORP010, Fortune rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^So I've been thinking a lot about our last meeting => A red bench by a row of glowing vending machines: Chihaya, in her black headband, sits beside [{player}|the boy].
+^I'm going to expose the chairman's => Chihaya has stood up from the bench.

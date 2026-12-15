@@ -1,0 +1,5 @@
+# E485_340 - Christmas Eve in Shibuya: Sojiro's message calls him home to help at Leblanc (in-engine, ~6 s of its own time; 5
+# lines; December 24 evening, a calendar "if" of the Royal path; also from the midnight-school field script). Recorded 2026-10-22
+# night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.5 Shibuya at night, the buildings lit: [{player}|the boy], in a black jacket and jeans, stands by the round tower whose screen spells "Merry Christmas" letter by letter.
+0:02.6 He looks at his phone as the crowd gathers.

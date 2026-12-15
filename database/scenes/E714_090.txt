@@ -1,0 +1,6 @@
+# E714_090 - the Student Guidance Office: Kawakami's news, and the Takases barge in (in-engine, ~20 s of its own time; 60 lines
+# and choices; a calendar "if": Temperance rank 8). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Sorry to pull you out of class => In the Student Guidance Office, Kawakami stands by a blue locker facing [{player}|the boy].
+^How long are you gonna make us wait => A gray-haired man in a purple sweater storms in, a woman in a gray coat behind him.
+@Pay up! And don't ever call us => The two leave. Kawakami stands looking at the floor.

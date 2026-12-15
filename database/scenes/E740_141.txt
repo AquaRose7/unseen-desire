@@ -1,0 +1,7 @@
+# E740_141 - a day off at Nakano Broadway with Futaba: a limited-edition figure too pricey for her; she spots a "yakuza" and wants
+# to hide - it's Iwai, the boy's "boss", whose shop supplies model guns here; she knows the one in the second-floor case down to
+# its metal texture, and he invites her to drop by - scary-looking but nice (in-engine, ~23 s of its own time; 40 lines and
+# choices; a friends' day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment =>
+# text" = said BEFORE that line.
+^Did you see that limited-edition model => Nakano Broadway: a books-and-figures store front crammed with glass cases, a big red robot statue beside it; Futaba and [{player}|the boy] stand before it.
+^Mm? Well, look who it is => Iwai, in his cap, walks up to them.

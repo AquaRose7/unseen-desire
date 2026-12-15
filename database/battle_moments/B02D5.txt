@@ -1,0 +1,6 @@
+# B02D5 - Shadow Shimizu in Mementos (encounter 725): event script 0x2D5. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02D5_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02D5_BTLSTART
+^I'll never give up M-Moto => In a dark blue tunnel, a slender purple figure with a horned head raises two curved swords, one in each hand.

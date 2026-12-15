@@ -1,0 +1,11 @@
+# E752_110 - Valentine's punishment on the third-semester path: every girl he has been seeing shows up at Leblanc at once, Sumire
+# among them (in-engine, ~45 s of its own time; 65 lines and a choice; February 15, a calendar "if": every lover ignored on the
+# 14th; the old path's version is E750_011). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^Outside the store, is that => Sojiro, in a dark jacket, stands by the door, staring out.
+@Whoa! => Startle marks flash over [{player}|the boy] and Sojiro; then women and girls file into Leblanc, each holding a box of chocolate, all glaring at [{player}|the boy]; Sojiro edges toward the door behind them.
+@I'll see you later... if you survive => They close in on him from all sides.
+0:00.6 In Leblanc, [{player}|the boy] sits on a stool at the counter, Morgana on the next stool.
+0:25.4 [{player}|The boy] lies face down on Leblanc's floor, his phone beside his hand.
+0:35.3 Sojiro walks in and stands over him.
+0:40.4 Sojiro leans over and sets something on the table.

@@ -1,0 +1,22 @@
+# B0302 - Madarame's boss battle: event script 0x302, played by Royal's encounter 840 (0x348; Haru's own fight) and the old 770.
+# Written 2026-11-29 from Royal's fight recorded whole (battle_live.py record 840 from slot 15: battle_live\0348_record, its lines in
+# 0348_record.txt, cut by record_moments.py). Its end checked live by the phase test (battle_live8_phases_3, 2026-11-30): with the
+# party kept up, every line here and his death look were spoken in place.
+
+== BTL_0302_BTLSTART
+^Now... let's begin, you vermin => Over a golden courtyard of swirling patterns, Madarame's face hangs in the air in pieces: two eyes, a nose and a grinning mouth full of teeth, each in its own frame.
+
+== BTL_0302_PLAN
+^What's the plan => The view sweeps across the courtyard, past a nose painting lying on the ground, to a few cans of paint standing by a hedge.
+
+== BTL_0302_PAINTED
+^N-Nghhhhhh => The paintings of his face are smeared over with thick black paint.
+
+== BTL_0302_OUT
+^Madarame's out => The fallen paintings sink into a pool of black ink, and Madarame himself rises out of it: an old man in a gleaming gold kimono, his gray hair tied up in a topknot.
+
+== BTL_0302_COPIES
+^You dare defy an esteemed elder => The copy in blue robes steps forward, ice crystals swirling around him.
+^Damn clueless brats... My fiery rage => The copy in red robes steps forward, standing in flames.
+^Disappear from my sight without a trace => The copy in green robes steps forward, wind whirling around him.
+^My brilliance strikes like a flash of lightning => The copy in pale yellow robes steps forward, crackling with lightning.

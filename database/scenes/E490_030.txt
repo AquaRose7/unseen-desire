@@ -1,0 +1,6 @@
+# E490_030 - Kamoshida's castle, a memory door: in a gray diner booth, the company manager tells the young Kamoshida the matter is
+# settled (in-engine, ~10 s of its own time; 22 lines; FDOOR151_006, the castle's third memory). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Its message file is Japanese even in the English game's files (like E490_010 / 020): most likely cut
+# content. Cue times: the scene's own clock.
+0:00.5 A diner booth in shades of gray: the young Kamoshida sits across from a man in a dark suit whose face is a blank glare.
+0:06 The man is gone; Kamoshida sits alone in the booth, staring at the table.

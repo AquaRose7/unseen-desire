@@ -1,0 +1,477 @@
+load appeared, work=0x41b59a92a0
+samples=41800 over 6.0s
+
+=== derived probes (timeline) ===
+        1 ms  {'hdr.root': 0, 'hdr.type': None, 'hdr.text': None, 'slot1.state': 0, 'slot16.state': 0}
+       36 ms  {'hdr.root': 1, 'hdr.type': 0, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      340 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      345 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      380 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      380 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      414 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      414 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      462 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      462 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      498 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      498 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      533 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      533 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      572 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 0, 'slot16.state': 0}
+      572 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      648 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      648 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 0, 'slot16.state': 0}
+      686 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+      724 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+      724 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+      768 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+      768 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+      838 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+      838 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+      880 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+      880 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1005 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1005 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1040 ms  {'hdr.root': 1, 'hdr.type': 49, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1041 ms  {'hdr.root': 1, 'hdr.type': 48, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1082 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1156 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1156 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1195 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1196 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1352 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1352 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1421 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1421 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1455 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1455 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1500 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1500 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1574 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1574 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1652 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1652 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1691 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1691 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1800 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1800 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1841 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1841 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1920 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1920 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     1997 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     1997 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2075 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2075 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2114 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2114 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2147 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2147 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2265 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2265 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2355 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2355 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2400 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2400 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2448 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2448 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2483 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2483 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2521 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2521 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2775 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2775 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2887 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2887 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2926 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2926 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     2998 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     2998 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3112 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     3112 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3147 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     3148 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3187 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     3187 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3559 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     3559 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3595 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3596 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3629 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     3630 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3744 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     3744 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     3906 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     3906 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4062 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4062 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4141 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4141 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4205 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4205 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4244 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4244 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4358 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4358 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4477 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4477 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4552 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4552 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4584 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4584 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4734 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4734 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4841 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4841 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4870 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4870 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4914 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4914 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     4950 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     4950 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5096 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5096 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5204 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5204 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5280 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5280 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5361 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5361 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5399 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5399 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5438 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5438 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5530 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5530 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5564 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5564 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5596 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5596 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5630 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5630 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5675 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5675 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5748 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5748 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5864 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5864 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5899 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5899 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+     5938 ms  {'hdr.root': 1, 'hdr.type': 17, 'hdr.text': '', 'slot1.state': 1, 'slot16.state': 1}
+     5939 ms  {'hdr.root': 1, 'hdr.type': 16, 'hdr.text': 'Reread your entries up t', 'slot1.state': 1, 'slot16.state': 1}
+
+=== state-like fields: <= 8 changes, all values < 0x10000 ===
+  +0x0004: 0 -(340ms)-> 65
+  +0x0014: 1 -(227ms)-> 5 -(270ms)-> 6 -(306ms)-> 3 -(340ms)-> 8
+  +0x0018: 0 -(724ms)-> 1
+  +0x002C: 0 -(340ms)-> 1
+  +0x0030: 0 -(686ms)-> 1
+  +0x0054: 0 -(686ms)-> 110
+  +0x0064: 0 -(686ms)-> 27759
+  +0x0074: 0 -(686ms)-> 31091
+  +0x0090: 0 -(686ms)-> 109
+  +0x00E0: 0 -(686ms)-> 38333
+  +0x00F8: 0 -(686ms)-> 512
+  +0x0110: 0 -(686ms)-> 1
+  +0x0134: 0 -(686ms)-> 100
+  +0x0140: 0 -(686ms)-> 103
+  +0x0154: 0 -(686ms)-> 31091
+  +0x016C: 0 -(686ms)-> 99
+  +0x01C0: 0 -(686ms)-> 38333
+  +0x01D8: 0 -(686ms)-> 512
+  +0x0D50: 0 -(686ms)-> 1
+  +0x0D74: 0 -(686ms)-> 117
+  +0x0D84: 0 -(686ms)-> 27759
+  +0x0D94: 0 -(686ms)-> 31091
+  +0x0E00: 0 -(686ms)-> 38333
+  +0x0E18: 0 -(686ms)-> 512
+  +0x0E64: 0 -(33ms)-> 65
+  +0x0E68: 0 -(33ms)-> 1
+  +0x0E7C: 0 -(36ms)-> 65
+  +0x0E84: 0 -(188ms)-> 65
+  +0x0E88: 0 -(188ms)-> 123
+  +0x0F9C: 0 -(36ms)-> 65
+  +0x0FBC: 0 -(36ms)-> 65
+  +0x0FC0: 0 -(36ms)-> 560
+  +0x0FC4: 0 -(36ms)-> 99
+  +0x0FCC: 0 -(36ms)-> 65
+  +0x0FD4: 0 -(36ms)-> 65
+  +0x0FD8: 0 -(36ms)-> 461
+  +0x0FE4: 0 -(36ms)-> 65
+  +0x0FEC: 0 -(36ms)-> 65
+  +0x0FF4: 0 -(36ms)-> 65
+  +0x0FF8: 0 -(36ms)-> 7
+  +0x1004: 0 -(36ms)-> 65
+  +0x100C: 0 -(36ms)-> 65
+  +0x1010: 0 -(36ms)-> 5
+  +0x101C: 0 -(36ms)-> 65
+  +0x1024: 0 -(36ms)-> 65
+  +0x1028: 0 -(36ms)-> 4
+  +0x1034: 0 -(36ms)-> 65
+  +0x103C: 0 -(36ms)-> 65
+  +0x1040: 0 -(36ms)-> 3
+  +0x104C: 0 -(36ms)-> 65
+  +0x1054: 0 -(36ms)-> 65
+  +0x1058: 0 -(36ms)-> 3
+  +0x1064: 0 -(36ms)-> 65
+  +0x106C: 0 -(36ms)-> 65
+  +0x1070: 0 -(36ms)-> 3
+  +0x107C: 0 -(36ms)-> 65
+  +0x1084: 0 -(36ms)-> 65
+  +0x1088: 0 -(36ms)-> 2
+  +0x1094: 0 -(36ms)-> 65
+  +0x109C: 0 -(36ms)-> 65
+  +0x10A0: 0 -(36ms)-> 2
+  +0x10AC: 0 -(36ms)-> 65
+  +0x10B4: 0 -(36ms)-> 65
+  +0x10B8: 0 -(36ms)-> 2
+  +0x10C4: 0 -(36ms)-> 65
+  +0x10CC: 0 -(36ms)-> 65
+  +0x10D0: 0 -(36ms)-> 2
+  +0x10DC: 0 -(36ms)-> 65
+  +0x10E4: 0 -(36ms)-> 65
+  +0x10E8: 0 -(36ms)-> 5
+  +0x10F4: 0 -(36ms)-> 65
+  +0x10FC: 0 -(36ms)-> 65
+  +0x1100: 0 -(36ms)-> 2
+  +0x110C: 0 -(36ms)-> 65
+  +0x1114: 0 -(36ms)-> 65
+  +0x1118: 0 -(36ms)-> 1
+  +0x1124: 0 -(36ms)-> 65
+  +0x112C: 0 -(36ms)-> 65
+  +0x1130: 0 -(36ms)-> 1
+  +0x113C: 0 -(36ms)-> 65
+  +0x1144: 0 -(36ms)-> 65
+  +0x1148: 0 -(36ms)-> 1
+  +0x1154: 0 -(36ms)-> 65
+  +0x115C: 0 -(36ms)-> 65
+  +0x1160: 0 -(36ms)-> 1
+  +0x116C: 0 -(36ms)-> 65
+  +0x1174: 0 -(36ms)-> 65
+  +0x1178: 0 -(36ms)-> 1
+  +0x1184: 0 -(36ms)-> 65
+  +0x118C: 0 -(36ms)-> 65
+  +0x1190: 0 -(36ms)-> 1
+  +0x11CC: 0 -(36ms)-> 65
+  +0x11D4: 0 -(36ms)-> 65
+  +0x11D8: 0 -(36ms)-> 3
+  +0x11E4: 0 -(36ms)-> 65
+  +0x11EC: 0 -(36ms)-> 65
+  +0x11F0: 0 -(36ms)-> 2
+  +0x12BC: 0 -(36ms)-> 65
+  +0x12C4: 0 -(36ms)-> 65
+  +0x12C8: 0 -(36ms)-> 2
+  +0x12D4: 0 -(36ms)-> 65
+  +0x12DC: 0 -(36ms)-> 65
+  +0x12E0: 0 -(36ms)-> 2
+  +0x12EC: 0 -(36ms)-> 65
+  +0x12F4: 0 -(36ms)-> 65
+  +0x12F8: 0 -(36ms)-> 2
+  +0x1304: 0 -(36ms)-> 65
+  +0x130C: 0 -(36ms)-> 65
+  +0x1310: 0 -(36ms)-> 1
+  +0x131C: 0 -(36ms)-> 65
+  +0x1324: 0 -(36ms)-> 65
+  +0x1328: 0 -(36ms)-> 1
+  +0x1334: 0 -(36ms)-> 65
+  +0x133C: 0 -(36ms)-> 65
+  +0x1340: 0 -(36ms)-> 1
+  +0x134C: 0 -(36ms)-> 65
+  +0x1354: 0 -(36ms)-> 65
+  +0x1358: 0 -(36ms)-> 1
+  +0x1364: 0 -(36ms)-> 65
+  +0x136C: 0 -(36ms)-> 65
+  +0x1370: 0 -(36ms)-> 1
+  +0x13AC: 0 -(36ms)-> 65
+  +0x13B4: 0 -(36ms)-> 65
+  +0x13B8: 0 -(36ms)-> 3
+  +0x13C4: 0 -(36ms)-> 65
+  +0x13CC: 0 -(36ms)-> 65
+  +0x13D0: 0 -(36ms)-> 2
+  +0x13DC: 0 -(36ms)-> 65
+  +0x13E4: 0 -(36ms)-> 65
+  +0x13E8: 0 -(36ms)-> 2
+  +0x13F4: 0 -(36ms)-> 65
+  +0x13FC: 0 -(36ms)-> 65
+  +0x1400: 0 -(36ms)-> 1
+  +0x140C: 0 -(36ms)-> 65
+  +0x1414: 0 -(36ms)-> 65
+  +0x1418: 0 -(36ms)-> 1
+  +0x1424: 0 -(36ms)-> 65
+  +0x142C: 0 -(36ms)-> 65
+  +0x1430: 0 -(36ms)-> 1
+  +0x143C: 0 -(36ms)-> 65
+  +0x1444: 0 -(36ms)-> 65
+  +0x1448: 0 -(36ms)-> 1
+  +0x1454: 0 -(36ms)-> 65
+  +0x145C: 0 -(36ms)-> 65
+  +0x1460: 0 -(36ms)-> 1
+  +0x146C: 0 -(36ms)-> 65
+  +0x1474: 0 -(36ms)-> 65
+  +0x1478: 0 -(36ms)-> 1
+  +0x1484: 0 -(36ms)-> 65
+  +0x148C: 0 -(36ms)-> 65
+  +0x1490: 0 -(36ms)-> 1
+  +0x149C: 0 -(36ms)-> 65
+  +0x14A4: 0 -(36ms)-> 65
+  +0x14A8: 0 -(36ms)-> 4
+  +0x14B4: 0 -(36ms)-> 65
+  +0x14BC: 0 -(36ms)-> 65
+  +0x14C0: 0 -(36ms)-> 3
+  +0x14CC: 0 -(36ms)-> 65
+  +0x14D4: 0 -(36ms)-> 65
+  +0x14D8: 0 -(36ms)-> 1
+  +0x14E4: 0 -(36ms)-> 65
+  +0x14EC: 0 -(36ms)-> 65
+  +0x14F0: 0 -(36ms)-> 1
+  +0x14FC: 0 -(36ms)-> 65
+  +0x1504: 0 -(36ms)-> 65
+  +0x1508: 0 -(36ms)-> 1
+  +0x1514: 0 -(36ms)-> 65
+  +0x151C: 0 -(36ms)-> 65
+  +0x1520: 0 -(36ms)-> 2
+  +0x152C: 0 -(36ms)-> 65
+  +0x1534: 0 -(36ms)-> 65
+  +0x1538: 0 -(36ms)-> 1
+  +0x1544: 0 -(36ms)-> 65
+  +0x154C: 0 -(36ms)-> 65
+  +0x1550: 0 -(36ms)-> 1
+  +0x155C: 0 -(36ms)-> 65
+  +0x1564: 0 -(36ms)-> 65
+  +0x1568: 0 -(36ms)-> 1
+  +0x1574: 0 -(36ms)-> 65
+  +0x157C: 0 -(36ms)-> 65
+  +0x1580: 0 -(36ms)-> 1
+  +0x158C: 0 -(36ms)-> 65
+  +0x1594: 0 -(36ms)-> 65
+  +0x1598: 0 -(36ms)-> 4
+  +0x15A4: 0 -(36ms)-> 65
+  +0x15AC: 0 -(36ms)-> 65
+  +0x15B0: 0 -(36ms)-> 3
+  +0x15BC: 0 -(36ms)-> 65
+  +0x15C4: 0 -(36ms)-> 65
+  +0x15C8: 0 -(36ms)-> 2
+  +0x15D4: 0 -(36ms)-> 65
+  +0x15DC: 0 -(36ms)-> 65
+  +0x15E0: 0 -(36ms)-> 1
+  +0x15EC: 0 -(36ms)-> 65
+  +0x15F4: 0 -(36ms)-> 65
+  +0x15F8: 0 -(36ms)-> 1
+  +0x1604: 0 -(36ms)-> 65
+  +0x160C: 0 -(36ms)-> 65
+  +0x1610: 0 -(36ms)-> 2
+  +0x161C: 0 -(36ms)-> 65
+  +0x1624: 0 -(36ms)-> 65
+  +0x1628: 0 -(36ms)-> 2
+  +0x1634: 0 -(36ms)-> 65
+  +0x163C: 0 -(36ms)-> 65
+  +0x1640: 0 -(36ms)-> 2
+  +0x164C: 0 -(36ms)-> 65
+  +0x1654: 0 -(36ms)-> 65
+  +0x1658: 0 -(36ms)-> 2
+  +0x1664: 0 -(36ms)-> 65
+  +0x166C: 0 -(36ms)-> 65
+  +0x1670: 0 -(36ms)-> 1
+  +0x167C: 0 -(36ms)-> 65
+  +0x1684: 0 -(36ms)-> 65
+  +0x1688: 0 -(36ms)-> 4
+  +0x1694: 0 -(36ms)-> 65
+  +0x169C: 0 -(36ms)-> 65
+  +0x16A0: 0 -(36ms)-> 2
+  +0x16AC: 0 -(36ms)-> 65
+  +0x16B4: 0 -(36ms)-> 65
+  +0x16B8: 0 -(36ms)-> 2
+  +0x16C4: 0 -(36ms)-> 65
+  +0x16CC: 0 -(36ms)-> 65
+  +0x16D0: 0 -(36ms)-> 1
+  +0x16DC: 0 -(36ms)-> 65
+  +0x16E4: 0 -(36ms)-> 65
+  +0x16E8: 0 -(36ms)-> 1
+  +0x16F4: 0 -(36ms)-> 65
+  +0x16FC: 0 -(36ms)-> 65
+  +0x1700: 0 -(36ms)-> 1
+  +0x176C: 0 -(36ms)-> 65
+  +0x1774: 0 -(36ms)-> 65
+  +0x1778: 0 -(36ms)-> 4
+  +0x1784: 0 -(36ms)-> 65
+  +0x178C: 0 -(36ms)-> 65
+  +0x1790: 0 -(36ms)-> 2
+  +0x179C: 0 -(36ms)-> 65
+  +0x17A4: 0 -(36ms)-> 65
+  +0x17A8: 0 -(36ms)-> 1
+  +0x17B4: 0 -(36ms)-> 65
+  +0x17BC: 0 -(36ms)-> 65
+  +0x17C0: 0 -(36ms)-> 1
+  +0x17CC: 0 -(36ms)-> 65
+  +0x17D4: 0 -(36ms)-> 65
+  +0x17D8: 0 -(36ms)-> 1
+  +0x17E4: 0 -(36ms)-> 65
+  +0x17EC: 0 -(36ms)-> 65
+  +0x17F0: 0 -(36ms)-> 1
+  +0x17FC: 0 -(36ms)-> 65
+  +0x1804: 0 -(36ms)-> 65
+  +0x1808: 0 -(36ms)-> 1
+  +0x1814: 0 -(36ms)-> 65
+  +0x181C: 0 -(36ms)-> 65
+  +0x1820: 0 -(36ms)-> 1
+  +0x182C: 0 -(36ms)-> 65
+  +0x1834: 0 -(36ms)-> 65
+  +0x1838: 0 -(36ms)-> 1
+  +0x1844: 0 -(36ms)-> 65
+  +0x184C: 0 -(36ms)-> 65
+  +0x1850: 0 -(36ms)-> 1
+  +0x185C: 0 -(36ms)-> 65
+  +0x1864: 0 -(36ms)-> 65
+  +0x1868: 0 -(36ms)-> 3
+  +0x1874: 0 -(36ms)-> 65
+  +0x187C: 0 -(36ms)-> 65
+  +0x1880: 0 -(36ms)-> 2
+  +0x188C: 0 -(36ms)-> 65
+  +0x1894: 0 -(36ms)-> 65
+  +0x1898: 0 -(36ms)-> 2
+  +0x18A4: 0 -(36ms)-> 65
+  +0x18AC: 0 -(36ms)-> 65
+  +0x18B0: 0 -(36ms)-> 1
+  +0x18BC: 0 -(36ms)-> 65
+  +0x18C4: 0 -(36ms)-> 65
+  +0x18C8: 0 -(36ms)-> 1
+  +0x18D4: 0 -(36ms)-> 65
+  +0x18DC: 0 -(36ms)-> 65
+  +0x18E0: 0 -(36ms)-> 1
+  +0x18EC: 0 -(36ms)-> 65
+  +0x18F4: 0 -(36ms)-> 65
+  +0x18F8: 0 -(36ms)-> 1
+  +0x1904: 0 -(36ms)-> 65
+  +0x190C: 0 -(36ms)-> 65
+  +0x1910: 0 -(36ms)-> 1
+  +0x191C: 0 -(36ms)-> 65
+  +0x1924: 0 -(36ms)-> 65
+  +0x1928: 0 -(36ms)-> 1
+  +0x1934: 0 -(36ms)-> 65
+  +0x193C: 0 -(36ms)-> 65
+  +0x1940: 0 -(36ms)-> 1
+  +0x1948: 48 -(340ms)-> 49 -(572ms)-> 48 -(572ms)-> 49 -(1082ms)-> 48 -(1082ms)-> 49 -(1113ms)-> 48
+  +0x1950: 0 -(37ms)-> 1 -(340ms)-> 2 -(1113ms)-> 3
+  +0x196C: 0 -(36ms)-> 65
+  +0x1974: 0 -(36ms)-> 65
+  +0x197C: 0 -(36ms)-> 65
+  +0x1984: 0 -(36ms)-> 65
+  +0x1A50: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1A68: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1A80: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1A98: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1AB0: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1AC8: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1AE0: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1AF8: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1B10: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1B28: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1B40: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1B58: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1B70: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1B88: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1BA0: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1BB8: 0 -(686ms)-> 1 -(686ms)-> 2
+  +0x1C48: 0 -(227ms)-> 1 -(724ms)-> 2
+
+(9 busy/animating fields omitted)
+last change overall at 5990 ms

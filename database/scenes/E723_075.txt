@@ -1,0 +1,6 @@
+# E723_075 - Maruki's counseling room: Haru's first session, teatime (in-engine, ~23 s of its own time; 35 lines; October 20).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.4 The counseling room by the infirmary: Maruki, in his white coat, sits at his desk with his back to the door, cabinets and a curtained bed around him.
+^Um, I... => Haru, in her pink cardigan, stands hesitantly in the doorway.
+@Please, have a seat => Haru sits in a brown leather armchair across a low table from Maruki; a basket of snacks sits on the table.

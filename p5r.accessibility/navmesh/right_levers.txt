@@ -1,0 +1,3 @@
+# THE RIGHT LEVERS of a lever puzzle: field stem, hit index (database/tools/right_levers.py)
+F151_003_00 8
+F151_003_00 10

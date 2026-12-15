@@ -1,0 +1,14 @@
+# E481_120 - the park cleanup: trash picking in groups, Maruki's soup, then lunch on a bench with Yoshizawa (in-engine, 39 s of
+# its own time; ~50 lines with choices; May 30 — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). NAMES as the game
+# gives them: the third-year girl with the bottle cap stays unnamed ("Mature Third-Year") — her LOOK here, her first
+# appearance. "^fragment => text" = said BEFORE that line; "@" = after it.
+0:00.5 By the pond in the park, [{player}|the boy] in his red tracksuit picks up litter with tongs by an orange bench, a trash bag in hand; his group stands apart, whispering.
+^Anyone who just dumps a broken umbrella => Ann, in a red tracksuit, holds up a broken white umbrella before her group.
+^Like this. => She pulls the plastic canopy off its metal frame.
+^Sweet, a wallet => Elsewhere, Ryuji's group stands by the fence with their trash bags.
+@Anything in it => A boy bends down and picks the wallet up off the grass.
+^If you don't mind, may I have the cap => On a park path, Mishima stands with a third-year girl with short, fluffy light-brown curls and a gentle face.
+^Before I add taro to the pot => At a long table, Maruki stirs a huge steaming soup pot, the girls of his fan club around him.
+@Let me try this little technique => He sprinkles salt over the pot, and the wind blows it into the girls' faces.
+@that sure was a crappy time => [{player}|The boy] sits alone on a bench with his soup; Yoshizawa, in her red tracksuit, walks up to him.
+^Great! => She sits down beside him with a smile.

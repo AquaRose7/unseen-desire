@@ -1,0 +1,7 @@
+# E485_070 - lunch in the school courtyard with Kasumi and Dr. Maruki (in-engine, ~32 s of its own time; 44 lines and choices;
+# October 11, a calendar "if": bit 7944, after E485_065). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^so nice to see you => In the courtyard under the trees, [{player}|the boy] stands by the fence; Kasumi, her red hair in a ponytail, walks up.
+^is that... your lunch => On a blue bench by a red vending machine, [{player}|the boy], Kasumi and Dr. Maruki in his white coat sit eating, Kasumi with a big boxed lunch on her lap.
+@Please excuse me => Kasumi gathers her lunch boxes and hurries off.
+@See you around => [{player}|The boy] gets up and walks away; Maruki stays on the bench.

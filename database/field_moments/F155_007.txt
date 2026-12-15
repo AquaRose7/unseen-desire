@@ -1,0 +1,12 @@
+# F155_007 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Futaba's Palace: written 2026-11-29 from the game's own shots, each scene replayed live (scene_live.py / replay_all:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say.
+
+== D04_03_e296_113
+^the gem we left in the Anubis statue => !7630 A tall dark statue with a jackal's head stands by the wall, a green gem glowing at its chest.
+
+== D04_03_e295_082
+^the gem we left in the Anubis statue => !7631 A tall dark statue with a jackal's head stands by the wall, a green gem glowing at its chest.
+
+== D04_03_e296_500
+^lets the light in => A beam of green light streams across the chamber and strikes a glowing emblem on a tall green door.

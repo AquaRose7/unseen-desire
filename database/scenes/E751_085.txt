@@ -1,0 +1,8 @@
+# E751_085 - Christmas Eve on the third-semester path with Hifumi, part 3 of 3: everything tastes better with him; cream on his
+# face - Christmas has its advantages; her present, Gloves - many people still need him, herself included; she thanks the Phantom
+# Thieves for everyone they saved; snow that once felt lonely is only beautiful now; "everything really can go to plan" - and she
+# asks to stay a little longer (in-engine, ~22 s of its own time; 37 lines and five choices; after E751_083). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It's delicious... => In the attic, Hifumi and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+@Hifumi is staring at me => She reaches over and wipes at his face.
+^It's snowing much harder now => Kneeling on his bed, they look out the attic window at snow falling in the night.

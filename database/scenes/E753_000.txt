@@ -1,0 +1,5 @@
+# E753_000 - February 15 morning on the third-semester path: Ohya catches him on the subway platform - glad he's free, though she
+# expected a call; her giri-choco, a token of trust "from one comrade to another" (in-engine, ~10 s of its own time; 12 lines and a
+# choice; the calendar's sdl02_15_AM_A_RE when Ohya's Confidant is at rank 10; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Its first line holds the player's name, so the opening is timed (the scene's own clock).
+0:00.5 A crowded subway platform in the morning: [{player}|the boy] waits among the commuters at the platform's edge; Ohya walks up behind him.

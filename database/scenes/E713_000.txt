@@ -1,0 +1,4 @@
+# E713_000 - Takemi Medical Clinic: the languid doctor sees through him and agrees to prescribe her own medicine (in-engine, ~15 s
+# of its own time; 23 lines and choices; CORP013, before the Death Confidant opens). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The doctor keeps the game's label ("Languid Doctor"). "^fragment => text" = said BEFORE that line.
+0:00.6 A cramped exam room, X-rays lit on the wall above a computer. A woman doctor with a dark blue bob, a studded choker and a white coat over a short dress sits cross-legged facing [{player}|the boy] on a stool.

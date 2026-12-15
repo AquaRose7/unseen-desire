@@ -1,0 +1,9 @@
+# B0355 - the berserk Cendrillon (encounter 853): event script 0x355. Written 2026-11-30 from its cutscenes played by a test script in the
+# real battle (battle_live\0355_<n>). Named as the battle's own lines name them (Cendrillon, Akechi, Maruki).
+
+== BTL_0355_BTLSTART
+^Tch, it's gone totally berserk => Cendrillon hangs in the air among writhing black tentacles, a figure in red with a short skirt of gold scrollwork and two huge black cloaks flaring out like hands, crackling with lightning, tall yellow creatures standing at its sides.
+^We need to stop her Persona => Akechi turns aside in a white suit with a red bird-like mask, a glowing blade in his hand.
+
+== BTL_0355_EVENT
+^I refuse to return! I will never go back => High above, the red-haired girl hangs tangled in the black tentacles as Cendrillon spreads its arms wide below her.

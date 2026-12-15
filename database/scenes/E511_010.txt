@@ -1,0 +1,5 @@
+# E511_010 - January 1, the attic: Kasumi calls - the promise to visit the shrine together on New Year's Day; meet at Meiji
+# Shrine around noon; Sojiro calls up for a hand (in-engine, ~12 s of its own time; 21 lines and 4 choices). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Good morning => He lifts his phone to his ear.
+0:00.6 The attic in the morning: [{player}|the boy] sits on the edge of his bed.

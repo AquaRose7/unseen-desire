@@ -1,0 +1,7 @@
+# E156_001 - the castle: the princess, and Ann taken (in-engine, 14 s of its own time; 35 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choices are the game's.
+^Aren't there even more => In a dim castle hall of carved wood and red curtains, [{player}|the boy] and Ryuji stand in their thief outfits; Morgana on the checkered floor.
+^Still, why was the princess => Voices pass on the other side of the wall; they freeze to listen.
+^look into this => Morgana scampers off along the wall.
+^This is bad => Morgana dashes back.
+@came back in by herself => They run after him.

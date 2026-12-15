@@ -1,0 +1,5 @@
+# E702_010 - Makoto, Priestess rank 1: by the school vending machines she asks him to show her where students have fun (in-engine,
+# ~14 s of its own time; 29 lines and choices; CORP002, her first rank). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^I'd like to talk to you about something => [{player}|The boy] stands facing her.
+0:00.6 In a quiet corner at school, by red and blue vending machines and blue benches, Makoto is alone.

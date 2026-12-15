@@ -1,0 +1,4 @@
+# E713_201 - Takemi's clinic, a question about his plans: a wrong answer and she sees through his story, putting the Death
+# Confidant in Doubt (in-engine, ~7 s of its own time; 14 lines and a choice; CORP013, the failing version of E713_200).
+# Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^It must be tough having to study for an elite => The exam room: [{player}|the boy] sits on the exam bed; Takemi, in her white coat, sits at her desk with her legs crossed.

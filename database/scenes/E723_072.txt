@@ -1,0 +1,5 @@
+# E723_072 - the counselor's office: Maruki theorizes about the Phantom Thieves, that desires must take a physical form in a
+# world of hearts where thieves could steal them (in-engine, ~14 s of its own time; 45 lines and choices; CORP023, Councillor
+# rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Well, let's get started. For today's topic => The counselor's office: Dr. Maruki, in his white coat, sits in his armchair; [{player}|the boy] sits on the brown sofa beside the low table.
+@today's mental training technique => The room goes dark.

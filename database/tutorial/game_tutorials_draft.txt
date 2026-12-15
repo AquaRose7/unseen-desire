@@ -1,0 +1,266 @@
+THE GAME'S TUTORIALS WITH THE MOD'S PAGES - FINAL TEXT (Haru's yes, 2026-11-26) (2026-11-26)
+
+Changed from your notes on draft 1:
+- The navigation pages no longer push the auto walk, P and Backspace: those stay in our own Navigation tutorial. These pages say what the
+  mod adds there, as the game explains its own things.
+- Mementos Navigation explains Mementos, and says to lock the camera north while you drive.
+- Every page with keys has a Controller line: it is what a controller player hears (PlayStation names on a PlayStation pad), as in our
+  own tutorials. The keyboard line is what a keyboard player hears.
+- The Third Eye pages say it as the game would: holding it lets you hear more while you walk.
+- The minigames: when it is time to press, you'll hear a tick - press with it.
+- Draft 3 (Haru: "what about you'll hear ... it'll feel like the tutorials came from the game itself"): the pages never say
+  "the mod"; what the mod says is "you'll hear".
+- The Map Cursor's first page: no "by ear".
+
+"Game" pages are the game's own text; "Mod" pages come right after them in the same window, whenever the game shows that tutorial and in
+the camp's Tutorial list. [Confirm] and the like are the game's key pictures, said as your own keys.
+
+
+===== IN A PALACE =====
+
+Special Actions (1 page)
+Game 1: You can press [Confirm] at certain locations in a Palace to perform various actions. If you move around while holding down [Confirm], you can perform these actions continuously.
+Mod 2: Every action you can reach, like a climb or a jump, plays the action sound from where it is: walk toward it. When you reach it, you'll hear its name, like Jump.
+
+Attacking Enemies (2 pages)
+Game 1: When you attack a nearby enemy by pressing [Confirm], a battle will begin. Watch for a red icon to appear when you are in range.
+Game 2: If you approach the enemy from behind without being noticed, the Ambush icon will appear. Attack at that moment for an edge in battle.
+Mod 3: Press O to select the nearest Shadow, and O twice to target it: you'll hear when it turns, when it spots you, and Behind it when a strike would be an ambush.
+   Controller: Press LT and RB to select the nearest Shadow, and twice to target it: you'll hear when it turns, when it spots you, and Behind it when a strike would be an ambush.
+Mod 4: When the game offers an ambush, the ambush sound plays: press [Confirm] at once.
+
+Third Eye (1 page)
+Game 1: Using Third Eye inside a Palace can reveal hidden items and hints. Give it a try whenever you find yourself unsure of where to go next.
+Mod 2: Holding Third Eye also lets you hear more while you walk: the Shadows and the treasures near you, from where they are, and the way to your next turn.
+
+Hiding Behind Cover (4 pages)
+Game 1: Near cover, press [Confirm] to hide behind it. From there, you can check out what's ahead and enemies cannot find you.
+Game 2: If there is another hiding spot nearby, you can press [Confirm] to jump there instantly.
+Game 3: Also, if you are within range of an enemy, you can attack from cover for a guaranteed ambush.
+Game 4: Make good use of this to gain the advantage. However, be aware that cover cannot be used if an enemy is already chasing you.
+Mod 5: While you hide, you'll hear where you can jump, like Jump: cover, south west, 6 meters. Left and Right pick another; [Confirm] jumps.
+
+Enemy Strength (2 pages)
+Game 1: You can view the strength of an enemy by using Third Eye. The color that appears will indicate their level relative to yours.
+Game 2: Red enemies are of a higher level, yellow ones are about the same level, and blue ones are of a lower level.
+Mod 3: While you hold Third Eye, you'll hear each Shadow's color first in the scanner.
+
+Dashing (2 pages)
+Game 1: If you hold [Dash] while moving, you will be able to dash.
+Game 2: This will help you traverse a Palace quickly, but be careful - while dashing, you will be more easily spotted by enemies.
+Mod 3: While you target a Shadow, you'll hear Don't dash when dashing would give you away.
+
+Palace Map (1 page)
+Game 1: When you find a map, any areas you have not yet reached will be highlighted in red. Use [Q] and [E] to view other floors.
+Mod 2: In the map a cursor starts on you: I, J, K and L move it a square, and you'll hear what is in each square. Shift and a key go through the nearest door that way.
+   Controller: In the map a cursor starts on you: the right stick moves it a square, and you'll hear what is in each square. LT and the right stick go through the nearest door that way.
+Mod 3: Tab zooms in to one meter steps. Backspace leaves your bookmark where the cursor is.
+   Controller: Y zooms in to one meter steps. LT and the left stick click leave your bookmark where the cursor is.
+
+Safe Rooms (1 page)
+Game 1: In a Safe Room, you can consult with your teammates and save your game by pressing [Save]. You can also save at the Palace entrance.
+Mod 2: Once the map shows a Safe Room, the scanner lists it under Exits.
+
+Infrared Lasers (2 pages)
+Game 1: You can detect infrared lasers with Third Eye. If there is a wide enough gap, you can slip through by pressing [Confirm].
+Game 2: This can also be done by holding [Confirm] as you approach, but remember that you can only pass through if there is enough room.
+Mod 3: The lasers are in the scanner's Hazards list, so you know where they are before you reach them.
+
+Using the Grappling Hook (3 pages)
+Game 1: You can use the grappling hook to access certain locations in a Palace where you'll find hidden pathways or treasure caches.
+Game 2: As you near a location where you can use it, your left hand will glow blue; when you can launch the hook, your hand will begin to flash.
+Game 3: Your Third Eye will help you locate suitable grappling hook targets. Be sure to check out various positions to make best use of the hook!
+Mod 4: When the hook can be used, you'll hear its key and where its target is, like Grapple: V. North east, 14 meters, 13 meters up.
+Mod 5: The target must be on screen: turn the camera toward it, then press the key.
+
+Treasure Demons (2 pages)
+Game 1: Breakable objects may contain Treasure Demons, especially when the security level is high. They may also appear in normal encounters. Defeating them will earn you many experience points.
+Game 2: If you convince one to become one of your Personas, you can use it as fusion material. However, a Treasure Demon cannot be used in battle.
+Mod 3: A Treasure Demon has its own sound, so you know it from the other Shadows.
+
+Will Seeds (3 pages)
+Game 1: There are locations within a Palace where the Palace Ruler's cognition is concentrated.
+Game 2: Due to the cognitive distortion at those locations, items called "Will Seeds" will appear.
+Game 3: There are 3 Will Seeds in each Palace. When you obtain a Will Seed, you will recover a small amount of SP. Use [Map] to open the map and view the Will Seeds you've collected.
+Mod 4: The Will Seeds still to take are in the scanner's Treasures list, with the chests.
+
+
+===== IN MEMENTOS =====
+
+Mementos Navigation (2 pages)
+Game 1: You can quick travel within Mementos. Open the map with [Map], select Mementos Overview, and choose where you want to go.
+Game 2: This can only be done in certain locations, such as the Mementos entrance and the train platforms at the end of each area.
+Mod 3: Mementos is a track of pieces. On each piece you drive onto you'll hear its shape and what lies on it, like Bend: north, east. Flower, Shadow. Press slash to hear it again.
+   Controller: Mementos is a track of pieces. On each piece you drive onto you'll hear its shape and what lies on it, like Bend: north, east. Flower, Shadow. Hold LT and press B to hear it again.
+Mod 4: The scanner lists the items, the chests, the Shadows and the way down. In the map, the cursor moves a square of track at a time.
+Mod 5: While you drive, lock the camera north: press Shift and I twice. North then stays ahead, and the directions stay the same as the car turns.
+   Controller: While you drive, lock the camera north: hold LT and push the right stick up twice. North then stays ahead, and the directions stay the same as the car turns.
+Mod 6: Press U, and you'll hear where to go next: a part you haven't explored, or the way down, with a beacon to lead you there. Press it again for the next one.
+   Controller: Hold LT and click the right stick, and you'll hear where to go next: a part you haven't explored, or the way down, with a beacon to lead you there. Again for the next one.
+
+Targets in Mementos (1 page)
+Game 1: When there is a target in Mementos, an ! will appear at their location on the map. Use this to find targets and make them have a change of heart!
+Mod 2: Once the map marks a target, the scanner lists it under Bookmarks.
+
+The Reaper (2 pages)
+Game 1: If you spend too much time in one area of Mementos, a frightening Shadow called The Reaper may appear.
+Game 2: The Reaper is extremely powerful; engaging it in battle is not advised. If you hear the sound of chains, leave the area immediately.
+Mod 3: The Reaper takes twice as long to come, to give you time to find your way.
+
+
+===== IN A BATTLE =====
+
+Weaknesses and 1 More (3 pages)
+Game 1: Skills have varying affinities, and each enemy is weak to certain affinities. If you attack an enemy's weakness, you will deal more damage and knock them down.
+Game 2: You will be able to take another action after knocking an enemy down. This is called a 1 More.
+Game 3: If you then topple another enemy, you will gain another 1 More. This will continue as long as you continue to attack enemy weaknesses.
+Mod 4: While you point at a target, I and K move between its rows: its name, HP and the game's mark, like weak; then down and its ailments; then its buffs. J and L read a row item by item.
+   Controller: While you point at a target, the right stick up and down moves between its rows: its name, HP and the game's mark, like weak; then down and its ailments; then its buffs. Left and right read a row item by item.
+Mod 5: Press F2 to hear the battle keys, O to hear whose turn it is, and semicolon and apostrophe to go round the party.
+   Controller: Click both sticks together to hear the battle keys, the right stick to hear whose turn it is, and the left stick to go round the party.
+
+Gun Attacks (2 pages)
+Game 1: Gun attacks are considered a "Gun Skill." Press [Gun] to ready your gun, then [Confirm] to attack.
+Game 2: You can continue shooting until you run out of ammunition. You can also change targets between shots.
+Mod 3: When you ready your gun, you'll hear how much ammo is left, like Gun, 8 ammo, and after every shot what is left.
+
+Challenge Battle (4 pages)
+Game 1: You can access a Challenge Battle by speaking to the Wardens in the Velvet Room.
+Game 2: In a Challenge Battle, you fight foes with your current party and aim for a high score by dealing as much damage as possible.
+Game 3: You will receive a reward from the Wardens based on your score.
+Game 4: After the battle, your HP and SP will be restored to their previous levels. However, items consumed won't be returned. If you're defeated, the game won't end.
+Mod 5: Here a target has a fourth row: the score, the next reward and the actions left for the bonus. After every action that scores, you'll hear its points, like Plus 156 points.
+
+
+===== MENUS AND THE PHONE =====
+
+Menu (1 page)
+Game 1: You can check your stats and Personas by pressing [Menu]. Skills and items can also be used from this menu.
+Mod 2: When a screen opens, you'll hear its keys, as the game shows them at the bottom. Press F2 to hear them again.
+   Controller: When a screen opens, you'll hear its keys, as the game shows them at the bottom. Hold RT and click the left stick to hear them again.
+Mod 3: On a long screen, I and K move between its rows, and J and L read a row item by item: a member's stats, an item's details, a Persona's page.
+   Controller: On a long screen, the right stick up and down moves between its rows, and left and right read a row item by item.
+
+Checking Messages (2 pages)
+Game 1: You can view the messages you have received by pressing [Chat]. An icon will appear on any unread messages.
+Game 2: Only the 50 most recent chat threads will be saved. Old chats will be automatically deleted, so don't forget to read them.
+Mod 3: In a chat, I goes back through the messages one at a time, and K comes forward again. J and L read the sender, then the message.
+   Controller: In a chat, the right stick up goes back through the messages one at a time, and down comes forward again. Left and right read the sender, then the message.
+
+Third Eye (real world, 2 pages)
+Game 1: You can now use the Confidant Ability Third Eye.
+Game 2: Activating Third Eye in both the real world and in the Metaverse will let you see things normally hidden. Use Third Eye to reveal various hints.
+Mod 3: Hold Third Eye while you walk, and you'll hear various hints.
+
+Activity Log (3 pages)
+Game 1: By connecting online, you can see the actions other players chose to perform at the current time on the same day.
+Game 2: Press [Assist] and select Network to see the activity log of other players. This feature will not affect the gameplay or story.
+Game 3: To turn this feature off, open the main menu by pressing [Menu], then select System, Config, then Network Functions.
+Mod 4: You'll hear each category with its percentage. I and K go through the categories, J and L through a category's activities.
+   Controller: You'll hear each category with its percentage. The right stick up and down goes through the categories, left and right through a category's activities.
+
+
+===== IN THE CITY =====
+
+Rotating the Camera (3 pages)
+Game 1: If you use [the camera keys] you will be able to rotate the camera. If you press [Camera Reset], you can bring the camera back to its default position.
+Game 2: You can adjust the speed and direction of the camera's rotation in Config.
+Game 3: Rotate the camera to look around the city and at the people near you.
+Mod 4: As you turn, each direction you pass is said, like North north east. Shift and I turns the camera to north; Shift and J or L to the next direction.
+   Controller: As you turn, each direction you pass is said, like North north east. LT and the right stick up turn the camera to north; LT and left or right to the next direction.
+
+Talking to People (1 page)
+Game 1: All sorts of people live in the city. Try listening to their conversations or press [Confirm] to talk to them. You might learn something new.
+Mod 2: People near you make a short sound from where they are, and the scanner's N P Cs list holds them.
+
+Quick Travel (city, 2 pages)
+Game 1: By pressing [key], you will be able to quick travel to the closest path to your destination.
+Game 2: In addition, if you press [key], you will be taken to the rail map, giving you the ability to quick travel to different cities.
+Mod 3: Beside the list of places, a cursor starts on you over the drawing of where you are: I, J, K and L move it, and it names the doors and exits there.
+   Controller: Beside the list of places, a cursor starts on you over the drawing of where you are: the right stick moves it, and it names the doors and exits there.
+
+Making Infiltration Tools (3 pages)
+Game 1: With the necessary materials, you can make various infiltration tools. They will be quite useful during Palace exploration - make sure to bring some along.
+Game 2: Making tools will cause time to pass, but it will improve your Proficiency as well. Each time this ranks up, you can make one additional tool.
+Game 3: During bad weather, your focus will allow you to make an additional tool. Check out all the shops to track down various crafting materials.
+Mod 4: I and K go through a tool's rows: how many you have, its materials with what each needs and what you have, and the crafts left.
+   Controller: The right stick up and down goes through a tool's rows: how many you have, its materials with what each needs and what you have, and the crafts left.
+
+
+===== MINIGAMES =====
+
+Batting Cage Controls (2 pages)
+Game 1: Adjust the angle of your bat with [the movement keys] to match the ball's expected trajectory.
+Game 2: When the ball overlaps with its icon, press [Confirm] to swing the bat. Try to hit the target for a home run.
+Mod 3: At each pitch, you'll hear where the ball comes: Low ball, bat down; High ball, bat up; or Middle. Move the bat until its tone goes steady.
+Mod 4: When it is time to swing, you'll hear a tick: swing with it.
+
+Fishing Controls Part 1 (3 pages)
+Game 1: Using [the movement keys], choose the direction you wish to cast your line, then press [Confirm] to cast.
+Game 2: The power gauge determines how far you cast. Try pressing [Confirm] at the right moment to drop your line directly in front of a fish.
+Game 3: Once you've cast your line, wait for the fish to take the bait. You can choose different bait and recast the line by pressing [Confirm].
+Mod 4: When the arrow points at a fish, you'll hear it, like Small fish, 4 meters. I and K go through all the fish you can see.
+   Controller: When the arrow points at a fish, you'll hear it, like Small fish, 4 meters. The right stick up and down goes through all the fish you can see.
+Mod 5: On the power gauge, you'll hear a tick: press with it, and the bait lands by that fish.
+
+Fishing Controls Part 2 (3 pages)
+Game 1: Press [Confirm] when a fish bites to hook the fish before it escapes.
+Game 2: Move the bobber icon with [the movement keys] into the red zone and rapidly press [Confirm] to reel it in. Avoid reeling when the icon is outside the red zone.
+Game 3: The fishing rod has a set amount of durability. If the bobber hits the gauge walls too often, the line will break and the fish will escape.
+Mod 4: When a fish bites, you'll hear a tick: press at once. While you reel, a tone follows the bobber: low and steady in the red zone, higher toward the ends.
+
+Crossword Puzzles (1 page)
+Game 1: When you solve a crossword puzzle, your Knowledge will increase. Try to find the answer that matches both the hint and number of spaces.
+Mod 2: You'll hear the question and its number of letters. I and K go through the puzzle's words with their clues and letters, then the letters left.
+   Controller: You'll hear the question and its number of letters. The right stick up and down goes through the puzzle's words with their clues and letters, then the letters left.
+
+How to Play Darts (keyboard pages)
+Game 1: Use [the movement keys] or the mouse to move and [the camera keys] to rotate and adjust your aim.
+Game 2: Hold [Dash] to decide where to throw. If your aim shifts, you can reset by pressing [key].
+Game 3: Input [key] to throw the dart at the targeted area.
+Mod 4: Choose your target: minus and equals change its ring, the brackets its number. You'll hear where it is from the oval: move the oval until you hear on target.
+   Controller: Choose your target: hold LT, then the d-pad left and right change its ring, up and down its number. You'll hear where it is from the oval: move the oval until you hear on target.
+Mod 5: Hold [Dash] to aim: the dot sweeps through the oval. When it is on your target, you'll hear a tick: throw with it.
+
+Playing Video Games (2 pages)
+Game 1: Playing video games will cause time to pass, but various stats will increase depending on what game is played.
+Game 2: Games are made up of several levels. Completing one level will fill in one cartridge icon. The game has been beaten when all icons are filled.
+Mod 3: You'll hear each challenge: the key to mash and how many times, or the moves to press in order. When it is time to press, you'll hear a tick, and a miss plays a sound.
+
+Tycoon (Thieves Den, 3 pages)
+Game 1: Gather your party and play Tycoon. 1 game consists of 3 rounds. Your final rank is determined by how many points you obtained each round.
+Game 2: Depending on the difficulty and your final rank, you will obtain more P Medals. Complete challenges to gain more points. See Challenges for more details.
+Game 3: Your records will show up in Records.
+Mod 4: You'll hear the others' moves as they happen, like Ann plays a pair of 4s, or Morgana passes, then Your turn, with the card you are on.
+
+
+===== THE VELVET ROOM =====
+
+Persona Fusion (2 pages)
+Game 1: By fusing together multiple Personas you have in your possession, you can create a new Persona.
+Game 2: This can be used to create Personas of a higher level than the component Personas. However, be aware that the Personas you fuse will be lost.
+Mod 3: I and K read the Persona you are on row by row, and J and L item by item. A Persona's page ends with what it looks like.
+   Controller: The right stick up and down reads the Persona you are on row by row, and left and right item by item. A Persona's page ends with what it looks like.
+
+
+===== OUR OWN TUTORIAL: MAP CURSOR (to replace its two pages: they describe the old cursor) =====
+
+1: Press G to open the map cursor, north up. Joker holds still, and I, J, K and L move the cursor a meter north, west, south or east.
+   Controller: Hold RT and click the right stick to open the map cursor, north up. Joker holds still, and the right stick moves the cursor a meter north, west, south or east.
+2: You hear everything from where the cursor is, as if you stood there. Walls and closed doors stop it, and you'll hear what it reaches.
+3: The scanner works inside it. Home brings the cursor back to you, and G closes it.
+   Controller: The scanner works inside it, with LT and the d-pad. LT and A bring the cursor back to you, and B closes it.
+
+
+===== OUR OWN TUTORIAL: NAVIGATION (two lines that say "the mod", as they ship now) =====
+
+4 now: In some places the game sets the camera itself, and you can't turn or lock it. The mod tells you when it's a fixed camera, and says which way the camera faces each time it changes.
+4 new: In some places the game sets the camera itself, and you can't turn or lock it. You'll hear when it's a fixed camera, and which way the camera faces each time it changes.
+8 now: When you reach it, the mod says its name, like Jump; press [Confirm] to do it.
+8 new: When you reach it, you'll hear its name, like Jump; press [Confirm] to do it.
+
+
+===== SETTLED (Haru, 2026-11-26) =====
+
+Everything above is good; the Reaper page stays; the real world's Third Eye page says "various hints"; U goes on the Mementos page; no other
+tutorials (the game covers them well). Next: build them into the game's tutorial windows.

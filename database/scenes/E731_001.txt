@@ -1,0 +1,9 @@
+# E731_001 - the first social studies class: Mr. Ushimaru's question (in-engine, 12.3 s of its own time; 15 lines with a class
+# answer; April 12). Recorded 2026-10-20 night (frida\scene_capture.py). Mr. Ushimaru names himself in his first line, his LOOK
+# here. "^fragment => text" = said BEFORE that line. The scene is the game's class: the day picks the lecture (Mr. Inui on pirates,
+# E731_001_f3829, 2026-12-04) and flag 3829 opens the question to Mishima (3.2 - 4.8 s, skipped while it is off).
+^I'm the social studies teacher, Mr. Ushimaru => In the classroom, a gruff older teacher with graying slicked-back hair, round glasses, a white shirt and suspenders stands at the blackboard, scowling.
+^Hey, new kid => [{player}|The boy] sits up at his desk by the window as the teacher glares his way.
+^Did the teacher mean to pick someone else => The students around him whisper.
+^Mishima-kun. Do you know the name => Near the back of the room, Mishima stands up at his desk.
+0:00.6 A classroom: [{player}|the boy] sits at his desk among the students.

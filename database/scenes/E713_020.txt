@@ -1,0 +1,8 @@
+# E713_020 - Takemi's clinic: he drinks her adjusted medicine and collapses on the bed; a police officer barges in on a false
+# report and she sends him off; his blood drawn for their deal (in-engine, ~34 s of its own time; 54 lines and choices; CORP013,
+# Death rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^...Here you go => The exam room: [{player}|the boy] sits on the exam bed with a small bottle; Takemi, in her white coat, sits at her desk with her legs crossed.
+^A powerful taste, both sour and bitter => He drinks it down and hunches over, his hand at his mouth.
+^...Ah, your reaction to it is absolutely perfect => He lies sprawled face down across the bed; Takemi watches from her chair.
+^I've told you before, Officer => A uniformed police officer stands by her desk, looking at her computer; [{player}|the boy] has sat up on the bed.
+@Hmph... but I'd expect nothing less => The officer leaves.

@@ -1,0 +1,5 @@
+# E255_101 - the bank's front gate: Makoto as an honorary customer (in-engine, ~22 s of its own time; ~16 lines; June 20).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.5 A grand stone bank glows under a green sky, its name in big gold letters, banners of banknotes down its front, golden trees of money on either side and an iron gate below.
+0:07.7 Through the iron gate: steps up to the entrance, guarded by stone money-bag statues; the walking ATMs shuffle in.
+^You know how you can use your card => The thieves and Makoto, in her uniform, stand inside the gate.

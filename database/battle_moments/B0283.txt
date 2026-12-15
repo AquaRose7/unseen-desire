@@ -1,0 +1,6 @@
+# B0283 - Morgana's first lesson in Kamoshida's castle (encounter 643): event script 0x283. Its cutscene numbers are set at run time: played
+# from its cutscene folder (folder_list.py) in the real battle (battle_live\0283_<n>) and matched to their lines through the script
+# (scene_map.py: 100 at the start). The Shadows are not named in its lines (the battle's own banner names them).
+
+== BTL_0283_BTLSTART
+^Damn Shadows... they've taken up intercept positions => On a cobbled floor by a barred gate, two small Shadows float in the torchlight: a pink, winged imp and a little lantern-bearer in a pointed hat.

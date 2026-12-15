@@ -1,0 +1,4 @@
+# E522_030 - Leblanc after the party (Maruki's reality): Sojiro thanks him, then asks - would he like to keep staying at the café,
+# through high school and maybe after? (in-engine, ~11 s of its own time; 15 lines and 2 choices). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^That was quite the bash => Leblanc after the party: Sojiro tidies up behind the counter.

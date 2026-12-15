@@ -1,0 +1,11 @@
+# E794_050 - the darts bar in Shibuya with Ryuji, the first time: he explains bulls and "01", where you count down to exactly zero;
+# a flier says darts is a party in pairs, so they team up - a bull, a triple 20, zero right on the dot; teamwork raises their
+# Baton Pass rank (the game's tutorial pages follow); Morgana calls it training; next time the whole team, and pool too
+# (in-engine, ~41 s of its own time; 48 lines and choices; unlocks darts and Baton Pass ranks). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@talk about an exciting opening => Ryuji and [{player}|the boy] slap hands, then walk together toward the throwing lines.
+^We're almost down to 0 points => At a dartboard machine, Ryuji and [{player}|the boy] take turns at the line.
+^Ooh, what's that => They turn toward the pool tables, players leaning over the cloth.
+@Well, we should head home for the day. Thanks => A gray picture of a crowded train car.
+0:00.6 A bar with pool tables and a checkered floor, dart mats on the floor; Ryuji stands beside [{player}|the boy], one hand raised.
+0:21.8 Ryuji raises his arm and throws.

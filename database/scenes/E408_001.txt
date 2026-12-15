@@ -1,0 +1,6 @@
+# E408_001 - Shido's Palace, the ship's restaurant: Queen and Skull sit by a politician's table for a letter of introduction (in-engine,
+# ~35 s of its own time; 63 lines with a choice; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 A grand dining room under a sloping glass ceiling glowing pink, round tables with white cloths; the team stands at its edge.
+@Everyone else stay nearby => Queen and Skull sit at a round table; at the next one a man in a pinstriped suit and glasses stands with his bodyguards.
+@Welp, guess it's time to use brute force => The man bursts into a red, scaly Shadow as Queen and Joker spring up.

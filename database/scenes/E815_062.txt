@@ -1,0 +1,5 @@
+# E815_062 - Inokashira Park with Ann, a later visit: she relaxes in the fresh air (in-engine, ~6 s of its own time; 3 lines; a
+@Taking it easy every once in a while is nice => A gray picture of a crowded train car.
+# Confidant hangout spot, CORP006, after E815_061). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by
+# visit, so the cue is timed (the scene's own clock).
+0:00.5 Inokashira Park: a path among tall trees beside the pond, a low log fence along the water; Ann sits on the fence, [{player}|the boy] standing beside her.

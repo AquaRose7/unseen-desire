@@ -1,0 +1,6 @@
+# E740_071 - a day off at Suidobashi Dome Town with Mishima: hunting a cheater who bets on arcade games; Shinya already beat him;
+# Mishima recognizes "the King" from a tournament - Shinya doesn't remember "Mishiman"; Shinya wants to go to the theme park, and
+# Mishima tags along (in-engine, ~16 s of its own time; 30 lines and choices; a friends' day-off outing). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^According to my intel, there's a cheater => Suidobashi Dome Town by an arcade's entrance, the roller coaster and the giant Ferris wheel behind: Mishima and [{player}|the boy] stand outside.
+^What are you doing here => Shinya, in his red cap, walks up to them.

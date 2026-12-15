@@ -1,0 +1,11 @@
+# E752_010 - Valentine's Day on the third-semester path with Haru, at Leblanc: Sojiro leaves them the store; Morgana snickers; she feared she'd lost him forever; her chocolate, made from scratch; back in their proper reality; an unofficial offer from Okumura Foods, the humble café dream kept; he leaves next month; once she wanted to be a heroine of justice, now she'll do anything to make one person happy (in-engine, ~55 s of its own time; 46 lines and choices;
+# February 14 evening with Haru as his lover; sets count 352 for White Day; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Ah, the café is still => Haru comes in through the front door.
+@Ah, the café is still => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+@May I sit next to you => Haru sits down beside him on the booth seat.
+^Hee hee. Who indeed? => She leans her head on his shoulder.
+0:22.9 Haru and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.

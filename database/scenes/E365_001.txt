@@ -1,0 +1,6 @@
+# E365_001 - the Niijimas' apartment at night: Sae comes home only for a change of clothes; her new task (in-engine, ~18 s of its own
+# time; 22 lines; October 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+0:01.3 The Niijimas' dim apartment: Makoto sits alone at the long dining table, a bowl in front of her.
+^How about a bath => Sae, in her dark suit, stands across the room.
+@It's none of your concern => Sae walks out; Makoto stays at the table.

@@ -1,0 +1,6 @@
+# E511_280 - the third semester, Maruki's reality: Yusuke at the museum before his mother's painting, Madarame still his
+# patron; he starts to remember (in-engine, ~20 s of its own time; 32 lines and choices; FINI_020_011
+# MAIN_MUSEUM_0103_0108, January 3-8). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 A warm-lit gallery in the museum, crowded with visitors. Yusuke stands before a large painting of a woman in red holding a baby; [{player}|the boy] joins him.
+^To think that this painting => The gallery flickers, then a white flash.
+@I'd like to be alone for now => Yusuke turns and walks away through the crowd; [{player}|the boy] stays before the painting.

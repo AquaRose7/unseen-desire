@@ -1,0 +1,5 @@
+# B02D7 - Shadow Arihara in Mementos (encounter 727): event script 0x2D7. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\02D7_<n>). Named as the battle's own lines name him.
+
+== BTL_02D7_BTLSTART
+^I've got women falling for me left and right => In a tunnel streaked with red ribbons of light, Shadow Arihara poses: a tall, pale figure with long silver hair, in a long teal coat and a hood.

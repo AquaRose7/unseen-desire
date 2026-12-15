@@ -1,0 +1,4 @@
+# E700_300 - Makoto's call after the day with the barker (in-engine, 6.8 s of its own time; 7 lines; May 8, evening — a
+# Royal scene of her Confidant). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I wanted to thank you again => He stops and puts his phone to his ear.
+0:01.0 Outside Leblanc's red door, [{player}|the boy] walks up the narrow street.

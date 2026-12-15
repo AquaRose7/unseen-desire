@@ -1,0 +1,5 @@
+# E099_040 - an underground passage: Yusuke's finisher idea with Ann (in-engine, ~10 s of its own time; 22 lines; FSCR4300
+# SUB_DaytimeInfo_CallField, a Showtime). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 An underground station passage: low pale benches along a tiled wall under a big, garish poster. Yusuke stands by a pillar.
+^Oh, hey, Yusuke => Ann walks up to him, her bag on her shoulder. Commuters come and go along the passage.
+@Have no fear. => A fade; they stand talking among the passing commuters.

@@ -1,0 +1,5 @@
+# E343_001 - the attic, the calling card day: Okumura handed it to the police, the Phan-Site cheers; they go anyway (in-engine, ~15 s
+# of its own time; 25 lines with a choice; the calling card day). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.2 The attic: the team gathers round the table, Morgana sitting on it; Futaba reads her phone by the window.
+@and steal his Palace's Treasure => They all get up, ready to go.

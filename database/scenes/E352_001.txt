@@ -1,0 +1,4 @@
+# E352_001 - the gym: the emergency assembly for the principal; the students whisper about the Phantom Thieves (in-engine, ~12 s of
+# its own time; 17 lines; September 13). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The school gym: rows of students in dark blazers stand murmuring before the stage and its red curtain; [{player}|the boy], Ann and Ryuji among them.
+0:02.6 A teacher in a suit crosses the stage to the lectern.

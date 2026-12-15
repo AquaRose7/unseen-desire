@@ -1,0 +1,5 @@
+# E825_153 - Odaiba Seaside Park with Ohya: a staged "date" in case her chief is spying - "act like my boyfriend, dammit!" - and
+# evidence for her story; then she wonders what's happened to her, strolling with an informant (in-engine, ~6 s of its own time;
+# 11 lines and a choice; a Confidant hangout spot, CORP015). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the
+# season, so they are not described. "^fragment => text" = said BEFORE that line.
+^The ocean is sooo pretty => Odaiba Seaside Park: a promenade by the bay, a railing and a wooden bench. The great Rainbow Bridge is overhead, the city skyline across the water; Ohya and [{player}|the boy] stand at the railing.

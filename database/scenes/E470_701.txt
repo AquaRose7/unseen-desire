@@ -1,0 +1,4 @@
+# E470_701 - while he is held: Makoto on the phone at home, a lead to save him (in-engine, ~8 s of its own time; 8 lines; January 3).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^...Really!? => The Niijimas' living room: Makoto sits on the curved sofa in a white blouse, her phone to her ear.

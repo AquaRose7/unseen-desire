@@ -1,0 +1,12 @@
+# E709_090 - the attic: Futaba will go back to school; she asks to skip the last promise, "being okay without you around", and
+# asks why he is so nice to her. "Because we're teammates." = she decides that's why her heart pounds and vows to support
+# the team; "Because I love you." = she freezes, works out that she loves him too, and they become a couple (in-engine, ~41 s
+# of its own time; 51-64 lines and choices; CORP009, Hermit rank 9). Both answers recorded 2026-10-23 night
+# (frida\scene_capture.py; the love answer with --choice); the anchors after the answer exist only in their branch.
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Kana-chan and I have been sending tons of emails => The attic: Futaba, in her headphones, sits hunched on the edge of his bed beside [{player}|the boy].
+@Teammates... => Futaba hops off the bed.
+@That's not what teammates are supposed to do => A sweat drop appears over [{player}|the boy].
+^What...!? => [{player}|the boy] has stood up; Futaba stays frozen on the bed.
+@L-L-L-L-L => Futaba jumps up and stands stock-still by the bed.
+0:23.9 Futaba throws her arms up in the air; [{player}|the boy] has stood up beside her.

@@ -1,0 +1,7 @@
+# E710_060 - Chihaya's table: Fukurai, chairman of the "Assembly of the Divine Power", drops by; when Chihaya doubts the Holy
+# Stones he reminds her he took her in and calls her the Maiden of Relief, or else a monster (in-engine, ~18 s of its own time;
+# 61 lines and choices; CORP010, Fortune rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Recently, my reputation has really started => The dim back street: Chihaya, in her black headband, sits at her purple-draped table; [{player}|the boy] sits on the stool across from her.
+^F-Fukurai-san!? => A man with brown hair in a cream-colored suit stands by the street beside the table.
+@the ADP is the only place you'll ever belong => Fukurai walks off.

@@ -1,0 +1,8 @@
+# E712_100 - Iwai, Hanged Man at MAX rank, at Untouchable: Kaoru thanks him and forgives his father; after Kaoru runs off,
+# Iwai guesses who changed Tsuda's heart and what his guns are used for (in-engine, ~30 s of its own time; 65 lines and
+# choices; CORP012, the last rank). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^Thanks again for last time => The dim airsoft shop: Kaoru, in his dark school uniform, stands before the glass counter; behind it stand Iwai, in his cap, and [{player}|the boy].
+@You've really matured, huh => A sweat drop appears over Iwai; startle marks flash over [{player}|the boy], then over Kaoru.
+@Oh crap! Please excuse me => Kaoru hurries out of the shop.
+^...Tsuda changed rather suddenly => By the counter at the back, Iwai turns to [{player}|the boy].

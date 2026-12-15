@@ -1,0 +1,12 @@
+# E349_002 - Destinyland at night, rented for the team; Okumura's press conference on their phones (in-engine, ~67 s of its own time;
+# 58 lines with a choice; October 11). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.4 Before a fairy-tale castle of purple spires, lit up in the evening, the friends sit at a long table with empty plates, flags and flower beds around them.
+^Almost anyone would fall => Ryuji wears round brown ears on a headband; Ann a cat-ear headband with a green polka-dot bow; Futaba a bunny-ear hat topped with a little striped top hat.
+@Don't you think that's somewhat premature => The friends all give a start.
+^Ooh, perfect timin => They all look down at their phones.
+^Thank you all for taking time => On the phones: a press conference; Okumura, in a dark blazer and an orange checked cravat, stands behind a bank of microphones before a pale curtain.
+@I wholeheartedly apologize => He bows low over the microphones.
+@am solely responsible => After a cut, he sits at a table behind the microphones, his eyes lowered.
+@I have a critical piece of information => The picture cuts back to the friends at the table, holding their phones.
+@really behind the mental shutdowns => The picture fades to black.

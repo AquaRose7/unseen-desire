@@ -1,0 +1,7 @@
+# E419_001 - Leblanc raided: men in suits search the café and take Sojiro away (in-engine, ~12 s of its own time; 17 lines; the calling
+# card day). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it.
+0:01.0 The empty café: Sojiro sits on a stool at the counter, his back to the door, watching the news.
+^Welcome. => Men in dark suits stride in.
+@Search the place => The men spread through the café, rummaging behind the counter; their leader stands over Sojiro.
+@He's an accomplice. Take him away => Two of the men take Sojiro by the arms; he stands in his apron among them.

@@ -1,0 +1,6 @@
+# E719_070 - a private room in a Japanese restaurant with Benzo Kuramoto: he will run for his grandfather's seat and wants
+# Yoshida to coach his campaign, revealing the Kuramoto group's plan to split from the party; Yoshida declines (in-engine, ~26 s
+# of its own time; 58 lines and choices; CORP019, Sun rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^...However, the government's overall approval => A dim Japanese restaurant, lattice screens and lanterns, a low wooden table: Yoshida and Benzo, in glasses and a dark suit, sit across it; [{player}|the boy] sits at its end.
+@I already took care of the bill => Benzo leaves.

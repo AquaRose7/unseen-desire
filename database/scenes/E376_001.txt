@@ -1,0 +1,6 @@
+# E376_001 - Leblanc: Akechi's plan, to change Sae's heart; the team agrees; Makoto confesses why she joined (in-engine, ~44 s of its own
+# time; ~91 lines with choices; October 28). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The closed café: the team sits round a table and on the stools; Akechi stands by the counter, facing them.
+@I actually have plans today => Question marks pop up over the others' heads; they turn to Makoto.
+^Makoto acting a bit weird => The others have gone; [{player}|the boy] sits alone in a booth, Morgana on the counter.

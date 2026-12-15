@@ -1,0 +1,6 @@
+# E762_301 - the cinema: a film about a slum boy who won't give up (in-engine, ~6 s of its own time; 3 lines and an overheard
+# line from the film; a calendar "if": a film chosen at the Shibuya cinema). Recorded 2026-10-22 night (frida\scene_capture.py;
+# played out of order its film line came in Japanese). "^fragment => text" = said BEFORE that line. Cue times: the scene's own
+# clock.
+^How does a little kid like him => In a dark cinema, [{player}|the boy] sits among the audience, watching the screen.
+0:01.1 After the film, he stands in the cinema's red hallway by screen 4 as people walk out.

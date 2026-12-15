@@ -1,0 +1,4 @@
+# E273_001 - Leblanc at closing: Sae presses Sojiro about the boy, then leaves (in-engine, ~10 s of its own time; 9 lines with a
+# choice; July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^So you won't tell me, no matter what => At Leblanc's counter, Sae sits with a cup of coffee; Sojiro stands behind the counter. [{player}|The boy] comes in at the door, his bag on his shoulder.
+@Thanks for the drink => Sae gets up and walks past him to the door.

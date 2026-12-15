@@ -1,0 +1,6 @@
+# E481_090 - the counseling room's door: Kasumi is just leaving - she's seen Dr. Maruki since before he came to Shujin, mental
+# health matters for athletes; Maruki says he's nothing special; she goes, and the session begins (in-engine, ~11 s of its own
+# time; 11 lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@Well, I need to get going => Kasumi bows and walks off past [{player}|the boy].
+0:00.6 A school hallway by the counseling room's door: Dr. Maruki in his white coat stands with Kasumi.
+0:02.4 [{player}|The boy] walks up to them.

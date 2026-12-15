@@ -1,0 +1,6 @@
+# E511_420 - the Velvet Room, at last: Lavenza reaches him - imprisoned again, now by one who binds his future; he held to his
+# free will and his friends regained theirs; the path is his to choose (in-engine, ~15 s of its own time; 13 lines and 2
+# choices). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@It's been quite some time => He gets up from the cot and walks to the bars, where Lavenza stands.
+@You must be the one to determine => The cell goes dark.
+0:01.2 The Velvet Room's blue prison: [{player}|the boy], in prison stripes, sits in a cell.

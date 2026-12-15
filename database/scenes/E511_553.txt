@@ -1,0 +1,18 @@
+# E511_553 - Maruki's Palace, Sumire's true awakening: a Shadow drops on them; Violet steps in - Cendrillon fails her; she sends
+# the others back - she chose to stand on her own; pretending to be Kasumi was wrong; "the weak, insecure Sumire dies today";
+# her Persona answers anew - "I am thou, thou art I" - the ball awaits (in-engine with pre-rendered shots, ~117 s of its own
+# time; 27 lines, voiced, no Enter; its awakening shots match MOV250). Recorded 2026-10-24 (frida\scene_capture.py). The new
+# Persona stays unnamed here. Cue times: the scene's own clock.
+0:00.5 In the Palace, the team runs up a wide white staircase.
+0:04.7 From above, a Shadow drops on them, black-red tendrils lashing.
+0:09.3 Sumire, in her black thief outfit, leaps in among the tendrils.
+0:15.2 Close on her masked face: a black mask with red-rimmed eyes.
+0:36.8 She stands alone before the Shadow's red-black tendrils; the others watch from the stairs.
+0:43.1 She grips her mask and tears at it, crying out.
+1:06.8 She reaches out a gloved hand, yellow eyes blazing, a red mark across her face.
+1:11.3 A white flash: a glowing face with yellow eyes.
+1:23.6 In white light, a girl with long red hair reaches out a hand to her.
+1:28.9 Close on the long-haired girl's face, a red ribbon in her hair.
+1:34.3 Close on Sumire's face, calm, her red hair in the white light.
+1:44.3 A new Persona glows blue behind her: a lady in a gown and a wide hat.
+1:54.3 Sumire stands in a new thief outfit in a swirl of red and blue light.

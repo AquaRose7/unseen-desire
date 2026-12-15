@@ -1,0 +1,385 @@
+# THE KEYS' WORDS IN EACH LANGUAGE OF THE GAME, for our tutorial pages (keys by place, 2026-12-10). A page names a mod key as a token
+# (<minus>, <P>, <brackets>: p5r.accessibility\Input\KeyWords.cs); build_tutorial.py draws it with a US keyboard's key in the page's
+# language, and the mod says it with what the player's keyboard prints at that place - a French keyboard's ")" is "parenthèse fermante".
+# English's words are KeyWords.cs's own. A character missing here is said in English.
+# LANG <tab> KEY <tab> WORD. KEY: one character (an accented letter by its small form), or
+#   pair   the two bracket keys when they ARE the brackets       and / or   the word that joins two keys' names
+#   space  "no": the language joins words without spaces (Japanese, Chinese)
+FR	pair	les crochets
+FR	and	et
+FR	or	ou
+FR	-	moins
+FR	=	égal
+FR	[	crochet gauche
+FR	]	crochet droit
+FR	/	barre oblique
+FR	.	point
+FR	;	point-virgule
+FR	'	apostrophe
+FR	,	virgule
+FR	\	barre oblique inverse
+FR	`	accent grave
+FR	)	parenthèse fermante
+FR	(	parenthèse ouvrante
+FR	^	accent circonflexe
+FR	$	dollar
+FR	!	point d'exclamation
+FR	:	deux-points
+FR	*	astérisque
+FR	<	inférieur
+FR	>	supérieur
+FR	#	dièse
+FR	+	plus
+FR	´	accent aigu
+FR	¨	tréma
+FR	²	exposant deux
+FR	@	arobase
+FR	&	esperluette
+FR	"	guillemet
+FR	%	pour cent
+FR	~	tilde
+FR	|	barre verticale
+FR	§	paragraphe
+FR	£	livre
+FR	µ	micro
+FR	_	tiret bas
+FR	?	point d'interrogation
+FR	¡	point d'exclamation inversé
+FR	¿	point d'interrogation inversé
+FR	º	ordinal masculin
+FR	°	degré
+FR	«	guillemet ouvrant
+FR	{	accolade ouvrante
+FR	}	accolade fermante
+FR	ù	u accent grave
+FR	é	e accent aigu
+FR	è	e accent grave
+FR	à	a accent grave
+FR	ç	c cédille
+FR	ì	i accent grave
+FR	ò	o accent grave
+FR	ñ	n tilde
+FR	ä	a tréma
+FR	ö	o tréma
+FR	ü	u tréma
+FR	ß	eszett
+IT	pair	le parentesi quadre
+IT	and	e
+IT	or	o
+IT	-	meno
+IT	=	uguale
+IT	[	parentesi quadra aperta
+IT	]	parentesi quadra chiusa
+IT	/	barra
+IT	.	punto
+IT	;	punto e virgola
+IT	'	apostrofo
+IT	,	virgola
+IT	\	barra rovesciata
+IT	`	accento grave
+IT	)	parentesi chiusa
+IT	(	parentesi aperta
+IT	^	accento circonflesso
+IT	$	dollaro
+IT	!	punto esclamativo
+IT	:	due punti
+IT	*	asterisco
+IT	<	minore
+IT	>	maggiore
+IT	#	cancelletto
+IT	+	più
+IT	´	accento acuto
+IT	¨	dieresi
+IT	²	due apice
+IT	@	chiocciola
+IT	&	e commerciale
+IT	"	virgolette
+IT	%	percento
+IT	~	tilde
+IT	|	barra verticale
+IT	§	paragrafo
+IT	£	sterlina
+IT	µ	micro
+IT	_	trattino basso
+IT	?	punto interrogativo
+IT	¡	punto esclamativo rovesciato
+IT	¿	punto interrogativo rovesciato
+IT	º	ordinale maschile
+IT	°	gradi
+IT	«	virgolette aperte
+IT	{	parentesi graffa aperta
+IT	}	parentesi graffa chiusa
+IT	ì	i accentata
+IT	è	e accentata
+IT	é	e acuta
+IT	ò	o accentata
+IT	à	a accentata
+IT	ù	u accentata
+IT	ç	c cediglia
+IT	ñ	n tilde
+IT	ä	a dieresi
+IT	ö	o dieresi
+IT	ü	u dieresi
+IT	ß	esse tedesca
+DE	pair	die eckigen Klammern
+DE	and	und
+DE	or	oder
+DE	-	Minus
+DE	=	Gleich
+DE	[	linke eckige Klammer
+DE	]	rechte eckige Klammer
+DE	/	Schrägstrich
+DE	.	Punkt
+DE	;	Semikolon
+DE	'	Apostroph
+DE	,	Komma
+DE	\	Backslash
+DE	`	Gravis
+DE	)	schließende Klammer
+DE	(	öffnende Klammer
+DE	^	Zirkumflex
+DE	$	Dollar
+DE	!	Ausrufezeichen
+DE	:	Doppelpunkt
+DE	*	Stern
+DE	<	Kleiner-als
+DE	>	Größer-als
+DE	#	Raute
+DE	+	Plus
+DE	´	Akut
+DE	¨	Trema
+DE	²	Hoch zwei
+DE	@	At-Zeichen
+DE	&	Und-Zeichen
+DE	"	Anführungszeichen
+DE	%	Prozent
+DE	~	Tilde
+DE	|	senkrechter Strich
+DE	§	Paragraf
+DE	£	Pfund
+DE	µ	Mikro
+DE	_	Unterstrich
+DE	?	Fragezeichen
+DE	¡	umgekehrtes Ausrufezeichen
+DE	¿	umgekehrtes Fragezeichen
+DE	º	Ordinalzeichen
+DE	°	Grad
+DE	«	Guillemet
+DE	{	geschweifte Klammer auf
+DE	}	geschweifte Klammer zu
+DE	ä	Ä
+DE	ö	Ö
+DE	ü	Ü
+DE	ß	Eszett
+DE	é	E Akut
+DE	è	E Gravis
+DE	à	A Gravis
+DE	ù	U Gravis
+DE	ç	C Cedille
+DE	ñ	N Tilde
+DE	ì	I Gravis
+DE	ò	O Gravis
+ES	pair	los corchetes
+ES	and	y
+ES	or	o
+ES	-	menos
+ES	=	igual
+ES	[	corchete izquierdo
+ES	]	corchete derecho
+ES	/	barra
+ES	.	punto
+ES	;	punto y coma
+ES	'	apóstrofo
+ES	,	coma
+ES	\	barra invertida
+ES	`	acento grave
+ES	)	paréntesis de cierre
+ES	(	paréntesis de apertura
+ES	^	acento circunflejo
+ES	$	dólar
+ES	!	signo de exclamación
+ES	:	dos puntos
+ES	*	asterisco
+ES	<	menor que
+ES	>	mayor que
+ES	#	almohadilla
+ES	+	más
+ES	´	acento agudo
+ES	¨	diéresis
+ES	²	superíndice dos
+ES	@	arroba
+ES	&	et
+ES	"	comillas
+ES	%	por ciento
+ES	~	tilde
+ES	|	barra vertical
+ES	§	párrafo
+ES	£	libra
+ES	µ	micro
+ES	_	guion bajo
+ES	?	signo de interrogación
+ES	¡	apertura de exclamación
+ES	¿	apertura de interrogación
+ES	º	ordinal masculino
+ES	ª	ordinal femenino
+ES	°	grado
+ES	«	comillas angulares
+ES	{	llave de apertura
+ES	}	llave de cierre
+ES	ñ	eñe
+ES	ç	ce cedilla
+ES	é	e con tilde
+ES	è	e grave
+ES	à	a grave
+ES	ù	u grave
+ES	ì	i grave
+ES	ò	o grave
+ES	ä	a con diéresis
+ES	ö	o con diéresis
+ES	ü	u con diéresis
+ES	ß	eszett
+JP	space	no
+JP	pair	角かっこ
+JP	and	と
+JP	or	か
+JP	-	マイナス
+JP	=	イコール
+JP	[	左角かっこ
+JP	]	右角かっこ
+JP	/	スラッシュ
+JP	.	ピリオド
+JP	;	セミコロン
+JP	'	アポストロフィ
+JP	,	カンマ
+JP	\	バックスラッシュ
+JP	`	バッククォート
+JP	)	右かっこ
+JP	(	左かっこ
+JP	^	キャレット
+JP	$	ドル
+JP	!	感嘆符
+JP	:	コロン
+JP	*	アスタリスク
+JP	<	小なり
+JP	>	大なり
+JP	#	シャープ
+JP	+	プラス
+JP	@	アットマーク
+JP	&	アンパサンド
+JP	"	ダブルクォート
+JP	%	パーセント
+JP	~	チルダ
+JP	|	縦線
+JP	_	アンダースコア
+JP	?	疑問符
+JP	¥	円記号
+JP	{	左波かっこ
+JP	}	右波かっこ
+KR	pair	대괄호
+KR	and	및
+KR	or	또는
+KR	-	빼기
+KR	=	등호
+KR	[	왼쪽 대괄호
+KR	]	오른쪽 대괄호
+KR	/	슬래시
+KR	.	마침표
+KR	;	세미콜론
+KR	'	아포스트로피
+KR	,	쉼표
+KR	\	백슬래시
+KR	`	백틱
+KR	)	오른쪽 괄호
+KR	(	왼쪽 괄호
+KR	^	캐럿
+KR	$	달러
+KR	!	느낌표
+KR	:	콜론
+KR	*	별표
+KR	<	작음표
+KR	>	큼표
+KR	#	샵
+KR	+	더하기
+KR	@	골뱅이
+KR	&	앰퍼샌드
+KR	"	큰따옴표
+KR	%	퍼센트
+KR	~	물결표
+KR	|	세로선
+KR	_	밑줄
+KR	?	물음표
+KR	₩	원화 기호
+KR	{	왼쪽 중괄호
+KR	}	오른쪽 중괄호
+SC	space	no
+SC	pair	方括号
+SC	and	和
+SC	or	或
+SC	-	减号
+SC	=	等号
+SC	[	左方括号
+SC	]	右方括号
+SC	/	斜杠
+SC	.	句号
+SC	;	分号
+SC	'	撇号
+SC	,	逗号
+SC	\	反斜杠
+SC	`	反引号
+SC	)	右括号
+SC	(	左括号
+SC	^	脱字符
+SC	$	美元符号
+SC	!	感叹号
+SC	:	冒号
+SC	*	星号
+SC	<	小于号
+SC	>	大于号
+SC	#	井号
+SC	+	加号
+SC	@	at 符号
+SC	&	和号
+SC	"	双引号
+SC	%	百分号
+SC	~	波浪号
+SC	|	竖线
+SC	_	下划线
+SC	?	问号
+SC	{	左花括号
+SC	}	右花括号
+TC	space	no
+TC	pair	方括號
+TC	and	和
+TC	or	或
+TC	-	減號
+TC	=	等號
+TC	[	左方括號
+TC	]	右方括號
+TC	/	斜線
+TC	.	句號
+TC	;	分號
+TC	'	撇號
+TC	,	逗號
+TC	\	反斜線
+TC	`	反引號
+TC	)	右括號
+TC	(	左括號
+TC	^	脫字符號
+TC	$	美元符號
+TC	!	驚嘆號
+TC	:	冒號
+TC	*	星號
+TC	<	小於號
+TC	>	大於號
+TC	#	井號
+TC	+	加號
+TC	@	小老鼠
+TC	&	和號
+TC	"	雙引號
+TC	%	百分號
+TC	~	波浪號
+TC	|	直線
+TC	_	底線
+TC	?	問號
+TC	{	左大括號
+TC	}	右大括號

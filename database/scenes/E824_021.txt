@@ -1,0 +1,7 @@
+# E824_021 - Motomachi Chinatown with Makoto, the first visit: past the blue gate, she can't recall the dish she came for - spring
+# rolls, which turn out to be Vietnamese; they decide to get lost looking anyway, and she gives him a cute Shumai Cushion
+# (in-engine, ~12 s of its own time; 20 lines and two choices; a Confidant hangout spot, CORP002). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Are we going the right way => Motomachi Chinatown: a narrow street crammed with red signboards and hanging red lanterns, food stalls with steamers out front, crowds passing; Makoto and [{player}|the boy] stand among the shoppers.
+^Here, this is a present for you => On the street again.
+@We should go home... but which way is the sta => A gray picture of a crowded train car.

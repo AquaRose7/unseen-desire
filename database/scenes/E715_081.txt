@@ -1,0 +1,5 @@
+# E715_081 - Crossroads after the chief's change of heart: he cut her quota, apologized, and lets her reopen the case; Kayo is
+# alive, in a mental hospital, and Ohya resolves to face the truth and visit her (in-engine, ~14 s of its own time; 45 lines and
+# choices; CORP015, Devil rank 8, after E715_080). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line.
+^So, the chief reduced my quota => The pink-lit bar Crossroads: Ohya sits at the counter beside [{player}|the boy]; behind the bar stands Lala Escargot.

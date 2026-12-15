@@ -1,0 +1,5 @@
+# E410_002 - a station concourse: Akechi, in a coat, takes Shido's call: "dispose of the suspicious ones" (in-engine, ~14 s of its own
+# time; 19 lines; December). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+0:01.2 In a busy station concourse by the ticket gates, Akechi, in a camel coat, stands against a wall with his phone at his ear, his white briefcase at his feet.
+@Just do as I ask => Akechi lowers the phone and looks down at it.

@@ -1,0 +1,10 @@
+# E714_011 - Operation Maidwatch: in an empty apartment, Ryuji, Mishima and he call the maid service, and the maid turns out to be
+# Kawakami (in-engine, ~54 s of its own time; 109 lines and choices; Chariot's request with Mishima). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The maid is named by her own label (Becky), then by the game's (Kawakami). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^So we're really gonna do this, huh => An empty tatami-floored apartment with sliding doors and a big window: Mishima, Ryuji and [{player}|the boy] stand waiting.
+@Ugh, I gotta use the bathroom => The picture goes dark for a moment; then the three stand waiting again.
+^Good evening... I'm from the housekeeping service => The doorbell rings; Ryuji and Mishima freeze.
+^I'm going to fill your tired heart => A maid in a black dress and white apron, dark hair in twin tails, stands before [{player}|the boy]; the other two are gone.
+^I-Is someone there => The maid spins toward the hallway; the other two bolt.
+@Got it? Okay, bye => The room goes dark.

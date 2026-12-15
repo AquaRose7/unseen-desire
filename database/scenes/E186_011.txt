@@ -1,0 +1,4 @@
+# E186_011 - the SIU Director's office: Kamoshida's file (in-engine, 10 s of its own time; 5 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The game calls him only "SIU Director": so does this.
+^Suguru Kamoshida... Former Olympian => In his wood-paneled office, the bald SIU Director in glasses sits at his broad desk, reading a file.
+@natural temperament => He gets up and walks to a wall of tall windows overlooking the city.

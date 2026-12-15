@@ -1,0 +1,18 @@
+# E257_002 - Makoto's awakening in Kaneshiro's Palace (in-engine, voiced subtitles that run by themselves, ~90 s of its own time;
+# 20 lines; after E257_001). Written 2026-10-24 from the scene's own frames (frida\scene_capture.py; times = the scene's clock).
+# Her Persona is named only in her last line ("Right, Johanna!?"), so the cues call it the motorcycle. Cues sit in the gaps
+# between the voices.
+0:07 Makoto's eyes glow gold; she clutches her head in pain, gritting her teeth.
+0:11.5 She staggers, her head thrown back, alone among Kaneshiro's guards.
+0:22.5 She stamps her foot, and the floor cracks beneath it.
+0:25.5 A blue glow rises around her.
+0:29 A metal mask has appeared over her eyes.
+0:31.8 She grips the mask and tears it off; blue light bursts out.
+0:34.6 The blast throws Kaneshiro and his guards back.
+0:38 Out of the light comes a motorcycle of blue flame and chains, its front a woman's masked face.
+0:45 Makoto rides it, now in a black biker suit with spiked shoulder pads, a metal mask over her eyes.
+0:56.5 Astride the bike, she closes her eyes.
+1:03.6 The wheel spins; she guns it and tears through the guards in a storm of sparks.
+1:08.8 Kaneshiro stands alone, sweating.
+1:20 His guards close in again, batons raised.
+1:23.5 The bike's masked face glows as Makoto faces them.

@@ -1,0 +1,6 @@
+# E499_200 - Mementos: Jose takes a curious look at Joker's Will Seed (in-engine, ~16 s of its own time; 13 lines; FINI_191_001, the
+# first Will Seed brought into Mementos). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^Hey, good job => In the dark of the Mementos tunnels, Jose, a small boy in a white coat, walks up to Joker.
+@Jose is looking at my Will Seeds => Joker holds out a Will Seed; Jose takes it in both hands and looks it over.
+@Oh, sorry—this is yours => Jose hands the seed back.

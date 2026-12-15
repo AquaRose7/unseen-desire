@@ -1,0 +1,7 @@
+# E122_001 - the classroom introduction (in-engine, 18 s of its own time; 29 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The girl is "Flashy Student" to the game (a classmate says "Takamaki-san" in passing): she stays
+# undescribed by name.
+^Being super late on his first day => A classroom of students in dark uniforms whispers as Kawakami and [{player}|the boy] stand at the blackboard.
+^The one that's open => He walks down the aisle to an empty desk by the windows; behind it sits a girl with long, wavy blonde pigtails, blue eyes and a hairpin in her bangs.
+^...Lies => She looks up at him, then away.
+0:14.3 He walks back along the aisle to his seat.

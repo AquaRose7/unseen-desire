@@ -1,0 +1,24 @@
+# MOV070 - "Persona 5 the Animation: The Day Breakers" (79 s; the TV special's anime footage). No script plays it: the Thieves
+# Den theater (its list: "The Day Breakers Opening Movie" / "Trailer"). Its on-screen Japanese given in English. Written
+# 2026-10-22 night from the movie's own frames (tools\movie_sheets.py --range, a frame every 2.5 s). Cue times: the movie's frame
+# clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (the dark café brightened: no frightened woman - the cat faces three intruders).
+0:02.5 From above, night falls over the great Shibuya crossing, crowds streaming across.
+0:05 Office workers walk past glowing storefronts.
+0:07.5 A TV studio: a presenter in a suit before a screen of street-survey results about the Phantom Thieves; a woman presenter beside him, two guests at a desk.
+0:13 A black cat with glowing blue eyes snarls.
+0:15 In the darkened café, three masked intruders, one in a balaclava, one in a cap and goggles, freeze as the cat's shadow stalks along a booth toward them.
+0:20 A bearded man with goggles on his head glowers beside a hooded figure; the hooded girl's eyes widen.
+0:27.5 An old cash register sits in the shadows, a red calling card stuck to it.
+0:30 A subway platform full of waiting commuters; a man reads a newspaper of grim headlines.
+0:35 Ryuji, Yusuke and Ann wait among the crowd, then the boy in glasses with them.
+0:39 The whole platform from afar: the four stand together among the waiting commuters.
+0:45 Ann turns a red card over in her fingers; then the four stand together, Ann holding it to her lips.
+0:50 He looks at his phone; on its screen, the red eye-shaped app among the icons.
+0:55 A train rushes into the station.
+0:57.5 The platform turns red and twisted, veins crawling over it.
+1:00 Joker, masked, tugs on his red gloves.
+1:05 Mona, Skull, Fox and Panther, masked, side by side.
+1:06 Mona leaps down the tunnel and, in a puff of smoke, turns into a van, its headlights blazing.
+1:10 Joker and Panther stride out together.
+1:12.5 On red, they leap one after another: Panther, Skull, Fox, and last Joker, his coat swinging.

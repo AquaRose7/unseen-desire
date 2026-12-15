@@ -1,0 +1,4 @@
+# E511_148 - Maruki's Palace: a vast dark control room; Kasumi's head hurts again (in-engine, ~8 s of its own time; 9 lines;
+# FHIT_162_004). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A vast, dark room: from a railing on a purple-lit walkway, Joker, Crow and Kasumi look down over rows of consoles and glowing screens.
+^You seem to be in pain again => Kasumi bows her head, a hand to her temple.

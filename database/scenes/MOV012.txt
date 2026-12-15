@@ -1,0 +1,28 @@
+# MOV012 - the station: a stranger asks Ann to be his model (103 s; May, after Kamoshida's Palace). Written 2026-10-19 from the
+# movie's own frames (decrypted offline, RE_FINDINGS section 77). The boy in white and the old man in the car appear here for the
+# first time: their looks are here, and NO names (the game names them in the scenes after). Its voices have no subtitle track:
+# a cue may overlap one. [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py): the pointing is all Ann's.
+0:02 A packed morning train: [{player}|the boy], Ann and Ryuji stand squeezed among the commuters.
+0:04.2 Feet step off onto the platform's yellow tiles.
+0:08.5 By a tiled wall in the station, Ann turns to the two boys, wide-eyed, then looks back over her shoulder.
+0:16.5 Ryuji stretches an arm high, bored; Ann snaps at him, then sets her hands on her hips, and he scratches his head.
+0:24.5 Ann walks off ahead; [{player}|the boy] watches her go, then follows.
+0:28.3 A white delivery truck rolls past.
+0:31 Ann waits alone by the station's exit, then sets off.
+0:40 She walks along the sidewalk; a hand reaches toward her from behind.
+0:46.8 She turns, startled, with Ryuji and [{player}|the boy] beside her.
+0:47.2 A tall boy in a white high-collared school uniform with a black fleur-de-lis on the chest stands before her.
+0:53 Slim and pale, with neat blue-black hair falling over his eyes and a calm, intent gaze.
+0:56 Ryuji, Ann and [{player}|the boy] stare at him.
+1:00 Ryuji frowns at him; Ann looks puzzled.
+1:06 Ann flushes red and protests.
+1:08.9 Ann shoves Ryuji back with her arm, flustered.
+1:11.4 Ann points a finger at the boy in white, right at his face.
+1:17 He presses a hand to his brow, eyes closed.
+1:18.3 Ann jabs her finger at him again, scowling; Ryuji and [{player}|the boy] stand behind her.
+1:21.4 Ann keeps pointing at his face, then lowers her hand and turns.
+1:25.6 A long black car pulls up at the curb.
+1:28.5 Its window rolls down: an old man with gray hair tied back in a ponytail, a goatee and a brown kimono jacket smiles out.
+1:37 Through the car window, the boy in white stands with Ann, Ryuji and [{player}|the boy] on the sidewalk.
+1:39 The old man leans out, laughing warmly.

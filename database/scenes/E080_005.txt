@@ -1,0 +1,2 @@
+# E080_005 - a cut game-over variant: "you lie fallen" and a voice asks if his deeds are an aesthetic (Japanese text only). Never shipped: its lines are untranslated Japanese and no script
+# calls it by number. This file only marks it as checked (2026-10-24).

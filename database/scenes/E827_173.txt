@@ -1,0 +1,5 @@
+# E827_173 - the Shibuya Wilton Hotel's buffet with Hifumi: she ate at hotel buffets with her mother, who chose what she could eat
+# to protect her image - not fond memories - but today's "game" will be fun: who will dominate the table? (in-engine, ~6 s of its
+# own time; 11 lines and a choice; a Confidant hangout spot, CORP017). Recorded 2026-10-24 (frida\scene_capture.py). Clothes
+# change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^you like restaurants that have a calm atmosphere => The Shibuya Wilton Hotel's buffet: long tables of dishes, glasses of juice and a tiered chocolate fountain under warm lamps, diners browsing; Hifumi and [{player}|the boy] stand at the buffet.

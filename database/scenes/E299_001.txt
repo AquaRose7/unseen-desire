@@ -1,0 +1,4 @@
+# E299_001 - Futaba's Palace, the pyramid's innermost chamber: not the mountain of treasure Ryuji imagined - but there IS
+# something; the Treasure must be inside; Morgana is drawn to it, then a bad feeling (in-engine, ~14 s of its own time; 10 lines).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 A dark chamber lit in green, glowing circuit lines across the floor, golden light rising from a pit at the back: the thieves stand in it.

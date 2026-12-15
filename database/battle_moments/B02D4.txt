@@ -1,0 +1,6 @@
+# B02D4 - Shadow Togo in Mementos (encounter 724): event script 0x2D4. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02D4_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02D4_BTLSTART
+^Just the slightest effort is all I'll need to finish you => In a purple-lit tunnel, a slim figure with small bat wings and long dark hair floats before the party, one hand raised.

@@ -1,0 +1,7 @@
+# E346_001 - out of the Palace: the Treasure was a model kit (in-engine, ~28 s of its own time; 28 lines; the day of the heist).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.4 Starry space over the station's glass dome.
+0:08.5 A blinding flash of pink and white light; then, back in reality: on the red-brick plaza by the Okumura Foods tower, the team, in uniform, catch their breath, Morgana at their feet.
+0:19.0 Haru picks something up from the ground.
+^His Treasure... was a plastic model kit => In her hands, a boxed model kit: a green flying saucer on a starry blue box.

@@ -1,0 +1,4 @@
+# E815_222 - Inokashira Park with Kasumi, a later visit: she relaxes in the breeze on the pond (in-engine, ~5 s of its own time;
+# 3 lines; a Confidant hangout spot, CORP022, after E815_221). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines
+# differ by visit, so the cue is timed (the scene's own clock).
+0:00.5 Inokashira Park: out on the pond in a red rowboat, wooded banks all around, another couple's boat behind them; Kasumi sits facing [{player}|the boy], who holds the oars.

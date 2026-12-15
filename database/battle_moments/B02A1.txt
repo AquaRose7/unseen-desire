@@ -1,0 +1,5 @@
+# B02A1 - surrounded, Futaba navigating (encounter 673, three Merciless Inquisitors): event script 0x2A1. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02A1_<n>) and matched to its line through the script (scene_map.py: 100).
+
+== BTL_02A1_BTLSTART
+^Crap, we're surrounded! We gotta win this, guys => Three winged Shadows in white robes and blue hair swoop in around the party from every side.

@@ -1,0 +1,8 @@
+# B0337 - the mysterious girl joins a fight (encounter 823): event script 0x337. Written 2026-11-30 from its cutscenes played by a test
+# script in the real battle (battle_live\0337_<n>). The battle's lines name her only "Mysterious Girl": so does this.
+
+== BTL_0337_BTLSTART
+^The enemy readings have decreased => In a dim warehouse, a figure with vast red wings hovers between two green swordsmen.
+
+== BTL_0337_EVENT
+^It's been a while since we last fought side-by-side => A girl with long red hair, a black mask with silver swirls and a long black coat stands among the crates, one hand on her hip, a slim rapier in the other.

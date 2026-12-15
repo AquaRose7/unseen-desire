@@ -1,0 +1,4 @@
+# E714_300 - Leblanc, after a maid visit: Kawakami drops the act, asks him to keep the secret, and heads home (in-engine, ~9 s
+# of its own time; 11 lines and a choice; FSCR3120 SUB_PHONE_MAID, the visit before a Temperance rank-up). Recorded 2026-10-22
+# night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Leblanc, empty and dim: Kawakami, in her maid outfit, stands by the counter facing [{player}|the boy] by the door.

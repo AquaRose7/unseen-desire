@@ -1,0 +1,4 @@
+# E152_302 - Leblanc: Sojiro hands over the key (in-engine, 9 s of its own time; 3 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py).
+^That's the key to this => Back in Leblanc, Sojiro stands behind the counter; [{player}|the boy] walks up to it.
+@Don't start any fires => Sojiro leaves; [{player}|the boy] stands alone at the counter.

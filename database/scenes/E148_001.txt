@@ -1,0 +1,8 @@
+# E148_001 - the courtyard: Shiho on the stretcher (in-engine, 25 s of its own time; 24 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice is the game's.
+^Class is still in session => In the courtyard, students crowd around a stretcher on the grass, holding up their phones.
+^Are there any teachers around => Under the cherry trees, Ann stands at the front of the crowd; a paramedic waits by the stretcher.
+^Shiho... Why => Beside the ambulance, Ann kneels by the stretcher where Shiho lies, a blanket over her.
+^No... Shiho => Ann clings to the stretcher.
+0:13.4 The crowd murmurs in the courtyard; Ryuji and [{player}|the boy] stand among them.
+@Ah... Ah => Mishima stares, shaking, then runs off through the crowd.

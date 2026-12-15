@@ -1,0 +1,5 @@
+# E485_210 - the attic at night: hiding out; Morgana on staying with him, and on Kasumi (in-engine, ~11 s of its own time; 13 lines with
+# choices; November 21). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:01.2 The attic at night: [{player}|the boy], in a dark T-shirt, sits on the edge of his bed; Morgana sits on the mattress beside him.
+@we should get to sleep => In the dark, he lies in bed under the quilt; Morgana curls up beside his head.

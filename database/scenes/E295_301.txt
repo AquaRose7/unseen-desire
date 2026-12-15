@@ -1,0 +1,3 @@
+# E295_301 - Leblanc: Medjed's deadline of the 21st; Leblanc becomes the new hideout (in-engine, ~12 s of its own time; ~15 lines
+# with a choice; July, summer break). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^The date that Medjed has set => In Leblanc, the team gathers round a booth table, Morgana on the seat, Ryuji and Ann standing by the counter; the news plays on the TV.

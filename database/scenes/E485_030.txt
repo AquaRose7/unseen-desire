@@ -1,0 +1,5 @@
+# E485_030 - the hotel lobby in Hawaii on the trip's last day (in-engine, ~17 s of its own time; 18 lines and a choice;
+# September 11 afternoon, a calendar "if": bit 175 off; E485_035 is the other version). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^The school trip is finally coming to a close => In the busy hotel lobby, among students and suitcases, the friends stand together: Yusuke in a purple shirt, [{player}|the boy], Ann, Ryuji in a red T-shirt and Makoto.
+@You're going to be able to get back to Japan => A gray picture of people walking.

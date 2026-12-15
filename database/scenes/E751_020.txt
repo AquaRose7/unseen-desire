@@ -1,0 +1,7 @@
+# E751_020 - Christmas Eve on the third-semester path with Ann, part 1 of 3 (then E751_023, E751_025): she just really wanted to
+# see him; she's starving after saving the world, so dinner - and would he hold hands? (in-engine, ~9 s of its own time; 7 lines
+# and a choice; December 24 evening with Ann as his girlfriend; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^Sorry for kinda keeping you guessing => Christmas Eve night in Shibuya: Ann, in a red jacket, meets [{player}|the boy], in a leather jacket, on the station square.
+^Anyway, let's get dinner => The square fills with the Christmas Eve crowd around them.
+@...Do you wanna hold hands? => A gray picture of people walking.

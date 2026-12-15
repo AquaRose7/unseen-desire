@@ -1,0 +1,6 @@
+# E711_020 - the Velvet Room: the wardens praise his task done, Igor hushes them, and they set the next one (in-engine, ~14 s
+# of its own time; 27 lines and choices; CORP011, Strength rank 2). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^It is commendable that you have chosen => The Velvet Room: [{player}|the boy], in his striped prison clothes, sits on his cell's floor; the twin wardens stand outside the bars.
+^Is something the matter? It's quite noisy => The wardens spin around: in the round hall behind them, Igor sits at his desk.
+^Listen up, Inmate => The wardens face the cell again.

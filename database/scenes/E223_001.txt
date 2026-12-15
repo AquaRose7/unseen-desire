@@ -1,0 +1,17 @@
+# E223_001 - the TV studio: Akechi on the show; then Sae; Akechi's contact (in-engine, 89 s of its own time; 99 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The studio staff are labelled by the game ("Veteran AD", "Cute
+# Announcer", "Cheerful Host"); the Confidant card is read by the mod's reader; the choices are the game's.
+^Mr. Akechi's coming on => On the bright set of rainbow stripes and gold stars, the Shujin students fill rows of audience seats; Ann, Ryuji and [{player}|the boy] sit among them.
+@Mr. Akechi's coming on => Chatter ripples through the audience.
+^It's the high school detective => On a red sofa on stage, Akechi sits beside the host, who wears a suit, and the announcer, in a pink jacket.
+@Of course they do => Numbers flicker on the board behind the stage.
+^try asking this student => The announcer holds a microphone out to [{player}|the boy] in the audience.
+^The existence of the Phantom Thieves would be => Akechi sits on the sofa, calm and smiling.
+@working alongside the police => Ryuji, [{player}|the boy] and Ann hurry along the studio floor past the cables.
+@I'm gonna keep going, okay => Ann walks off, leaving [{player}|the boy] alone by the stage.
+^I can't believe you evaded => Sae leans over the table toward [{player}|the boy], a file before her.
+^we should exchange contact info => Back in the emptied studio, Akechi stands with [{player}|the boy], phones out.
+@Well, I hope to see you again => Akechi walks off across the studio.
+^Sorry for takin' so long => Ryuji jogs back up.
+0:53.2 A white flash: the interrogation room, [{player}|the boy] at the table, a hand to his head.
+1:28.6 A gray picture of a crowded train car.

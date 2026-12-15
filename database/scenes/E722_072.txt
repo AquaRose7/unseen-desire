@@ -1,0 +1,16 @@
+# E722_072 - a sports gym with Sumire: her coach, Hiraguchi, watches her routine and says she saw only a shadow of Kasumi, and
+# that Kasumi saw her little sister as a rival; Sumire decides to show him what she can do (in-engine, ~45 s of its own time;
+# 89 lines and choices; CORP022, Faith rank 7). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Kasumi helped me through this special regimen => A sports gym by a glass wall, a pink checkered training floor beyond it: Sumire and [{player}|the boy], in workout clothes, stand on the wooden floor among a few gym-goers. Sumire has her glasses off for training, her red hair tied up in a high ponytail, in a red sports top and black leggings.
+^Hello, Coach Hiraguchi => A woman with short black hair, in a sports top and black leggings, has walked up to them.
+@Hello, Coach Hiraguchi => Sumire bows to her.
+@Y-Yes, ma'am! => Sumire runs through her routine, leaping and kicking across the floor as the others watch.
+^Um, Coach Hiraguchi... Thanks for all => Sumire, catching her breath, stands before her coach.
+^Wh-What... => Sumire stares at her.
+^Huh!? What's that supposed to => Her eyes go wide.
+^Th-That's... impossible. Kasumi could do anything => She lowers her eyes.
+^*Siiigh => In a dim corner, Sumire stands facing [{player}|the boy].
+^Compared to you, though... I was pitiful => Her hands are clasped before her, her head bowed.
+^Th-Thank you so much. As long as I've got you behind me => She smiles, her eyes closed.
+0:23.0 Startle marks flash over [{player}|the boy], then over Sumire.

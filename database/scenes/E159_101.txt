@@ -1,0 +1,5 @@
+# E159_101 - the castle gate: a code name for Ann (in-engine, 20 s of its own time; 20 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py). The choice is the game's.
+0:00.5 By the castle's purple walls, the four stand together: [{player}|the boy] in his long coat, Ann in her red catsuit, Ryuji and Morgana.
+^But daaamn => Ryuji leans in, grinning at Ann's outfit.
+@Oh, right. Let's go => Ryuji straightens up, ready to move.

@@ -1,0 +1,4 @@
+# E840_061 - hanging out with Ann: a long chat over drinks (in-engine, ~4 s of its own time; 3 lines; CORP006, a Confidant hangout;
+# its own script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.6 A dim, wood-beamed restaurant: Ann and [{player}|the boy] sit across a candlelit table in a booth.

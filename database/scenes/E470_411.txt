@@ -1,0 +1,4 @@
+# E470_411 - while he is held: Chihaya asks her clients to protest for him (in-engine, ~7 s of its own time; 6 lines; January 16).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.2 Chihaya's fortune-telling table on a Shinjuku street, by the vending machines: she stands behind it, facing four people.

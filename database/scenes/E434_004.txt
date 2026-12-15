@@ -1,0 +1,8 @@
+# E434_004 - the study group at Leblanc before the exams; Makoto tutors; a break, the talk of common sense (in-engine, ~37 s of its own
+# time; 69 lines with choices and a Knowledge point; December). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. The social stats card is read by the mod.
+0:01.3 Leblanc: [{player}|the boy] bent over a notebook at the booth table, Futaba across from him, Sojiro behind the counter, Morgana on a stool.
+^I'm just going to focus on sections => Everyone squeezes round the booth table, notebooks and pencil cases spread out.
+@I can't do any more => Cups of coffee among the open notebooks.
+^That concludes the last subject => Ryuji stretches his arms over his head.
+0:05.3 The rest of the team come in with their school bags and crowd by the counter.

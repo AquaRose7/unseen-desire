@@ -1,0 +1,4 @@
+# E280_201 - the hideout balcony: Sae's visit, Futaba "abused"?; Alibaba presses again (in-engine, ~20 s of its own time; ~30
+# lines with a choice; July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^A woman was threatening Boss => On the sunny balcony over the street, Ryuji, Makoto, Yusuke, [{player}|the boy] and Ann stand at the railing.
+@Try messaging him about => A chat pops up on the phone: red, with skull icons - Alibaba's messages.

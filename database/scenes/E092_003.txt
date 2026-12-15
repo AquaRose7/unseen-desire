@@ -1,0 +1,6 @@
+# E092_003 - the gallows, with more than one hooded figure hanging (it ends before a mask appears) (in-engine, ~18 s of its own time; the twin wardens' blue version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.3 The Velvet Room's blue prison: a warden stands by a dark trapdoor open in the floor.
+0:08.6 In the dim prison, hooded figures, the Personas to be sacrificed, hang from the gallows in chains.
+0:12.1 Their power tears free in streaks of pink light and bursts into sparks.

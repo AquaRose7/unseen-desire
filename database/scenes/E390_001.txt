@@ -1,0 +1,16 @@
+# E390_001 - the interrogation room, the story's end: Sae's deal refused; as the drug wears off he remembers the plan in flashes; she
+# agrees to show the phone; Judgement max rank (in-engine, ~77 s of its own time; ~156 lines with many choices; November 20). Recorded
+# 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after
+# it. The memories are gray flashbacks; the "Young Man's Voice" is heard over darkness. The Confidant card is read by the mod.
+0:01.0 The interrogation room from above: Sae sits across the metal table from [{player}|the boy], an open file between them.
+^Going forward, I will read a list => Sae leans over the table, reading names from the file; he sits bowed, his face bruised.
+^Don't be ridiculous => Sae gets to her feet and leans over the table toward him.
+^The drug is starting to wear off => Close on him, bowed over the open file, the picture hazy.
+^...You realized it too, then => A gray memory: the cluttered PE faculty office at school, [{player}|the boy] standing among the desks, Morgana by the copier.
+@There's no way he could've reacted => The interrogation room again: Sae across from him.
+^Niijima mentioned a special interrogation room => A gray memory: the attic, Futaba in her pajamas by the sofa, [{player}|the boy] standing by her.
+^She hasn't slept for days => A gray memory: Futaba asleep on the attic sofa, [{player}|the boy] laying a blanket over her, Morgana beside her; a phone lies on the sofa by her hand.
+^What are you trying to get at here => The interrogation room again, the phone on the table between them.
+^Please! => Sae leans in close across the table.
+@I'll be going now => Sae stands by the door, looking back at him.
+0:44.3 On the table: his phone, lying face down.

@@ -1,0 +1,6 @@
+# E347_001 - the attic at night: Morgana finds his reason to stay; Magician rank 9 (in-engine, ~12 s of its own time; 22 lines with
+# choices; after the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock. The Confidant card
+# is read by the mod's own reader.
+0:01.5 The attic at night: [{player}|the boy] sits on the edge of his bed; Morgana sits on the mattress beside him.
+^You'd better put some effort in too => Morgana walks up to him across the mattress.
+@how sappy all of this is => The attic goes dark.

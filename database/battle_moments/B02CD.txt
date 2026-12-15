@@ -1,0 +1,8 @@
+# B02CD - Shadow Saeki in Mementos (encounter 717): event script 0x2CD. Written 2026-11-30 from its cutscenes played by a test script in
+# the real battle (battle_live\02CD_<n>). Named as the battle's own lines name her.
+
+== BTL_02CD_BTLSTART
+^I won't let you get in the way => In a dark tunnel lit red, Shadow Saeki hovers on great golden wings, a woman's golden figure wrapped in black bands.
+
+== BTL_02CD_TALK_EXE
+^She was the one who had it rough => Shadow Saeki sinks to her knees on the tracks, her golden wings drooping to the floor.

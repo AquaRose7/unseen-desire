@@ -1,0 +1,4 @@
+# E753_060 - February 15 on the third-semester path: Chihaya's giri-choco - she knew he'd be there from his fortune, not from watching him; to celebrate his freedom, and her power is his whenever he needs it (in-engine, ~8 s of its own time; 9 lines and a choice; the calendar's
+# February 15 when Chihaya's Confidant is at rank 10; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the
+# scene's own clock (first lines hold the player's name or are too short to anchor). Clothes are not described.
+0:00.5 A crowded subway platform: [{player}|the boy] waits among the commuters; Chihaya comes up to him.

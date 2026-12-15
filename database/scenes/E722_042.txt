@@ -1,0 +1,13 @@
+# E722_042 - an eyeglasses shop on a Kichijoji side street: he tries on frames while Kasumi looks for a gift for her dad; she
+# trusts her gut and picks one, then talks outside about her fear of failing (in-engine, ~48 s of its own time; 65 lines and
+# choices; CORP022, Faith rank 4). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^Sorry for dragging you out here => A small eyeglasses shop, glass shelves of frames along the walls, round mirrors on a counter: Kasumi, her red hair tied with a big red bow, and [{player}|the boy] stand by the counter.
+@How about this pair => The screen fades between each pair he tries on.
+^Wow, those really work for you => He wears slim, dark rectangular frames.
+^Wow, you look like a salesman => Next pair: thin wire glasses.
+^Those definitely leave an impression => Next pair: loud frames patterned in pink and yellow.
+^You're like a star right out of Hollywood => Next pair: big, dark sunglasses.
+^Why are those even here => Next pair: joke glasses, round black frames with a big fake nose and a bushy black mustache.
+^...I'm just going off a gut feeling => Kasumi takes a pair from the shelf and holds it in both hands.
+^Thank you so much for coming here => Out on the side street, the shop behind them: Kasumi, a small bag in hand, turns to [{player}|the boy] as people pass.

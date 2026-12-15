@@ -1,0 +1,6 @@
+# E484_053 - the school hallway: Kasumi hurries past and drops her charm (in-engine, ~12 s of its own time; 9 lines with a choice;
+# October, Kasumi's story, a calendar "if"). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.6 In a school hallway by a red door, Kasumi, in her blazer, almost bumps into [{player}|the boy].
+@...Excuse me => She walks off quickly down the hall; something small and red lies on the floor where she stood.
+^Oh, it's... => [{player}|The boy] picks it up: a red shrine charm with gold writing, on a white cord.

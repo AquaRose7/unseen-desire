@@ -1,0 +1,6 @@
+# B029C - Arsène in the casino (encounter 668): event script 0x29C. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\029C_<n>) and matched to their lines through the script (scene_map.py: 101 under
+# Arsène's first words, on either of its two ways in). Named as the battle's own lines name him.
+
+== BTL_029C_BTLSTART
+^You have progressed well through your recollections => In a casino lit by neon palm lamps, blue flames swirl up, and Arsène towers there: a tall figure in red with a top hat and vast black wings.

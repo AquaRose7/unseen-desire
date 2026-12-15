@@ -1,0 +1,9 @@
+# E188_001 - the rooftop: the student council president finds them (in-engine, 39 s of its own time; 49 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). Makoto is named since E187_002; the choices are the game's.
+^None of these posts are any good => On the rooftop at sunset, Ryuji sprawls on a chair among the old desks, Ann sits nearby, [{player}|the boy] stands by the wall, Morgana on a desk.
+@then worry about comin' up empty => Startle marks flash over Morgana, Ryuji and [{player}|the boy].
+@Oh... => Morgana dives under a desk as the rooftop door opens.
+^This place is off-limits => Makoto stands at the edge of the desks, hands clasped, looking them over.
+@sorry to have interrupted you => She turns and walks back to the door.
+^What was that about => Ann glares after her.
+@Follow me => Morgana hops down from the desk and trots off.

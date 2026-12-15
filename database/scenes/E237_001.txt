@@ -1,0 +1,6 @@
+# E237_001 - Yusuke and Sojiro at Leblanc's counter: why he took the boy in; "Sayuri" stays (in-engine, ~18 s of its own time; ~25
+# lines; June 12). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^Hey, you sure about this? The painting => On the wall by the counter now hangs "Sayuri": a woman in red holding a baby, framed in white.
+@Thank you for the coffee => Yusuke gets up from his stool, his suitcase beside him.
+@...I'll come again => Yusuke walks out of the café.
+0:00.6 In Leblanc, Yusuke sits at the counter with a cup of coffee; Sojiro works behind it.

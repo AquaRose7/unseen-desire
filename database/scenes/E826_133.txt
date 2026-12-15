@@ -1,0 +1,7 @@
+# E826_133 - the Ferris wheel in Odaiba with Takemi: "quite the romantic"; she jokes about shaking the gondola, then tries to break
+# his nerves of steel with a long stare - his pupils dilate, but he never looks away, and she gives in to his nice eyes
+# (in-engine, ~13 s of its own time; 10 lines and a choice; a Confidant hangout spot, CORP013). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that
+# line; the stare is timed (the scene's own clock).
+^To think you'd take me to a place like this => Odaiba's Ferris wheel: inside a gondola with red cushioned benches, its windows full of city towers; Takemi sits beside [{player}|the boy].
+0:05.0 Takemi turns to gaze into his eyes; a long silence.

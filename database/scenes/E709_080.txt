@@ -1,0 +1,7 @@
+# E709_080 - the attic: Futaba has made up with Kana over email and the phone; promise kept, she asks him to pat her head as
+# her mother used to, and the pat flusters her; one promise is left, "being okay without you around" (in-engine, ~27 s of its
+# own time; 47 lines and choices; CORP009, Hermit rank 8). Recorded 2026-10-23 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^So, I emailed Kana-chan => The attic: Futaba, in her headphones, sits beside [{player}|the boy] on the old sofa.
+@All right, bring it on => Futaba leans over toward him, and he pats her on the head.
+@Whoaaa! => She jumps up off the sofa and stands with her back to him.

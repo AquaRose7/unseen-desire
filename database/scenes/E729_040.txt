@@ -1,0 +1,5 @@
+# E729_040 - Tokyo's tallest tower with the twin wardens: the city from the observation deck and a glass floor (in-engine, ~18 s
+# of its own time; 39 lines and choices; CORP011, an outing with Caroline and Justine). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^So, this is the present-day Tower of Babel => High in a tower's observation deck, the twin wardens press up to the tall windows over the whole city, a red tower far below; [{player}|the boy] stands beside them.
+^we can see well past the city => On the glass-floored walkway, the twins stand at the railing over the drop, visitors passing behind them.

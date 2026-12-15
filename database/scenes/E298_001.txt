@@ -1,0 +1,8 @@
+# E298_001 - Futaba's room: she tries the Nav app to change her own heart - her name, "Sojiro Sakura's house", "distortion"...;
+# she remembers messaging "tomb" in the chat when the thieves were there; the voice accepts it, and she can't take it anymore -
+# "Beginning navigation" (in-engine, ~26 s of its own time; 19 lines; August, before her Palace's end). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^If I use this... I can change my heart => Futaba's dark room, glow-in-the-dark stars on the walls, papers strewn over the floor: she sits curled on her desk chair, her phone in her hands, before her glowing monitors.
+@No! => She stumbles to the doorway.
+0:12.9 Futaba springs up from her chair.
+0:19.3 She doubles over by the door, clutching her head.

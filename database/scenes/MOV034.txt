@@ -1,0 +1,26 @@
+# MOV034 - the city under the red rain: Mementos over Shibuya, and no one notices (61 s; December 24, after the chalice;
+# played by the dungeon's own script). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots;
+# the USM decrypted offline, RE_FINDINGS section 77). No subtitle stream: short lines at the shot changes. The boy on the train
+# and the passengers stay unnamed. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s, beside its spoken lines (tools\movie_subs.py): the third at 0:04 is Yusuke.
+0:00.5 Futaba, in glasses, looks up, lips parted; Yusuke stands beside her.
+0:02 Red-tinged paving stones; a giant bony root rises out of the pavement.
+0:04.4 Makoto, Yusuke and Futaba, in winter clothes, look up; as a root shoots up beside them, Futaba jumps back, startled.
+0:05.9 Huge gnarled roots like great bones twist around Shibuya's towers.
+0:08.4 From above: {player}, Makoto, Futaba and Morgana stand in the crowd, staring up.
+0:10.3 The bone-like roots arch across the sky over the city; red rain falls.
+0:13.3 Makoto and {player} gaze up.
+0:18.8 A man in a suit walks past, looking straight ahead.
+0:20.3 A train: rows of hanging straps sway.
+0:22.7 A dark-haired boy in a white sweater stands by the doors; outside, a giant root curls between the towers.
+0:27.3 Someone's sneakers on the yellow strip of the train floor; a red puddle seeps across it beside them.
+0:28.7 The carriage is crowded with commuters, ordinary as ever.
+0:29.2 The boy on the train starts, mouth open, then grits his teeth, staring around.
+0:32.2 On the seats, a man reads a newspaper beside women looking at their phones.
+0:35.6 The boy on the train looks back over his shoulder.
+0:40 Outside Leblanc's red awning, a man walks past and someone checks a phone.
+0:42.5 Sojiro carries a crate of bottles out of the door under the "Open" sign, and looks up.
+0:47.9 A black cat with a collar climbs a sloping beam.
+0:50.4 Ribbed bones loom overhead, blotting out the sky.
+0:53.2 Ryuji stares up, then bares his teeth.
+0:56.7 {player}, in glasses, stands in the red rain; feet hang in the air above him.

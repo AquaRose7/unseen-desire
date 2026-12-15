@@ -1,0 +1,4 @@
+# E830_072 - Nakano Broadway with Ryuji, a later visit (in-engine, ~5 s of its own time; 1 thought; a Confidant hangout spot,
+# CORP007, after E830_071). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines differ by visit, so the cue is timed
+# (the scene's own clock).
+0:00.6 Nakano Broadway, a corridor of shops. Ryuji and [{player}|the boy] stand before a store front crammed with glass cases of figures, shirts on racks and a big red robot statue.

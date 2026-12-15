@@ -1,0 +1,6 @@
+# E481_095 - Shujin, outside the counselor's office, May 13: Yoshizawa is leaving Dr. Maruki's office as he arrives
+# (in-engine, ~13 s of its own time; 10 lines and a choice; FSCR4300 SUB_DaytimeInfo_CallField). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 A school corridor by the counselor's office: Dr. Maruki, in his white coat, stands talking with a first-year girl with a red ribbon in her ponytail.
+^Ah, hello => [{player}|the boy] walks up to them.
+@Please excuse me => She bows and walks off down the corridor.

@@ -1,0 +1,7 @@
+# E158_001 - after the battle: the king flees, Ann collapses (in-engine, 17 s of its own time; 21 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^Oh shit => The king, his robe hanging open over pink briefs, backs away across the chamber and runs.
+@Wait... => Ann sinks to her knees on the carpet, exhausted; Morgana hurries to her side.
+^How can you expect me to be calm => She drops to her knees again, hugging herself.
+@You take the other side => Ryuji and [{player}|the boy] move in to help her up.
+0:10.9 Ann straightens up in her red catsuit.

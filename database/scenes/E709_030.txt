@@ -1,0 +1,4 @@
+# E709_030 - Leblanc: Futaba starts on her promise list, "go somewhere with lots of people", and picks Akihabara; Sojiro tells
+# them to be careful (in-engine, ~5 s of its own time; 5 lines; CORP009, Hermit rank 3, its start). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Okeydokey, let's get started on this promise list => Leblanc by its front door: Futaba, in her headphones, stands with [{player}|the boy], his bag on his shoulder; behind the counter, Sojiro, in his apron.

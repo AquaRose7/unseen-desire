@@ -1,0 +1,4 @@
+# E127_201 - Ryuji waiting at the school gate (in-engine, 14 s of its own time; 15 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py).
+@I should probably just go along with this => A gray picture of people walking.
+0:00.6 After school, Ryuji leans by the gate at the foot of the front steps, his bag over his shoulder.

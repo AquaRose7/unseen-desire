@@ -1,0 +1,14 @@
+# E485_130 - the after-party in the gym: the dance club opens, everyone dances, Kasumi is called away (in-engine, ~66 s of its own time;
+# 18 lines with a choice; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment
+# => text" = said BEFORE that line, "@" after it. MOV061 (her dance) follows in the story.
+@Let's get in there => Kasumi leads him off into the crowd.
+0:00.8 The dim gym, crowded with students in uniform; Kasumi and [{player}|the boy] come in.
+^The Student Sharing Special => On the stage before the red curtain, a boy hosts.
+@The Student Sharing Special => Whispers ripple through the crowd.
+0:12.5 Dancers in red T-shirts leap onto the stage before a banner reading "Shujin After Party, Dance! Dance! Dance!" and start to dance.
+0:26.8 The dancers jump down onto the gym floor and dance among the crowd.
+^Just standing around while everyone => From the steps by the stage, Kasumi and [{player}|the boy] watch the crowd.
+0:31.0 In the crowd, [{player}|the boy] and Kasumi dance along with everyone, the dance club leading on the stage.
+^You're Yoshizawa-san, right => A boy from the dance club in a red T-shirt and green headband walks up to Kasumi.
+@watch what happens => Kasumi hurries off with the dance club members; [{player}|the boy] waits in the crowd.
+0:54.4 Kasumi stands among the students in the crowd.

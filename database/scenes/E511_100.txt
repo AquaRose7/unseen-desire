@@ -1,0 +1,6 @@
+# E511_100 - Dr. Maruki's Palace, the first look inside: Kasumi wonders what this building is - Akechi: it depends on the Ruler;
+# she notices his outfit - he has no reason to play the Detective Prince now; the story summary updated (in-engine, ~11 s of its
+# own time; 15 lines and a choice; January 2). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line.
+0:00.6 Inside a vast dome: a tall white tower studded with glowing panels rises toward the ceiling.
+^Now that I'm getting a second look => Joker, Kasumi in her black thief outfit and Akechi in a black, masked suit stand before a glowing doorway.

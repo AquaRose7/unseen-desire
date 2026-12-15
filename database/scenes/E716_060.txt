@@ -1,0 +1,10 @@
+# E716_060 - the Shibuya arcade: Shinya plays erratically on money he won off a classmate; three boys from his school demand it
+# back, mock his mother and call him a bad guy; Shinya realizes beating the weak is bullying (in-engine, ~33 s of its own time;
+# 65 lines and choices; CORP016, Tower rank 6). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^You ready? => The Shibuya arcade, by the Gun About cabinet: Shinya, in his red cap, and [{player}|the boy] raise their plastic guns.
+^Hey! => The arcade's dim corner: Shinya and [{player}|the boy] sit on the black bench; three boys his age stand before them.
+^...The King. => Shinya has jumped down off the bench to face them.
+@you're gonna pay us back => Two of the boys walk off; the third stays.
+@I hope the Phantom Thieves get you => The last boy walks off.
+^A bad guy...? Me => Shinya stands by the bench, the boys gone.

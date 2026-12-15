@@ -1,0 +1,11 @@
+SEL_HERO_PROC appeared, work=0x41988a6e50
+samples=593567 over 4.0s
+
+=== derived probes (timeline) ===
+        1 ms  {}
+
+=== state-like fields: <= 8 changes, all values < 0x10000 ===
+  +0x0004: 3 -(80ms)-> 4
+
+(0 busy/animating fields omitted)
+last change overall at 149 ms

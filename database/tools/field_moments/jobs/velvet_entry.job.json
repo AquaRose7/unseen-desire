@@ -1,0 +1,28 @@
+{
+ "about": "The Velvet Room ENTRY at its doors (FHIT_001_003_00 D_VELVET_ROOM_IN_EV in town, D_VELVET_ROOM_IN_EV_D in the Palaces and Mementos; the same in every door field's script). Drawn in the DOOR's frame (the object 64135 at the origin, facing 0): the script puts Joker and the warden at the door's place and facing, the camera file FCMR0100_001_000 against it (CAMERA_SET_HELPERPOS), all animations started on one frame. Town, before Lavenza: Joker pack 30, Caroline (C1002) pack 30, Justine (C1001) pack 30 at the door + (20, 0, -70), turned -20 (Shibuya, major 1; other doors other offsets). Town with Lavenza: Joker pack 31, Lavenza (C2013) pack 30. Palace: Joker pack 32 and Justine, Lavenza with pack 31; Joker fades out after 45 frames (and Lavenza after 30 more). The door model and its own animation (1 or 3) are not drawn: its model is not found.",
+ "field": [],
+ "shots": [
+  {"name": "velvet_entry_town_twins", "camera_gmd": "D:/P5R_Extracted/BASE/CAMERA/FIELD/FCMR0100_001_000.GMD", "together": true,
+   "people": {"joker": {"gmd": "0001/C0001_002_00.GMD", "pos": [0, 0, 0], "roty": 0},
+              "caroline": {"gmd": "1002/C1002_000_00.GMD", "pos": [0, 0, 0], "roty": 0},
+              "justine": {"gmd": "1001/C1001_000_00.GMD", "pos": [20, 0, -70], "roty": -20}},
+   "plays": [{"who": "joker", "pack": "0001/FIELD/AF0001_030.GAP", "index": 60},
+             {"who": "caroline", "pack": "1002/FIELD/AF1002_030.GAP", "index": 30},
+             {"who": "justine", "pack": "1001/FIELD/AF1001_030.GAP", "index": 30}]},
+  {"name": "velvet_entry_town_lavenza", "camera_gmd": "D:/P5R_Extracted/BASE/CAMERA/FIELD/FCMR0100_001_000.GMD", "together": true,
+   "people": {"joker": {"gmd": "0001/C0001_002_00.GMD", "pos": [0, 0, 0], "roty": 0},
+              "lavenza": {"gmd": "2013/C2013_000_00.GMD", "pos": [0, 0, 0], "roty": 0}},
+   "plays": [{"who": "joker", "pack": "0001/FIELD/AF0001_031.GAP", "index": 60},
+             {"who": "lavenza", "pack": "2013/FIELD/AF2013_030.GAP", "index": 30}]},
+  {"name": "velvet_entry_palace_justine", "camera_gmd": "D:/P5R_Extracted/BASE/CAMERA/FIELD/FCMR0100_001_000.GMD", "together": true,
+   "people": {"joker": {"gmd": "0001/C0001_051_00.GMD", "pos": [0, 0, 0], "roty": 0},
+              "justine": {"gmd": "1001/C1001_000_00.GMD", "pos": [0, 0, 0], "roty": 0}},
+   "plays": [{"who": "joker", "pack": "0001/FIELD/AF0001_032.GAP", "index": 60},
+             {"who": "justine", "pack": "1001/FIELD/AF1001_030.GAP", "index": 30}]},
+  {"name": "velvet_entry_palace_lavenza", "camera_gmd": "D:/P5R_Extracted/BASE/CAMERA/FIELD/FCMR0100_001_000.GMD", "together": true,
+   "people": {"joker": {"gmd": "0001/C0001_051_00.GMD", "pos": [0, 0, 0], "roty": 0},
+              "lavenza": {"gmd": "2013/C2013_000_00.GMD", "pos": [0, 0, 0], "roty": 0}},
+   "plays": [{"who": "joker", "pack": "0001/FIELD/AF0001_031.GAP", "index": 60},
+             {"who": "lavenza", "pack": "2013/FIELD/AF2013_030.GAP", "index": 30}]}
+ ]
+}

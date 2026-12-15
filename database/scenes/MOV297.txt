@@ -1,0 +1,25 @@
+# MOV297 - the final battle: Arsene breaks its chains and becomes Satanael (72 s; in-engine, pre-rendered, its lines as Japanese
+# subtitles burned into the picture). No script plays it: most likely the Thieves Den theater's copy of the final battle's own
+# in-engine cutscene (the theater's list: "With the prayers of the masses, Arsene evolves into Satanael."). Written 2026-10-22
+# night from the movie's own frames (tools\movie_sheets.py --shots). Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s: the lines burned in in Japanese are said by their voices - not typed (Haru:
+# "remove the subtitle"); Yaldabaoth by name (E458_001 reveals it).
+0:00 Close on Joker's masked eyes.
+0:02.4 A burst of white light; Joker looks up, blue fire and chains swirling around him.
+0:05.3 Above a sea of clouds, Joker stands before Arsene, its black wings spread, both of them bound in chains.
+0:06.7 A red-gloved hand grips a chain.
+0:08.7 Joker flings out his arm; the chains strain around him and Arsene.
+0:09.6 The chains snap, their links scattering across the sky.
+0:13 Arsene's shape tears open in blue light; something huge and dark breaks out of it.
+0:17.8 A great black mask streaked with red glares out of the light.
+0:20.9 A flash; Joker shields his face from the blast.
+0:23.8 Under a burning sky streaked with falling light, Skull and Panther look up, stunned.
+0:28.8 Yaldabaoth looms over the clouds, its halo of wings spread.
+0:40.8 Panther, on one knee, stares upward.
+0:42.8 Far across the clouds, Yaldabaoth spreads its many arms.
+0:46.8 Close on Yaldabaoth's armored body, its wings of green and gold.
+0:53.5 Out of the mist rises a vast winged giant, dark feathers falling around it.
+1:00 Close on its face: a black helm with red eyes, blue light running down its edges.
+1:04.1 Joker looks up, calm.
+1:06.1 The thieves stand small before the giant.
+1:08.1 Satanael spreads its arms, light flaring at its crown, a red sash across its chest.

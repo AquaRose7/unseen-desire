@@ -1,0 +1,23 @@
+# E511_220 - Maruki's Palace: a creature of Maruki's seizes Sumire; Akechi: what are you doing with her? - Maruki won't harm her,
+# but they reject the reality she wants; he offers them their own dreams; Akechi: a waste of time - force, then; Maruki's Persona
+# rises; time to fight (in-engine with pre-rendered shots, ~141 s of its own time; 20 lines, voiced, no Enter; a battle
+# follows). Recorded 2026-10-24 (frida\scene_capture.py). The Persona stays unnamed here. Cue times: the scene's own clock.
+0:00.6 A burst of white light over the stage.
+0:03.0 A red-gloved hand reaches out into the light.
+0:05.8 Maruki, in his white suit, stretches out a hand.
+0:10.5 A long, dark, glossy tentacle snakes across the stage and wraps around Sumire.
+0:17.7 Akechi, in his black masked suit, glares, his eyes glowing red.
+0:20.6 The tentacles hold Sumire up above the stage, limp.
+0:29.2 Dr. Maruki holds Sumire in his arms; she lies still, her eyes closed.
+0:39.5 Close on Joker, his head bowed.
+1:32.4 Maruki stands beside a masked figure in a pale suit; Sumire hangs limp at the left.
+1:38.4 Maruki steps forward; the floor flares with color under his shoe and blue spikes shoot up around him.
+1:43.9 A figure in a suit, a swirling black-and-white mask over its face, breaks out in black blotches.
+1:50.8 It bursts in a spray of red and black.
+1:54.6 Maruki's form bursts into black shards amid the spotlights.
+1:58.0 Before the giant screen, a huge shape with writhing tentacles rises.
+2:00.6 It lashes out in bursts of purple light; Joker and Akechi leap aside.
+2:07.3 A large stage light with a round lens hangs overhead.
+2:10.5 Two small figures run across a wide hall below it.
+2:13.4 Joker and Akechi stand ready, facing it.
+2:17.6 Close on Akechi in his black spiked helmet, his eyes glowing red.

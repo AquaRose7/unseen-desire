@@ -1,0 +1,8 @@
+# E140_001 - Mishima at the school entrance, Kamoshida steps in (in-engine, 23 s of its own time; 49 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). His label is "Mishima" from his first line: his look is here (in MOV010
+# he was "the dark-haired boy"). The choices are the game's.
+^got a second => In the entrance hall by the trophy cases, Ryuji and [{player}|the boy], both in gym clothes, catch up with a boy heading out.
+^And you, too => Mishima: a slight boy with neat blue-black hair, a bandage on his cheek and his wrist, a gray shirt over plaid school trousers, a bag in hand.
+^What's going on here => Kamoshida strides up in a white T-shirt and dark track pants, a whistle on a red cord around his neck.
+@Yes, sir. => Kamoshida walks off across the hall; Mishima stays where he is, his back to us.
+^all I can do => Mishima has gone; Ryuji stands slumped by the trophy cases.

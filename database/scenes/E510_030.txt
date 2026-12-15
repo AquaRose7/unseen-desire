@@ -1,0 +1,4 @@
+# E510_030 - the attic, December 30: Futaba's group chat - a year-end party at Leblanc tomorrow, Sojiro's soba; Makoto may bring
+# her sister; the boy is to invite Yoshizawa; Morgana is excited (in-engine, ~8 s of its own time; 14 lines and a choice).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:01.2 The attic at night: [{player}|the boy] sits on the edge of his bed, Morgana beside him.

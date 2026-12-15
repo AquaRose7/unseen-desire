@@ -1,0 +1,3 @@
+# E799_012 - Leblanc in the rain: coming home (in-engine, ~6 s of its own time; no lines - its message file holds only a Japanese
+# label; a short calendar frame). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Leblanc's storefront on a rainy day, its red awning dripping: [{player}|the boy], folding his umbrella, steps to the door.

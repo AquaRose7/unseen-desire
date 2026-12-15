@@ -1,0 +1,9 @@
+# E717_091 - a hotel lounge: he watches Hifumi's exhibition match on an online broadcast as commentators mock the "Phony
+# Princess"; she concedes, then sits with him at peace with the loss and offers to end their lessons. "I want to become
+# stronger." = they stay shogi rivals; "I want to stay by your side." = she asks what he means: "I want us to date." = she
+# accepts and they become a couple, "We'll be friends forever." = rivals and friends (in-engine, ~21 s of its own time; 42 lines
+# and choices; CORP017, Star rank 9). All three recorded 2026-10-23 night (frida\scene_capture.py, the others with --choice);
+# the anchors after an answer exist only in its branch. "^fragment => text" = said BEFORE that line, "@" after it.
+^Is this the end of the road for the Phony Princess => A hotel lounge of red velvet armchairs and marble tables: [{player}|the boy] sits alone watching the match on his phone; men in suits stand talking across the room.
+^...I was utterly destroyed out there => In the lounge, Hifumi sits in an armchair beside him.
+@Oh, wh-what in the world am I saying => Hifumi lowers her head; the picture fades to black.

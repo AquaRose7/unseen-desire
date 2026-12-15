@@ -1,0 +1,6 @@
+# E709_031 - Futaba in a crowded electronics store: swept away by a flash sale, found again; Hermit rank 3 (in-engine, ~27 s of
+# its own time; 35 lines and choices; CORP009). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is read by
+# the mod's own reader. "^fragment => text" = said BEFORE that line, "@" after it.
+^did you see that tablet earlier => In a huge, brightly lit electronics store, aisles of air conditioners and washing machines under hanging sale signs, Futaba, in her headphones, stands beside [{player}|the boy].
+@That's gonna sell out in seconds => A rush of shoppers sweeps through the aisle; Futaba is gone, and [{player}|the boy] stands alone among them, phone in hand.
+0:13.2 Futaba walks up the aisle toward him.

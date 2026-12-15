@@ -1,0 +1,8 @@
+# E751_065 - Christmas Eve on the third-semester path with Kawakami, part 3 of 3: her first cake in years; his smooth line falls
+# flat with cream on his nose; she hates that he puts himself in danger but he gave her life back; her present, a Pen Case to look
+# at and think of her; a teacher and a student shouldn't, but this is the happiest she's been; heavy snow - he can't have her
+# spend the night ("down boy!"), but she'll stay a little longer, close (in-engine, ~16 s of its own time; 33 lines and three
+# choices; after E751_063). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^This is delicious... I think it's been years => In the attic, Kawakami and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+@But... => She reaches over and wipes at his face.
+^I was wondering what that was => Kneeling on his bed, they look out the attic window at snow falling in the night.

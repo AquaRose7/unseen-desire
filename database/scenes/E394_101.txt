@@ -1,0 +1,6 @@
+# E394_101 - the basement corridor: the phone in Sae's hand speaks, "I am Alibaba"; Akechi's plan heard in his own voice (in-engine, ~25 s
+# of its own time; 16 lines; November 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+@......!? => Sae turns and looks down the empty corridor.
+0:01.0 In the gray corridor, Sae stands alone by the wall; the phone in her hand chimes, and she looks down at it.
+0:16.2 Sae walks away down the corridor.

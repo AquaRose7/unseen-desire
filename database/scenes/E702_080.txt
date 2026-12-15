@@ -1,0 +1,6 @@
+# E702_080 - a fast-food diner: Eiko asks Makoto to lend her money for Tsukasa; Makoto tells her he is lying and has been
+# texting her, and Eiko storms off; Makoto vows to stop the host (in-engine, ~27 s of its own time; 78 lines and choices;
+# CORP002, Priestess rank 8). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line,
+# "@" after it.
+^So, what did you want to talk about => A diner of orange booths and red pillars: Makoto and [{player}|the boy] sit side by side on the bench; Eiko sits across the table from them, her back to the room.
+@stole him away, Makoto => Eiko gets up and storms out.

@@ -1,0 +1,6 @@
+# B02F6 - Shadow Oi in Mementos (encounter 758): event script 0x2F6. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02F6_<n>) and matched to their lines through the script (scene_map.py). Named as
+# the battle's own lines name him.
+
+== BTL_02F6_BTLSTART
+^There's no way I'd lose to an otaku => In a red-lit tunnel, Shadow Oi stands tall and gaunt: a pale, ribbed figure with a horned head, long thin arms and spindly legs streaked red.

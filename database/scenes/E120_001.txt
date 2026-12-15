@@ -1,0 +1,7 @@
+# E120_001 - at Shujin's gate: the counselor and Kamoshida (in-engine, 30 s of its own time; 33 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). Kamoshida's label shows his name from 0:07.0 (the PE teacher of E108_002).
+^Is this for real => Shujin Academy stands where the castle was: the plain school building above its front steps.
+^We received a call from the police => A man in a gray suit waits at the gate: the guidance counselor.
+@What's this about a "castle" => A tall man in a white T-shirt and track pants walks up from the school. He looks just like the king, minus the crown.
+@you're that new transfer student => Sakamoto walks up the steps and past Kamoshida; Kamoshida stays, looking down at [{player}|the boy] by the gate.
+@Good luck trying to enjoy your new school life => He grins and walks off, leaving [{player}|the boy] alone at the gate.

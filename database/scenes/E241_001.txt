@@ -1,0 +1,5 @@
+# E241_001 - the diner: the thieves weigh Makoto's deal (in-engine, ~13 s of its own time; 21 lines and a choice;
+@What could she be scheming? => A gray picture of a crowded train car.
+# FHIT_002_002_02 SUB_GotoStudentsRoom, after E239_001 and E240_001). Recorded 2026-10-22 night (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:00.6 In a warm, wood-paneled diner, the four sit around a candlelit table in a booth: Yusuke, Ann, Ryuji and [{player}|the boy], Morgana in his bag.

@@ -1,0 +1,8 @@
+# E270_001 - Leblanc: Sojiro is called away; the TV news on Kaneshiro; two elderly regulars (in-engine, ~24 s of its own time; ~25
+# lines with a choice; late June). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line;
+# "@" = after it.
+^Hey, check the ingredients in the fridge => Behind Leblanc's counter stands Sojiro in his apron; [{player}|the boy] works at the back in an apron.
+@Hey, check the ingredients in the fridge => Sojiro takes out his phone and holds it to his ear.
+@...Okay, I'll be right over => Sojiro lowers the phone and stands with a hand on his hip.
+@Sheesh, what a handful => Sojiro grabs his hat and walks out of the café.
+0:17.7 An elderly couple sit at a table by the TV; [{player}|the boy] stands behind the counter.

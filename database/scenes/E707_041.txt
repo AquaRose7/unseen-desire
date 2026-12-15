@@ -1,0 +1,4 @@
+# E707_041 - ramen after a run: Ryuji talks about Nakaoka and the old track team, outcasts like him (in-engine, ~16 s of its
+# own time; 33 lines and choices; CORP007, Chariot rank 4). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^Ahhh! I love the feelin' => A narrow ramen shop, its menu in Japanese on the wall: Ryuji and [{player}|the boy] sit at the long red counter over bowls, among a few office workers and a white-haired old man.

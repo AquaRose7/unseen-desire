@@ -1,0 +1,10 @@
+# MOV078 - concert footage: Persona Super Live 2017 (211 s; real-world live footage of the series' songs). No script plays it: the Thieves
+# Den theater's extras. Timed cues as the shots change (the performers are not named). Written 2026-10-22 night from four of its
+# frames (tools\movie_sheets.py --range). Cue times: the movie's frame clock.
+# Rechecked 2026-12-05 with Haru, a frame every 5 s: one summing-up cue became timed cues; words on the screens no voice says are read.
+0:01 Concert footage, Persona Super Live 2017. A whole arena of yellow glow sticks.
+0:05 Faceless dancers in flowing golden hooded cloaks sweep across the stage; the screen reads "Beneath the Mask".
+0:10 A singer with a short bob, in a white turtleneck and a black sequined vest, sings; the glow sticks turn red, dancers in red cloaks around her.
+0:45 A singer in a sailor-style school uniform with a bow sings among the golden cloaks.
+1:10 A singer with long light-brown hair, in a black jacket with an armband, sings among dancers in blue cloaks.
+3:15 They sing together as the cloaks swirl.

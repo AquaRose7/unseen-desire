@@ -1,0 +1,3 @@
+# kick_parts.py --write: HTB stem, the Kick Down's hit, the part it kicks (movable.bin id), the animation the kick leaves it in, the bit set once kicked
+F155_003_00 24 1605 1 7602
+F155_006_00 21 54 1 10966

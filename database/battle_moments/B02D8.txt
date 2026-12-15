@@ -1,0 +1,5 @@
+# B02D8 - Shadow Ono in Mementos (encounter 728): event script 0x2D8. Written 2026-11-30 from its cutscenes played by a test script in the
+# real battle (battle_live\02D8_<n>). Named as the battle's own lines name him.
+
+== BTL_02D8_BTLSTART
+^Ow... My body aches => Shadow Ono hobbles in a dark blue tunnel: a small, stooped old figure with a long white beard, holding a huge green leaf over his head like an umbrella.

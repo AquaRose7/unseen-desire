@@ -1,0 +1,8 @@
+# E726_072 - the Kichijoji billiards hall: over a game, Akechi likens billiards to the "perfect crime" — striking a target
+# indirectly, like the psychotic breakdowns and the changes of heart — and asks whether he still means to play; the boy wins
+# (in-engine, ~16 s of its own time; 14 lines and choices; CORP008, Justice rank 7, its start: outside after is E726_073).
+# Recorded 2026-10-23 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Billiards is such a fascinating game => The billiards hall, blue tables under green lamps: Akechi and [{player}|the boy] stand at a table, cues in hand.
+^...Impressive. You win => He straightens up, cue in hand.
+0:04.2 Akechi bends over the table and takes his shot.
+0:10.3 [{player}|The boy] leans over the table and takes his shot.

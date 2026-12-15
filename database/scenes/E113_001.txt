@@ -1,0 +1,10 @@
+# E113_001 - the king's sentence in the dungeon (in-engine, 1,020 frames = 34 s of its own time; 30 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). NAMES as the game shows them: the king's label is "Kamoshida...?" — he
+# is "the king" here; the blond boy's label becomes "Sakamoto" once the king calls him so (0:09.8).
+^Be glad that your punishment => Outside the bars, armored knights with pale blue masks gather in the corridor.
+^my castle => A man in a gold crown and a red, heart-patterned cape with a white fur collar steps out from behind them, his eyes glowing yellow.
+@Take him out => The knights throw open the cell and pour in.
+^Hragh => Sakamoto tackles a knight, but another knocks him down; [{player}|the boy] stumbles back against the barrels.
+@this one's execution => The king grabs Sakamoto by the hair while the knights pin him.
+^Take this => The king punches the pinned boy, again and again.
+0:00.6 In the dark cell, [{player}|the boy] and the blond boy stand at the bars.

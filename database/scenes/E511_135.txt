@@ -1,0 +1,6 @@
+# E511_135 - Maruki's Palace: a monitor in the atrium shows a memory (in-engine, ~14 s of its own time; 4 lines;
+# FDOOR162_002 LOCK_EV, one of its three locked-door scenes with E511_140 and E511_145). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 On a white walkway by a railing, Joker, Crow and Kasumi walk up and stop.
+@Look! => Overhead, in a domed atrium, a huge monitor hangs from a mechanical arm. On it, a man in an orange coat and a teal scarf stands beside a hospital bed.
+0:10.9 The view closes in on the screen.

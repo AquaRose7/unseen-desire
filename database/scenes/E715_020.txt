@@ -1,0 +1,4 @@
+# E715_020 - Crossroads: Ohya, drinking, scoffs at the Phantom Thieves' goodwill; Lala Escargot says she used to be so positive
+# and hints at "the incident" that cost her the politics desk (in-engine, ~18 s of its own time; 51 lines and choices; CORP015,
+# Devil rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^I see... A bulletin board, huh => The pink-lit bar Crossroads, a neon WELCOME sign over the bottles: Ohya sits at the counter beside [{player}|the boy]; behind the bar stands Lala Escargot.

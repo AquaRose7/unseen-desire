@@ -1,0 +1,17 @@
+# MOV011 - the castle collapses: the escape (50 s; May, after the treasure is taken). Written 2026-10-19 from the movie's own
+# frames (decrypted offline, RE_FINDINGS section 77). Everyone is named by now. Its voices have no subtitle track: a cue may
+# overlap one. [named|unnamed] = once the player has named the protagonist | before. Cue times: the movie's frame clock.
+0:02 Under a glowing chandelier, Ann and Ryuji in their thief outfits stagger as [{player}|the masked thief] steadies them.
+0:02.5 Morgana, round as a ball, bounces on the red carpet among scattered rose petals.
+0:04.7 The four run down the long red carpet of the great hall.
+0:07.4 Outside, under a purple sky, the castle's towers crack and crumble.
+0:10.7 They race down a corridor of paintings and green sofas as chunks of ceiling crash down behind them.
+0:13.3 Ann runs in her red catsuit, her whip-like tail flying, gasping for breath.
+0:16.8 Ryuji pumps his arms as he runs; Morgana clings to the top of Ann's head.
+0:22 [{player}|The masked thief] runs ahead down the endless red corridor.
+0:27 Ryuji's legs falter, and he stumbles.
+0:30 He crashes to the floor, clutching his leg; the others turn back.
+0:36 A rumbling dust cloud rolls toward him as he struggles to his knees.
+0:41.3 [{player}|The masked thief] runs back for him; the others wait farther on.
+0:43.3 He hauls Ryuji up as the dust and rubble swallow the corridor.
+0:46 Silhouetted against a blaze of light, they burst out together, and the picture turns white.

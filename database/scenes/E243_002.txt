@@ -1,0 +1,4 @@
+# E243_002 - the interrogation room: Sae hears that Makoto was involved (in-engine, ~12 s of its own time; 7 lines with a choice;
+# June 14). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:01.1 The interrogation room: [{player}|the boy] sits bowed over the table, a hand pressed to his head.
+0:05.9 Seen from above: Sae across the table from him under the strip lights, a black file in front of her.

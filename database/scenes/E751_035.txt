@@ -1,0 +1,9 @@
+# E751_035 - Christmas Eve on the third-semester path with Futaba, part 3 of 3: cake worthy of a cooking anime; she thanks him for
+# sticking with her, gives him Headphones matching hers - "you can look at it and think of me"; cream on his nose; she'd never
+# have known Christmas was fun without him; "Phase Two"; the snow thickens, her world keeps getting bigger, and in the cold she
+# sits closer (in-engine, ~25 s of its own time; 34 lines and three choices; after E751_033). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Oh man, this stuff's good => In the attic, Futaba and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+^Time to enter Phase Two => Futaba jumps up from the sofa.
+^It's snowing even harder now => Kneeling on his bed, they look out the attic window at snow falling in the night.
+^is it cool if I sit a little closer => She snuggles up against him.

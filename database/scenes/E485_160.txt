@@ -1,0 +1,5 @@
+# E485_160 - the school roof at lunch: Kasumi asks why he keeps on; a promise (in-engine, ~21 s of its own time; 34 lines with choices;
+# November 17). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it.
+@Ah! I haven't eaten yet => Kasumi turns to the pink box on her desk and lifts a bite to her mouth.
+0:01.0 The gray school roof, old desks and chairs stacked by the fence, planters of green shoots. Kasumi and [{player}|the boy] sit at two desks pushed together, a lunch box and a bun on them; Morgana sits on a desk.

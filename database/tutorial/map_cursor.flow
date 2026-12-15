@@ -1,0 +1,12 @@
+// The mod's tutorial "Map Cursor" (Haru's text, 2026-10-19; the north-up cursor's, 2026-11-26): SYSTEM entry 17, opened right after "Rooms" (16) at the
+// first free walk in the casino's Staff-Only Area (Components\ModTutorial.cs). Built by build_tutorial.py.
+import("map_cursor.msg");
+
+void tutorial_disp()
+{
+    MSG_WND_DSP();
+    MSG_TUTORIAL(MAP_CURSOR_01, 0, 0);
+    MSG_TUTORIAL(MAP_CURSOR_02, 0, 0);
+    MSG_TUTORIAL(MAP_CURSOR_03, 0, 0);
+    MSG_WND_CLS();
+}

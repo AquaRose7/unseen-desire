@@ -1,0 +1,9 @@
+# E749_005 - Christmas Eve on the old path (no third semester) with Takemi: surprised they ended up together - weird tastes, he says to her face; her present, a Muffler, not like her at all; she thought he died in a prison suicide - is he going to be okay? He knows he must turn himself in to keep her safe and can't tell her; she feels she's caring for a patient beyond saving (in-engine, ~46 s of its own time; 39 lines and five choices;
+# December 24 night after E467_002 and the phone invite E749_101; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py).
+# Out of order the models wore the recording save's season clothes: not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^Takemi and I roamed the snowy Shibuya streets => Leblanc at night, closed: Takemi and [{player}|the boy] stand just inside the door.
+^I'm surprised we ended up together => Up in the attic, they sit side by side on the old sofa.
+@fabricate a crime and move to arrest you all => A gray flash of memory: Sae beside him in the Shibuya crowd earlier tonight.
+0:24.0 A white flash, and back in the attic.
+0:35.6 She gets up from the sofa.
+0:40.8 [{player}|The boy] gets up from the sofa.

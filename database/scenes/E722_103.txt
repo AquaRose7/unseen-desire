@@ -1,0 +1,23 @@
+# E722_103 - Sumire, Faith at MAX rank, the lover's version: in the school gym she performs her ribbon routine for Coach
+# Hiraguchi, who guesses there is someone special; her Persona changes; then she asks him to hold her (in-engine, ~73 s of its
+# own time; 80 lines and choices; CORP022, the last rank; E722_102 is the friendship version). Recorded 2026-10-23 night
+# (frida\scene_capture.py). The new Persona is named by the game's own line after it. "^fragment => text" = said BEFORE that
+# line, "@" after it. Cue times: the scene's own clock.
+^Sorry to keep you waiting => The school gym, a pink-bordered mat on the wooden floor: Sumire, her hair in a bun, in a pale blue leotard, stands before [{player}|the boy].
+@Sorry to keep you waiting => Sumire looks off to one side across the gym.
+@When you compliment me like that => Coach Hiraguchi, in a navy coat, walks in beside Sumire.
+^All right, let's start => Sumire raises her arm, a long blue ribbon on a stick in her hand.
+@All right, let's start => She dances across the mat, the ribbon swirling in loops around her, as her coach and [{player}|the boy] watch from the side.
+^*gasp* *pant* => Sumire stands still at the mat's edge, catching her breath.
+^Absolutely! => A close-up of her face: her eyes closed, a confident smile.
+^Huh? => Her eyes go wide.
+^Well, that's... Um, I, uh => Flustered, she raises her hands to her face.
+0:41.0 In the dark, Sumire stands with her eyes closed as blue sparks rise around her.
+0:46.0 In blue space: Cendrillon, a slender figure with a big pale blue bow and great white wings, glides in a swirl of light.
+0:50.7 A flash of white light.
+0:54.0 A new figure rises: a dark goddess in red and black, horned, great feathered wings at her back, her arms spread wide.
+^this is just my own starting line => She smiles, her eyes closed.
+@...Will you hold me tight, like before => He steps onto the mat and takes her in his arms.
+^If I can just hang onto this warm place => In his arms, she smiles, her eyes closed.
+^Now and forever => Her eyes closed, she smiles, still held close.
+1:00.1 A white flash; back in the gym, Sumire stands on the mat before [{player}|the boy], a blue glow at her chest.

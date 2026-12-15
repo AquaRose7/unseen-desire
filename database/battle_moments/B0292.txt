@@ -1,0 +1,10 @@
+# B0292 - the Henchman Shadow, Yusuke's first fight with his Persona (encounter 658): event script 0x292. Its cutscene numbers are set at
+# run time: played from its cutscene folder (folder_list.py) in the real battle (battle_live\0292_<n>) and matched to their lines through
+# the script (scene_map.py: 100 at the start, 103 under Goemon's name, 200 at the call for men). Named as the battle's own lines name them.
+
+== BTL_0292_BTLSTART
+^You are in the presence of Lord Madarame => In a dark gallery hung with portraits, a tall, pale guard in a dark coat stands among small imps with grey wings.
+^With Goemon by my side => Blue flames swirl around Yusuke, and Goemon looms behind him in the blue fire.
+
+== BTL_0292_AISTART
+^Men! Heed my orders => More of the grey-winged imps gather around the guard.

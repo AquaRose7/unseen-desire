@@ -1,0 +1,5 @@
+# E805_062 - Harajuku's Takenoko Street with Ann, a later visit: they check the shops together (in-engine, ~6 s of its own time;
+@Thanks for coming with me today. Let's head b => A gray picture of a crowded train car.
+# 3 lines; a Confidant hangout spot, CORP006, after E805_061). Recorded 2026-10-23 (frida\scene_capture.py). Its thought lines
+# differ by visit, so the cue is timed (the scene's own clock).
+0:00.6 Harajuku: the flower-topped arch of Takenoko Street, its colorful shop signs; Ann and [{player}|the boy] stand at the entrance among the shoppers.

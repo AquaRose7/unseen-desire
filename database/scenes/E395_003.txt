@@ -1,0 +1,9 @@
+# E395_003 - Leblanc: how the trick worked in Sae's Palace (in-engine, ~16 s of its own time; 36 lines with a choice; November 21).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.0 Leblanc: Sae sits on a stool at the counter; Makoto, Haru and the others stand round, Sojiro behind the counter.
+@a place inside the cognitive world that was the same => Gray memories: Ryuji in the station's alley with [{player}|the boy]; then the first Palace, a castle, rising beyond the school gate.
+^First, our clothes didn't change => A black-and-white cartoon pops up: a door marked "Interrogation Room", a circle beside a boy in uniform, a cross beside a masked figure.
+^Second, the scenery and details outside => A cartoon of the interrogation room, its table and chairs.
+^A perfect cognitive replica => A cartoon: two of him, side by side, one sitting at the table.
+^They looked no different from actual => A cartoon: a crowd under a "CASINO" sign, police officers among them.

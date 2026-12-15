@@ -1,0 +1,7 @@
+# E740_011 - a day off at Meiji Shrine with Ann: she wants to pray for the Phantom Thieves' future but doesn't know how, and asks a
+# passer-by - Takemi, who takes them for a date and assumes he's praying for college entrance exams; Morgana explains the
+# "exams" (his cover for her medicine) - wouldn't the gods mind a cheater? (in-engine, ~22 s of its own time; 28 lines and choices;
+# a friends' day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said
+# BEFORE that line.
+^You know how people will pray before filming movies => Meiji Shrine: the wooden hall under its green roof, visitors in the courtyard; Ann and [{player}|the boy], his bag on his shoulder, stand before it.
+^Excuse me! Can I ask you a question => Ann turns to a woman nearby: Takemi, in her leather jacket.

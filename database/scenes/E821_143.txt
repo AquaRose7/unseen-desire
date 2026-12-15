@@ -1,0 +1,4 @@
+# E821_143 - the museum at night with Kawakami: an extracurricular lesson (in-engine, ~5 s of its own time; 13 lines and a
+# choice; FSCR3120 SUB_TALK_COOP_SPOT_EVT, a Confidant hangout spot). Recorded 2026-10-22 night (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:00.5 Ueno Museum: a warm-lit gallery, gold-framed paintings along the walls; [{player}|the boy] and Kawakami stand at a railing above the hall.

@@ -1,0 +1,7 @@
+# E325_001 - Mementos: Morgana alone, collapsed on the tiles; a stranger finds him (in-engine, ~13 s of its own time; 7 lines;
+# September 13). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said
+# BEFORE that line, "@" after it. The stranger is labelled "Mysterious Person": only the legs are shown, no name.
+0:00.6 In the dim tiled depths of Mementos, beside a glowing pillar, Morgana in his thief form lies curled on the floor, battered.
+^How horrible => A shadow falls across the floor beside him.
+@How horrible => The shadow draws closer across the floor.
+@Mas...ter => A figure in a plaid school skirt steps up beside him.

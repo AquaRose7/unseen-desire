@@ -1,0 +1,3 @@
+# E485_335 - the attic at night: he wakes in his bed - the most bizarre dream; what could it have meant? (in-engine, ~3 s of its own
+# time; 2 thoughts). Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 Night in the attic: [{player}|the boy] lies in bed under the blanket, awake.

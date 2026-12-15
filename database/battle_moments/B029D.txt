@@ -1,0 +1,7 @@
+# B029D - Haru against her fiancé's Shadow (encounter 669): event script 0x29D. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\029D_<n>) and matched to their lines through the script (scene_map.py:
+# 100 at the start, 103 under Haru's resolve). Named as the battle's own lines name them; her Persona's name is not in its text.
+
+== BTL_029D_BTLSTART
+^Thieves who steal from others need to be severely punished => In a teal factory hall, a huge, broad-shouldered robot in a cream suit with a tiny pink head stands between two small robot workers.
+^For the sake of changing my father's heart, I cannot lose => Blue flames swirl around Haru, and her Persona towers behind her: a giant figure in a pink, star-studded ball gown.

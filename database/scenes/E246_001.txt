@@ -1,0 +1,5 @@
+# E246_001 - Kaneshiro's Palace: Shibuya as a bank, its people walking ATMs (in-engine, ~11 s of its own time; 11 lines; June
+# 19). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 Red and black ripples swallow the square.
+^What are those => In their thief outfits by the planter, the four and Morgana look around: the square glows sickly green under a green sky.
+^Walking ATMs => All around them, the crowd has turned into pale, walking ATM machines, shuffling through the streets.

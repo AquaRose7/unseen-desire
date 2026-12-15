@@ -1,0 +1,4 @@
+# E309_701 - outside Leblanc: Sojiro sends Futaba off for the day at the beach (in-engine, ~6 s of its own time; ~10 lines with a
+# choice; August 29). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Futaba will be in your care today => Outside Leblanc's red door, Sojiro in his apron talks with [{player}|the boy], his bag on his shoulder; down the backstreet Futaba crouches, then stands waiting.
+@be careful you two => A gray picture of a crowded train car, passengers hanging on the straps.

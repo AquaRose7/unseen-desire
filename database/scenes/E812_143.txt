@@ -1,0 +1,5 @@
+# E812_143 - Tsukishima, a monja restaurant: Kawakami celebrates leaving hospital with a feast (in-engine, ~10 s of its own
+# time; 15 lines and a choice; FSCR3120 SUB_TALK_COOP_SPOT_EVT, a Confidant hangout spot; out of order the models at the
+# table did not match her, so the people are not described). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times:
+# the scene's own clock.
+0:00.5 Tsukishima, a small monja restaurant, its wooden walls covered with handwritten menu slips: [{player}|the boy] sits at a griddle table with Kawakami, other diners around them.

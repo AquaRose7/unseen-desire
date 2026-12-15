@@ -1,0 +1,5 @@
+# E244_201 - the station walkway: Ryuji came in his uniform; off to Shinjuku (in-engine, ~7 s of its own time; 9 lines with a
+# choice; June 18, evening). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" =
+# after it.
+^You're in your uniform => On the walkway by the station, [{player}|the boy], changed into a white shirt and jeans with his bag on his shoulder, meets Ryuji in a T-shirt over his uniform.
+@It's go time => The two of them head off along the walkway.

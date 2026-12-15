@@ -1,0 +1,4 @@
+# E357_101 - the attic that night: the team's chat about Sojiro and the culprit; Futaba upstairs with them (in-engine, ~5 s of its own
+# time; a phone chat and a choice, read by the mod's own readers; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:01.5 The attic at night: [{player}|the boy] sits on the edge of his bed, Morgana beside him; Futaba stands by the window, typing on her phone.

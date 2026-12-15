@@ -1,0 +1,9 @@
+# E227_001 - Leblanc: the friends meet Sojiro (in-engine, 49 s of its own time; 35 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The choice is the game's.
+@You're helping though => The four sit along the counter as Sojiro sets out cups.
+@Gimme a taste => Ryuji grabs a cup of coffee and takes a big gulp.
+@Blech => Ryuji doubles over the counter.
+@take them up to your room => The boys head up the stairs; Ann stays at the counter a moment.
+@Thank you for the coffee => Ann hurries toward the stairs.
+^sweet girl => Sojiro smiles to himself behind the counter.
+0:00.7 Ann, Ryuji and Yusuke, his suitcase in tow, follow [{player}|the boy] into Leblanc; Sojiro stands behind the counter.

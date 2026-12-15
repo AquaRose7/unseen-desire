@@ -1,0 +1,10 @@
+# E750_001 - Valentine's Day on the old path (no third semester) with Haru, at Leblanc: Sojiro leaves them the store; Morgana snickers; her handmade chocolate - she feared she'd have to mail it; an offer from Okumura Foods for the coffee chain project, and in April she joins society; he's going home next month - things won't change, she'll visit on her days off; she leans on him and might fall asleep (in-engine, ~52 s of its own time; 41 lines and
+# choices; February 14 evening after the phone E750_101, "Spend time with Haru."; RE_FINDINGS §94c). Recorded 2026-10-24
+# (frida\scene_capture.py). Out of order the models wore the recording save's season clothes: not described. "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^Oh right, today's Valentine's Day => Leblanc in the evening, no customers: Sojiro works behind the counter, [{player}|the boy] beside him.
+^Ah, the store is still => Haru comes in through the front door.
+@Ah, the store is still => [{player}|The boy] steps out by the counter and stands facing the door.
+@Enjoy yourselves => Sojiro steps out, leaving the two of them alone in the store.
+^Oh, Mona-chan => Haru and [{player}|the boy] sit across from each other at a booth table, cups of coffee before them.
+@May I sit next to you => Haru sits down beside him on the booth seat.

@@ -1,0 +1,7 @@
+# E751_040 - Christmas Eve on the third-semester path with Chihaya, part 1 of 3 (then E751_043, E751_045): too nervous to reserve
+# a fancy restaurant (and no dress for one), she'd still like a Christmasy touch - a cake - and tells him tonight's luck rises if
+# you hold hands with your love (in-engine, ~12 s of its own time; 14 lines and three choices; December 24 evening with Chihaya as
+# his girlfriend; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I'm glad I got to see you => Christmas Eve night in Shibuya: Chihaya, in a pink dress and black headband, meets [{player}|the boy], in a leather jacket, on the station square.
+^To be honest, I was really hoping => The square fills with the Christmas Eve crowd around them.
+@So, are you interested? => A gray picture of people walking.

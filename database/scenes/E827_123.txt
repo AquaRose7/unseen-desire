@@ -1,0 +1,5 @@
+# E827_123 - the Shibuya Wilton Hotel's buffet with Iwai: a special menu today, limited quantities; a foodie now thanks to him, he
+# thinks of taking Kaoru to a dessert buffet (in-engine, ~6 s of its own time; 10 lines and a choice; a Confidant hangout spot,
+# CORP012). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^the food looks damn good => The Shibuya Wilton Hotel's buffet: long tables of dishes, glasses of juice and a tiered chocolate fountain under warm lamps, diners browsing; Iwai and [{player}|the boy] stand at the buffet.

@@ -1,0 +1,6 @@
+# E290_001 - outside Futaba's door: talking to Alibaba (in-engine, ~24 s of its own time; ~60 lines with choices; July, summer
+# break). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^This is Futaba's room => In a dim upstairs hallway of the Sakura house, the five and Morgana stand before a door taped with yellow caution tape and a "PRIVATE — DO NOT ENTER" sign.
+^Futaba-chan? You're in there, right => Makoto steps up to the door and knocks.
+^I haven't. We made a deal => Alibaba's chat pops up on his phone: red, with skull icons.
+^You idiot, don't activate it here => The hallway goes dim.

@@ -1,0 +1,7 @@
+# E824_221 - a rowboat on the pond with Sumire: scared to board at first, she praises his smooth rowing; on the water her
+# troubles can't reach her, and she asks to stop a while just to talk (in-engine, ~8 s of its own time; 10 lines and a choice; a
+# Confidant hangout spot, CORP022; she is named Sumire here). Its number is Chinatown's, but the pictures are the same pond and
+# boat as E815_221 (Inokashira Park); its messages also hold a Chinese-food question after "Cut label" that F8 never showed.
+# Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" =
+# said BEFORE that line.
+0:00.6 Out on Inokashira Park's pond in a red rowboat, wooded banks all around, another couple's boat behind them; Sumire sits facing [{player}|the boy], who holds the oars.

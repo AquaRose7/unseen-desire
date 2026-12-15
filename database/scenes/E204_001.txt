@@ -1,0 +1,8 @@
+# E204_001 - Madarame's hallway: the locked door opens (in-engine, 25 s of its own time; 40 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The choice is the game's.
+^Please, can you just wait => In the dark upstairs hallway, Ann, now in a sleeveless top and denim shorts, barefoot, walks ahead; Yusuke hurries after her.
+^You're still not done => Ann stands before the gold-and-blue painted door; behind her, Morgana works at the lock.
+@All right, it's open => The painted door swings open behind Ann.
+^It's not what it looks like => Madarame stands in the hallway, arms folded; Ann has slipped through the door.
+@Wha— => Yusuke dashes in after her.
+^Not in there => Madarame reaches out after them, his face dark.

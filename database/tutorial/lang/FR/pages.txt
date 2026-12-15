@@ -1,0 +1,174 @@
+# French (FR) - the tutorial pages, translated from game_pages.txt and the mod's four tutorials (2026-12-10). Rules: ..\README.md.
+TITLE 15 Navigation
+TITLE 16 Pièces
+TITLE 17 Curseur de carte
+TITLE 18 Sons et marche automatique
+
+MOD 15
+- Pour marcher, appuyez sur <W>, <A>, <S> et <D>, et maintenez Shift en marchant pour courir. <I>, <J>, <K> et <L> tournent la caméra.
+  pad: Pour marcher, utilisez le stick gauche, et maintenez RT en marchant pour courir. Le stick droit tourne la caméra.
+- Shift et <I> tournent la caméra vers le nord ; Shift et <J> ou Shift et <L> la tournent de 90 degrés vers la direction suivante.
+  pad: LT et le stick droit vers le haut tournent la caméra vers le nord ; LT et le stick droit à gauche ou à droite la tournent de 90 degrés vers la direction suivante.
+- Appuyez deux fois sur Shift et <I> pour bloquer la caméra face au nord : elle y reste pendant que vous marchez. Shift et <K> la débloquent.
+  pad: Poussez deux fois LT et le stick droit vers le haut pour bloquer la caméra face au nord : elle y reste pendant que vous marchez. LT et le stick droit vers le bas la débloquent.
+- À certains endroits, le jeu place lui-même la caméra : vous ne pouvez ni la tourner ni la bloquer. Vous entendrez quand elle est fixe, et vers où elle regarde à chaque changement.
+- Vous avez aussi les sons des murs (Shift et <period> les activent ou les coupent), et d'autres sons qui vous aident à jouer.
+  pad: Vous avez aussi les sons des murs (RT et B les activent ou les coupent), et d'autres sons qui vous aident à jouer.
+- Maintenant, il faut sauter et grimper. Chaque action à votre portée joue le son d'action depuis son emplacement : marchez vers elle.
+- Vous avez aussi le scanner : <minus> et <equals> changent de catégorie, <brackets> la parcourent. <P> sur une action joue une balise qui vous y guide.
+  pad: Vous avez aussi le scanner : maintenez LT, puis la croix directionnelle à gauche et à droite change de catégorie, en haut et en bas la parcourt. LT et Y sur une action jouent une balise qui vous y guide.
+- Une fois arrivé, vous entendrez son nom, comme « Sauter » ; appuyez sur {Confirm} pour l'effectuer.
+
+MOD 16
+- En marchant, vous entendez les lieux où vous entrez. Appuyez sur <slash> pour entendre la description du lieu, avec ses sorties et ses actions.
+  pad: En marchant, vous entendez les lieux où vous entrez. Maintenez LT et appuyez sur B pour entendre la description du lieu, avec ses sorties et ses actions.
+
+MOD 17
+- <G> ouvre le curseur de carte, nord en haut. Joker reste immobile, et <I>, <J>, <K> et <L> déplacent le curseur d'un mètre au nord, à l'ouest, au sud ou à l'est.
+  pad: Maintenez RT et cliquez le stick droit pour ouvrir le curseur de carte, nord en haut. Joker reste immobile, et le stick droit déplace le curseur d'un mètre au nord, à l'ouest, au sud ou à l'est.
+- Vous entendez tout depuis le curseur, comme si vous y étiez. Les murs et les portes fermées l'arrêtent, et vous entendrez ce qu'il atteint.
+- Le scanner fonctionne dedans. Home ramène le curseur sur vous, et <G> le ferme.
+  pad: Le scanner fonctionne dedans, avec LT et la croix directionnelle. LT et A ramènent le curseur sur vous, et B le ferme.
+
+MOD 18
+- En marchant, vous entendez les sons des choses autour de vous, comme les portes et ce que vous pouvez examiner. Suivez-les pour trouver votre chemin.
+- Appuyez sur F1 à tout moment pour ouvrir le menu du mod, avec tous ses réglages et son aide.
+  pad: Maintenez LT et RT et appuyez sur Start à tout moment pour ouvrir le menu du mod, avec tous ses réglages et son aide.
+- Backspace vous fait marcher vous-même jusqu'à l'entrée choisie, jusqu'à 20 mètres de marche ; le menu du mod peut retirer cette limite, sous « Général ».
+  pad: Maintenez LT et cliquez le stick gauche pour marcher vous-même jusqu'à l'entrée choisie, jusqu'à 20 mètres de marche ; le menu du mod peut retirer cette limite, sous « Général ».
+
+DUNGEON 2
+- Chaque action à votre portée, comme grimper ou sauter, joue le son d'action depuis son emplacement : marchez vers elle. Une fois arrivé, vous entendrez son nom, comme « Sauter ».
+
+DUNGEON 8
+- <O> choisit l'Ombre la plus proche, deux fois la cible : vous entendrez quand elle se tourne, quand elle vous repère, et « Derrière elle » quand une attaque serait une embuscade.
+  pad: LT et RB choisissent l'Ombre la plus proche, deux fois la ciblent : vous entendrez quand elle se tourne, quand elle vous repère, et « Derrière elle » quand une attaque serait une embuscade.
+- Quand le jeu propose une embuscade, le son d'embuscade retentit : appuyez aussitôt sur {Confirm}.
+
+DUNGEON 10
+- Maintenir le Troisième œil vous fait aussi entendre plus en marchant : les Ombres et les trésors proches, depuis leur position, et le chemin vers le prochain virage.
+
+DUNGEON 11
+- À couvert, vous entendrez où vous pouvez sauter, comme « Saut : cachette, sud-ouest, 6 mètres ». Gauche et Droite en choisissent un autre ; {Confirm} saute.
+
+DUNGEON 12
+- Pendant que vous maintenez le Troisième œil, le scanner dit d'abord la couleur de chaque Ombre.
+
+DUNGEON 25
+- Pendant que vous ciblez une Ombre, vous entendrez « Ne courez pas » quand sprinter vous trahirait.
+
+DUNGEON 14
+- Sur la carte, un curseur part de vous : <I>, <J>, <K> et <L> le déplacent d'une case, et vous entendez ce qu'elle contient. Shift et une touche passent la porte la plus proche.
+  pad: Sur la carte, un curseur part de vous : le stick droit le déplace d'une case, et vous entendez ce qu'elle contient. LT et le stick droit passent la porte la plus proche dans cette direction.
+- Tab zoome par pas d'un mètre. Backspace place votre marque-page sous le curseur.
+  pad: Y zoome par pas d'un mètre. LT et un clic du stick gauche placent votre marque-page sous le curseur.
+
+DUNGEON 7
+- Dès que la carte montre un Abri, le scanner le liste sous « Sorties ».
+
+DUNGEON 16
+- Les lasers sont dans la liste « Dangers » du scanner : vous savez où ils sont avant de les atteindre.
+
+DUNGEON 28
+- Quand le grappin peut servir, vous entendrez sa touche et où est sa cible, comme « Grappin : V. Nord-est, 14 mètres, 13 mètres plus haut ».
+- La cible doit être à l'écran : tournez la caméra vers elle, puis appuyez sur la touche.
+
+DUNGEON 17
+- Un Démon du Trésor a son propre son : vous le distinguez des autres Ombres.
+
+DUNGEON 34
+- Les Graines de convoitise restant à prendre sont dans la liste « Trésors » du scanner, avec les coffres.
+
+DUNGEON 26
+- Le Mémento est une voie de tronçons. Sur chacun, vous entendez sa forme et ce qu'il contient, comme « Virage : nord, est. Fleur, Ombre ». <Slash> le répète.
+  pad: Le Mémento est une voie de tronçons. Sur chacun, vous entendez sa forme et ce qu'il contient, comme « Virage : nord, est. Fleur, Ombre ». Maintenez LT et appuyez sur B pour le réentendre.
+- Le scanner liste les objets, les coffres, les Ombres et la descente. Sur la carte, le curseur avance d'une case de voie à la fois.
+- En conduisant, bloquez la caméra au nord : Shift et <I> deux fois. Le nord reste devant, et les directions ne changent pas quand la voiture tourne.
+  pad: En conduisant, bloquez la caméra au nord : maintenez LT et poussez deux fois le stick droit vers le haut. Le nord reste devant, et les directions ne changent pas quand la voiture tourne.
+- <U> vous dit où aller : une partie inexplorée ou la descente, avec une balise pour vous y mener. Appuyez encore pour la suivante.
+  pad: Maintenez LT et cliquez le stick droit pour savoir où aller : une partie inexplorée ou la descente, avec une balise pour vous y mener. Encore pour la suivante.
+
+DUNGEON 22
+- Dès que la carte marque une cible, le scanner la liste sous « Repères ».
+
+DUNGEON 23
+- La faucheuse met deux fois plus de temps à venir, pour vous laisser trouver votre chemin.
+
+BATTLE 2
+- En visant une cible, <I> et <K> changent de ligne : son nom, ses HP et la marque du jeu ; puis « à terre » et ses altérations ; puis ses bonus. <J> et <L> lisent une ligne élément par élément.
+  pad: En visant une cible, le stick droit en haut et en bas change de ligne : son nom, ses HP et la marque du jeu ; puis « à terre » et ses altérations ; puis ses bonus. Gauche et droite lisent une ligne élément par élément.
+- Appuyez sur F2 pour entendre les touches du combat, et sur <O> pour savoir à qui c'est le tour.
+  pad: Cliquez les deux sticks ensemble pour entendre les touches du combat, et le stick droit pour savoir à qui c'est le tour.
+- 1 à 4 parlent de chaque membre du groupe. <Semicolon> et <apostrophe> choisissent quoi : tout, HP, SP, ou bonus et malus.
+  pad: Maintenez LT et appuyez sur la croix directionnelle, droite, bas, gauche ou haut, pour entendre chaque membre du groupe. LT et X ou B choisissent quoi : tout, HP, SP, ou bonus et malus.
+
+BATTLE 3
+- Quand vous sortez votre arme, vous entendez les munitions restantes, comme « Arme, 8 munitions », et après chaque tir ce qu'il reste.
+
+BATTLE 45
+- Ici, une cible a une quatrième ligne : le score, la prochaine récompense et les actions restantes pour le bonus. Chaque action qui marque dit ses points, comme « Plus 156 points ».
+
+SYSTEM 2
+- Quand un écran s'ouvre, vous entendez ses touches, comme le jeu les montre en bas. Appuyez sur F2 pour les réentendre.
+  pad: Quand un écran s'ouvre, vous entendez ses touches, comme le jeu les montre en bas. Maintenez RT et cliquez le stick gauche pour les réentendre.
+- Sur un long écran, <I> et <K> changent de ligne, et <J> et <L> lisent une ligne élément par élément : les stats d'un membre, les détails d'un objet, la page d'une Persona.
+  pad: Sur un long écran, le stick droit en haut et en bas change de ligne, et gauche et droite lisent une ligne élément par élément.
+
+SYSTEM 3
+- Dans une discussion, <I> remonte les messages un par un, et <K> redescend. <J> et <L> lisent l'expéditeur, puis le message.
+  pad: Dans une discussion, le stick droit vers le haut remonte les messages un par un, et vers le bas redescend. Gauche et droite lisent l'expéditeur, puis le message.
+
+SYSTEM 10
+- Maintenez le Troisième œil en marchant, et vous entendrez divers indices.
+
+DAILY 64
+- Vous entendez chaque catégorie avec son pourcentage. <I> et <K> parcourent les catégories, <J> et <L> les activités d'une catégorie.
+  pad: Vous entendez chaque catégorie avec son pourcentage. Le stick droit en haut et en bas parcourt les catégories, gauche et droite les activités d'une catégorie.
+
+DAILY 100
+- En tournant, chaque direction passée est dite, comme « Nord-nord-est ». Shift et <I> tournent la caméra au nord ; Shift et <J> ou <L> vers la direction suivante.
+  pad: En tournant, chaque direction passée est dite, comme « Nord-nord-est ». LT et le stick droit en haut tournent la caméra au nord ; LT et gauche ou droite vers la direction suivante.
+
+DAILY 79
+- Les gens près de vous émettent un petit son depuis leur position, et la liste « Personnages » du scanner les contient.
+
+DAILY 6
+- À côté de la liste des lieux, un curseur part de vous sur le dessin de l'endroit : <I>, <J>, <K> et <L> le déplacent, et il nomme les portes et les sorties.
+  pad: À côté de la liste des lieux, un curseur part de vous sur le dessin de l'endroit : le stick droit le déplace, et il nomme les portes et les sorties.
+- Carte des stations : <minus> et <equals> pour « Lieux de la ville » ou « Lieux de sortie », <brackets> une station et son chemin (« 2 en haut, 1 à droite »). <P> lance l'itinéraire.
+  pad: Sur la carte des stations, LT et la croix directionnelle choisissent « Lieux de la ville » ou « Lieux de sortie » et une station : vous entendez le chemin, comme « 2 en haut, 1 à droite ». LT et Y lancent un itinéraire.
+
+DAILY 25
+- <I> et <K> parcourent les lignes d'un outil : combien vous en avez, ses matériaux avec ce qu'il faut et ce que vous avez, et les fabrications restantes.
+  pad: Le stick droit en haut et en bas parcourt les lignes d'un outil : combien vous en avez, ses matériaux avec ce qu'il faut et ce que vous avez, et les fabrications restantes.
+
+DAILY 32
+- À chaque lancer : « Balle basse, batte vers le bas », « Balle haute, batte vers le haut » ou « Milieu ». Bougez la batte jusqu'à ce que son ton soit stable.
+- Au moment de frapper, vous entendez un tic : frappez avec lui.
+
+DAILY 34
+- Quand la flèche vise un poisson, vous l'entendez, comme « Petit poisson, 4 mètres ». <I> et <K> parcourent tous les poissons visibles.
+  pad: Quand la flèche vise un poisson, vous l'entendez, comme « Petit poisson, 4 mètres ». Le stick droit en haut et en bas parcourt tous les poissons visibles.
+- Sur la jauge de puissance, vous entendez un tic : appuyez avec lui, et l'appât tombe près de ce poisson.
+
+DAILY 81
+- Quand un poisson mord, vous entendez un tic : appuyez aussitôt. En moulinant, un ton suit le bouchon : grave et stable dans la zone rouge, plus aigu vers les bords.
+
+DAILY 42
+- Vous entendez la question et son nombre de lettres. <I> et <K> parcourent les mots de la grille avec leurs indices et leurs lettres, puis les lettres restantes.
+  pad: Vous entendez la question et son nombre de lettres. Le stick droit en haut et en bas parcourt les mots de la grille avec leurs indices et leurs lettres, puis les lettres restantes.
+
+DAILY 94
+- Choisissez la cible : <minus> et <equals> changent l'anneau, <brackets> le nombre. Vous entendez où elle est par rapport à l'ovale : bougez-le jusqu'à « sur la cible ».
+  pad: Choisissez la cible : maintenez LT, puis la croix directionnelle à gauche et à droite change l'anneau, en haut et en bas le nombre. Vous entendez où elle est par rapport à l'ovale : bougez-le jusqu'à « sur la cible ».
+- Maintenez {Dash} pour viser : le point balaie l'ovale. Quand il est sur votre cible, vous entendez un tic : lancez avec lui.
+
+DAILY 40
+- Vous entendez chaque défi : la touche à marteler et combien de fois, ou les touches à presser dans l'ordre. Au bon moment, un tic retentit, et un raté joue un son.
+
+MYPALACE 4
+- Vous entendez les coups des autres en direct, comme « Ann joue une paire de 4 » ou « Morgana passe », puis « À vous », avec la carte où vous êtes.
+
+COMBINE 1
+- <I> et <K> lisent la Persona choisie ligne par ligne, et <J> et <L> élément par élément. La page d'une Persona finit par son apparence.
+  pad: Le stick droit en haut et en bas lit la Persona choisie ligne par ligne, et gauche et droite élément par élément. La page d'une Persona finit par son apparence.

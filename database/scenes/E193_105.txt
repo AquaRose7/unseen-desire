@@ -1,0 +1,5 @@
+# E193_105 - on the train: a little girl and the "stuffed" cat (in-engine, 17 s of its own time; 23 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The girl is labelled "Innocent Girl"; the choices are the game's.
+^Phantom thieves goin' by train => In a subway car, Ann and [{player}|the boy] sit on the blue bench, his bag on his lap; Ryuji stands holding a strap.
+^Ooh, kitty => A little girl in an orange coat walks up to the bag.
+@Mm-hm! Bye bye => The girl hops off at the stop; the doors close behind her.

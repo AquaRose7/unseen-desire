@@ -1,0 +1,4 @@
+# E501_010 - Mementos' entrance station: Lavenza, whole again, asks Joker for a duel (in-engine, ~5 s of its own time; 12 lines and
+# a choice; FINI_190_001, the optional Lavenza battle offered after the game is cleared). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 On the reddened station concourse by the ticket gates, Lavenza, in her blue dress and headband, waits; Joker walks up.

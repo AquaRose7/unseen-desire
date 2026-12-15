@@ -1,0 +1,5 @@
+# E717_081 - the Kanda church after her mother's change of heart: her mother confessed that most of Hifumi's matches were fixed
+# and that she sold the magazine story; Hifumi will tell the truth publicly and play the exhibition on her own skill (in-engine,
+# ~12 s of its own time; 39 lines and choices; CORP017, Star rank 8, after E717_080). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Well, my mother finally talked to me => The Kanda church: Hifumi and [{player}|the boy] sit at either end of a pew by the stained glass, a shogi board between them.

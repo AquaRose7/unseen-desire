@@ -1,0 +1,9 @@
+# F153_009 - the moments its field scripts play (database\tools\field_moments; plan database\plans\2026-11-28-field-moments.md).
+# Madarame's Palace: written 2026-11-28 late night from the game's own shots, each scene replayed live (scene_live.py:
+# database\screenshots\scenes_live\<procedure>) - only where the picture shows what the lines do not say. The lasers are named by the
+# game's own choice ("Turn off the lasers") in this very scene.
+
+== D153_09_PANEL_PLAY
+^Nothing happened => The view cuts to the treasure hall: a round pedestal caged in red laser beams beneath a huge banner of black calligraphy. The beams stay on.
+^What is the meaning of this => The treasure hall has gone dark; only the red beams around the pedestal still glow.
+^What a nasty surprise => The lights come back up over the hall, a guard standing by the caged pedestal.

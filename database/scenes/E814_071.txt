@@ -1,0 +1,5 @@
+# E814_071 - the electronics store with Ryuji, the first visit: the gym-grade exercise machines are far too expensive (and would
+# break his floor), but looking fires him up; then the video games, and no money left (in-engine, ~8 s of its own time; 13 lines
+# and a choice; a Confidant hangout spot, CORP007). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season,
+# so they are not described. "^fragment => text" = said BEFORE that line.
+^There's so much new shit in here => A huge electronics store: an aisle lined floor to ceiling with air conditioners and washing machines under bright price signs, a sign pointing to the cashier; Ryuji and [{player}|the boy] stand among the shoppers.

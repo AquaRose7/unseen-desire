@@ -1,0 +1,4 @@
+# E196_001 - the museum: "The Infinite Spring" (in-engine, 13 s of its own time; 36 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The choice is the game's.
+^...Look at this => In a vast hall walled with gold-brushed paintings, the four stand before a towering golden sculpture of swirling ribbons, a plaque at its base.
+^Dammit, what a phony geezer => They gather in front of the plaque.

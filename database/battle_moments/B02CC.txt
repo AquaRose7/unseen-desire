@@ -1,0 +1,6 @@
+# B02CC - Shadow Sakoda in Mementos (encounter 716): event script 0x2CC. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02CC_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02CC_BTLSTART
+^Let me help you understand what survival of the fittest truly means => In a dark blue tunnel, a small hunched imp with a red face and a big purple hood shaped like cat ears creeps toward the party.

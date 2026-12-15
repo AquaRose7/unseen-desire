@@ -1,0 +1,34 @@
+# MOV253 - the last blow against Maruki: the team holds back his giant's fist, and Joker fires (144 s; in-engine, pre-rendered,
+# its lines as Japanese subtitles burned into the picture). No script plays it: most likely the
+# Thieves Den theater's copy of the battle with Maruki's in-engine cutscene (its list: "As his allies stave off Maruki's
+# attack, the protagonist fires the final shot."). Written 2026-10-22 night from the movie's own frames (tools\movie_sheets.py
+# --shots). Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s: the lines burned in in Japanese are said by their voices - not typed;
+# a line that only says someone speaks is no description (Haru).
+0:00 The red-and-gold giant draws back a burning fist.
+0:05.4 The fist smashes down on the thieves in a burst of fire and white light.
+0:09.3 Oracle, inside her glowing screens, a scan of the giant's head before her.
+0:14.9 Skull, then Panther, Fox, Noir and Queen stand ready; Violet lowers her eyes.
+0:20.3 Behind Crow, Joker crouches low.
+0:25.4 Mona looks up at Joker, then runs across the floor toward the others.
+0:31.2 The giant's arm swings; a blue ribbon of light wraps around its head and bursts.
+0:38 The thieves stand their ground as beams of fire rain down around them.
+0:43.5 A fist of fire crashes down; a blinding flash, then white.
+0:50.4 Joker braces, his fist raised, a faint smile on his lips.
+0:54.4 Lightning tears across the ground before Joker.
+0:57.3 In a blaze of blue fire and chains, Skull strains with all his strength.
+1:03.3 Panther, then Fox and Queen, fight against the giant's weight.
+1:08.4 Queen and Noir push back with open hands, their faces set.
+1:16.6 Violet, then Crow, chains of blue fire around them, eyes shut, then open.
+1:18.6 Noir throws her arms out in a storm of pink and blue light.
+1:22.6 Queen and Skull break free, their chains bursting into flame.
+1:31.7 Oracle in her glowing screens, eyes squeezed shut, then a grin, the chains flying apart around her.
+1:34.6 Mona strains, his paws raised.
+1:37.3 Joker lifts his head, smiling.
+1:40.1 He springs from the wreckage, leaping across the giant's arm.
+1:51.3 High above the burning city, he swings on the line of his grappling hook.
+1:55.3 Upside down in the air, he dives at the giant's head.
+2:02.4 He aims his pistol, the giant's eye right before him.
+2:05.7 The shot: a flash, a ball of pink light bursting in its eye.
+2:09.3 Maruki, inside the giant, recoils in a flash; his gold helmet cracks.
+2:16.3 Over the burning city, the giant topples, smoke and fire pouring from it.

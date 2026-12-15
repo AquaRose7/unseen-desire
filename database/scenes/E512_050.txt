@@ -1,0 +1,7 @@
+# E512_050 - Mementos' new depths in the third semester: a grey station hung with cables, and Jose with a strange flower
+# (in-engine, ~18 s of its own time; 25 lines; FHIT_192_062). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times:
+# the scene's own clock.
+0:01.2 A new stretch of Mementos: a gray station concourse by an escalator, its ceiling tangled with black cables veined in teal. The thieves stand at the railing.
+@What's that? => By the wall floats a glowing bubble with yellow flowers inside it.
+@Hey, good job => By a wall hung with gold star balloons, Jose's little teal car is parked, piled with luggage; Jose stands beside it.
+@Let's see how it tastes => Golden sparkles swirl as Jose takes the flower.

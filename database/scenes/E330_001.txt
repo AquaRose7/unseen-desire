@@ -1,0 +1,5 @@
+# E330_001 - the attic after the first infiltration: who is the "Beauty Thief"? (in-engine, ~26 s of its own time; 32 lines with
+# choices; September 15). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text"
+# = said BEFORE that line, "@" after it.
+0:00.5 The attic: [{player}|the boy] walks in; Ann stands by the window, Yusuke slumps in a chair, Futaba lies sprawled on the bed, and Makoto looks at her phone.
+^Uuugh! Dammit => Ryuji has come up and stands by the stairs, scowling.

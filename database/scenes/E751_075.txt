@@ -1,0 +1,8 @@
+# E751_075 - Christmas Eve on the third-semester path with Ohya, part 3 of 3: a foodie-magazine cake - next year too; her present,
+# a Camera of her own brand, to capture memories; "Gotcha!" - cream on his nose, her doofus boyfriend the Phantom Thief; back to
+# back they fought the power and he saved her too; a drunk with a camera and a dashing revolutionary; a white Christmas, and
+# she's staying a little longer - not a question (in-engine, ~20 s of its own time; 44 lines and six choices; after E751_073).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Now THIS is a cake => In the attic, Ohya and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+@Ohya is staring at me => She reaches over and wipes at his face.
+^check out the snow => Kneeling on his bed, they look out the attic window at snow falling in the night.

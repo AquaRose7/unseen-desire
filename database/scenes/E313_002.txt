@@ -1,0 +1,6 @@
+# E313_002 - Leblanc, the first morning of the term: Futaba at the counter, the prime minister on the news (in-engine, ~20 s of
+# its own time; 23 lines with a choice; September 1). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock; "^fragment => text" = said BEFORE that line.
+0:00.6 Morning in Leblanc: Sojiro behind the counter, Futaba on a stool at the bar with her laptop, the TV on, showing the thieves' red top-hat logo; [{player}|the boy] comes down with his school bag.
+^...And onto breaking news => On the TV, the prime minister stands at a podium.
+@Good luck on your student duties. => A gray picture of a crowded train car.

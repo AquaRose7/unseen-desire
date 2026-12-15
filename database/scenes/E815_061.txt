@@ -1,0 +1,6 @@
+# E815_061 - Inokashira Park with Ann, the first visit: an oasis in the city; the picnic mood has her craving sweet cream
+# sandwiches, then a walk to see what else is around (in-engine, ~6 s of its own time; 10 lines and a choice; a Confidant hangout
+# spot, CORP006). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so they are not described.
+# "^fragment => text" = said BEFORE that line.
+^This place really is an oasis => Inokashira Park: a path among tall trees beside the pond, a low log fence along the water; Ann sits on the fence, [{player}|the boy] standing beside her.
+^I know! Let's take a walk => Ann hops down from the fence.

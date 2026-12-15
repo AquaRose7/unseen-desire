@@ -1,0 +1,6 @@
+# E694_001 - a morning walk to school under the cherry blossoms: Ryuji woke early - Kamoshida can't run free; the Palace after
+# school; Ann joins them (in-engine, ~25 s of its own time, black for its first 17 s; 8 lines; its script picks a variant by
+# flags - its message file also holds a seasonal stroll with choices - F8 showed this April one, and the cues anchor on it only).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Yo. I happened to wake up early => Under a cherry tree in full bloom by the path to school, Ryuji catches up with [{player}|the boy].
+^Morning! You two are chummy => Ann joins them on the path.

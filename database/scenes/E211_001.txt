@@ -1,0 +1,3 @@
+# E211_001 - the Shibuya walkway: who designs the calling card (in-engine, 10 s of its own time; 11 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py).
+^A calling card, hm => On the sunlit walkway, the four gather by the railing; Ryuji sits on the floor, Yusuke stands with his bag.

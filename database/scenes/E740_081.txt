@@ -1,0 +1,7 @@
+# E740_081 - a day off at a festival with Haru: returning last year's kumade - her father's were huge, reported on TV - she wants a
+# new one for the Phantom Thieves' hideout; Ohya appears, smelling a story about the former CEO's daughter, backs off and warns
+# her about men; they buy a cute, odd kumade for the hideout (in-engine, ~18 s of its own time; 33 lines and choices; a friends'
+# day-off outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that
+# line.
+^I'm glad I could come here to return last year's kumade => A festival street lined with stalls under lanterns, crowds passing: Haru and [{player}|the boy], his bag on his shoulder, walk among them.
+^my intuition is on point today => Ohya strides up to them.

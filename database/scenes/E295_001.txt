@@ -1,0 +1,5 @@
+# E295_001 - Futaba's room, while the thieves are in her Palace: she sits curled in her chair as the voices return (in-engine,
+# ~17 s of its own time; 5 lines; FHIT_155_002). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:00.5 Futaba's dark room, the floor buried in papers and boxes, a starry wallpaper above the bed: Futaba, in headphones and a striped sweater, sits at her desk before glowing monitors.
+0:03.8 She pulls her knees up and curls into a ball on her chair, head down.

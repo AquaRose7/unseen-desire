@@ -1,0 +1,9 @@
+# B0287 - surrounded by Kamoshida's guards (encounter 647): event script 0x287. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\0287_<n>) and matched to their lines through the script (scene_map.py:
+# 100 at the start, 200 / 201 when more come).
+
+== BTL_0287_BTLSTART
+^Ngh... we're surrounded => In the castle hall, dark beasts with curling green horns and shaggy white manes close in from both sides, their bodies streaked with red.
+
+== BTL_0287_EVENT0
+^There's more of them? This is bad => More of the horned beasts loom around the party.

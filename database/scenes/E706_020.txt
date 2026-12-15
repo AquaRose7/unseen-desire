@@ -1,0 +1,4 @@
+# E706_020 - Ann tells him she visited Shiho in the hospital and they apologized to each other; she wants to make her heart
+# stronger (in-engine, ~19 s of its own time; 51 lines and choices; CORP006, Lovers rank 2). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^There's something I want to talk to you about => A dim restaurant of dark wood beams and warm lamps, heavy gold chains hung along a rail: Ann sits across a small table from [{player}|the boy], other diners in the booths around them.

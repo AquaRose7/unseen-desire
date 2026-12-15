@@ -1,0 +1,6 @@
+# E696_001 - the station platform in the morning: Ryuji asks when they go to the Palace (in-engine, ~7 s of its own time; 6
+# lines and a choice; a calendar "if" morning while a Palace is open). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line.
+^I happened to wake up early => Ryuji walks up behind him.
+@Things're gonna start gettin' busy. We gotta => A gray picture of a crowded train car.
+0:00.6 On the station platform in the morning, [{player}|the boy] waits with his bag among the commuters.

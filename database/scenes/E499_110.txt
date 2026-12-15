@@ -1,0 +1,4 @@
+# E499_110 - Mementos: Jose congratulates Joker on opening a sealed door (in-engine, ~7 s of its own time; 7 lines and a choice;
+# FHIT_191_011, after a new area of Mementos opens). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:00.5 In a blue-lit Mementos station, Joker stands beside the Mona car; Jose's little teal car, piled with luggage and gold star balloons, rolls up.

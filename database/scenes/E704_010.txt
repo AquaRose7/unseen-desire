@@ -1,0 +1,4 @@
+# E704_010 - Yusuke's Confidant: his slump, in Leblanc's booth by "Sayuri" (in-engine, ~22 s of its own time; ~40 lines with
+# choices; June 14, evening). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I fear I have found myself => Yusuke slumps over the table, his head in his hands.
+0:00.6 In the dim café, Yusuke sits hunched in a booth; [{player}|the boy] stands by the counter.

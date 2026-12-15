@@ -1,0 +1,6 @@
+# E160_004 - the castle gate: Ann pulled in, and sent back (in-engine, 28 s of its own time; 37 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). Between E160_003 and E156_001. The choice is the game's.
+^All right! Time to bust on => The red ripples clear: outside the castle's purple walls stand Ryuji and [{player}|the boy] in their thief outfits, Morgana with them.
+^What is this => Ann, in her school clothes, has appeared behind them by the castle wall.
+^What're you— => The screen goes black as they hustle her back out.
+0:21.9 Back by the castle wall, the three of them stand alone.

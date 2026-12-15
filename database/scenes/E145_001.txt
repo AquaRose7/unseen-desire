@@ -1,0 +1,3 @@
+# E145_001 - the diner: Ann won't talk (in-engine, 4 s of its own time; 4 lines). Written 2026-10-19 from the scene's own frames
+# (frida\scene_capture.py). The choice is the game's.
+^I don't have anything to => A diner in warm sunset light: Ann and [{player}|the boy] sit across a small table in a red booth.

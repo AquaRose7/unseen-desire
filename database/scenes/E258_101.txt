@@ -1,0 +1,4 @@
+# E258_101 - the attic at night: Morgana's motorcycle talk, his Confidant rank 4 (in-engine, ~13 s of its own time; ~25 lines with
+# a choice; June 20, night). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^A motorcycle-shaped Persona => In the dark attic, [{player}|the boy] lies on his bed in a T-shirt and green pants, hands behind his head; Morgana sits on the floorboards.
+@Nah, that can't be => He has fallen asleep on the bed, Morgana curled up on him; the attic goes dark.

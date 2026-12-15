@@ -1,0 +1,4 @@
+# E272_101 - the attic: the group chat proposes Medjed as the next target (in-engine, ~6 s of its own time; a phone chat; July).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I have a new message in the Phantom Thieves chat room => In the attic, [{player}|the boy] takes out his phone, then sits on the bed beside Morgana to read.
+0:00.6 In the attic, [{player}|the boy] walks across the floor.

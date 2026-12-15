@@ -1,0 +1,8 @@
+# E712_010 - Untouchable: the manager buys the gold medal and hands him a package; two detectives walk in on Iwai (in-engine, ~23 s
+# of its own time; 37 lines and choices; CORP012, the Hanged Man Confidant's start). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The manager is named by the detective's own line (Munehisa Iwai). "^fragment => text" = said BEFORE
+# that line.
+^not gonna ask where you got this => In the airsoft shop, the manager in his gray cap stands behind the counter facing [{player}|the boy].
+^Here, take this with you. It's a thanks => The manager hands [{player}|the boy] a paper-wrapped package.
+^There are some matters we'd like to discuss => Two men in suits stand inside the door, one in black, one in olive.
+@Safe trip home, kid. => A gray picture of people walking.

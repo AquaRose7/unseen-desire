@@ -1,0 +1,12 @@
+# E747_004 - Hawaii with Ryuji and Mishima: girl-hunting on the beach - "We won't lose"; every try fails, and the couples boil
+# Ryuji's blood; at a shrimp stand they find Yusuke, the same as ever; two women brush them off - they'd only want the Phantom
+# Thieves - and Yusuke stops Ryuji from saying more; the stand's owner suggests changing the girls' hearts; "a major defeat"
+# (in-engine, ~61 s of its own time; 55 lines and choices; a free afternoon of the Hawaii school trip, chosen on the phone (E747_101), with no girlfriend). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^There are... a lot of babes here => A Hawaiian beach under palm trees, the sea bright beyond: Ryuji, in swim trunks, sits on a bench beside Mishima, eyeing the women on the sand.
+^Let's roll => The three of them, [{player}|the boy] with them, head out across the beach toward the sunbathers.
+^Uh, ain't that Yusuke => On the sand, Yusuke, in a pale gray hooded top and polka-dot shorts, stands holding a plate of shrimp.
+^Wouldya take a look at them => Two women in bikinis stroll across the sand.
+0:12.6 On the sand, the three face a group of beachgoers in swimsuits.
+0:16.4 Two women in bikinis stand close beside him, seen from behind.
+0:20.9 Sunset over the beach: the three walk up the sand past a row of surfboards.

@@ -1,0 +1,4 @@
+# E710_200 - Chihaya's table, a question: where was he when he turned down her invitation; a wrong answer and she distrusts
+# him, putting the Fortune Confidant in Doubt (in-engine, ~5 s of its own time; 12 lines and a choice; CORP010, a visit that
+# tests her trust). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I thought you weren't going to stop by => The dim back street: Chihaya, in her black headband, sits at her purple-draped table; [{player}|the boy] sits on the stool across from her.

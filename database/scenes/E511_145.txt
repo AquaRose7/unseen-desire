@@ -1,0 +1,7 @@
+# E511_145 - Maruki's Palace, after the monitor's memory: Kasumi names her sister, and Akechi's doubts begin (in-engine, ~19 s
+# of its own time; 23 lines; FDOOR162_002 LOCK_EV, after E511_135 and E511_140). Recorded 2026-10-22 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 Before a tall gray door on the white walkway, Joker, Crow and Kasumi stand in a row. Kasumi stares at the floor.
+^Nngh! => Kasumi doubles over, clutching her head.
+@I'm all right! Let's go => Kasumi walks on ahead. Joker and Crow stay behind; Crow turns to Joker.
+@a long way to go => They head after her.

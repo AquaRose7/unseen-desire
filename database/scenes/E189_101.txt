@@ -1,0 +1,5 @@
+# E189_101 - the morning platform on the last day of exams: Ann feels watched (in-engine, 16 s of its own time; 20 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^I'm so sleepy => On a crowded subway platform, Ryuji yawns beside [{player}|the boy], Morgana's head poking out of his bag.
+^yawn* Morning => Ann walks up, yawning too.
+^you're gonna make me forget => Ann stops short and spins around, scanning the crowd behind them.

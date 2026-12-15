@@ -1,0 +1,9 @@
+# E091_151 - the guillotine jams: the chainsaw (two Personas) (in-engine, ~41 s of its own time; Lavenza's red-lit version).
+# Played by the fusion screen with NO event id - the mod knows it by its file (a live fusion, 2026-10-24). Recorded
+# 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 The Velvet Room's prison, lit red: two tall guillotines stand side by side, Lavenza beside them.
+0:09.6 Lavenza heaves on the lever.
+0:13.6 From above: hooded figures lie in the guillotines' stocks under the raised blades.
+0:21.0 The blades drop and jam halfway. Lavenza stares up at them.
+0:27.2 Lavenza hauls out a huge spiked chainsaw, revs it and brings it down.
+0:35.2 Streams of light gather in the blue flames and form a new mask.

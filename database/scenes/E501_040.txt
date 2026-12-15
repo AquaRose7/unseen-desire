@@ -1,0 +1,5 @@
+# E501_040 - the Velvet Room after Joker defeats Lavenza: her thanks and a bookmark (in-engine, ~13 s of its own time; 23 lines and
+# a choice; FNPC190_001, the optional Lavenza battle won). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line, "@" after it. Cue times: the scene's own clock.
+0:00.5 On the Velvet Room's blue carpet, Lavenza, holding her book, faces Joker after the battle.
+@This is a token of my gratitude => Lavenza raises a hand; a point of blue light gathers in it and floats across to him.

@@ -1,0 +1,5 @@
+# E811_221 - the Skytree's observation deck with Sumire, the first visit: heights make her feel centered, a reminder the world is
+# bigger than what she sees, enough to think "I can still keep going" (in-engine, ~6 s of its own time; 10 lines and a choice; a
+# Confidant hangout spot, CORP022; she is named Sumire here). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with
+# the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^Wow... => The Skytree's observation deck: tall windows over all of Tokyo. Sumire and [{player}|the boy] stand at the railing, other visitors beside them.

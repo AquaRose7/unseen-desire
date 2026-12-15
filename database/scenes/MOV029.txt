@@ -1,0 +1,34 @@
+# MOV029 - Mementos fades from Shibuya; Morgana says goodbye (2 min 3 s; December 24, after the last battle; played by the
+# battle's own script). Written 2026-10-21 night from the movie's own frames (tools\movie_sheets.py --shots; the USM decrypted
+# offline, RE_FINDINGS section 77). No subtitle stream: short lines at the shot changes. Cue times: the movie's frame clock
+# (frame / 29.97).
+# Rechecked 2026-12-04 with Haru, every 0.5 s (1:17.8 at full size: no tears), beside its spoken lines (tools\movie_subs.py:
+# "Dude, Mona...!", "This can't be happening!", Morgana's farewell, "But what's going to happen to you!?").
+0:02 From above, the Phantom Thieves stand in the red-tinged crossing, people scattered around them.
+0:04 Giant gnarled roots, like great bones, twist between the skyscrapers.
+0:07.9 Light breaks through over the crossing and the team.
+0:10.6 Close on their hands at their sides, one in a red glove.
+0:13.6 Red cracks spread through the air like breaking glass.
+0:17.1 The roots crumble apart, crimson shards scattering into the blue sky.
+0:20 The team stands before the towers, Morgana at the front, a schoolgirl running past.
+0:24 Morgana stands on the pavement, looking up at them.
+0:28.1 The street fills with ordinary people and traffic again, glittering as it fades back.
+0:32.5 In the shimmering light, the team watches: Skull, Panther, Noir, Joker, Queen, Oracle and Fox.
+0:46.5 Morgana stands alone in the sparkling light, his body starting to shine.
+0:49 Skull starts forward; Noir presses her hands to her mouth.
+0:51.1 Panther cries out, her hair whipping in the wind.
+0:52.8 The others run toward Morgana as a burst of light cracks across the crossing.
+0:54.5 Morgana, translucent and glowing, smiles up at them.
+0:58 He closes his eyes and turns his head aside, then looks back with an open smile.
+1:04.5 He waves an arm.
+1:06.1 Oracle, Queen and Joker look at him, Queen with her mouth open.
+1:08.8 Morgana raises both arms, his eyes shining.
+1:11.3 Fox, Oracle and Queen stare.
+1:15.7 Panther, Skull and Noir stare up at him, brows drawn, lips parted.
+1:20.2 Joker, silent.
+1:24.2 Morgana's glowing face, fading.
+1:27.7 He fades away in the light as the team looks on.
+1:31.4 From behind, the team stands in the bright street, the last shards drifting down.
+1:35.3 From above they look up together, on a floating piece of the crossing.
+1:41.3 It drifts away into pure white light, carrying them.
+1:57.4 White.

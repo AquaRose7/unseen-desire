@@ -1,0 +1,8 @@
+# E426_001 - Shido's office: he takes a drug to stop his own heart and collapse his Palace (in-engine, ~28 s of its own time; 16 lines;
+# the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it. The researcher, aides and doctor stay unnamed.
+0:01.2 In violet light, Shido stands at his office window, a hand pressed to his brow.
+^Sir! => Aides in dark suits and a researcher in a white coat rush in; Shido slumps over his desk.
+^Anything will do! Give it to me => He snatches something from the researcher's hand.
+^Ngh... => Shido straightens up by his desk, his eyes glinting behind his glasses.
+@Now... they're done for => He collapses to the floor, sprawled face-down; the aides rush to him.

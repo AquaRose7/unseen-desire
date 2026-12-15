@@ -1,0 +1,7 @@
+# E706_080 - the Protein Lovers gym with Ryuji: Ann wants a workout, loses a magazine job and blows up at Ryuji over Mika; after
+# training and Ryuji gone home, she talks about her lonely childhood and Shiho (in-engine, ~35 s of its own time; 75 lines and
+# choices; CORP006, Lovers rank 8). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^*pant* My body... hurts => Ann sits slumped on the floor; the two boys stand over her.
+@Seeya, guys => Ryuji leaves; Ann and [{player}|the boy] stand alone among the machines.
+0:00.6 A small gym, red and black checkered floor, mats and racks of dumbbells: Ryuji faces Ann and [{player}|the boy], all three in gym clothes.

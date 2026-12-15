@@ -1,0 +1,6 @@
+# E197_001 - Yusuke's studio: Ann models (in-engine, 26 s of its own time; 21 lines). Written 2026-10-19 from the scene's own frames
+# (frida\scene_capture.py). The choice is the game's.
+^I thought it would just be you coming => A cramped studio with plank floors, stacked canvases and jars of paint: Yusuke stands at his easel, Ann by the wall, Ryuji and [{player}|the boy] on chairs at the back.
+@...No, not really => Ann sits down on the floor and settles into a pose.
+@let's get started => Yusuke sits at the easel and starts to sketch.
+@This is too boring => Morgana slips out of the bag and pads toward the door.

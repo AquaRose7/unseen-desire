@@ -1,0 +1,10 @@
+# B028B - the Guard Captain, Ann's first fight with her Persona (encounter 651): event script 0x28B. Its cutscene numbers are set at run
+# time: played from its cutscene folder (folder_list.py) in the real battle (battle_live\028B_<n>) and matched to their lines through the
+# script (scene_map.py: 100 + 102 at the start, 900 + 901 at the end). Named as the battle's own lines name them.
+
+== BTL_028B_BTLSTART
+^How dare you deny King Kamoshida's love => In a candlelit red room, a huge purple demon with curled horns and a white beard sits in a chair, its chin on its fist.
+^C'mon, Carmen! Let's give 'em hell => Blue flames swirl up around Ann, and Carmen rises behind her in a flaring red dress, wreathed in pink and blue fire.
+
+== BTL_028B_BTLEND
+^To think... there would be a woman... who could stand up to King Kamoshida => The demon sits slumped in its chair among the candles.

@@ -1,0 +1,9 @@
+# E740_061 - a day off at the electronics store with Hifumi: torn between an air conditioner and a fan; they meet Yusuke, escaping
+# his sweltering dorm, who sizes her up as eccentric ("You're one to talk"); he suggests a bladeless fan; then Chihaya turns up,
+# reads in their auras an unusual bond with the boy, and is looking for a fan too - "What in tarnation!?" (in-engine, ~23 s of its
+# own time; 68 lines and choices; a friends' day-off outing; its script reads Hifumi's rank). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^I was going to buy an air conditioner => A huge electronics store: an aisle of air conditioners and washing machines under bright price signs; Hifumi and [{player}|the boy] stand among the shoppers.
+^What a coincidence => Yusuke walks up to them.
+^Another acquaintance of yours => Chihaya has joined them in the aisle.
+@Whuh... What in tarnation!? => A gray picture of a crowded train car.

@@ -1,0 +1,4 @@
+# E271_101 - somewhere else, someone has been listening in (in-engine, ~7 s of its own time; 4 lines; early July). Recorded
+# 2026-10-20 night (frida\scene_capture.py). NAMES as the game gives them: "Girl" — unnamed; her LOOK here, her first appearance.
+^All right, fireworks festival it is => A dark room piled with garbage bags and boxes, glow-in-the-dark stars on the wall, lit by a wall of computer screens.
+0:01.9 In a big gaming chair at the desk sits a girl with long orange hair and large headphones, hunched over her keyboard, typing.

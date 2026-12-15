@@ -1,0 +1,5 @@
+# E233_001 - dinner at the Niijimas': Sae and Makoto watch Akechi on TV (in-engine, 17.8 s of its own time; ~37 lines; June 11,
+# night). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^And now, onto the "Hottest Meet-and- Greet" => A dim, modern apartment: at a long dark dining table, Makoto in her school uniform and Sae in black eat dinner, the TV glowing at the far end of the room.
+@*sigh* Now? => Sae gets up from the table and steps away, her phone at her ear.
+^What must be done... => Makoto sits alone at the table, gazing down at her plate.

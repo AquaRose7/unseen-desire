@@ -1,0 +1,5 @@
+# B030D - Akechi's second battle (encounter 781, the engine room): event script 0x30D. Written 2026-11-30 from its cutscenes played by a
+# test script in the real battle (battle_live\030D_<n>). The party in the pictures is the test save's; only Akechi is described.
+
+== BTL_030D_BTLSTART
+^I will kill you! Destroy you! Crush you => Akechi stands hunched in a black bodysuit and a dark mask, streaks of red and black energy lashing around him.

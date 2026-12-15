@@ -1,0 +1,4 @@
+# E080_050 - GAME OVER, Lavenza's version (bit 164 on, 10245 on): she stands in the Velvet Room behind bars and chains
+# (in-engine, ~7 s of its own time; 4 lines, then the game-over menu; RESIDENT decease; E080_040 is the other version).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Through thick prison bars hung with chains: the Velvet Room in blue light, Igor's desk empty; Lavenza stands alone by the bars in her blue dress.

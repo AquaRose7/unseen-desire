@@ -1,0 +1,29 @@
+Unseen Desire uses these projects. Each is shipped unchanged (the Reloaded II mods in the package's Mods folder) or downloaded
+from its own official page at install time (Reloaded II). Their source code, licence text and authors are on their pages.
+
+Reloaded II (the mod loader) — GPL-3.0 — https://github.com/Reloaded-Project/Reloaded-II
+  Downloaded by the installer from its official GitHub release; not part of this package.
+reloaded.sharedlib.hooks (Reloaded.Hooks) — LGPL-3.0 — https://github.com/Sewer56/Reloaded.SharedLib.Hooks.ReloadedII
+Reloaded.Memory.SigScan.ReloadedII — LGPL-3.0 — https://github.com/Reloaded-Project/Reloaded.Memory.SigScan
+p5rpc.modloader (Persona 5 Royal Essentials) — GPL-3.0 — https://github.com/Sewer56/p5rpc.modloader
+p5rpc.lib — GPL-3.0 — https://github.com/AnimatedSwine37/p5rpc.lib
+crifs.v2.hook and CriFs.V2.Hook.Awb (CriFsV2Lib) — LGPL-3.0 — https://github.com/Sewer56/CriFs.V2.Hook.ReloadedII
+  The installer also uses CriFsV2Lib to read the game's archives on the player's own PC.
+reloaded.universal.fileemulationframework (+ .awb, .bf, .bmd, .pak, .spd) — LGPL-3.0 — https://github.com/Sewer56/FileEmulationFramework
+Reloaded.Universal.Localisation.Framework (+ Provider.Steam, Provider.Windows) — GPL-3.0 —
+  https://github.com/AnimatedSwine37/Reloaded.Universal.Localisation.Framework
+Prism (prism.dll, the screen reader and Windows voice output), the Platform-agnostic Reader Interface for Speech and
+  Messages, by the Prism project (ethindp) — MPL-2.0 — source: https://github.com/ethindp/prism
+  It includes simdutf (Apache-2.0), the NVDA controller client's RPC definitions (originally LGPL-2.1, relicensed to MPL-2.0
+  with permission; the LGPL text is kept for attribution), Moderncom (MIT), {fmt} (MIT), concurrentqueue (simplified BSD),
+  dr_wav (public domain), Highway, djinni and NVGT's SAPI bridge, each under its own licence: the texts and Prism's NOTICE are
+  in the mod's licenses folder.
+NAudio (audio output) — MIT — https://github.com/naudio/NAudio
+Ultimate ASI Loader (AsiLoader\ASILoader64.dll: the copy Reloaded II ships), by ThirteenAG — MIT —
+  https://github.com/ThirteenAG/Ultimate-ASI-Loader
+  The installer puts it in the game's folder only when "Start the mod when you start the game from Steam" is chosen.
+SADIE II KU100 head-related transfer functions (3D sound) — Apache-2.0 — University of York,
+  https://www.york.ac.uk/sadie-project/database.html (the licence text: hrtf\SADIE-II-LICENSE.txt in the mod's folder)
+
+The game's own files are NOT shipped: the installer extracts the few the mod reads from your own copy of the game into the
+mod's GameData folder.

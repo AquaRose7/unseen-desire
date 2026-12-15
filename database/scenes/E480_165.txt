@@ -1,0 +1,7 @@
+# E480_165 - Kamoshida's castle: Morgana gives Joker the grappling hook (in-engine, ~14 s of its own time; 11 lines and a choice;
+# FINI_151_004, the first dead end in the castle's tower). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+^I don't think we're goin' any further => In a castle hall of green and white checkered tiles and red carpet, Skull, Joker, Panther and Mona stand before broken stairs and a golden door.
+@look up there => High on the curved wall, a golden ornament in the shape of a goat's head.
+^seems like it fits properly => Joker flexes his arm, a new device on his wrist.
+0:07.5 Back on the checkered floor, Panther, Mona and Skull stand around Joker.

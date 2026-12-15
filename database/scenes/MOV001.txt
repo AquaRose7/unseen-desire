@@ -1,0 +1,19 @@
+# MOV001 - the opening anime: the casino (82.5 s, the first thing a New Game shows after the contract).
+# Written 2026-10-18 night from burst frames timed to the movie's own clock (database\frida\movie_watch.py).
+# Names: nobody is named yet. [named|unnamed] = once the player has named the protagonist | before.
+# Cue times: the movie's frame clock. Lines are queued, never cut the game's voices.
+0:02 Out of the dark, points of light glitter like stars, then a city appears, upside down, mirrored in black water.
+0:08 A skyline of neon towers on a bay at night. Searchlights sweep the sky as a helicopter circles.
+0:12.5 A giant casino tower blazes with neon: the word CASINO, lucky sevens, a red neon lady holding scales, and WIN.
+0:19 The view climbs the glittering tower, past rows of red sevens and green lights, to an arched window glowing gold.
+0:28.5 Inside, on a green card table: stacks of red, black and blue chips, a jack and an ace of spades.
+0:32.5 In the crowded casino a man and a woman in pink look up, puzzled. All around, heads turn upward.
+0:38.5 A huge hall under a dazzling golden chandelier, packed with gamblers and slot machines.
+0:42.5 A long-haired woman gazes up, lips parted; a man stares up, open-mouthed.
+0:48.5 Three men in black suits and sunglasses push through the crowd and glare up at the ceiling.
+0:54 High above the crowd, a dark caped figure leaps through the air, past stained-glass windows.
+0:58 Colored light flares across the screen as the figure lands on the chandelier's great glass dome.
+1:04 [{player}, the masked thief,|A masked young man in a long black coat] stands on the dome under a full moon, a silver briefcase in his red-gloved hand.
+1:10.5 Far below, the crowd points up at him; a guard in sunglasses presses his earpiece.
+1:16 Close on his face: a white mask with black eye-rims, and a sly, confident grin.
+1:19.5 He turns and sprints away across the glass, coat flying, the moon bright behind him.

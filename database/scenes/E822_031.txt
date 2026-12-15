@@ -1,0 +1,6 @@
+# E822_031 - Maihama Destinyland with Haru, the first visit: back from a long line, cheered by the staff's smiles; lunch, and her
+# wish to eat together every day sounds almost like a proposal - one she'd enjoy; she just wants to cherish her time with him
+# (in-engine, ~9 s of its own time; 15 lines and two choices; a Confidant hangout spot, CORP003). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described. "^fragment => text" = said BEFORE that line.
+^My apologies for the wait => Maihama Destinyland: a fairy-tale castle with purple spires above a plaza of flower beds and bannered lamp posts, crowds strolling; Haru and [{player}|the boy] stand in the plaza.
+^Mmm, that was so delicious => In the plaza before the castle.

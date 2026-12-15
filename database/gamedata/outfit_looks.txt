@@ -1,0 +1,264 @@
+# OUTFIT LOOKS: what a party member looks like in an outfit, as the Metaverse and the battles draw them (the portraits keep their
+# own clothes). C<member:4>_<model:3><TAB>the look. Member = the unit id (1 Joker ... 10 Kasumi, the model folders alike); model =
+# the one the outfit ITEM is drawn as (OutfitLookTable.Model: 051 the thief attire, 151 + (item - 26) / 10 for the sets). Said after
+# the item in the Equip list, by Y in battle (the member whose turn it is). Written from the wiki's outfit model pictures
+# (plans\2026-11-27-shadow-looks.md, the outfits part). A missing line: the outfit's name alone.
+# Kasumi (member 10): every costume model draws her everyday hair (tied back with the big red bow) and no glasses - Sumire's
+# loose hair and glasses are only in her real-world models - so her costumes say Kasumi's hair at any point of the story (not the
+# swimsuit's or the Shadow Ops', which have hair textures of their own, nor Ouran High's: no model in BASE.CPK). From the
+# game's own files where the wiki has no picture: 171 (the Moonlight Outfit, a copy of the thief model; Akechi's of the black-mask
+# suit), her Starlight Outfit (= her Dancewear model, byte for byte), Akechi's Summer Clothes (the argyle vest of his Winter Clothes).
+C0001_051	A long black tailcoat with a high collar over a gray waistcoat, black trousers and pointed boots, red gloves and a white mask over his eyes.
+C0001_151	A white short-sleeved school shirt with a small crest, red-and-black plaid trousers and black shoes.
+C0001_152	A black school blazer with red buttons and a crest over a white shirt, red-and-black plaid trousers.
+C0001_153	An open white shirt with rolled sleeves over a black T-shirt, blue jeans with a belt and brown shoes.
+C0001_154	A black jacket over a cream V-neck sweater, blue jeans and brown shoes.
+C0001_155	A red track jacket and red track trousers with white stripes over a white T-shirt, white sneakers.
+C0001_156	Bare-chested in navy swim trunks with a striped waistband, and sandals.
+C0001_157	A loose black long-sleeved top and baggy olive drawstring trousers, barefoot.
+C0001_158	A black blazer over a white shirt with a red armband reading S.E.E.S., black trousers and black shoes.
+C0001_159	A black high-collared school jacket worn open over a white shirt, black trousers and black shoes.
+C0001_160	A sage-green high-collared school jacket with a round badge, matching green trousers and black shoes.
+C0001_161	A black blazer with a white stripe down each sleeve over a white shirt and a loose blue tie, black trousers striped white down the side.
+C0001_162	A cream jacket with striped trim over a pink T-shirt printed with a heart, a brown belt, dark red trousers and black shoes.
+C0001_163	A blue blazer with a crest and a white scarf, headphones around his neck and a black device on one wrist trailing a cable, trousers striped blue and green.
+C0001_164	A black tailcoat over a gray striped waistcoat, a red tie, white gloves and black trousers.
+C0001_165	A red Santa hat trimmed in white, a long red coat over a black waistcoat, red trousers tucked into black boots cuffed with white fur, black gloves.
+C0001_166	A loose white T-shirt printed with a big black star over black sleeves, a red bandana at his neck, black trousers hung with a blue strap, black-and-red sneakers.
+C0001_167	A sleek black tactical suit with a black tie and an armband, black gloves, and a black visor glowing red over his eyes.
+C0001_168	A long navy coat trimmed in white over a cream wrap top with a brown belt, cream leg guards and a silver gauntlet on one arm.
+C0001_169	A black military-style school uniform with white straps and a peaked cap, a purple cape over one shoulder and a katana at his hip.
+C0001_170	A black jacket with rolled sleeves over a black printed T-shirt, red headphones around his neck, red gloves, black-and-red plaid trousers and red sneakers.
+C0001_171	A long black tailcoat with a high collar over a gray waistcoat, black trousers and pointed boots, red gloves and a white mask over his eyes.
+C0001_172	A blue double-breasted jacket with black lapels and a small blue top hat, black trousers striped blue down the side, white gloves.
+C0001_173	A red-and-white hero suit with a golden bird on the chest, a red helmet with a beaked visor covering his whole head, black boots.
+C0001_174	A green armored field suit with gold shoulder plates and pouches across the chest, a gold helmet with a red visor covering his whole head.
+C0001_175	A green armored field suit with gold shoulder plates and pouches across the chest, his own head bare.
+C0001_176	A tiny, big-headed version of himself in his thief clothes: a white mask, a long black coat with gold buttons and red gloves.
+C0002_051	A black leather biker jacket with a high collar and a red scarf, black trousers and boots with knee pads, yellow gloves, and a gray skull mask over his face.
+C0002_151	A red T-shirt splashed with black letters reading NO MORE RULES, black trousers checked in red and rolled at the cuff, black-and-white sneakers.
+C0002_152	A black school blazer worn open over a yellow T-shirt with a pink print, black trousers checked in red, white sneakers.
+C0002_153	A yellow tank top printed with red footprints and the words ON UR MARK, a chain necklace, gray cargo shorts with a big buckled belt, blue sneakers.
+C0002_154	A purple hooded jacket striped red and white down the sleeves over a black T-shirt with a yellow face print, black trousers and tan sneakers.
+C0002_155	A white sleeveless top with a red collar, red track trousers rolled below the knee, white sneakers.
+C0002_156	Bare-chested in long red swim shorts with a black print, and blue flip-flops.
+C0002_158	A black blazer worn open over a red T-shirt, a red armband, black trousers and black shoes.
+C0002_159	A black high-collared school jacket worn open over a red T-shirt, black trousers rolled at the cuff, white sneakers.
+C0002_160	A sage-green high-collared school jacket worn open over a yellow T-shirt, green trousers rolled at the cuff, white sneakers.
+C0002_161	A black blazer with white stripes over a red T-shirt, black trousers rolled at the cuff, white sneakers.
+C0002_162	A red patterned hat, a black jacket over a black shirt and a necklace, pale gray trousers and gray shoes.
+C0002_163	A blue blazer over a white shirt, headphones and a black device on one wrist trailing a cable, trousers striped blue and green, white sneakers.
+C0002_164	A black tailcoat over a checked gray waistcoat, a small red bow tie, white gloves and black trousers.
+C0002_165	A red Santa hat, a red jacket trimmed with white fur with a black star on the chest, red trousers, brown gloves and black boots cuffed with white fur.
+C0002_166	A sleeveless purple hoodie open over his bare chest, a thick gold chain, sunglasses pushed up on his head, baggy pale gray trousers with a red bandana at the hip.
+C0002_167	A sleek black tactical suit with a black tie, black gloves, and a black visor glowing red over his eyes.
+C0002_168	A long navy coat trimmed in white over a cream wrap top and a yellow scarf, a brown belt, cream leg guards and a silver gauntlet on one arm.
+C0002_169	A black jacket with white trim over a purple printed T-shirt, black trousers and white sneakers.
+C0002_170	Sunglasses, a yellow T-shirt with a big red bandana, dark red plaid trousers and yellow-and-teal sneakers.
+C0002_171	A black leather biker jacket with a high collar and a red scarf, black trousers and boots with knee pads, yellow gloves, and a gray skull mask over his face.
+C0002_172	A blue double-breasted jacket and a small blue top hat, black trousers striped blue down the side, white gloves.
+C0002_173	An orange-and-white hero suit with a bird emblem on the chest, an orange helmet with a beaked visor covering his whole head, black boots.
+C0002_174	A green armored field suit with gold plates on the chest and shoulders, a gold helmet with a red visor covering his whole head.
+C0002_175	A green armored field suit with gold plates on the chest and shoulders, his own head bare.
+C0002_176	A tiny, big-headed version of himself in his thief clothes: a gray skull mask, a red scarf, a black jacket and yellow gloves.
+C0003_051	A small black cat-like figure standing upright: a big round head with a white muzzle and wide blue eyes, white paws, a yellow bandanna knotted at the neck.
+C0003_158	Dressed as a robot girl: white armor plates with black joints, a red ribbon at his neck, gun barrels at his paws and pieces over his ears.
+C0003_159	Dressed as a bear mascot: a blue bear hood over his head and a red bear suit with white buttons.
+C0003_160	Dressed as a fairy: a spiky blue wig, an orange top and black shorts, and see-through wings.
+C0003_161	Dressed as a fairy: a pink wig, a pink top and shorts, and see-through wings.
+C0003_162	Dressed as a white woolly sheep with curled gray horns.
+C0003_163	A long black school jacket with gold buttons and a black cap with a gold badge.
+C0003_164	A red maid dress with a white apron and a white frilled headband.
+C0003_165	Dressed as a snowman: a round white body with red buttons, a green-and-red scarf, a carrot nose and a red Santa hat.
+C0003_166	A huge rainbow afro and a yellow outfit.
+C0003_167	A black tactical suit and tie with an armband, his eyes glowing red.
+C0003_168	Dressed as a pale white hologram: a smooth, round gray-white head and a long, flowing white body with no legs.
+C0003_169	A plain black cat with glowing green eyes.
+C0003_170	A crooked gold crown on his head and a white outfit with a red scarf.
+C0003_171	A small black cat-like figure standing upright: a big round head with a white muzzle and wide blue eyes, white paws, a yellow bandanna knotted at the neck.
+C0003_172	Dressed as a long-nosed old man: a long pale nose, big bulging eyes and a black suit.
+C0003_173	A black bird helmet with a gold beaked crest over his head, and a black-and-white hero suit trimmed in gold.
+C0003_174	A gold helmet with blue eyes and a toothy grin over his head, and a green field suit with gold plates and pouches.
+C0003_175	A green field suit with gold plates and pouches, his own head bare.
+C0003_176	A tiny, big-headed version of himself, a yellow bandana at his neck.
+C0004_051	A glossy red bodysuit zipped down the front with a long tail, pink gloves, and a red cat mask with pointed ears over her eyes.
+C0004_151	A white short-sleeved shirt, a blue sweater tied around her waist over a plaid skirt, black knee socks and brown shoes.
+C0004_152	A white hooded top under a black blazer with red buttons, a plaid skirt, red tights and brown boots.
+C0004_153	A black tank top printed with white letters, a plaid shirt tied at her waist over denim shorts, red sneakers.
+C0004_154	A red-and-white varsity jacket over a pale blue shirt, a gray skirt, black tights and red sneakers.
+C0004_155	A red track jacket and red track trousers over a white T-shirt, white sneakers.
+C0004_156	A bikini printed with bright fruit and flowers, red flip-flops and a yellow flower at her wrist.
+C0004_158	A black blazer with a red armband and a red ribbon at the collar, a short black skirt, red over-the-knee socks and brown boots.
+C0004_159	A black school jacket with a yellow scarf, a pleated gray skirt, black over-the-knee socks and brown boots, red glasses.
+C0004_160	A sage-green school jacket with a dark tie, a pleated green skirt, white socks and brown shoes.
+C0004_161	A black sailor-style school dress with an orange scarf and white cuffs, black knee socks and brown shoes.
+C0004_162	A white camisole and shorts with a red ribbon at the chest, white stockings and white slippers.
+C0004_163	A navy blazer over a white shirt, a pleated skirt checked in green, headphones and a black device on one wrist, white socks and brown shoes.
+C0004_164	A red-and-white checked maid dress with a frilled white apron, white stockings and black shoes.
+C0004_165	A red top and red shorts trimmed with white fur, a belt, and red-and-black checked boots.
+C0004_166	A striped crop top under a short pink jacket, a teal band at the waist, baggy red trousers with a big white star, and a red headband.
+C0004_167	A sleek black tactical bodysuit with red trim, black gloves, and a black visor glowing red over her eyes.
+C0004_168	A long navy coat trimmed in white over a cream wrap top and skirt, a brown belt, cream leg guards and a silver gauntlet on one arm.
+C0004_169	A dark brown long-sleeved school dress, black over-the-knee socks and brown shoes.
+C0004_170	A red cropped sweater over a dark plaid skirt, red gloves and red sneakers.
+C0004_171	A glossy red bodysuit zipped down the front with a long tail, pink gloves, and a red cat mask with pointed ears over her eyes.
+C0004_172	A long blue dress patterned with eye-like circles, blue gloves, blue boots and a small blue hat.
+C0004_173	A pink-and-red hero suit with a short skirt, a pink bird helmet covering her whole head, black boots and a gun in her hand.
+C0004_174	A green armored field suit with gold plates on the chest, a gold helmet with a red visor covering her whole head.
+C0004_175	A green armored field suit with gold plates on the chest, her own head bare.
+C0004_176	A tiny, big-headed version of herself in her thief clothes: a red cat mask, a glossy red bodysuit and pink gloves.
+C0005_051	A black bodysuit under a short black jacket with a tall collar, a striped blue sash at the waist, blue gloves and white boots, a white fox mask with red markings and a red tassel hanging behind.
+C0005_151	A purple short-sleeved shirt open at the collar, black trousers and black shoes, a silver charm at his hip.
+C0005_152	A white high-collared school jacket with a black emblem, black trousers and black shoes.
+C0005_153	A loose blue top with a black-and-gray panel across it, black trousers and black shoes.
+C0005_154	A gray pinstriped jacket over a pink-and-white striped top, black trousers and black shoes.
+C0005_155	A red track jacket and red track trousers striped white down the sides, white sneakers.
+C0005_156	A white hoodie with the hood up, navy swim shorts with white polka dots, and flip-flops.
+C0005_158	A black blazer with a red armband over a white shirt, black trousers and black shoes.
+C0005_159	A black high-collared school jacket buttoned up, black trousers and black shoes, and glasses.
+C0005_160	A sage-green high-collared school jacket with a round badge, matching green trousers and black shoes.
+C0005_161	A black blazer with white stripes down the sleeves over a white shirt and tie, black trousers striped white down the side.
+C0005_162	A long brown coat over a white shirt, dark jeans and black boots.
+C0005_163	A blue blazer with a crest, a black device on one wrist, trousers striped blue and green and black shoes.
+C0005_164	A black tailcoat over a black waistcoat, a red tie, white gloves and black trousers.
+C0005_165	A red Santa hat and a red coat trimmed with white fur, belted in brown with a gold bell, red trousers and brown boots.
+C0005_166	A loose purple tank top with a black star print, leggings patterned like a starry galaxy, a blue headband and gray sneakers.
+C0005_167	A sleek black tactical suit with an armband, black gloves, and a black visor glowing red over his eyes.
+C0005_168	A long navy coat trimmed in white over a cream wrap top, a brown belt, cream leg guards and a silver gauntlet on one arm.
+C0005_169	A black military-style school uniform with white cuffs and a black peaked cap, black trousers and black shoes.
+C0005_170	A studded black jacket over a purple shirt, red fingerless gloves, black trousers and gray sneakers.
+C0005_171	A black bodysuit under a short black jacket with a tall collar, a striped blue sash at the waist, blue gloves and white boots, a white fox mask with red markings and a red tassel hanging behind.
+C0005_172	A blue double-breasted jacket and a small blue hat, black trousers striped blue down the side.
+C0005_173	A blue hero suit with a golden bird on the chest, a blue bird helmet covering his whole head, black boots.
+C0005_174	A green armored field suit with gold plates on the chest, a gold helmet with a red visor covering his whole head.
+C0005_175	A green armored field suit with gold plates on the chest, his own head bare.
+C0005_176	A tiny, big-headed version of himself in his thief clothes: a big white fox mask with red markings, a black jacket with a striped blue sash, white boots.
+C0006_051	A black biker suit with spiked shoulder pads and a long dark scarf, black boots, and a metal mask over her eyes.
+C0006_151	A white short-sleeved blouse, a plaid skirt with a black belt, black leggings and black shoes.
+C0006_152	A black halter vest over a white blouse, a plaid skirt, black tights and black boots.
+C0006_153	A loose white tunic with a thin black belt, black cropped leggings and black shoes.
+C0006_154	A teal double-breasted coat with gold buttons over a black turtleneck, black leggings and brown boots.
+C0006_155	A red track jacket and red shorts striped white, white sneakers.
+C0006_156	A white halter bikini with a ruffled skirt, and white sandals.
+C0006_158	A black blazer with a red armband and a red ribbon, a short black skirt, black over-the-knee socks and black shoes.
+C0006_159	A black school jacket with a yellow scarf, a pleated gray skirt, black tights and black shoes.
+C0006_160	A sage-green school dress with a round badge and a dark tie, black tights and black shoes.
+C0006_161	A black school dress with white stripes on the sleeves and an orange scarf, black tights and black shoes.
+C0006_162	A fitted black jacket and black flared trousers, a silver chain belt and black heels.
+C0006_163	A blue blazer over a pleated skirt striped blue and white, a black device on one wrist, black tights and black shoes.
+C0006_164	A red maid dress with a white apron and a white headdress, black tights and black shoes.
+C0006_165	A red hooded coat trimmed with white fur, black lace-up boots with red laces.
+C0006_166	A black-and-white crop top and a short black skirt, red fingerless gloves and black ankle boots.
+C0006_167	A sleek black tactical bodysuit, black gloves, and a black visor glowing red over her eyes.
+C0006_168	A navy coat trimmed in white over a cream wrap top and shorts, cream leg guards and a silver gauntlet on one arm.
+C0006_169	A dark brown long-sleeved school dress, black tights and black shoes.
+C0006_170	A black top with red trim over a dark plaid skirt, black over-the-knee socks and black boots.
+C0006_171	A black biker suit with spiked shoulder pads and a long dark scarf, black boots, and a metal mask over her eyes.
+C0006_172	A long blue coat dress with buckles, a small blue hat, black tights and blue shoes.
+C0006_173	A navy-blue hero suit with a short skirt and gold trim, a navy bird helmet covering her whole head, black boots.
+C0006_174	A green armored field suit with gold plates on the chest, a gold helmet with a red visor covering her whole head.
+C0006_175	A green armored field suit with gold plates on the chest, her own head bare.
+C0006_176	A tiny, big-headed version of herself in her thief clothes: a metal mask over her eyes, a black biker suit and a long dark scarf.
+C0007_051	A wide black hat with a long dark feather and a black mask over her eyes, a pink blouse with puffed sleeves under a black corset, puffy dark red shorts, black stockings and boots, purple gloves.
+C0007_151	A lilac sleeveless top with a high ribbed collar and a black bow, a plaid skirt, white socks and black shoes.
+C0007_152	A pink cowl-neck sweater jacket over a plaid skirt, white tights patterned with small stars and black shoes.
+C0007_153	A pale green short-sleeved shirt dress and pale shoes.
+C0007_154	A blue-gray coat with toggles and a white fur collar, a pink pleated skirt, white tights and red shoes.
+C0007_155	A red track jacket and red track trousers striped white, white sneakers.
+C0007_156	A wide white sun hat, a teal polka-dot swim dress with a yellow halter tied at the neck, and sandals.
+C0007_158	A black blazer with a red armband and a red ribbon, a short black skirt, black knee socks and black shoes.
+C0007_159	A black school jacket with a yellow scarf, a pleated gray skirt, white tights and black shoes.
+C0007_160	A sage-green school dress with a dark tie and a belt, white tights and black shoes.
+C0007_161	A black sailor-style school dress with an orange scarf, white tights and black shoes.
+C0007_162	A yellow waitress dress with a red stripe down the front and a white apron, white-and-green sneakers.
+C0007_163	A navy blazer over a pleated skirt striped blue and white, headphones and a black device on one wrist, white socks and black shoes.
+C0007_164	A red maid dress with white polka dots and a frilled white apron, white stockings and black shoes.
+C0007_165	A small red top hat with holly, a red jacket with a black-and-white striped bow, puffy red shorts, black-and-white striped stockings and black boots.
+C0007_166	A loose light blue T-shirt with a pink print, leggings striped pastel green and lilac, and light blue sneakers.
+C0007_167	A sleek black-and-purple tactical bodysuit, black gloves, and a black visor glowing red over her eyes.
+C0007_168	A navy coat trimmed in white over a cream wrap top and shorts, cream leg guards and a silver gauntlet on one arm.
+C0007_169	A dark brown long-sleeved school dress with a pleated skirt, white tights and black shoes.
+C0007_170	A black corset top with puffed pink sleeves, a red bow in her hair, a dark plaid skirt, black gloves and black ribbon-laced sandals.
+C0007_171	A wide black hat with a long dark feather and a black mask over her eyes, a pink blouse with puffed sleeves under a black corset, puffy dark red shorts, black stockings and boots, purple gloves.
+C0007_172	A long blue double-breasted coat dress with a belt, black tights and blue shoes.
+C0007_173	A purple hero suit with a short skirt and a golden bird on the chest, a purple bird helmet covering her whole head, black boots.
+C0007_174	A green armored field suit with gold plates on the chest, a gold helmet with a red visor covering her whole head.
+C0007_175	A green armored field suit with gold plates on the chest, her own head bare.
+C0007_176	A tiny, big-headed version of herself in her thief clothes: a wide black hat with a long feather, a pink blouse under a black corset and puffy dark red shorts.
+C0008_051	A black bodysuit lined with glowing green, a dark visor with two round red lenses over her eyes, black boots with knee pads and lime-green soles.
+C0008_153	Headphones on her ears, a black tank top printed with colored blocks and the words NO WAY!! over a green top, baggy gray cargo trousers and green sneakers.
+C0008_154	Headphones on her ears, a white top splashed with red under a green fur-trimmed jacket slipping off her shoulders, black shorts, black stockings and black lace-up boots.
+C0008_155	Headphones on her ears, a red track jacket and red track trousers striped white, white sneakers.
+C0008_156	A yellow ruffled bikini printed with strawberries, and flip-flops.
+C0008_157	Headphones on her ears, a long black T-shirt with white letters and striped sleeves, black shorts, barefoot.
+C0008_158	Headphones on her ears, a black blazer with a red bow, a short black skirt, black over-the-knee socks and brown shoes, a gun holstered at her thigh.
+C0008_159	Green glasses, a black school jacket with a yellow scarf, a gray houndstooth skirt, black over-the-knee socks and green sneakers.
+C0008_160	Headphones on her ears, a sage-green school dress with a dark tie and a belt, black over-the-knee socks and green sneakers.
+C0008_161	Headphones on her ears, a black school dress with white stripes and an orange bow, black over-the-knee socks and green sneakers.
+C0008_162	Headphones and a green knit cap, blue work overalls with a patch on the chest, brown boots.
+C0008_163	Headphones on her ears, a navy blazer over a pleated skirt striped green and white, a black device on one wrist, black over-the-knee socks and green sneakers.
+C0008_164	A red-and-white maid dress with a white apron and a frilled headdress, black-and-white striped stockings and black shoes.
+C0008_165	A reindeer hood with antlers and a red nose, a brown crop top and shorts trimmed in white, patterned red-and-blue boots.
+C0008_166	A green cap, a yellow cropped jacket over a green-striped top, a camouflage skirt, black over-the-knee socks and green-and-blue sneakers.
+C0008_167	A sleek black tactical suit with a tie and green lines, a black visor glowing red over her eyes, black boots.
+C0008_168	Headphones, a navy coat trimmed in white over a cream wrap top and a green scarf, cream leg guards.
+C0008_169	Headphones on her ears, a dark brown long-sleeved school dress, black tights and black shoes.
+C0008_170	Red headphones, a loose white top with black letters under a dark green jacket, black shorts with a red panel, ripped black stockings and dark sneakers.
+C0008_171	A black bodysuit lined with glowing green, a dark visor with two round red lenses over her eyes, black boots with knee pads and lime-green soles.
+C0008_172	A blue double-breasted jacket and a small blue hat, black trousers striped blue down the side.
+C0008_173	A green hero suit with a short skirt and a golden bird on the chest, a green bird helmet covering her whole head, black boots.
+C0008_174	A green armored field suit with gold plates on the chest, a gold helmet with a red visor covering her whole head.
+C0008_175	A green armored field suit with gold plates on the chest, her own head bare.
+C0008_176	A tiny, big-headed version of herself in her thief clothes: a dark visor with round red lenses and a black bodysuit lined with glowing green.
+C0009_051	A white prince's coat with gold braid and gold epaulettes, a red cape, white trousers and black boots, and a red mask with a long pointed beak.
+C0009_052	A black bodysuit striped diagonally in dark blue and strapped with black belts, a ragged black cape, and a dark helmet with curved horns and glowing red eyes over his whole head.
+C0009_151	A white short-sleeved shirt and a long striped tie, black trousers and black shoes.
+C0009_152	A gray-green double-breasted school jacket with a crest over a white shirt and a striped tie, black gloves, black trousers and black shoes.
+C0009_153	A blue argyle sweater vest over a white shirt, beige trousers and brown shoes.
+C0009_154	A blue argyle sweater vest over a white shirt, beige trousers and brown shoes.
+C0009_155	A red track jacket and red track trousers striped white, white sneakers.
+C0009_158	A black blazer with a red armband over a white shirt and tie, black trousers and black shoes.
+C0009_159	A black high-collared school jacket buttoned up, black trousers and black shoes.
+C0009_160	A sage-green high-collared school jacket with a round badge, matching green trousers and black shoes.
+C0009_161	A blue high-collared school jacket and matching blue trousers, black shoes.
+C0009_162	A white suit jacket over a white shirt with sunglasses hooked at the chest, black trousers and brown shoes.
+C0009_163	A white high-collared school jacket with black trim and a red badge, white trousers and black shoes.
+C0009_164	A black tailcoat over a white waistcoat, a red tie, white gloves and black trousers.
+C0009_165	A red Santa hat and a long red coat striped in gold and trimmed with white fur, black gloves and black boots.
+C0009_166	A red hoodie with the hood up, a big gold star and the word HERO on it, ripped white trousers and red lace-up sneakers.
+C0009_167	A sleek black tactical suit with a tie and an armband, black gloves, and a black visor glowing red over his eyes.
+C0009_168	A long navy coat trimmed in white over a cream wrap top, a brown belt, cream leg guards and a silver gauntlet on one arm.
+C0009_169	A khaki military uniform with a red-banded peaked cap, white gloves, black boots and a saber at his hip.
+C0009_170	A black fedora, a black jacket with a feathered collar over a red shirt and a white tie, black trousers, gloves and shoes.
+C0009_171	A black bodysuit striped diagonally in dark blue and strapped with black belts, a ragged black cape, and a dark helmet with curved horns and glowing red eyes over his whole head.
+C0009_172	A blue double-breasted jacket and a small blue hat, black trousers striped blue down the side.
+C0009_173	A black-and-gray hero suit with a high collar and a golden bird on the chest, a gray bird helmet covering his whole head, black boots.
+C0009_174	A green armored field suit with gold plates on the chest, a gold helmet with a red visor covering his whole head.
+C0009_175	A green armored field suit with gold plates on the chest, his own head bare.
+C0009_176	A tiny, big-headed version of himself in his thief clothes: a red beaked mask, a white prince's coat with gold braid and a red cape.
+C0010_051	A black leotard under a black jacket with puffed shoulders and long tails, black thigh-high boots, a black choker, and a black mask over her eyes with silver swirls and long black ribbons.
+C0010_151	Long dark red hair tied back with a big red bow; a pale yellow knitted cardigan over a white shirt, a plaid skirt, white socks and brown shoes.
+C0010_152	Long dark red hair tied back with a big red bow; a black blazer with red buttons over a white shirt with a black bow, a plaid skirt, black tights and red shoes.
+C0010_153	Long dark red hair tied back with a big red bow; a turquoise top with black polka dots and puffed sleeves, a white skirt and blue sandals.
+C0010_154	Long dark red hair tied back with a big red bow; a white cable-knit sweater belted in black over a full red skirt, black ankle boots.
+C0010_155	Long dark red hair tied back with a big red bow; a red track jacket and red track trousers striped white, white sneakers.
+C0010_156	A pink ruffled off-the-shoulder bikini and pink flip-flops.
+C0010_158	Long dark red hair tied back with a big red bow; a black blazer with a red armband and a red ribbon, a short black skirt, black tights, a gun holstered at her thigh and red shoes.
+C0010_159	Long dark red hair tied back with a big red bow; a black school jacket with a yellow scarf, a gray houndstooth skirt, black tights and red shoes.
+C0010_160	Long dark red hair tied back with a big red bow; a sage-green school dress with a dark tie and a belt, white socks and brown shoes.
+C0010_161	Long dark red hair tied back with a big red bow; a black school dress with white stripes and an orange bow, black tights and red shoes.
+C0010_162	A short pink wig, a pale blue sleeveless dress with a white collar, and white shoes.
+C0010_163	Long dark red hair tied back with a big red bow; a navy blazer over a pleated skirt striped green and white, a black device on one wrist, white socks and brown shoes.
+C0010_164	Long dark red hair tied back with a big red bow; a black maid dress with a laced bodice, a white apron and a red ribbon, black over-the-knee socks and red shoes.
+C0010_165	Long dark red hair tied back with a big red bow; dressed as a snow fairy: a white fur hat, a white dress, stockings patterned with snowflakes and icy blue wings.
+C0010_166	Long dark red hair tied back with a big red bow; a red polka-dot top tied at the front with puffed sleeves, a plaid skirt, red over-the-knee socks and black heels.
+C0010_167	A sleek black-and-dark-red tactical suit with a tie and an armband, black gloves, and a black visor glowing red over her eyes.
+C0010_168	Long dark red hair tied back with a big red bow; a navy coat trimmed in white over a cream wrap top and shorts, cream leg guards and a silver gauntlet on one arm.
+C0010_169	A dark brown long-sleeved school dress, black tights and red shoes.
+C0010_170	Long dark red hair tied back with a big red bow; a red polka-dot top tied at the front with puffed sleeves, a plaid skirt, red over-the-knee socks and black heels.
+C0010_171	A black leotard under a black jacket with puffed shoulders and long tails, black thigh-high boots, a black choker, and a black mask over her eyes with silver swirls and long black ribbons.
+C0010_172	Long dark red hair tied back with a big red bow; a long blue sleeveless dress patterned with eye-like circles, blue gloves, blue boots and a small blue hat.
+C0010_173	A cream-and-red hero suit with a short skirt and a red emblem on the chest, a white bird helmet covering her whole head, black boots.
+C0010_174	A green armored field suit with gold plates on the chest, a gold helmet with a red visor covering her whole head.
+C0010_175	Long dark red hair tied back with a big red bow; a green armored field suit with gold plates on the chest, her own head bare.
+C0010_176	A tiny, big-headed version of herself in her thief clothes: a black mask with long ribbons, a black jacket and leotard, black thigh-high boots.

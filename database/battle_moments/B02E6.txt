@@ -1,0 +1,6 @@
+# B02E6 - Shadow Fukurai in Mementos (encounter 742): event script 0x2E6. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02E6_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02E6_BTLSTART
+^Are you sure you want to defy me? Misfortune will befall you => In a green-lit tunnel, a dark, crouching demon with great brown wings and curled horns hunches over, a flame burning atop its head.

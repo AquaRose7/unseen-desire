@@ -1,0 +1,9 @@
+# E719_011 - Shibuya: a fight in Yoshida's crowd, a heckler digs up his past, and he agrees to teach him to speak; the Sun Confidant
+# begins, then the interrogation (in-engine, ~40 s of its own time; 67 lines and choices; CORP019). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+# Cue times: the scene's own clock.
+^And while our society appears to be prosperous => By the old green train car, Yoshida in his green sash speaks from a low wooden box; passers-by hurry past.
+^Yes, but I cannot say that to the crowd => By the station's railings, away from the crowd, Yoshida stands with [{player}|the boy].
+0:23.5 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^Staging your crimes with calling cards => Sae, in a black suit, sits across the table from him.
+^Let's pursue your dream of becoming => Back by the station, Yoshida stands with him.

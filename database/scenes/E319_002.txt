@@ -1,0 +1,8 @@
+# E319_002 - the hotel lobby in Hawaii: room assignments (in-engine, ~24 s of its own time; 29 lines with a choice; September 8).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it.
+0:00.6 A bright hotel lobby full of flowers and palms, sunlight pouring in: Mishima, Ann, [{player}|the boy] and Ryuji, with his big backpack, stand by their suitcases.
+^Shuddup, we both stick out => Kawakami and Makoto have joined them.
+^Takamaki-san, have you decided => Two girls from Ann's class walk up to her.
+@Well, see you guys later => Ann goes off with the two girls.
+@Anyway, don't do anything stupid, okay? This => A gray picture of people walking.

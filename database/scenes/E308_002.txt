@@ -1,0 +1,3 @@
+# E308_002 - the prosecutor's lobby: Akechi and Sae on Medjed's defeat (in-engine, ~8 s of its own time; ~12 lines; August).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Stress is the enemy of beauty => In the pale marble lobby by a round table, Sae stands with her arms crossed; Akechi faces her, a hand at his chin.

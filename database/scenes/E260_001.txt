@@ -1,0 +1,4 @@
+# E260_001 - the walkway in Shibuya: how to deliver Kaneshiro's calling card (in-engine, ~7 s of its own time; 4 lines;
+# FINI_001_006 GOTO_CALENDAR, once his Palace's route is secured). Recorded 2026-10-22 night (frida\scene_capture.py). Cue
+# times: the scene's own clock.
+0:00.6 The sunlit walkway by the station: Yusuke, Ryuji, [{player}|the boy], Ann and Makoto gather at the railing, their bags at their feet.

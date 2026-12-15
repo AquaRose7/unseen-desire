@@ -1,0 +1,9 @@
+# E311_001 - the beach at sunset: Futaba tells them about her mother and joins, her code name (in-engine, ~44 s of its own time;
+# ~117 lines; August 29). Recorded 2026-10-21 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^We should probably start heading home => Sunset on the beach: the sky blazes orange over the sea. Yusuke holds his hands up toward it; Ann and Makoto crouch on the sand with Morgana, Ryuji sits, [{player}|the boy] stands, and Futaba stands alone at the water's edge.
+^You know... => Futaba crouches on the sand, the others standing around her.
+^I wished my mom would come back => Futaba gets to her feet.
+@Talk about makin' shit up => A close-up of Makoto's eyes, looking down.
+^I'll never forgive them => Close on Futaba: her eyes narrow behind her glasses.
+@Hey, that's inexcusable => Morgana leaps at Ryuji with a "Meow!"
+@Yup! Let's go home => The friends stand in a row against the orange sky as the picture fades.

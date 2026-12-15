@@ -1,0 +1,8 @@
+# E710_011 - Chihaya's table: the woman's fate changed, so Chihaya wants to test his power; the Fortune Confidant begins, then the
+# interrogation (in-engine, ~38 s of its own time; 50 lines and choices; CORP010). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line.
+# Cue times: the scene's own clock.
+^G-Goodness gracious => At Chihaya's purple-draped table in the Shinjuku back street, [{player}|the boy] sits across from her; she stares at her cards.
+0:20.3 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+0:25.1 Sae, in a black suit, sits across the table from him, a folder before her.
+^Is fate... really something => Back at Chihaya's table, she sits across from him.

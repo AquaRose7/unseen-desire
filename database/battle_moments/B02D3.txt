@@ -1,0 +1,6 @@
+# B02D3 - Shadow Jochi in Mementos (encounter 723): event script 0x2D3. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02D3_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02D3_BTLSTART
+^I'll send any trash that stands against me to the bottom of the ocean => In a green-lit tunnel, a pale, stooped figure in a white tunic swings a long hammer over its shoulder.

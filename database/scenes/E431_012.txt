@@ -1,0 +1,5 @@
+# E431_012 - asleep, in the Velvet Room: Igor marvels at the comeback; "if everything goes well" (in-engine, ~23 s of its own time;
+# 13 lines with a choice; the night of the heist). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+@That is... if everything goes well => The Velvet Room fades to black.
+0:01.1 Close on [{player}|the boy] asleep in his striped prison clothes; his eyes open.
+0:05.0 The Velvet Room from above: Igor at his desk on the round blue carpet in the mist; behind him, between the twin wardens, [{player}|the boy] steps up to the bars.

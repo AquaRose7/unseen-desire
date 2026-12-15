@@ -1,0 +1,5 @@
+# E805_021 - Harajuku's Takenoko Street with Makoto, the first visit: the fashion gives her culture shock; she decides to try
+# what she has kept from herself, and wonders about makeup (in-engine, ~8 s of its own time; 14 lines and a choice; a Confidant
+# hangout spot, CORP002). Recorded 2026-10-23 (frida\scene_capture.py). Clothes change with the season, so they are not
+# described. "^fragment => text" = said BEFORE that line.
+^a lot of people here are wearing strange attire => Harajuku: the flower-topped arch of Takenoko Street, its colorful shop signs, shoppers streaming beneath; Makoto stands with [{player}|the boy] at the entrance.

@@ -1,0 +1,6 @@
+# E723_092 - the counselor's office: Maruki tells what happened to Rumi, his fiancée, attacked by a burglar in front of him,
+# and the vow it gave his research; he hints there is something he will need forgiveness for (in-engine, ~22 s of its own
+# time; 52 lines and choices; CORP023, Councillor rank 9). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line.
+^Thanks for coming. => The counselor's office: Dr. Maruki, in his white coat, sits in his armchair; [{player}|the boy] sits on the brown sofa beside the low table.
+@that came out way too ominous => The room goes dark.

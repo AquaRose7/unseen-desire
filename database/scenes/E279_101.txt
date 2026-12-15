@@ -1,0 +1,4 @@
+# E279_101 - a Yongen-Jaya backstreet: Ryuji suggests asking the neighbors about Futaba (in-engine, ~6 s of its own time; ~10
+# lines; July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+^Yo. => On a backstreet by a vending machine and a hedge, Ryuji walks up to [{player}|the boy].
+@It never is => [{player}|The boy] heads off down the street.

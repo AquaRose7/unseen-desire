@@ -1,0 +1,13 @@
+# digit_rows.py --write: HTB stem, hit index, the row's letter, the digit's place in the code (1 - 5, 0 = the row's check), the flowscript COUNT holding the row (a leading 1, then the digits), the digit's place value, the pedestal's model (its laid-out id; its animation is the light: 1 then 2 lit, 3 then 0 dark; -1 none)
+F155_003_00 17 B 1 160 10000 3258
+F155_003_00 18 B 2 160 1000 3256
+F155_003_00 19 B 3 160 100 3254
+F155_003_00 20 B 4 160 10 3252
+F155_003_00 21 B 5 160 1 3250
+F155_003_00 16 B 0 160 0 3260
+F155_003_00 14 R 1 164 10000 3259
+F155_003_00 13 R 2 164 1000 3257
+F155_003_00 12 R 3 164 100 3255
+F155_003_00 11 R 4 164 10 3253
+F155_003_00 10 R 5 164 1 3251
+F155_003_00 15 R 0 164 0 3261

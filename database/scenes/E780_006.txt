@@ -1,0 +1,6 @@
+# E780_006 - the attic at night: a message comes in (in-engine, ~7 s of its own time; 1 line; a calendar "if": a Confidant's
+# invitation for the next free day, bit 3695). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+^Who could that be at this hour => His phone beeps.
+@Who could that be at this hour => He lifts the phone and reads it.
+0:00.6 Night in the attic: [{player}|the boy] lies on his bed, Morgana curled up beside him.

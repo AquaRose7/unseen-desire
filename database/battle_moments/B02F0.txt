@@ -1,0 +1,6 @@
+# B02F0 - Shadow Tsuboi in Mementos (encounter 752): event script 0x2F0. Its cutscene numbers are set at run time: played from its cutscene
+# folder (folder_list.py) in the real battle (battle_live\02F0_<n>) and matched to its line through the script (scene_map.py: 100 at the
+# start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02F0_BTLSTART
+^This world consists of the strong and the weak => In a green-lit tunnel, a gaunt, ribbed creature the color of rust stands on long thin legs, a long tail coiling up over its head.

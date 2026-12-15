@@ -1,0 +1,6 @@
+# E247_001 - Kaneshiro's Palace: the thieves spot the floating bank above the city (in-engine, ~12 s of its own time; 12 lines;
+# FHIT_154_015, the first sight of the Palace). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line, "@" after it.
+0:00.5 On a street of neon signs and towering green-lit buildings, the thieves skid to a stop and look up.
+^Is that it => High above the city floats a round building ringed with glowing teal windows, a golden dome and yellow trees on top.
+@Up in the air... No wonder => Back on the street, Skull, Panther, Fox and Joker stand together, Mona at their feet.

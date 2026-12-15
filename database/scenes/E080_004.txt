@@ -1,0 +1,2 @@
+# E080_004 - a cut game-over variant: "you lie fallen" and a voice asks if he is a hero (Japanese text only; E080_001 / 003 play). Never shipped: its lines are untranslated Japanese and no script
+# calls it by number. This file only marks it as checked (2026-10-24).

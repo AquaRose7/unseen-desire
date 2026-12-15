@@ -1,0 +1,5 @@
+# B02E0 - Shadow Minamoto in Mementos (encounter 736): event script 0x2E0. Written 2026-11-30 from its cutscenes played by a test script
+# in the real battle (battle_live\02E0_<n>). Named as the battle's own lines name him.
+
+== BTL_02E0_BTLSTART
+^The Phantom Thieves are nothing if they don't listen to my request => Shadow Minamoto leaps out in red samurai armor, a pale masked face under a dark helmet, a long blade in his hand.

@@ -1,0 +1,13 @@
+# E264_002 - Kaneshiro's Palace, the vault: Shadow Kaneshiro's true form - a fly-man - before the boss battle (in-engine, voiced
+# lines that run by themselves, ~41 s of its own time; 7 lines). Written 2026-10-24 from the scene's own frames
+# (frida\scene_capture.py; times = the scene's clock). Cues sit in the gaps between the voices.
+0:01 In the vault, Shadow Kaneshiro hunches over, his back swelling, banknotes scattered across the floor.
+0:04.8 Seen from above, he crouches among the money.
+0:07 His legs bend wide; dark drops fall onto the floor beneath him.
+0:15 Insect wings burst out of his back in a spray of black.
+0:17.7 His face turns up: huge red compound eyes, like a fly's.
+0:22.5 Two of his men flee past, screaming: a thug in a flowered shirt and one in a dark suit and tinted glasses.
+0:24.3 [{player}|The boy], masked, looks on.
+0:25.2 Kaneshiro stands transformed: a fly-man in a white suit, buzzing wings at his back, red bug eyes.
+0:33.5 Astride her glowing motorcycle, Makoto glares at him.
+0:38.5 He rises into the air on his wings, gold in his fist.

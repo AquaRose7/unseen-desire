@@ -1,0 +1,7 @@
+# E710_020 - Chihaya's fortune-telling table in a Shinjuku back street: an office lady's reading says her new business is
+# doomed; he tells her to overturn her fate, she leaves resolved, and the cards turn to success (in-engine, ~28 s of its own
+# time; 69 lines and choices; CORP010, Fortune rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text"
+# = said BEFORE that line, "@" after it.
+^Good evening. => A dim back street, a steel shutter and a "for rent" sign behind. Chihaya, in a black headband, sits at her small purple-draped table, a woman in a beige coat across from her; [{player}|the boy] stands behind Chihaya.
+@Show us the truth, O divine power => The picture fades to black and returns; Chihaya reads the cards on the table, the view blurring.
+@If you'll excuse me, Mifune-sensei => The woman gets up and leaves; [{player}|the boy] sits down on the stool across from Chihaya.

@@ -1,0 +1,6 @@
+# E236_001 - the mock-exam hall: Akechi stops Makoto (in-engine, ~17 s of its own time; ~25 lines; June 12, after the exam).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line; "@" = after it.
+0:00.7 A university gate of red brick; a sign beside it in Japanese points the way to a national mock exam.
+0:03.8 Inside, in a bright hallway of notice boards, Makoto walks with her bag among the students.
+^You're Sae-san's younger sister => Akechi walks up behind her, in a white short-sleeved shirt and a striped tie.
+@See you later. Give Sae-san my regards => Akechi walks away down the hallway; Makoto stays, frowning.

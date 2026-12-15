@@ -1,0 +1,3 @@
+# E410_101 - Shido's Palace, the casino floor after the fight: the third letter; Shido behind Kaneshiro and Madarame (in-engine, ~7 s of
+# its own time; 12 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.5 Among the slot machines, the team in thief outfits surrounds the beaten TV president in his gray jacket.

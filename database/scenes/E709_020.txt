@@ -1,0 +1,6 @@
+# E709_020 - the attic: after Akihabara, Futaba admits she wants to go back to school and writes a "promise list" like her
+# mother used to make, four goals to work through with his help (in-engine, ~24 s of its own time; 47 lines and choices;
+# CORP009, Hermit rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Akihabara was lots of fun => The attic: Futaba, in her big headphones, sits curled up on the old sofa; [{player}|the boy] sits on a chair beside it.
+^My mom used to have me do that all the time => Futaba has hopped up from the sofa.
+^...All done! => Futaba sits back down, a sheet of paper on the table before her: the promise list.

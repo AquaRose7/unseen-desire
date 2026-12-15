@@ -1,0 +1,5 @@
+# E698_001 - a sick girl by the vending machines; Morgana thinks of the doctor at Leblanc (in-engine, 8.5 s of its own time; 10
+# lines with a choice; April 16, morning). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE
+# that line.
+^What's wrong? You don't look so good => On a street by a row of vending machines, [{player}|the boy] walks past two schoolgirls; one leans on the other, pale.
+@I'm sure the doctor can prescribe => The two girls walk off together down the street.

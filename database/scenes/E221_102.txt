@@ -1,0 +1,4 @@
+# E221_102 - the student council room: tips about blackmail in Shibuya (in-engine, 17 s of its own time; 15 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+0:00.6 In the student council room, a girl sits at the long table and a boy stands by the lockers.
+^What is the meaning of that posting => Makoto has come in and stands before them.

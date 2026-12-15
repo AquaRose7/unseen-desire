@@ -1,0 +1,6 @@
+# E484_120 - Mementos after Kasumi's awakening: she can't be weak anymore; Morgana is impressed she can still stand; she recognizes
+# "Amamiya-senpai" - why are they dressed like this? A long story; Shadows found them - follow my lead (in-engine, ~19 s of its own
+# time; 17 lines and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+@I can't... be weak anymore => Kasumi bends over, then straightens up.
+^Looks like they've found us => Red-black shapes of Shadows rise from the floor around them.
+0:00.6 The white station plaza: Kasumi, in a black-and-red thief's outfit with a red ribbon, stands beside Joker and Morgana.

@@ -1,0 +1,8 @@
+# E310_002 - the beach: Ryuji, Yusuke and the boy try to pick up girls (in-engine, ~37 s of its own time; no lines, only the
+# characters' reaction marks; August 29). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 On the crowded beach, Ryuji, Yusuke in a white hoodie and [{player}|the boy] walk up to two girls lounging in deck chairs.
+0:07.5 The girls turn away; the boys flinch.
+0:11.2 Further along, Ryuji sidles up to a girl in a bikini beside a beach ball; she tilts her head.
+0:17.1 A tall, tanned, muscular man strolls up behind her, hands on his hips; the boys back off.
+0:24.6 At the water's edge another girl in a bikini walks up, and Ryuji turns to her.
+0:34.2 She walks off past him; Ryuji hangs his head, and the other two sweat.

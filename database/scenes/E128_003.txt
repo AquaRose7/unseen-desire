@@ -1,0 +1,6 @@
+# E128_003 - back at the school gate, and the app (in-engine, 28 s of its own time; 37 lines). Written 2026-10-19 from the scene's
+# own frames (frida\scene_capture.py).
+^We're at school => Ryuji and [{player}|the boy] are back at the foot of Shujin's front steps; students walk out past them.
+@Let's go. => They walk off together, and soon arrive back at the same steps.
+@Lemme see your phone => Ryuji takes the phone and frowns at the screen.
+^Hey, what're you => The street around them flushes red and purple.

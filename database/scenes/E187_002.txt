@@ -1,0 +1,7 @@
+# E187_002 - the principal's office: a task for the student council president (in-engine, 22 s of its own time; 34 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). Her FIRST appearance: "Dignified Student" until the principal
+# names her ("Makoto Niijima", 0:04.4) — her look comes before it, without the name.
+^Excuse me => In the principal's office, a girl walks in and stands before his desk. Short brown hair in a neat bob with a braid at the side, red eyes, a white blouse under a black vest, a plaid skirt and dark tights.
+^Haha, how wise => She bows her head, stiffly.
+@If you'll excuse me then => She turns and walks out; the principal stays slumped at his desk.
+^It's me, sir => He holds his phone to his ear, a fawning smile on his face.

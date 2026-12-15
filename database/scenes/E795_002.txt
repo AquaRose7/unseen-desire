@@ -1,0 +1,4 @@
+# E795_002 - studying together with a friend (here Haru) in a Leblanc booth (in-engine, ~13 s of its own time; 9 lines and a
+# choice; a Confidant's "study together" hangout, CORP004 / 009, the Leblanc version of E795_000 / 001). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 In a Leblanc booth, [{player}|the boy] bends over an open notebook beside two coffee cups.

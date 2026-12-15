@@ -1,0 +1,9 @@
+# E449_001 - the depths of Mementos after the battle: the sphere has opened into a giant golden grail; the masses' worship restores it;
+# the floor dissolves into light, and a voice calls Morgana (in-engine, ~36 s of its own time; 37 lines and choices; December 24; after
+# its battle). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it. The voice keeps the game's label.
+0:01.5 The dark shell has fallen away: a giant golden grail of woven, gleaming strands stands in the hall of red cells, the thieves silhouetted before it.
+^You shall offer your hearts to me => Purple lightning crackles around the golden grail.
+@You shall offer your hearts to me => A white flash fills the hall.
+^Hey, the ground's => The floor under the thieves breaks into pieces over glowing white light.
+@Hell no => From above, the grail stands over a floor turned to white light; then everything is white.

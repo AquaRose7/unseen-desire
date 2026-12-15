@@ -1,0 +1,4 @@
+# E738_002 - the first day of exams at Shujin: a multiple-choice question, then an essay on how phones play voices, which Morgana
+# walks him through - and time runs out before he finishes (in-engine, ~7 s of its own time; 27 lines and choices; Ms. Kawakami
+# proctors). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Today's the first day of exams => A classroom during the exam: [{player}|the boy] sits at a desk, writing, Ms. Kawakami at the front.

@@ -1,0 +1,6 @@
+# E455_001 - the depths of Mementos: Futaba warns of a dangerous enemy; a winged guardian, the "Herald of Death", orders the
+# escaped prisoners back to their cells; Morgana: no reasoning with it - beat it and break through (in-engine, ~10 s of its own
+# time; 7 lines; a boss battle follows). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line, "@" after it.
+^Careful! => The depths of Mementos under a red sky, giant iron ribs and bars all around: the thieves hurry forward in their thief outfits.
+@Enemy incoming! It's pretty dangerous => Golden shards flash; a blinding white light falls from above, and in it a winged angel descends, a sword in hand, before the thieves.

@@ -1,0 +1,4 @@
+# E840_151 - hanging out with Ohya: trading info at the Crossroads bar (in-engine, ~5 s of its own time; 3 lines; CORP015, a Confidant hangout; its own
+# script picks the thought lines by her rank, so the cue is timed by the scene's own clock). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes change with the season, so they are not described.
+0:00.5 The Crossroads bar in Shinjuku, a neon heart over the bottles: Ohya and [{player}|the boy] sit at the counter, Lala-chan behind it.

@@ -1,0 +1,3 @@
+# E880_008 - a packed train: an office worker's woes; Ryuji wincing (in-engine, ~5 s of its own time; 4 lines; November 24). Recorded
+# 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 A packed rush-hour train rattling along: Ryuji stands squeezed among office workers in dark suits.

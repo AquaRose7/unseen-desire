@@ -1,0 +1,6 @@
+# B02D6 - Shadow Yatagai in Mementos (encounter 726): event script 0x2D6. Its cutscene numbers are set at run time: played from its
+# cutscene folder (folder_list.py) in the real battle (battle_live\02D6_<n>) and matched to its line through the script (scene_map.py: 100
+# at the start). Its line has no speaker name: the Shadow is not named here (the battle's own banner names it).
+
+== BTL_02D6_BTLSTART
+^I didn't do anything baaad => In a dim tunnel floats a bloated green mass of faces wreathed in a purple haze.

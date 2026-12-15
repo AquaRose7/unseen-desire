@@ -1,0 +1,5 @@
+# E483_030 - the nurse's office: Maruki asks his opinion about someone with high expectations (in-engine, ~15 s of its own time;
+# ~25 lines with choices; July — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line.
+^It sure has heated up => In the nurse's office, Maruki sits in a leather armchair; [{player}|the boy] sits across the low table from him.
+@And enjoy your vacation! => A gray picture of a crowded train car.

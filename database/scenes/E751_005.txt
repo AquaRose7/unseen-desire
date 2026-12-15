@@ -1,0 +1,8 @@
+# E751_005 - Christmas Eve on the third-semester path with Makoto, part 3 of 3: cake in the attic; she gives him a Wristwatch "in
+# case we lose track of time together", wipes cream off his nose, thanks him for loving her; snow falls outside, the trains will
+# stop, and she stays a little longer (in-engine, ~20 s of its own time; 32 lines and four choices; after E751_003). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^It's so good => In the attic, Makoto and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+^You had some cream on your nose => She leans over and wipes his nose with her finger.
+^The snow must have picked up => Kneeling on his bed, they look out the attic window at snow falling in the night.
+@This much snow is bound to stop the train schedules => He puts his arm around her, and she leans against him.

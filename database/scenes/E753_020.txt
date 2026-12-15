@@ -1,0 +1,4 @@
+# E753_020 - February 15 on the third-semester path: Makoto's giri-choco, a token of appreciation, "doesn't have to be a big deal" (in-engine, ~6 s of its own time; 8 lines and a choice; the calendar's
+# February 15 when Makoto's Confidant is at rank 10; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). The opening is
+# timed (the scene's own clock): its first lines hold the player's name. Clothes are not described.
+0:00.5 Shujin's hallway by the stairs: Makoto stands at the foot of the steps as [{player}|the boy] comes down.

@@ -1,0 +1,19 @@
+# E340_002 - Okumura's Palace: the fiancé's cognition becomes a robot; Haru's awakening (in-engine, ~116 s of its own time; voiced
+# subtitles, plays by itself; September, in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's
+# own clock, in the gaps between the voiced lines. Her Persona is not named here (its speaker label is the game's).
+0:03.2 The fiancé spreads his arms wide, grinning, beside Shadow Okumura.
+0:07.7 Darkness; a red visor glows, and he becomes a hulking white robot in a suit and purple tie, with huge cannon fists.
+0:13.8 The robot looms over Haru, raising its giant fists.
+0:19.0 Seen from below, between its fists: Haru, small on the floor; her gloved hand clenches.
+0:28.0 The thieves face the white robot across the hall.
+0:29.3 A white flash floods the view.
+0:33.8 Haru swings a feathered fan and slaps the robot's face in a burst of light.
+0:38.5 Close on Haru's eyes: a tear runs down her cheek.
+0:41.7 Haru clutches her head and falls to her knees; behind her rises a giant figure in a domed purple gown, blue fire crackling.
+0:54.1 Inside the robot's cockpit, Shadow Okumura watches.
+0:59.4 Across the hall the thieves watch, in their thief outfits, Morgana at their feet.
+1:07.3 Close on her face: she grips the white mask over it, a trickle of blood at her lips.
+1:11.8 Haru looks up, her eyes glowing yellow, then closes them.
+1:17.0 Close on the masked lady: a pink masquerade mask with yellow eyes, a white lace collar, a black feather sweeping past.
+1:22.0 A burst of red: the masked lady behind her opens her gown into rows of gun barrels, and Haru raises a great axe.
+1:38.0 Shadow Okumura walks away; the robot raises its fists.

@@ -1,0 +1,7 @@
+# E511_230 - Maruki's Palace after the fight with his creature: negotiation is pointless; Maruki wants them to see his new reality
+# with their own eyes - their friends already enjoy it; he won't hand Sumire over; he leaves with her - January 9th, a week from
+# today; Akechi: he got away (in-engine, ~12 s of its own time; 20 lines and a choice). Recorded 2026-10-24
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Shall we continue this => On the stage beneath the fan of pink lights, Maruki stands holding Sumire; Joker and Akechi face him.
+^Once you've seen the results => Maruki holds the sleeping Sumire in his arms.
+@you really are going through with this => A white flash: Maruki and Sumire are gone; Joker and Akechi stand alone on the stage.

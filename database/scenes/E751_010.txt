@@ -1,0 +1,7 @@
+# E751_010 - Christmas Eve on the third-semester path with Haru, part 1 of 3 (then E751_013, E751_015): she wanted time with him;
+# dinner first, and holding hands - normal, even expected, for a couple on Christmas Eve - gives her butterflies (in-engine, ~12 s
+# of its own time; 12 lines and two choices; December 24 evening with Haru as his girlfriend; RE_FINDINGS §94c). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Apologies for the imposition => Christmas Eve night in Shibuya: Haru, in a pale coat and pink skirt, meets [{player}|the boy], in a leather jacket, on the station square.
+^Well then. Would you like to get dinner => The square fills with the Christmas Eve crowd around them.
+^I'm getting butterflies => He takes her hand; they stand hand in hand in the crowd.

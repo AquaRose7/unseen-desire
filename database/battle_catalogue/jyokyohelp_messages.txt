@@ -1,0 +1,596 @@
+0 BLANK_PLAYER | Not Used
+1 BLANK_ENEMY | Not Used
+2 BATK_MATK_RES | Attack reverted!
+3 BATK_MATK_RES_2 | Attack reverted!
+4 HIT_ESC_RESET | Accuracy/Evasion reverted!
+5 HIT_ESC_RESET_2 | Accuracy/Evasion reverted!
+6 DEF_RESET_PLA | Defense reverted!
+7 DEF_RESET_ENE | Defense reverted!
+8 HIRISK_RESET_ | Critical rate reverted!
+9 HIRISK_RESET__2 | Critical rate reverted!
+10 RISKHG_RESET_ | Critical rate reverted!
+11 RISKHG_RESET__2 | Critical rate reverted!
+12 BADx2_RESET_P | Ailment susceptibility reverted!
+13 BADx2_RESET_E | Ailment susceptibility reverted!
+14 AGINDA_RESET_ | Fire affinity reverted!
+15 AGINDA_RESET__2 | Fire affinity reverted!
+16 BUFNDA_RESET_ | Ice affinity reverted!
+17 BUFNDA_RESET__2 | Ice affinity reverted!
+18 GALNDA_RESET_ | Wind affinity reverted!
+19 GALNDA_RESET__2 | Wind affinity reverted!
+20 JIONDA_RESET_ | Electricity affinity reverted!
+21 JIONDA_RESET__2 | Electricity affinity reverted!
+22 REDWALL_F_PLA | Fire resistance reverted...
+23 REDWALL_F_ENE | Fire resistance reverted...
+24 WHITEWALL_F_P | Ice resistance reverted...
+25 WHITEWALL_F_E | Ice resistance reverted...
+26 BLUEWALL_F_PL | Electricity resistance reverted...
+27 BLUEWALL_F_EN | Electricity resistance reverted...
+28 GREENWALL_F_P | Wind resistance reverted...
+29 GREENWALL_F_E | Wind resistance reverted...
+30 BAD_ATTACK_PL | frenzies!
+31 BAD_ATTACK_EN | frenzies!
+32 BAD_SKIP_PLAY | Cannot move due to ailment!
+33 BAD_SKIP_ENEM | Cannot move due to ailment!
+34 BAD_GEKIDO_PL | is enraged!
+35 BAD_GEKIDO_EN | is enraged!
+36 HP_PLAYER | Insufficient HP!
+37 HP_ENEMY | Insufficient HP!
+38 SP_PLAYER | Insufficient SP!
+39 SP_ENEMY | Insufficient SP!
+40 UNUSABLE_SKIL | Forgot how to use skills!
+41 UNUSABLE_SKIL_2 | Forgot how to use skills!
+42 ESCAPE_PLAYER | Bug 04
+43 ESCAPE_ENEMY | ran away...
+44 BATK_MATK_SET | Attack up!
+45 BATK_MATK_SET_2 | Attack up!
+46 HIT_ESC_SET_P | Accuracy/Evasion up!
+47 HIT_ESC_SET_E | Accuracy/Evasion up!
+48 DEF_SET_PLAYE | Defense up!
+49 DEF_SET_ENEMY | Defense up!
+50 ENG_SET_PLAYE | ATK/DEF/Accuracy/Evasion up!
+51 ENG_SET_ENEMY | ATK/DEF/Accuracy/Evasion up!
+52 RND_SET_PLAYE | ATK/DEF/Accuracy/Evasion down!
+53 RND_SET_ENEMY | ATK/DEF/Accuracy/Evasion down!
+54 HIRISK_SET_PL | Critical rate up!
+55 HIRISK_SET_EN | Critical rate up!
+56 RISKHG_SET_PL | Critical rate greatly up!
+57 RISKHG_SET_EN | Critical rate greatly up!
+58 BADx2_SET_PLA | Ailment susceptibility up!
+59 BADx2_SET_ENE | Ailment susceptibility up!
+60 BATK_MATK_DOW | Attack down!
+61 BATK_MATK_DOW_2 | Attack down!
+62 HIT_ESC_DOWN_ | Accuracy/Evasion down!
+63 HIT_ESC_DOWN__2 | Accuracy/Evasion down!
+64 DEF_DOWN_SET_ | Defense down!
+65 DEF_DOWN_SET__2 | Defense down!
+66 DEKAJA_PLAYER | All stat increases nullified!
+67 DEKAJA_ENEMY | All stat increases nullified!
+68 DEKUNDA_PLAYE | All stat decreases nullified!
+69 DEKUNDA_ENEMY | All stat decreases nullified!
+70 POWERCHARGE_P | charged up!
+71 POWERCHARGE_E | charged up!
+72 MINDCHARGE_PL | is focused!
+73 MINDCHARGE_EN | is focused!
+74 K_AGINDA2_PLA | Fire resistance nullified!
+75 K_AGINDA2_ENE | Fire resistance nullified!
+76 K_BUFUNDA2_PL | Ice resistance nullified!
+77 K_BUFUNDA2_EN | Ice resistance nullified!
+78 K_JIONDA2_PLA | Electricity resistance nullified!
+79 K_JIONDA2_ENE | Electricity resistance nullified!
+80 K_GARUNDA2_PL | Wind resistance nullified!
+81 K_GARUNDA2_EN | Wind resistance nullified!
+82 OKANE_PLAYER | Threw yen away!
+83 OKANE_ENEMY | Threw yen away!
+84 TETORABLAKE_P | Tetrakarn nullified!
+85 TETORABLAKE_E | Tetrakarn nullified!
+86 MAKARABLAKE_P | Makarakarn nullified!
+87 MAKARABLAKE_E | Makarakarn nullified!
+88 TETORAJA_PLAY | Tetoraja activated!
+89 TETORAJA_ENEM | Tetoraja activated!
+90 REDWALL_PLAYE | Fire resistance up!
+91 REDWALL_ENEMY | Fire resistance up!
+92 WHITEWALL_PLA | Ice resistance up!
+93 WHITEWALL_ENE | Ice resistance up!
+94 BLUEWALL_PLAY | Electricity resistance up!
+95 BLUEWALL_ENEM | Electricity resistance up!
+96 GREENWALL_PLA | Wind resistance up!
+97 GREENWALL_ENE | Wind resistance up!
+98 TETRKN_PLAYER | A Physical wall has been erected!
+99 TETRKN_ENEMY | A Physical wall has been erected!
+100 MAKRKN_PLAYER | A Magic wall has been erected!
+101 MAKRKN_ENEMY | A Magic wall has been erected!
+102 TTRJYA_PLAYER | An insta-kill wall has been erected!
+103 TTRJYA_ENEMY | An insta-kill wall has been erected!
+104 BATK_MATK_ADD | Attack increase extended!
+105 BATK_MATK_ADD_2 | Attack increase extended!
+106 HIT_ESC_ADD_P | Accuracy/Evasion boost extended!
+107 HIT_ESC_ADD_E | Accuracy/Evasion boost extended!
+108 DEF_ADD_PLAYE | Defense increase extended!
+109 DEF_ADD_ENEMY | Defense increase extended!
+110 BATK_MATK_DOW_3 | Attack decrease extended!
+111 BATK_MATK_DOW_4 | Attack decrease extended!
+112 HIT_ESC_DOWN__3 | Accuracy/Evasion drop extended!
+113 HIT_ESC_DOWN__4 | Accuracy/Evasion drop extended!
+114 DEF_DOWN_ADD_ | Defense decrease extended!
+115 DEF_DOWN_ADD__2 | Defense decrease extended!
+116 RND_ADD_PLAYE | All stat decreases extended!
+117 RND_ADD_ENEMY | All stat decreases extended!
+118 REDWALL_ADD_P | Fire resistance extended!
+119 REDWALL_ADD_E | Fire resistance extended!
+120 WHITEWALL_ADD | Ice resistance extended!
+121 WHITEWALL_ADD_2 | Ice resistance extended!
+122 BLUEWALL_ADD_ | Electricity resistance extended!
+123 BLUEWALL_ADD__2 | Electricity resistance extended!
+124 GREENWALL_ADD | Wind resistance extended!
+125 GREENWALL_ADD_2 | Wind resistance extended!
+126 K_AGINDA2_ADD | Fire break extended!
+127 K_AGINDA2_ADD_2 | Fire break extended!
+128 K_BUFUNDA2_AD | Ice break extended!
+129 K_BUFUNDA2_AD_2 | Ice break extended!
+130 K_JIONDA2_ADD | Electricity break extended!
+131 K_JIONDA2_ADD_2 | Electricity break extended!
+132 K_GARUNDA2_AD | Wind break extended!
+133 K_GARUNDA2_AD_2 | Wind break extended!
+134 SET_BAD_ENZYO | Inflicted with burn...
+135 SET_BAD_ENZYO_2 | Inflicted with burn!
+136 SET_BAD_TOUKE | Inflicted with freeze...
+137 SET_BAD_TOUKE_2 | Inflicted with freeze!
+138 SET_BAD_KANDE | Inflicted with shock...
+139 SET_BAD_KANDE_2 | Inflicted with shock!
+140 SET_BAD_MEMAI | Inflicted with dizziness...
+141 SET_BAD_MEMAI_2 | Inflicted with dizziness!
+142 SET_BAD_PANIC | Inflicted with confusion...
+143 SET_BAD_PANIC_2 | Inflicted with confusion!
+144 SET_BAD_KYOUH | Inflicted with fear...
+145 SET_BAD_KYOUH_2 | Inflicted with fear!
+146 SET_BAD_BOUKY | Inflicted with forgetfulness...
+147 SET_BAD_BOUKY_2 | Inflicted with forgetfulness!
+148 SET_BAD_KUUHU | Inflicted with hunger...
+149 SET_BAD_KUUHU_2 | Inflicted with hunger!
+150 SET_BAD_SUIMI | Inflicted with sleep...
+151 SET_BAD_SUIMI_2 | Inflicted with sleep!
+152 SET_BAD_GEKID | Inflicted with rage...
+153 SET_BAD_GEKID_2 | Inflicted with rage!
+154 SET_BAD_ZETUB | Inflicted with despair...
+155 SET_BAD_ZETUB_2 | Inflicted with despair!
+156 SET_BAD_SENNO | Brainwashed...
+157 SET_BAD_SENNO_2 | Brainwashed!
+158 SET_BAD_MOUSE | Turned into a mouse...
+159 SET_BAD_MOUSE_2 | Turned into a mouse!
+160 BAD_ESCAPE_PL | withdrew!
+161 BAD_ESCAPE_EN | withdrew!
+162 BOSS_01_LOOK_ | Kamoshida is staring at Ann...
+163 BOSS_01_LOOK__2 | Kamoshida is staring at Ryuji...
+164 BOSS_01_HP_LA | The Treasure prevents his collapse!
+165 BOSS_04_not_f | Cognitive Wakaba Isshiki is groaning...
+166 FLANDA_RESET_ | Nuclear affinity reverted!
+167 FLANDA_RESET__2 | Nuclear affinity reverted!
+168 PSYNDA_RESET_ | Psychokinesis affinity reverted!
+169 PSYNDA_RESET__2 | Psychokinesis affinity reverted!
+170 FLAWALL_F_PLA | Nuclear resistance reverted...
+171 FLAWALL_F_ENE | Nuclear resistance reverted...
+172 PSYWALL_F_PLA | Psychokinesis resistance reverted...
+173 PSYWALL_F_ENE | Psychokinesis resistance reverted...
+174 KUISIB_PLAYER | Withstood the attack!
+175 KUISIB_ENEMY | Withstood the attack!
+176 FUKUTU_PLAYER | Survived and restored HP!
+177 FUKUTU_ENEMY | Survived and restored HP!
+178 WAIT_MAGIC_CH | Gathering magic power...
+179 BOSS_02_not_m | Shadow Madarame is groaning...
+180 BOSS_02_notmo | The right eye cannot move!
+181 BOSS_02_notmo_2 | The left eye cannot move!
+182 BOSS_02_notmo_3 | The nose cannot move!
+183 BOSS_02_notmo_4 | The mouth cannot move!
+184 SET_BAD_NURIT | Inflicted with paint...
+185 COMP_D1_LAY_1 | Can't attack due to hostage!
+186 BOSS_01_USE_S | Kamoshida is smirking...
+187 BOSS_01_SET_S | Kamoshida's eyes are wide open...
+188 BOSS_01_AFTER | Kamoshida seems dejected...
+189 BOSS_05_WATCH | Shadow Okumura seems hesitant...
+190 BOSS_05_SONG | The robo-employee is dazed...
+191 REINFORCE_00 | But no one came...
+192 CHAGE_WOMANB | Shadow Sae is breathing heavily...
+193 NO_TARGET | No target available.
+194 HOMUNCULUS | The Homunculus sacrificed itself!
+195 K_FLANDA_PLAY | Nuclear resistance nullified!
+196 K_FLANDA_ENEM | Nuclear resistance nullified!
+197 K_PSYNDA_PLAY | Psychokinesis resistance nullified!
+198 K_PSYNDA_ENEM | Psychokinesis resistance nullified!
+199 K_FLANDA_ADD_ | Nuclear break extended!
+200 K_FLANDA_ADD__2 | Nuclear break extended!
+201 K_PSYNDA_ADD_ | Psychokinesis break extended!
+202 K_PSYNDA_ADD__2 | Psychokinesis break extended!
+203 FLAYWALL_PLAY | Nuclear resistance up!
+204 FLAYWALL_ENEM | Nuclear resistance up!
+205 PSYWALL_PLAYE | Psychokinesis resistance up!
+206 PSYWALL_ENEMY | Psychokinesis resistance up!
+207 FLAYWALL_ADD_ | Nuclear resistance extended!
+208 FLAYWALL_ADD__2 | Nuclear resistance extended!
+209 PSYWALL_ADD_P | Psychokinesis resistance extended!
+210 PSYWALL_ADD_E | Psychokinesis resistance extended!
+211 BADSTATUS_REC | Status ailment recovered!
+212 KARO_KARA_JUS | Caroline to Justine!
+213 JUSU_KARA_KAR | Justine to Caroline!
+214 EXCESS | There are no further effects.
+215 HIRISK_ADD | Critical rate increase extended!
+216 BADx2_ADD | Ailment susceptibility extended!
+217 SENNOH_HEAL | healed the enemy!
+218 SENNOH_TAL | Enemy Attack up!
+219 SENNOH_RAK | Enemy Defense up!
+220 SENNOH_SUK | Enemy Accuracy/Evasion up!
+221 ITEM_DIS | Threw away !
+222 SENNOH_TAL_AD | Attack increase extended!
+223 SENNOH_RAK_AD | Defense increase extended!
+224 SENNOH_SUK_AD | Accuracy/Evasion boost extended!
+225 BAD_TOUKETU_N | is frozen!
+226 BAD_KANDEN_NO | is shocked!
+227 BAD_PANIC_NOW | is confused!
+228 BAD_SLEEP_NOW | is asleep...
+229 BAD_GEKIDO_NO | is enraged!
+230 BAD_SENNOU_NO | is addled!
+231 BAD_MOUSE_NOW | is rattled!
+232 ALREADY | That is already in effect.
+233 UNNECESSARY | There is no need to use that.
+234 DONTUSE | That cannot be used right now!
+235 SKILL_NONE | No skills available!
+236 GOODS_NONE | No items available!
+237 OPERATION_IMP | There is nobody to give orders to!
+238 ESCAPE_IMPOSS | You cannot escape!
+239 ESCAPE_FAILUR | You failed to escape!
+240 NOEFFECT | There is no effect!
+241 DEADRCV_SET_A | Ally is no longer incapacitated!
+242 ENG_ADD | All stat increases extended!
+243 KATSUSHIKA_RE | It healed before your very eyes...
+244 BATK_MATK_SET_3 | Party Attack up!
+245 DEF_SET_ASSIS | Party Defense up!
+246 HIT_ESC_SET_A | Party Accuracy/Evasion up!
+247 W_CHARGE_SET_ | Party is charged up and focused!
+248 HP_HEAL_SET_A | The party recovered some HP!
+249 SP_HEAL_SET_A | The party recovered some SP!
+250 ROULETTE_HP_P | Drained HP!
+251 ROULETTE_HP_E | Drained HP!
+252 ROULETTE_SP_P | Drained SP!
+253 ROULETTE_SP_E | Drained SP!
+254 ROULETTE_TALK | Attack has been changed!
+255 ROULETTE_RAKK | Defense has been changed!
+256 ROULETTE_SUKK | Accuracy/Evasion have been changed!
+257 GIIN_CHARGE_M | gathers power...!
+258 GIIN_PYRAMID_ | watches...
+259 KOUTAIKINSHI | Incapacitated allies cannot switch!
+260 BOSS02_HANA | The artist's nose is twitching...
+261 UNUSABLE_PERS | Cannot recall how to use Personas!
+262 ALLCANCEL | Erected a Physical null barrier!
+263 P_CHANGE | Persona change.
+264 OUT_AMMO | Out of ammo!
+265 PIG_SPIN | Piggytron is spinning faster!
+266 INJECTION_HP | Endured thanks to the injection!
+267 INJECTION_SP | Endured thanks to the injection!
+268 PATIENCE | Endured thanks to the injection!
+269 TOOFAR | The enemy is too far away!
+270 ZETUBOU | despairs...
+271 ZETUBOU_END | succumbs...
+272 DAME_BATON | Cannot use Baton Pass right now!
+273 NO_BATON | There is nobody to Baton Pass to!
+274 KYOHU_NOACT | is shaken!
+275 BAD_MOUSE_ESC | is trying to flee!
+276 AKETI_TARGET | Akechi is glaring at Joker...!
+277 SUTEMI_HUTYAK | Attack up, Defense down!
+278 SUTEMI_KAIHUK | Desperation wore off.
+279 RAKUNDA_TARKA | Defense down, Attack up!
+280 TARNDA_SUKUKA | Attack down, Evasion up!
+281 SUKUNDA_TARKA | Evasion down, Attack up!
+282 RAKNDA_SUKUND | Defense/Accuracy/Evasion down!
+283 SUKUNDA_TARND | Attack/Accuracy/Evasion down!
+284 RAKNDA_TARNDA | Attack and Defense down!
+285 CUP_CHANGE | The Holy Grail's ambiance changed...!
+286 BOSS_WAIT_1 | charges...
+287 ENEMY_PRE_ESC | panics!
+288 SUMMON_TEKI | appeared!
+289 HOUKOKU_ESCAP | fled!
+290 SHIDO_PRE_FIR | Light gathers around the turret...!
+291 ITEM_SNATCH | Seized !
+292 NO_SPSHOT | Not enough ammo!
+293 COVER_FAIL | The request failed...
+294 SHIKIYOKU | Indulging in a lewd fantasy...
+295 SHIKIYOKU_HIT | Inflicted with lust...
+296 COSTUP_HIT | Skill cost has been doubled...
+297 COSTUP_BACK | Skill cost returned to normal...
+298 SHIT_HIT | Inflicted with jealousy...
+299 SHIT_NOW | jealously rages!
+300 GOMAN_START | The Book is prepared to counter...
+301 GOMAN_HIT | The Book brings down judgment!
+302 GOMAN_END | The Book returned to normal...
+303 LASTBOSS_CHAR | An ominous light is converging...!
+304 HUNNU_HIT | Inflicted with rage...
+305 NET_HIT | Escape prevented!
+306 NET_MISS | But nobody answered the call...
+307 TENKI_HIT | Shared cognition affects the Shadow!
+308 BAD_KANDEN_MO | Shock transferred!
+309 JUSTINE_WAIT | Justine is at a loss...
+310 PC_WAIT | Cannot move...!
+311 KANTU | Pierced the enemy's resistance!
+312 BATON_1 | Unused.
+313 BATON_2 | Attack and recovery up!
+314 BATON_3 | Attack and recovery greatly up!
+315 BATON_4 | Attack and recovery max up!
+316 TGET_MONEY | Obtained yen!
+317 TGET_ITEM | Obtained !
+318 TLOST_MONEY | Handed over yen...
+319 TLOST_ITEM | Handed over ...
+320 TGET_CARD | Obtained skill card!
+321 TSUCKED_HP | The enemy drained HP!
+322 TSUCKED_SP | The enemy drained SP!
+323 TGET_INFO | Wrote down 's intel!
+324 TKILLED_PARTY | ...!
+325 TENEMY_EXIT | The enemy has retreated...
+326 TCURE_BADSTAT | Enemy status ailments healed!
+327 TDOWN_ALERT | Its guard seems to be lowered...
+328 TGET_BLANKCAR | Obtained a Blank Card !
+329 TNETWORK_COVE | Supporting shots fired!
+330 TGET_PERSONA | Gained the mask!
+331 TRELEASED_PAR | was released...
+332 SHIDO_GANKOH_ | Shido's action count increased!
+333 DOUBLE_SUMMON | Summoned !
+334 LOOK_AN | stares at Ann...
+335 UMEKI | is groaning...
+336 HURUE | is trembling...
+337 NIYANIYA | is smirking...
+338 YOUSUMI | is watching...
+339 HATE_UP | is an easier target now!
+340 BULLET_ZERO | Out of ammo!
+341 ALL_WEAK | Now weak to all affinities!
+342 HATE_OVER | No longer an easy target...
+343 WARAI_TAIKI | is laughing...
+344 INOTIGOI | speaks...
+345 OTAKARA_SKI | has a rare item!
+346 USONAKI_ENEMY | is rattled!
+347 NOUSATSU_ENEM | The enemy's mood has improved!
+348 STRING | 's ATK greatly down!
+349 AKECHI | The Shadows have gone berserk...!
+350 SKIMMING | Found the enemy with a rare item!
+351 HACK | Changed cognition in your favor!
+352 TENKI_HIT_INF | The flu brings despair!
+353 TENKI_HIT_TYP | Typhoon increases ailment susceptibility!
+354 TENKI_HIT_HEA | Heat wave burns the enemy!
+355 DUMMY_01 | prepares...
+356 DUMMY_02 | 's glare sharpens!
+357 DUMMY_03 | is composed...
+358 BIGBODY | HP won't decrease!
+359 BOTTOMLESS | SP won't decrease!
+360 ANALYZE_SINGL | Revealed 's weakness!
+361 ANALYZE_GROUP | Weaknesses revealed!
+362 ALL_CHARGE | Party is charged up!
+363 RND_ALL_ENEMY | All enemy stats reduced!
+364 MAKRKN_TETRKN | Physical and Magic wall erected!
+365 ATO_HAGANE | Costs were reduced to 0!
+366 ATO_SOKONA | Costs were reduced to 0!
+367 UNHATE_OVER | No longer a difficult target...
+368 BARRIER_ENCOU | The enemy has a barrier up!
+369 BARRIER_USE | erected a barrier!
+370 BARRIER_RELEA | 's barrier wore off.
+371 BARRIER_THROU | A hole appeared in the barrier!
+372 BUDDY_SPEC_RY | Reduces damage taken.
+373 BUDDY_SPEC_MO | Raises critical rate.
+374 BUDDY_SPEC_AN | Magic Attack up.
+375 BUDDY_SPEC_YU | Physical Attack up.
+376 BUDDY_SPEC_MA | Skill HP costs halved.
+377 BUDDY_SPEC_HA | Skill SP costs halved.
+378 BUDDY_SPEC_FU | Not used.
+379 BUDDY_SPEC_AK | Perform Steal Info when attacking.
+380 BUDDY_SPEC_NE | Ignore enemy resistances.
+381 BARRIER_ERASE | The barrier was nullified!
+382 BLACK | turned dark!
+383 WARIKOMI | Ambushed by the enemy!
+384 ZOKSEI_CHANGE | Gathering the power of wind!
+385 ZOKSEI_CHANGE_2 | Gathering the power of electricity!
+386 BOSS_01_LOOK__3 | Kamoshida is staring at Morgana...
+387 EXBOSS_02_SUM | Madarame created a counterfeit!
+388 EXBOSS1_POWER | Attack up, Defense down!
+389 UNSTABLE_WAIT | mutters oddly...
+390 UNSTABLE_ASLE | fell asleep...
+391 UNSTABLE_EXCI | 's eyes rage!
+392 UNSTABLE_BORE | has calmed down...
+393 UNSTABLE_DIZZ | became dizzy...
+394 TO_UNSTABLE | Ally was provoked!
+395 TECHNICAL_BRE | Struck through resistance!
+396 WARIKOMI_GEKI | Suddenly exploded with rage!
+397 KANESIRO_SPEC | Kaneshiro's distracted by the item...
+398 KANESIRO_IDLE | Kaneshiro rubs his hands together...
+399 MSG_TEST | No enemies to afflict!
+400 KANESIRO_ZAKO | Contract voided due to lack of funds...
+401 ULTIMATESUPPO | Ultimate support activated!
+402 OKUMURA_SYAIN | checks the schedule...
+403 OKUMURA_SYAIN_2 | Fled under pressure!
+404 BOSS_01_LOOK__4 | Kamoshida is staring at Joker...
+405 BOSS_01_LOOK__5 | Kamoshida is staring at someone...
+406 BOSS_01_MORGA | Morgana is watching Kamoshida...
+407 DETECTIVE_OOA | Enemy weaknesses determined!
+408 DETECTIVE_ATA | Enemy affinities determined!
+409 TGET_EXP | gained EXP!
+410 FURIHARAI | Status ailment removed!
+411 TENSIONSWITCH | achieved Flow! ATK up!
+412 GIIN_REST | Shido is breathing heavily...
+413 GIIN_STANDBY | Shido steadied his breathing...
+414 YAMATA_WAIT | The main head changed!
+415 KAARI__WAIT1 | 's rage intensifies.
+416 KAARI__WAIT2 | 's rage is at its peak.
+417 KAARI__WAIT3 | 's bloodlust intensifies.
+418 ANUBIS_WAIT1 | Preparing to call the dead...
+419 AZATOTH_CHARG | Ominous energy is gathering...
+420 ADAM_STANDBY | Adam Kadmon is standing firm...
+421 AZATOTH_IDLE | Azathoth readies its tendrils...
+422 MARUKI_USE_CH | The tendrils' affinities changed!
+423 ALL_CONCENTRA | Party is focused!
+424 JIIK_KAMAE | channels power into its blade...
+425 AISHO_KYOUKA | Affinities changed to iridescent!
+426 MARUKI_EFFECT | Tendrils revived in a special state!
+427 MARUKI_EFFECT_2 | Physical attack increased!
+428 MARUKI_EFFECT_3 | Magic attack increased!
+429 MARUKI_EFFECT_4 | Attack decreased!
+430 MARUKI_EFFECT_5 | Defense decreased!
+431 MARUKI_EFFECT_6 | Azathoth is charged up!
+432 MARUKI_EFFECT_7 | Azathoth's Attack up!
+433 MARUKI_EFFECT_8 | Azathoth is focused!
+434 MARUKI_EFFECT_9 | Azathoth's Attack down!
+435 MARUKI_EFFECT_10 | Defense down!
+436 NARUKISSOSU__ | is captivated by himself...
+437 SARASVATEXI__ | plays the lute...
+438 MARUKICOOP_SP | recovered some SP!
+439 D_EYE1_WEAK | Weakness to revealed!
+440 D_EYE1_REFLEC | Repel revealed!
+441 D_EYE1_ABSORB | Absorb revealed!
+442 D_EYE1_BLOCK | Null revealed!
+443 D_EYE1_NORMAL | affinity revealed!
+444 D_EYE2_ALL | All affinities revealed!
+445 D_EYE2_RESIST | Resistance to revealed!
+446 KANESIRO_ZAKO_2 | Protected Kaneshiro!
+447 ANN_COOPABILI | is entranced...
+448 ANN_COOPABILI_2 | has calmed...
+449 MADARAME_ACCE | Created a painting to absorb one attack!
+450 KANESIRO_FAIL | Nothing happened...
+451 TOKUSEI_PT_BU | Damage increased!
+452 TOKUSEI_PT_HE | SP costs reduced!
+453 TOKUSEI_PT_MA | Damage increased!
+454 TOKUSEI_PT_HP | HP costs reduced!
+455 TOKUSEI_PT_SP | SP costs reduced!
+456 TOKUSEI_PT_TE | Damage increased!
+457 TOKUSEI_PT_DA | Costs reduced!
+458 TOKUSEI_PT_CR | Damage increased!
+459 SK_ATK_JOSE | Jose set off fireworks!
+460 ANUBIS1 | The balance tilts towards Curse.
+461 ANUBIS2 | The balance tilts towards Bless.
+462 UNSTABLE_DROP | dropped!
+463 ITEM_POWERCHA | is charged up!
+464 ITEM_MINDCHAR | 's mind is focused!
+465 TOKUSEI_PT_HE_2 | Unused
+466 TOKUSEI_PT_BU_2 | Unused
+467 TOKUSEI_PT_3B | Unused
+468 TOKUSEI_PT_3B_2 | Unused
+469 TOKUSEI_PT_3B_3 | Unused
+470 TOKUSEI_PT_WE | Unused
+471 TOKUSEI_PT_BA | Unused
+472 COOP_ZONE | achieved Flow—ATK up!
+473 QUEST_KORO_WA | Joints ache...
+474 ABADON_ONLY | charges up...
+475 ANUBIS_ONLY1 | tips towards Curse...
+476 ANUBIS_ONLY2 | tips towards Bless...
+477 ANUBIS_ONLY3 | reset the balance...
+478 BLACKU_1 | is preparing to self-destruct...
+479 BLACKU_2 | can't contain itself...
+480 BLACKU_3 | is about to explode!
+481 ADAMU_DMG_CUT | Damage to Maruki greatly reduced!
+482 MARUKI_WAITIN | Maruki is looking this way...
+483 TOKUSEI_TYPE_ | Trait
+484 TOKUSEI_TYPE__2 | Power increased via !
+485 TOKUSEI_TYPE__3 | SP costs reduced via !
+486 TOKUSEI_TYPE__4 | Status ailment up via !
+487 TOKUSEI_TYPE__5 | SP costs reduced via !
+488 TOKUSEI_TYPE__6 | HP costs reduced via !
+489 TOKUSEI_TYPE__7 | Power increased via !
+490 TOKUSEI_TYPE__8 | Power increased via !
+491 TOKUSEI_TYPE__9 | Power increased via !
+492 TOKUSEI_TYPE__10 | Power increased via !
+493 TOKUSEI_TYPE__11 | Power increased via !
+494 TOKUSEI_TYPE__12 | Power increased via !
+495 TOKUSEI_TYPE__13 | Power increased via !
+496 TOKUSEI_TYPE__14 | Power increased via !
+497 TOKUSEI_TYPE__15 | Power increased via !
+498 TOKUSEI_TYPE__16 | Power increased via !
+499 TOKUSEI_TYPE__17 | Power increased via !
+500 TOKUSEI_TYPE__18 | Power increased via !
+501 TOKUSEI_TYPE__19 | Power increased via !
+502 TOKUSEI_TYPE__20 | SP costs reduced via !
+503 TOKUSEI_TYPE__21 | Power increased via !
+504 TOKUSEI_TYPE__22 | HP costs reduced via !
+505 TOKUSEI_TYPE__23 | SP costs reduced via !
+506 TOKUSEI_TYPE__24 | Power increased via !
+507 TOKUSEI_TYPE__25 | Costs reduced via !
+508 TOKUSEI_TYPE__26 | Power increased via !
+509 TOKUSEI_TYPE__27 | Dummy
+510 TOKUSEI_TYPE__28 | Dummy
+511 TOKUSEI_TYPE__29 | SP costs reduced via !
+512 TOKUSEI_TYPE__30 | Status ailments nullified via !
+513 TOKUSEI_TYPE__31 | Attack evaded via !
+514 TOKUSEI_TYPE__32 | SP recovery up via !
+515 TOKUSEI_TYPE__33 | Power increased via !
+516 TOKUSEI_TYPE__34 | SP costs reduced via !
+517 TOKUSEI_TYPE__35 | Absorb effect doubled via !
+518 TOKUSEI_TYPE__36 | Weakness damage down via !
+519 TOKUSEI_TYPE__37 | Aid effects time extended via !
+520 TOKUSEI_TYPE__38 | Shock chance up via !
+521 TOKUSEI_TYPE__39 | Freeze chance up via !
+522 TOKUSEI_TYPE__40 | Status ailment resist up via !
+523 TOKUSEI_TYPE__41 | Reflect damage up via !
+524 TOKUSEI_TYPE__42 | HP recovery up via !
+525 TOKUSEI_TYPE__43 | Status ailment up via !
+526 TOKUSEI_TYPE__44 | Burn chance up via !
+527 TOKUSEI_TYPE__45 | Power increased via !
+528 TOKUSEI_TYPE__46 | Power increased via !
+529 TOKUSEI_TYPE__47 | SP costs reduced via !
+530 TOKUSEI_TYPE__48 | Power increased via !
+531 TOKUSEI_TYPE__49 | Power increased via !
+532 TOKUSEI_TYPE__50 | Aid effects time extended via !
+533 TOKUSEI_TYPE__51 | Insta-kill chance up via !
+534 TOKUSEI_TYPE__52 | activated during an ambush!
+535 TOKUSEI_TYPE__53 | activated a weather effect!
+536 TOKUSEI_TYPE__54 | increases power further!
+537 TOKUSEI_TYPE__55 | activated during an ambush!
+538 TOKUSEI_TYPE__56 | doubled All-Out Attack power!
+539 TOKUSEI_TYPE__57 | Number of fatal hits left:
+540 TOKUSEI_TYPE__58 | makes item usage free!
+541 TOKUSEI_TYPE__59 | BLANK
+542 TOKUSEI_TYPE__60 | BLANK
+543 TOKUSEI_TYPE__61 | Power increased greatly via !
+544 TOKUSEI_TYPE__62 | SP costs halved via !
+545 TOKUSEI_TYPE__63 | Recovery effects up via !
+546 TOKUSEI_TYPE__64 | BLANK
+547 TOKUSEI_TYPE__65 | raises Ally Trait activation chance!
+548 TOKUSEI_TYPE__66 | Status ailment up via !
+549 TOKUSEI_TYPE__67 | greatly raises chance of insta-kill!
+550 TOKUSEI_TYPE__68 | SP costs reduced to 0 via !
+551 TOKUSEI_TYPE__69 | raises chance of follow-up!
+552 TOKUSEI_TYPE__70 | Damage fluctuation via !
+553 TOKUSEI_TYPE__71 | reduces costs to 0!
+554 TOKUSEI_TYPE__72 | BLANK
+555 TOKUSEI_TYPE__73 | BLANK
+556 TOKUSEI_TYPE__74 | BLANK
+557 TOKUSEI_TYPE__75 | BLANK
+558 TOKUSEI_TYPE__76 | BLANK
+559 TOKUSEI_TYPE__77 | BLANK
+560 TOKUSEI_TYPE__78 | BLANK
+561 TOKUSEI_TYPE__79 | BLANK
+562 TOKUSEI_TYPE__80 | BLANK
+563 TOKUSEI_TYPE__81 | BLANK
+564 TOKUSEI_TYPE__82 | BLANK
+565 TOKUSEI_TYPE__83 | BLANK
+566 TOKUSEI_TYPE__84 | BLANK
+567 TOKUSEI_TYPE__85 | BLANK
+568 TOKUSEI_TYPE__86 | BLANK
+569 TOKUSEI_TYPE__87 | BLANK
+570 TOKUSEI_TYPE__88 | BLANK
+571 TOKUSEI_TYPE__89 | BLANK
+572 TOKUSEI_TYPE__90 | BLANK
+573 TOKUSEI_TYPE__91 | Power increased via !
+574 TOKUSEI_TYPE__92 | boosts the recovery!
+575 TOKUSEI_TYPE__93 | SP costs reduced via !
+576 TOKUSEI_TYPE__94 | Attack evaded via !
+577 TOKUSEI_TYPE__95 | Burn/Freeze/Shock up via !
+578 TOKUSEI_TYPE__96 | Status ailment down via !
+579 TOKUSEI_TYPE__97 | SP costs reduced via !
+580 TOKUSEI_TYPE__98 | Recovered via !
+581 TOKUSEI_TYPE__99 | SP costs reduced via !
+582 TOKUSEI_TYPE__100 | SP costs reduced via !
+583 UNHATE_START | is more difficult to target!
+584 HATE_ADD | Effect extended to make an easier target!
+585 UNHATE_ADD | Effect extended to make a more difficult target!
+586 CADENZA | Evasion up!
+587 CADENZA_OVER | Evasion reverted!
+588 CADENZA_ADD | Evasion boost extended!
+589 EXBOSS_02_FAK | is contemplating...
+590 JIIKFLE_SENYO | 's face changed!
+591 SPECIFIC_AZAT | Damage greatly reduced by Shield Tendril !
+592 SPECIFIC_AZAT_2 | Damage reduced by Shield Tendril !
+593 SPECIFIC_AZAT_3 | Damage slightly reduced by Shield Tendril !
+594 KANESIRO_WAIT | Kaneshiro is remorseful...
+595 MARUKI_DEFEAT | Maruki seems unable to move...

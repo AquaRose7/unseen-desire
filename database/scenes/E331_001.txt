@@ -1,0 +1,6 @@
+# E331_001 - the student council room: searching the registry; Haru Okumura's photo (in-engine, ~16 s of its own time; 23 lines
+# with a choice; September 16). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+0:00.6 In the student council room, the four sit at a long table covered in open student registries, poring over the photo pages.
+@Why don't we take a break => They lean back from the registries; Ryuji stands up to stretch.
+^Wasn't the Beauty Thief like this => On the registry page, a row of ID photos; in the middle, a girl with short wavy auburn hair.

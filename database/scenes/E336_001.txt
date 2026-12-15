@@ -1,0 +1,10 @@
+# E336_001 - the attic that night: Haru wakes, Morgana tries to split up, then admits this is where he belongs; Magician rank 8
+# (in-engine, ~72 s of its own time; 63 lines with a choice; September 17). Recorded 2026-10-21 night (frida\scene_capture.py). Cue
+# times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. The Confidant card is read by the mod.
+@We're splitting up => Morgana walks along the table toward Haru.
+0:00.6 The attic at night: Haru lies asleep on the old sofa under a checked blanket; Morgana sits on the table beside her.
+0:03.5 The others sit and stand around the table, waiting; [{player}|the boy] comes up the stairs.
+0:11.7 Haru stirs and sits up on the sofa.
+@Let's continue this another time => The others get up; Yusuke heads for the stairs.
+@See you all tomorrow => Everyone has gone but [{player}|the boy] and Morgana, on the table.
+@This place is as drab as always => The attic goes dark; only the bare bulb glows.

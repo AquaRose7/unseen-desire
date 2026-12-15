@@ -1,0 +1,5 @@
+# B02C2 - the red knight on horseback, Morgana's lesson (encounter 706): event script 0x2C2. Written 2026-11-30 from its cutscenes played
+# by a test script in the real battle (battle_live\02C2_<n>).
+
+== BTL_02C2_BTLSTART
+^That Shadow has a lot of health => A knight in horned red armor sits astride a dark horse with a pale mane, small winged fairies fluttering beside it.

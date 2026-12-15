@@ -1,0 +1,6 @@
+# E719_060 - a hotel buffet with Matsushita: Kuramoto will not run again; asked about the Phantom Thieves, Yoshida calls them
+# brave young people; Matsushita asks him to drop out of the election and become his secretary, offering to clear his name
+# (in-engine, ~18 s of its own time; 48 lines and choices; CORP019, Sun rank 6). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Kuramoto's been in and out of the hospital => A dim, elegant hotel buffet, lamps glowing on dark tables: Yoshida and the big blond Matsushita sit across a table from each other; [{player}|the boy] sits in an armchair at its end.
+@I'll see you again soon, Mr. Secretary => Matsushita leaves; Yoshida and [{player}|the boy] sit on at the table.

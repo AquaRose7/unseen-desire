@@ -1,0 +1,7 @@
+# E343_301 - Okumura's Palace: blast off; his saucer flies out into space (in-engine, ~15 s of its own time; 6 lines; the calling card
+# day). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line, "@" after it.
+0:01.2 Darkness, the station shaking.
+^...Blast off => A hangar door between two giant burger-mascot panels; beyond it, a launch bay.
+0:09.2 Out in starry space, a flying saucer drifts away from the station's glass dome.
+@Aaahahahaha => The saucer speeds off among the stars; an explosion bursts against the dome.

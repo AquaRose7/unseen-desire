@@ -1,0 +1,4 @@
+# E716_200 - the Shibuya arcade, a quiz: Shinya asks the name of the Phantom Thieves' fan site; the right answer keeps his trust
+# (in-engine, ~5 s of its own time; 7 lines and a choice; CORP016, a visit that tests his trust). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^We're not going to train today => The Shibuya arcade by the claw machines: Shinya, in his red cap, stands facing [{player}|the boy].

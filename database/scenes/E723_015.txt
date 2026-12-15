@@ -1,0 +1,7 @@
+# E723_015 - Ann's first counseling session with Maruki in the nurse's office (in-engine, 30 s of its own time; ~45 lines; May
+# 13, after school — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+0:00.6 The nurse's office: pink curtains round the beds, cabinets of supplies, two brown leather armchairs and a low table. Maruki sits in one chair, a clipboard on his knee.
+^Ummm... => Ann peeks in at the door, her bag on her shoulder.
+@Would you care for a snack => After a cut, Ann and Maruki sit in armchairs facing each other across the low table; a snack sits on it.
+^That's why I wanted to get even => Ann leans forward in her chair, her hands in her lap.
+^Will do! See you around => Ann gets up with a smile and heads for the door.

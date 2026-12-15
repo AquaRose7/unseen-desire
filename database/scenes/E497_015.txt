@@ -1,0 +1,4 @@
+# E497_015 - Maruki's Palace, after his memory: the whole team, Crow and Violet among them, resolves to go on (in-engine, ~8 s of its
+# own time; 12 lines; FHIT_162_016, after E497_010). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own
+# clock.
+0:01.2 In a dim room of the Palace, papers strewn across the floor and a lit monitor glowing, the thieves stand together in their outfits, Crow in his black helmet among them.

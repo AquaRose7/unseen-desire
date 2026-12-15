@@ -1,0 +1,4 @@
+# E060_010 - the Velvet Room: Lavenza announces the Challenge Battles (in-engine, ~4 s of its own time; 7 lines;
+# FINI_010_003 SUB_Velvet_CombineEvent, the version after the twins became Lavenza; E060_020 is the twins' version). Recorded
+# 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.5 The Velvet Room: inside his cell, [{player}|the boy] in his striped prison clothes stands at the bars, his cot behind him. Outside, Lavenza waits in her blue dress.

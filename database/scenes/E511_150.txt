@@ -1,0 +1,12 @@
+# E511_150 - Maruki's Palace: after the fight, a Shadow - "witness it for yourself"; a screen shows a junior gymnastics champion
+# with her hair in a bun, who calls out to her younger sister, Sumire - the same dream; Kasumi breaks down ("Stop it!"); a man's
+# voice: go back to the "current" reality; they refuse - he will meet them below; Akechi: "Kasumi Yoshizawa," eh? (in-engine, ~34
+# s of its own time; 44 lines). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@"
+# after it.
+^*gasp* *pant* => On a purple-lit floor, Joker, Kasumi and Akechi stand panting over a beaten red Shadow.
+@witness it for yourself => The red Shadow bursts into black specks and is gone.
+^Oh wow, the crowd is going wild => Below them, a giant screen lights up: a stadium floor under a fan of pink lights.
+^Thank you so much! I'm simply thrilled => On the screen: a girl in a pink leotard, her hair in a bun, smiles beside an interviewer with a microphone.
+^Stop... => Kasumi grips the railing, her head bowed.
+@...Stop it! => Kasumi sinks to the floor, clutching her head; Joker and Akechi look on.
+@But I'm fine, really! Let's go => Kasumi walks off past Akechi along the railing.

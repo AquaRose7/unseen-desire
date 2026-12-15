@@ -1,0 +1,11 @@
+# B030E - Shido's first battle (encounter 782, the Beast of Human Sacrifice): event script 0x30E. Written 2026-11-30 from his fight
+# recorded from slot 9 (battle_live\030E_record_run1, 030E_record). His later forms (the Wings 234, the Tomb 235) come only deep into the
+# fight: the level-33 party could not reach them (the Beast blocks every attack at first); the Wings from the phase test
+# (phase_test.py, battle_live\030E_phases_wings, 2026-11-30).
+
+== BTL_030E_BTLSTART
+^There is no need for thieves in my mighty country => Shido rides atop a colossal golden lion, its body built of heaped, gleaming gold, his red cape streaming behind him.
+
+== BTL_30E_ACTSTART
+@You shall regret these foolish actions against me => Shido lifts a hand from the lion's back. A dark whirl swallows the beast, and it rears up on its hind legs with great golden wings spread wide from its back.
+@The nation I strive for... is the ultimate realization => The winged lion wraps its golden wings around itself, a black mass swallows it, and it spreads out into a vast pyramid: row on row of small dark bronze human figures, a crown of white spikes at its peak.

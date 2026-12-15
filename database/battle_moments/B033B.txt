@@ -1,0 +1,5 @@
+# B033B - the Warped Abyss (encounter 827): event script 0x33B. Written 2026-11-30 from its cutscenes played by a test script in the real
+# battle (battle_live\033B_<n>). Named as the battle's own lines name them: the man and the girl on the stage are not named in its text.
+
+== BTL_033B_BTLSTART
+^Stubborn imbeciles, rejecting our lord => On a stage under a glowing pink fan of light, a man in a white coat and glasses holds a limp red-haired girl in his arms; before them floats a tall black figure trailing tentacles, striped with yellow, its clawed feet glowing red.

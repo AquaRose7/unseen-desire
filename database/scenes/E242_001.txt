@@ -1,0 +1,5 @@
+# E242_001 - on the school rooftop Makoto names the target: a mafia boss in Shibuya (in-engine, ~14 s of its own time; ~30
+# lines with a choice; June 14, after school). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said
+# BEFORE that line; "@" = after it.
+^I was thinking you might not show => The rooftop among the old desks and chairs: Ryuji, [{player}|the boy] and Ann face Makoto, who stands with her arms folded.
+@I hope you don't let me down => Makoto walks past them to the door and leaves.

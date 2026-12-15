@@ -1,0 +1,4 @@
+# E738_001 - an exam at Shujin: Morgana reads out the questions he's stuck on - a wrong answer earns "That doesn't seem right..."
+# (in-engine, ~7 s of its own time; 7 lines and choices; the exam's question frame, count 112 counts the questions). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^The next question is => A quiet classroom during an exam: [{player}|the boy] sits alone at a desk, writing, a teacher at the front.

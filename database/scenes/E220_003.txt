@@ -1,0 +1,7 @@
+# E220_003 - the SIU Director's office: Sae presses the case; a politician on TV (in-engine, 23 s of its own time; 18 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The man on TV is labelled "Ruling Party Member" and stays UNNAMED.
+^The suspect has repeatedly testified => In the SIU Director's wood-paneled office, a news broadcast plays on the TV; Sae stands by the shelves.
+^First Kamoshida at Shujin Academy => Sae stands before the broad desk where the SIU Director sits, hands folded before his face.
+@Thank you, sir => Sae bows and leaves the office.
+@abnormal incidents => On the TV, the bald man with tinted orange glasses and a goatee from the hotel elevators speaks at a podium.
+^Tch => The SIU Director glares at the screen.

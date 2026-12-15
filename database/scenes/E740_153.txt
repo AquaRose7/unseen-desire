@@ -1,0 +1,7 @@
+# E740_153 - outside Crossroads: Julian and Angel spot "the golden boy", and Ryuji and Yusuke run (in-engine, ~21 s of its own
+# time; 34 lines and choices; a calendar "if", after E740_152). Recorded 2026-10-22 night (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^even the great mother of Shinjuku => Outside the bar, under its pink sign "Bar Crossroads", the four stand by the bicycles in the back street.
+^Third time's the charm => On the main street two men stride up: one in a cap and a striped rainbow sweater, one in a red-and-white patterned shirt.
+@Wait up, boys, think of your adoring fans => Ryuji and Yusuke run off down the street, the two men chasing after them.
+^Oh, I almost forgot => [{player}|The boy] takes out his phone.

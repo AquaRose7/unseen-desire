@@ -1,0 +1,12 @@
+# E703_100 - Haru, Empress at MAX rank, in Leblanc after hours: Sojiro leaves them the shop; Haru spoke at the company meeting
+# and will leave Okumura Foods to its management; her dream is a small café of her own, home-grown like her grandfather's; her
+# Persona changes (in-engine, ~55 s of its own time; 50 lines and choices; CORP003, the last rank). Recorded 2026-10-23 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader; the new Persona is named by the game's own line
+# after it. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the scene's own clock.
+@Close up shop for me, will you => Sojiro leaves; the two of them are alone in the café.
+0:00.7 Leblanc: Haru and [{player}|the boy] sit across a booth table over cups of coffee; Sojiro, in his apron, stands behind the counter.
+0:28.7 Haru sits with her eyes closed as blue sparks swirl up around her.
+0:31.9 In blue space: Milady, the queen in a wide pink gown, in a storm of blue light.
+0:35.7 A burst of white light.
+0:38.3 A new figure rises: a dark goddess with a huge golden halo, riding atop a giant glowing skull ringed in blue.
+0:46.7 A white flash; back in Leblanc, Haru sits across the table from [{player}|the boy].

@@ -1,0 +1,5 @@
+# E481_050 - homeroom: the park cleanup is announced, then the group chat (in-engine, 7.8 s of its own time; ~19 lines with a
+# choice; May 24 — Royal). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Okay, let's begin homeroom => In the classroom, Kawakami speaks from the front; [{player}|the boy] sits by the window behind Ann.
+@...That means we're going to Inokashira Park => The whole class breaks into chatter.
+^You guys hear about this cleanup => He checks the group chat on his phone.

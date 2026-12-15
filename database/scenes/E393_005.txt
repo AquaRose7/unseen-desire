@@ -1,0 +1,5 @@
+# E393_005 - the Velvet Room: Igor, "this game is not over yet"; he remembers what really happened (in-engine, ~6 s of its own time;
+# 6 lines; November 20). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+0:01.4 The Velvet Room: Igor at his desk in the blue mist; [{player}|the boy] at the bars of his cell between the wardens.
+^My memories are starting to become => Close on him behind the bars, his hands on them, eyes closed.

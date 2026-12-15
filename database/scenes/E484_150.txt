@@ -1,0 +1,4 @@
+# E484_150 - the attic at night: Kasumi's thank-you chat, the team's chat about the uproar (in-engine, ~11 s of its own time; two
+# phone chats and choices, read by the mod's own readers; October, Kasumi's story, a calendar "if"). Recorded 2026-10-21 night
+# (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.5 The attic at night: [{player}|the boy], in a T-shirt, sits on the edge of his bed reading his phone; Morgana sits on the mattress beside him.

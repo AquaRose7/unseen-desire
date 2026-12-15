@@ -1,0 +1,11 @@
+# B030B - Akechi's first battle (encounter 779, the engine room; its second part loads from 780's folder): event script 0x30B. Written
+# 2026-11-30 from its cutscenes played by a test script in the real battle (battle_live\030B_<n>, 030C_<n>). Named as the battle's own
+# lines name them.
+
+== BTL_030B_BTLSTART
+^The mental shutdowns aren't the only incidents people are talking about => In a dim engine room of rusted pipes and gantries, Akechi stands in a white suit with a red cape and a red bird-like mask, a glowing blade in his hand, between two Shadows: a huge white lion-dog with a flowing mane and a pale armored warrior with a long spear.
+@creating accidents and scandals => A grey flash of memory: a train driver in a cap stares blankly from his cab.
+^Allow me to show you => Akechi lifts his blade and turns to the party.
+
+== BTL_030B_ACTEND
+^Even the feeblest existence can gain tremendous power => Akechi stands back as the two Shadows tower at his sides, the lion-dog baring its fangs.

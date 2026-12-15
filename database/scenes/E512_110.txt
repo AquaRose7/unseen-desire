@@ -1,0 +1,8 @@
+# E512_110 - Mementos, after the fight with Jose: he understands humans less than ever - and that's great news: humans get lost
+# and lean on people they trust; he loves them; he can go back to "that person" now; who is he? - Jose, a boy who got a little
+# smarter; a gift, the Star Water Tray; off he goes (in-engine, ~20 s of its own time; 47 lines and a choice). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Owwwww => By his car, Jose picks himself up after the fight; the thieves stand around him.
+@Here. Take this. => Joker bends to take the gift from Jose's hands.
+@Off I go! Good job => Jose climbs into his car and drives off.
+^I don't fully understand what just happened => The car is gone; the thieves stand in a row on the platform, Morgana before them.

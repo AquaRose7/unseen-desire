@@ -1,0 +1,4 @@
+# E714_100 - Kawakami's class after her rank 9: the students notice she has changed (in-engine, ~3 s of its own time; 9 lines;
+# a calendar "if": a school morning or afternoon once Temperance reaches rank 9). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Therefore, in this context => In class: Kawakami teaches at the blackboard; [{player}|the boy] sits by the window behind Ann.

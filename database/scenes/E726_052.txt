@@ -1,0 +1,6 @@
+# E726_052 - a game arcade: Akechi plays a light-gun shooter with him and outscores him; he speaks of a toy gun he had as a
+# child and of two kinds of heroes (in-engine, ~13 s of its own time; 35 lines and choices; CORP008, Justice rank 5).
+# Recorded 2026-10-23 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Sorry for dragging you out here => A dim game arcade, rows of glowing cabinets and a ranking board: Akechi stands with [{player}|the boy] by a shooting game.
+@I can only ask that you go easy on me => They stand side by side at the cabinet, light guns raised, a crowd of young men watching behind them.
+^Phew! My fingers are going to be sore => They have lowered the guns and turned to each other.

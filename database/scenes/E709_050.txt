@@ -1,0 +1,4 @@
+# E709_050 - Leblanc: the next promises, "learn about my generation" and "talk with a stranger my age"; Sojiro remarks how close
+# they have become (in-engine, ~4 s of its own time; 7 lines; CORP009, Hermit rank 5, its start). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^So the next promise is => Leblanc by its front door: Futaba, in her headphones, stands with [{player}|the boy], his bag on his shoulder; behind the counter, Sojiro.

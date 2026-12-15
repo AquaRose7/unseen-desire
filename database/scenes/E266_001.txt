@@ -1,0 +1,8 @@
+# E266_001 - escaping Kaneshiro's collapsing Palace: they tumble out onto Shibuya's scramble crossing in front of everyone; Morgana
+# lies flattened under a golden attaché case - Kaneshiro's Treasure; the light turns red, and they head for Leblanc to open it
+# (in-engine, ~21 s of its own time; 23 lines - its first cries are Japanese-only). Recorded 2026-10-24 (frida\scene_capture.py).
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^Owww => Shibuya's scramble crossing: the thieves lie sprawled on the asphalt in their school clothes, the crowd stepping around them.
+@Everyone's staring at us => Passers-by stand around them on the crossing; startle marks flash over the thieves.
+^Uhhh, I wouldn't say nobody => On the crosswalk, Morgana lies flattened beneath a golden attaché case.
+@Hey, the light's red => By a fence at the roadside, they stand catching their breath, Ryuji holding the golden case, Morgana limp at their feet.

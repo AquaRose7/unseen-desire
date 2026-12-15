@@ -1,0 +1,4 @@
+# E288_002 - the interrogation room: Sae on Futaba's Palace and Medjed (in-engine, ~10 s of its own time; ~10 lines with a choice;
+# told from the interrogation, July). Recorded 2026-10-20 night (frida\scene_capture.py).
+0:01.1 The interrogation room: [{player}|the boy] sits hunched at the table, a hand pressed to his head.
+0:05.4 Seen from above: Sae across the table from him under the strip lights, a black file between them.

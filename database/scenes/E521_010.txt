@@ -1,0 +1,7 @@
+# E521_010 - the morning after Maruki's defeat, Odaiba: the friends are back in their original reality - but where are Morgana,
+# Akechi and the boy? The Meta-Nav is gone; they head to Leblanc; Sumire lingers (in-engine, ~15 s of its own time; 13 lines).
+# Recorded 2026-10-24 (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@"
+# after it.
+0:00.6 Odaiba, by the construction fence where the Palace stood: the friends stand together, Sumire with them.
+@let's go to Leblanc => The others head off; Sumire stays a moment, looking back.
+@Oh, right! => A gray picture of a crowded train car.

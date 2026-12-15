@@ -1,0 +1,3 @@
+# E482_002 - walking home after school with Makoto (in-engine, ~7 s of its own time; ~14 lines with a choice; July — Royal).
+# Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^-kun. => On a backstreet among students heading home, Makoto falls into step beside [{player}|the boy].

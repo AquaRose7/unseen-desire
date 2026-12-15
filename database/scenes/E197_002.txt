@@ -1,0 +1,4 @@
+# E197_002 - Madarame's shack: Morgana finds a locked door (in-engine, 5 s of its own time; 2 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py).
+0:00.5 Morgana pads down a dark hallway of worn floorboards.
+^weird how flashy that door is => At its end stands a door painted with gold and blue swirls, a heavy lock on it.

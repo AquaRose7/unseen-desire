@@ -1,0 +1,10 @@
+# E521_013 - the Velvet Room, the true one: Igor and Lavenza have witnessed his decision - mankind's future taken back, their own
+# reason to exist restored; every past event reverts to what should have happened - Sae asks him to turn himself in; a painful
+# reality awaits; their respect and gratitude (in-engine, ~27 s of its own time; 19 lines and 4 choices). Recorded 2026-10-24
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Blue darkness: [{player}|the boy] sits on a bench, his head bowed.
+^*chuckle* Magnificent => The Velvet Room: Igor, the long-nosed old man, sits at his desk, Lavenza at his side; [{player}|the boy] stands before them.
+@every past event will revert => A gray memory: Shibuya's crossing, crowds passing.
+0:13.8 Back in the Velvet Room.
+0:19.1 Another gray memory: Leblanc, [{player}|the boy] at the counter beside a young man in a long white coat.
+0:21.3 Back in the Velvet Room.

@@ -1,0 +1,5 @@
+# E485_135 - outside the gym after Kasumi's dance: cooling off by the courtyard fence, her father calls her home (in-engine, ~19 s of its
+# own time; 15 lines with choices; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+^That was so exhausting => Night in the courtyard: Kasumi and [{player}|the boy] stand by a fence hung with festival posters; a few students linger nearby.
+@See you soon => Kasumi walks off, leaving [{player}|the boy] by the fence.

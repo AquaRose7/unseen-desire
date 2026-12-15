@@ -1,0 +1,4 @@
+# E408_101 - Shido's Palace, the restaurant after the fight: the letter of introduction; the politician was a Shadow wearing a human
+# cognition (in-engine, ~10 s of its own time; 18 lines; in the Palace). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times:
+# the scene's own clock.
+0:01.2 Among the tables, the team gathers round the beaten politician in his pinstriped suit, his bodyguards standing by.

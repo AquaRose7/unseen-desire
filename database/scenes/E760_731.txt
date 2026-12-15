@@ -1,0 +1,7 @@
+# E760_731 - the attic: Train of Life on the old console, Morgana watching (in-engine, ~10 s of its own time; the result is the
+# mini-game's own text). Recorded 2026-12-03 (frida\scene_capture.py; it played through). Cue times: the scene's own clock.
+0:00.6 The attic: [{player}|the boy] sits before the old TV, a game's title on its blue screen.
+0:00.7 ?66 Morgana watches from the chair beside him.
+0:01.8 Closer: he holds the controller.
+0:05.9 Seen from behind, he sits before the TV, the game's result on its screen.
+0:09.0 The picture fades to black.

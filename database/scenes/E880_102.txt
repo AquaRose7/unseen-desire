@@ -1,0 +1,4 @@
+# E880_102 - Leblanc in the morning: the TV news on the subway accident (in-engine, ~3 s of its own time; 3 lines; a calendar
+# "if": July 29, August 30, September 5 mornings). Recorded 2026-10-22 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line.
+^We have an update regarding the subway => In Leblanc, [{player}|the boy] comes down the stairs; the small TV on the wall shows the news.

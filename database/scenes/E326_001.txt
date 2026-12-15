@@ -1,0 +1,8 @@
+# E326_001 - Leblanc in the evening: the news of Okumura Foods' smashed windows; Futaba and the boy text at the counter (in-engine,
+# ~18 s of its own time; 14 lines with a phone chat; September 14). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times:
+# the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Leblanc in the evening: Futaba and [{player}|the boy] sit at the counter; Sojiro stands behind it; the TV is on.
+^Late last night, multiple glass => On the TV, a tall glass office tower.
+@Late last night, multiple glass => Futaba and [{player}|the boy] both start; then they look down at their phones.
+@Either way, let's go to Okumura's Palace => Sojiro walks along the counter toward them.
+@......? => Sojiro leans over the counter, looking at the two of them.

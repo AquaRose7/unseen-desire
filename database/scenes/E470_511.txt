@@ -1,0 +1,4 @@
+# E470_511 - while he is held: Yoshida speaks for him before the Diet Building (in-engine, ~10 s of its own time; 5 lines; January 22).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.4 Before the Diet Building's stone front: Yoshida in his red tie speaks out to a small crowd of passers-by.

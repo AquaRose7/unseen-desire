@@ -1,0 +1,3 @@
+# E273_201 - the classroom at lunch: messages from an unknown account, Alibaba (in-engine, ~7 s of its own time; a phone chat;
+# July). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Hey, your phone was buzzing earlier => In the classroom at break, [{player}|the boy] sits at his desk by the window and takes out his phone; students murmur around him.

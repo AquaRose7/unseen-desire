@@ -1,0 +1,4 @@
+# E714_201 - Leblanc: Kawakami's doubt call, the version where a wrong answer costs her trust (in-engine, ~5 s of its own time;
+# 14 lines, a choice and the "Building Trust" tutorial read by the mod; FSCR3120 SUB_DOUBT_EVT, the other version of E714_200).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 Leblanc, empty: [{player}|the boy] stands by the door at the end of the counter, his phone to his ear.

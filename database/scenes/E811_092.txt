@@ -1,0 +1,4 @@
+# E811_092 - the Skytree's observation deck with Futaba, a later visit: she enjoys the panorama (in-engine, ~7 s of its own time;
+# 3 lines; a Confidant hangout spot, CORP009, after E811_091). Recorded 2026-10-24 (frida\scene_capture.py). Its thought lines
+# differ by visit, so the cue is timed (the scene's own clock).
+0:00.5 The Skytree's observation deck: tall windows over all of Tokyo, the red Tokyo Tower among the buildings far below; Futaba and [{player}|the boy] stand at the railing, other visitors beside them.

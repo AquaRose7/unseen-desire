@@ -1,0 +1,7 @@
+# E222_001 - the TV station: the studio tour (in-engine, 28 s of its own time; 42 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). The staff are labelled "PR Woman", "Famous Newscaster" and "Bossy AD"; the choices are the game's.
+^And that's why we recruit sponsors => A bright TV set of rainbow stripes and gold stars. A crowd of Shujin students in uniform listens to a guide; Ann, Ryuji and [{player}|the boy] stand among them.
+^Hrgh => Morgana's head pokes up out of [{player}|the boy]'s bag as a man in a cream suit walks through the crowd.
+^Who does that jerk think he is => Ryuji glares after the man in the cream suit.
+^You wanna be on TV => A man in a blue hoodie with a scruffy beard and headphones sidles up to Ann.
+@This sucks => Ryuji and [{player}|the boy] are hauling camera cables across the studio floor.

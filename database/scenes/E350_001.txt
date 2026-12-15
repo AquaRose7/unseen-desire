@@ -1,0 +1,5 @@
+# E350_001 - the courthouse lounge: Sae watches the shutdown; Akechi doubts the Phantom Thieves did it (in-engine, ~23 s of its own time;
+# 31 lines; October 11). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+@...I apologize => Akechi turns and walks away across the lounge; Sae stays at her laptop.
+0:01.6 In a dim lounge with potted plants, Sae sits at a small round table with her laptop; Akechi, in his gray-green school blazer, walks up.

@@ -1,0 +1,8 @@
+# E397_001 - Leblanc: how they caught Akechi out; his own voice on the wiretap (in-engine, ~18 s of its own time; 30 lines with a choice;
+# November 21). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE
+# that line, "@" after it.
+0:01.0 Leblanc: the friends stand round the café; Futaba sits in a booth hugging her knees; Sae and Sojiro by the counter.
+^I pretended to be interested => A gray memory: the attic at night, Futaba in her pajamas, Morgana and [{player}|the boy].
+@I pretended to be interested => A white flash, and back in Leblanc.
+@Yes, the guard will be one of ours => A white flash: a gray memory of Sae facing a uniformed guard beside a door.
+@So, they planned to get rid of that guard => A white flash, and back in Leblanc.

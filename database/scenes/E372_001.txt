@@ -1,0 +1,9 @@
+# E372_001 - the PE faculty office during the break: Akechi shows his photos and proposes his deal (in-engine, ~49 s of its own time;
+# ~95 lines with choices; October 26). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it.
+0:01.0 The cluttered PE faculty office: Akechi stands by a whiteboard facing the whole team, gathered among the desks; Morgana sits on a box.
+^No... => Akechi holds up photos: the team in their thief outfits, running through a Palace's hall.
+@installed onto my phone without my knowledge => Startled, the friends stare at him.
+^Dammit! He had complete control => Akechi has gone; the friends stand among the desks, Morgana up on a box.
+@He had complete control over us => One by one, the friends file out of the office.
+@Hey, they're going => The others have left; [{player}|the boy] stands alone by the desks with Morgana; the room flares white.

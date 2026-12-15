@@ -1,0 +1,8 @@
+# E740_001 - a day off in Harajuku with Mishima, Ann and Ryuji: Mishima's "investigation" for international villains; he suspects
+# a goth in a leather longcoat, Ryuji dares him to ask; Ann admires people who wear what they want, and offers to put together a
+# Harajuku outfit for the boy - Morgana wants one too; no leads, so they go shopping (in-engine, ~18 s of its own time; 56 lines
+# and choices; a friends' day-off outing, the calendar's sdl_Active_Coop_Holiday_Event). Recorded 2026-10-24
+# (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line, "@" after it.
+^It's so crowded, just like I expected => Harajuku: the flower-topped arch of Takenoko Street, shoppers streaming beneath; Mishima, Ann, Ryuji and [{player}|the boy], his bag on his shoulder, stand at the entrance.
+@It's all you, Ms. Fashionista => They head off into the street; the screen goes black.
+@I enjoyed Harajuku with everyone... => A gray picture of a crowded train car.

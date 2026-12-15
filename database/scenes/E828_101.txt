@@ -1,0 +1,6 @@
+# E828_101 - the attic, Chihaya as his girlfriend: her first visit (in-engine, ~6 s of its own time; 10 lines and a choice;
+# CORP010, after the romance): she thought he lived in the café itself; the quiet makes her fidget - music, a fortune telling? -
+# and she's glad she fell in love with him. Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that
+# line.
+^I thought you lived in the actual café area => In the attic, Chihaya and [{player}|the boy] sit side by side on the old sofa, a blue bucket beside it.
+^Can I come here again sometime => The screen has gone black.

@@ -1,0 +1,4 @@
+# E748_001 - the school festival's after-party with Makoto, part 2 of 2: she made a fool of herself; his shout saved her - he's surprisingly reliable, the kind of husband her sister says she should marry... forget that; an unforgettable last after-party; Makoto Donuts for him (in-engine, ~18 s of its own time; 21 lines and choices; after
+# E748_000). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" = said BEFORE that line.
+^I made a fool of myself => The school rooftop at dusk, the garden beds beside them: Makoto and [{player}|the boy] stand alone.
+@Come, let's go home. => A gray picture of a crowded train car.

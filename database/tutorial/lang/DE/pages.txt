@@ -1,0 +1,174 @@
+# German (DE) - the tutorial pages, translated from game_pages.txt and the mod's four tutorials (2026-12-10). Rules: ..\README.md.
+TITLE 15 Navigation
+TITLE 16 Räume
+TITLE 17 Kartencursor
+TITLE 18 Geräusche und Auto-Gehen
+
+MOD 15
+- Zum Gehen drückst du <W>, <A>, <S> und <D>; halte beim Gehen Shift gedrückt, um zu rennen. <I>, <J>, <K> und <L> drehen die Kamera.
+  pad: Zum Gehen nutzt du den linken Stick; halte beim Gehen RT gedrückt, um zu rennen. Der rechte Stick dreht die Kamera.
+- Shift und <I> drehen die Kamera nach Norden; Shift und <J> oder Shift und <L> drehen sie um 90 Grad in die nächste Richtung.
+  pad: LT und der rechte Stick nach oben drehen die Kamera nach Norden; LT und der rechte Stick nach links oder rechts drehen sie um 90 Grad in die nächste Richtung.
+- Drücke zweimal Shift und <I>, um die Kamera nach Norden zu sperren: So bleibt sie beim Gehen. Shift und <K> geben sie wieder frei.
+  pad: Drücke zweimal LT und den rechten Stick nach oben, um die Kamera nach Norden zu sperren: So bleibt sie beim Gehen. LT und der rechte Stick nach unten geben sie wieder frei.
+- An manchen Orten stellt das Spiel die Kamera selbst ein: Du kannst sie weder drehen noch sperren. Du hörst, wenn sie fest ist und wohin sie bei jedem Wechsel blickt.
+- Dazu hast du die Wandgeräusche (Shift und <period> schalten sie ein und aus) und weitere Geräusche, die dir beim Spielen helfen.
+  pad: Dazu hast du die Wandgeräusche (RT und B schalten sie ein und aus) und weitere Geräusche, die dir beim Spielen helfen.
+- Jetzt musst du springen und klettern. Jede Aktion in Reichweite spielt den Aktionston von ihrem Ort aus: Geh darauf zu.
+- Dazu hast du den Scanner: <minus> und <equals> wechseln die Kategorie, <brackets> gehen sie durch. <P> auf einer Aktion spielt ein Signal, das dich hinführt.
+  pad: Dazu hast du den Scanner: Halte LT, dann wechselt das Steuerkreuz links und rechts die Kategorie, oben und unten geht es sie durch. LT und Y auf einer Aktion spielen ein Signal, das dich hinführt.
+- Dort angekommen, hörst du ihren Namen, etwa „Springen“; drücke {Confirm}, um sie auszuführen.
+
+MOD 16
+- Beim Gehen hörst du die Orte, die du betrittst. Drücke <slash>, um die Beschreibung des Ortes zu hören, mit seinen Ausgängen und Aktionen.
+  pad: Beim Gehen hörst du die Orte, die du betrittst. Halte LT und drücke B, um die Beschreibung des Ortes zu hören, mit seinen Ausgängen und Aktionen.
+
+MOD 17
+- <G> öffnet den Kartencursor, Norden oben. Joker bleibt stehen, und <I>, <J>, <K> und <L> bewegen den Cursor einen Meter nach Norden, Westen, Süden oder Osten.
+  pad: Halte RT und drücke den rechten Stick, um den Kartencursor zu öffnen, Norden oben. Joker bleibt stehen, und der rechte Stick bewegt den Cursor einen Meter nach Norden, Westen, Süden oder Osten.
+- Du hörst alles vom Cursor aus, als stündest du dort. Wände und geschlossene Türen halten ihn auf, und du hörst, was er erreicht.
+- Der Scanner funktioniert darin. Home holt den Cursor zu dir zurück, und <G> schließt ihn.
+  pad: Der Scanner funktioniert darin, mit LT und dem Steuerkreuz. LT und A holen den Cursor zu dir zurück, und B schließt ihn.
+
+MOD 18
+- Beim Gehen hörst du Geräusche der Dinge um dich herum, etwa Türen und Dinge, die du untersuchen kannst. Folge ihnen, um deinen Weg zu finden.
+- Drücke jederzeit F1, um das Mod-Menü zu öffnen, mit all seinen Einstellungen und seiner Hilfe.
+  pad: Halte LT und RT und drücke jederzeit Start, um das Mod-Menü zu öffnen, mit all seinen Einstellungen und seiner Hilfe.
+- Backspace lässt dich selbst zum gewählten Eintrag gehen, bis zu 20 Meter weit; das Mod-Menü kann diese Grenze unter „Allgemein“ aufheben.
+  pad: Halte LT und drücke den linken Stick, um selbst zum gewählten Eintrag zu gehen, bis zu 20 Meter weit; das Mod-Menü kann diese Grenze unter „Allgemein“ aufheben.
+
+DUNGEON 2
+- Jede Aktion in Reichweite, etwa Klettern oder Springen, spielt den Aktionston von ihrem Ort aus: Geh darauf zu. Dort angekommen, hörst du ihren Namen, etwa „Springen“.
+
+DUNGEON 8
+- <O> wählt den nächsten Schatten, zweimal nimmt ihn ins Visier: Du hörst, wenn er sich dreht, wenn er dich entdeckt, und „Hinter ihm“, wenn ein Angriff ein Hinterhalt wäre.
+  pad: LT und RB wählen den nächsten Schatten, zweimal nehmen ihn ins Visier: Du hörst, wenn er sich dreht, wenn er dich entdeckt, und „Hinter ihm“, wenn ein Angriff ein Hinterhalt wäre.
+- Bietet das Spiel einen Hinterhalt an, ertönt der Hinterhalt-Ton: Drücke sofort {Confirm}.
+
+DUNGEON 10
+- Hältst du das Dritte Auge, hörst du beim Gehen mehr: die Schatten und Schätze in deiner Nähe, von ihrem Ort aus, und den Weg bis zur nächsten Abzweigung.
+
+DUNGEON 11
+- In Deckung hörst du, wohin du springen kannst, etwa „Sprung: Versteck, Südwest, 6 Meter“. Links und Rechts wählen eine andere; {Confirm} springt.
+
+DUNGEON 12
+- Während du das Dritte Auge hältst, nennt der Scanner zuerst die Farbe jedes Schattens.
+
+DUNGEON 25
+- Wenn du einen Schatten anvisierst, hörst du „Nicht rennen“, wenn Rennen dich verraten würde.
+
+DUNGEON 14
+- Auf der Karte beginnt ein Cursor bei dir: <I>, <J>, <K> und <L> bewegen ihn ein Feld weiter, und du hörst, was darin ist. Shift und eine Taste gehen durch die nächste Tür dort.
+  pad: Auf der Karte beginnt ein Cursor bei dir: Der rechte Stick bewegt ihn ein Feld weiter, und du hörst, was darin ist. LT und der rechte Stick gehen durch die nächste Tür in diese Richtung.
+- Tab zoomt auf Ein-Meter-Schritte. Backspace setzt dein Lesezeichen an die Stelle des Cursors.
+  pad: Y zoomt auf Ein-Meter-Schritte. LT und ein Druck auf den linken Stick setzen dein Lesezeichen an die Stelle des Cursors.
+
+DUNGEON 7
+- Sobald die Karte einen Schutzraum zeigt, listet der Scanner ihn unter „Ausgänge“.
+
+DUNGEON 16
+- Die Laser stehen in der Liste „Gefahren“ des Scanners, damit du weißt, wo sie sind, bevor du sie erreichst.
+
+DUNGEON 28
+- Wenn der Enterhaken einsetzbar ist, hörst du seine Taste und wo sein Ziel ist, etwa „Enterhaken: V. Nordost, 14 Meter, 13 Meter höher“.
+- Das Ziel muss auf dem Bildschirm sein: Dreh die Kamera dorthin und drücke dann die Taste.
+
+DUNGEON 17
+- Ein Schatzdämon hat ein eigenes Geräusch, so unterscheidest du ihn von anderen Schatten.
+
+DUNGEON 34
+- Die noch zu holenden Willenssamen stehen in der Liste „Schätze“ des Scanners, bei den Truhen.
+
+DUNGEON 26
+- Mementos ist eine Strecke aus Teilstücken. Auf jedem hörst du seine Form und was darauf liegt, etwa „Kurve: Norden, Osten. Blume, Schatten“. <Slash> wiederholt es.
+  pad: Mementos ist eine Strecke aus Teilstücken. Auf jedem hörst du seine Form und was darauf liegt, etwa „Kurve: Norden, Osten. Blume, Schatten“. Halte LT und drücke B, um es erneut zu hören.
+- Der Scanner listet Gegenstände, Truhen, Schatten und den Weg nach unten. Auf der Karte bewegt sich der Cursor ein Streckenfeld nach dem anderen.
+- Sperre beim Fahren die Kamera nach Norden: zweimal Shift und <I>. Norden bleibt dann vorn, und die Richtungen bleiben gleich, wenn das Auto abbiegt.
+  pad: Sperre beim Fahren die Kamera nach Norden: Halte LT und drücke den rechten Stick zweimal nach oben. Norden bleibt dann vorn, und die Richtungen bleiben gleich, wenn das Auto abbiegt.
+- <U> sagt dir, wohin es weitergeht: ein unerforschter Teil oder der Weg nach unten, mit einem Signal, das dich hinführt. Noch einmal für den nächsten.
+  pad: Halte LT und drücke den rechten Stick, um zu hören, wohin es weitergeht: ein unerforschter Teil oder der Weg nach unten, mit einem Signal, das dich hinführt. Noch einmal für den nächsten.
+
+DUNGEON 22
+- Sobald die Karte ein Ziel markiert, listet der Scanner es unter „Lesezeichen“.
+
+DUNGEON 23
+- Der Reaper braucht doppelt so lange, damit du Zeit hast, deinen Weg zu finden.
+
+BATTLE 2
+- Beim Anvisieren wechseln <I> und <K> die Zeile: Name, HP und das Zeichen des Spiels; dann „am Boden“ und Statuseffekte; dann Boni. <J> und <L> lesen eine Zeile Punkt für Punkt.
+  pad: Beim Anvisieren wechselt der rechte Stick nach oben und unten die Zeile: Name, HP und das Zeichen des Spiels; dann „am Boden“ und Statuseffekte; dann Boni. Links und rechts lesen eine Zeile Punkt für Punkt.
+- Drücke F2 für die Kampftasten und <O>, um zu hören, wer an der Reihe ist.
+  pad: Drücke beide Sticks zusammen für die Kampftasten und den rechten Stick, um zu hören, wer an der Reihe ist.
+- 1 bis 4 erzählen dir von jedem Gruppenmitglied. <Semicolon> und <apostrophe> wählen, was: alles, HP, SP oder Boni und Mali.
+  pad: Halte LT und drücke das Steuerkreuz, rechts, unten, links oder oben, um von jedem Gruppenmitglied zu hören. LT und X oder B wählen, was: alles, HP, SP oder Boni und Mali.
+
+BATTLE 3
+- Wenn du deine Waffe ziehst, hörst du die restliche Munition, etwa „Waffe, 8 Munition“, und nach jedem Schuss, was übrig ist.
+
+BATTLE 45
+- Hier hat ein Ziel eine vierte Zeile: Punktzahl, nächste Belohnung und verbleibende Aktionen für den Bonus. Jede punktende Aktion nennt ihre Punkte, etwa „Plus 156 Punkte“.
+
+SYSTEM 2
+- Öffnet sich ein Bildschirm, hörst du seine Tasten, wie das Spiel sie unten zeigt. Drücke F2, um sie erneut zu hören.
+  pad: Öffnet sich ein Bildschirm, hörst du seine Tasten, wie das Spiel sie unten zeigt. Halte RT und drücke den linken Stick, um sie erneut zu hören.
+- Auf einem langen Bildschirm wechseln <I> und <K> die Zeile, <J> und <L> lesen sie Punkt für Punkt: die Werte eines Mitglieds, die Details eines Gegenstands, die Seite einer Persona.
+  pad: Auf einem langen Bildschirm wechselt der rechte Stick nach oben und unten die Zeile, und links und rechts lesen eine Zeile Punkt für Punkt.
+
+SYSTEM 3
+- In einem Chat geht <I> einzeln durch die Nachrichten zurück, und <K> wieder vor. <J> und <L> lesen den Absender, dann die Nachricht.
+  pad: In einem Chat geht der rechte Stick nach oben einzeln durch die Nachrichten zurück, und nach unten wieder vor. Links und rechts lesen den Absender, dann die Nachricht.
+
+SYSTEM 10
+- Halte beim Gehen das Dritte Auge, und du hörst verschiedene Hinweise.
+
+DAILY 64
+- Du hörst jede Kategorie mit ihrem Prozentsatz. <I> und <K> gehen durch die Kategorien, <J> und <L> durch die Aktivitäten einer Kategorie.
+  pad: Du hörst jede Kategorie mit ihrem Prozentsatz. Der rechte Stick nach oben und unten geht durch die Kategorien, links und rechts durch die Aktivitäten einer Kategorie.
+
+DAILY 100
+- Beim Drehen wird jede Richtung genannt, die du passierst, etwa „Nordnordost“. Shift und <I> drehen die Kamera nach Norden; Shift und <J> oder <L> in die nächste Richtung.
+  pad: Beim Drehen wird jede Richtung genannt, die du passierst, etwa „Nordnordost“. LT und der rechte Stick nach oben drehen die Kamera nach Norden; LT und links oder rechts in die nächste Richtung.
+
+DAILY 79
+- Leute in deiner Nähe machen ein kurzes Geräusch von ihrem Ort aus, und die Liste „Personen“ des Scanners enthält sie.
+
+DAILY 6
+- Neben der Liste der Orte beginnt ein Cursor bei dir auf der Zeichnung des Ortes: <I>, <J>, <K> und <L> bewegen ihn, und er nennt die Türen und Ausgänge dort.
+  pad: Neben der Liste der Orte beginnt ein Cursor bei dir auf der Zeichnung des Ortes: Der rechte Stick bewegt ihn, und er nennt die Türen und Ausgänge dort.
+- Auf der Bahnhofskarte wählen <minus> und <equals> „Orte der Stadt“ oder „Treffpunkte“, <brackets> einen Bahnhof samt Weg, etwa „2 hoch, 1 rechts“. <P> startet die Route.
+  pad: Auf der Bahnhofskarte wählen LT und das Steuerkreuz „Orte der Stadt“ oder „Treffpunkte“ und einen Bahnhof: Du hörst den Weg, etwa „2 hoch, 1 rechts“. LT und Y starten eine Route.
+
+DAILY 25
+- <I> und <K> gehen durch die Zeilen eines Werkzeugs: wie viele du hast, seine Materialien mit Bedarf und Bestand, und die verbleibenden Herstellungen.
+  pad: Der rechte Stick nach oben und unten geht durch die Zeilen eines Werkzeugs: wie viele du hast, seine Materialien mit Bedarf und Bestand, und die verbleibenden Herstellungen.
+
+DAILY 32
+- Bei jedem Wurf hörst du, wo der Ball kommt: „Tiefer Ball, Schläger runter“; „Hoher Ball, Schläger hoch“; oder „Mitte“. Bewege den Schläger, bis sein Ton gleichmäßig bleibt.
+- Wenn es Zeit zum Schlagen ist, hörst du ein Ticken: Schlag mit ihm.
+
+DAILY 34
+- Zeigt der Pfeil auf einen Fisch, hörst du ihn, etwa „Kleiner Fisch, 4 Meter“. <I> und <K> gehen durch alle sichtbaren Fische.
+  pad: Zeigt der Pfeil auf einen Fisch, hörst du ihn, etwa „Kleiner Fisch, 4 Meter“. Der rechte Stick nach oben und unten geht durch alle sichtbaren Fische.
+- Auf der Kraftanzeige hörst du ein Ticken: Drück mit ihm, und der Köder landet bei diesem Fisch.
+
+DAILY 81
+- Beißt ein Fisch an, hörst du ein Ticken: Drück sofort. Beim Einholen folgt ein Ton dem Schwimmer: tief und gleichmäßig im roten Bereich, höher zu den Rändern hin.
+
+DAILY 42
+- Du hörst die Frage und die Anzahl ihrer Buchstaben. <I> und <K> gehen durch die Wörter des Rätsels mit Hinweisen und Buchstaben, dann die übrigen Buchstaben.
+  pad: Du hörst die Frage und die Anzahl ihrer Buchstaben. Der rechte Stick nach oben und unten geht durch die Wörter des Rätsels mit Hinweisen und Buchstaben, dann die übrigen Buchstaben.
+
+DAILY 94
+- Wähle dein Ziel: <minus> und <equals> wechseln den Ring, <brackets> die Zahl. Du hörst, wo es vom Oval aus liegt: Beweg das Oval, bis du „im Ziel“ hörst.
+  pad: Wähle dein Ziel: Halte LT, dann wechselt das Steuerkreuz links und rechts den Ring, oben und unten die Zahl. Du hörst, wo es vom Oval aus liegt: Beweg das Oval, bis du „im Ziel“ hörst.
+- Halte {Dash} zum Zielen: Der Punkt wandert durch das Oval. Ist er auf deinem Ziel, hörst du ein Ticken: Wirf mit ihm.
+
+DAILY 40
+- Du hörst jede Herausforderung: die Taste zum Hämmern und wie oft, oder die Tasten der Reihe nach. Zur rechten Zeit hörst du ein Ticken, und ein Fehler spielt einen Ton.
+
+MYPALACE 4
+- Du hörst die Züge der anderen, wie sie geschehen, etwa „Ann spielt ein Paar Vieren“ oder „Morgana passt“, dann „Du bist dran“, mit der Karte, auf der du bist.
+
+COMBINE 1
+- <I> und <K> lesen die gewählte Persona Zeile für Zeile, <J> und <L> Punkt für Punkt. Die Seite einer Persona endet mit ihrem Aussehen.
+  pad: Der rechte Stick nach oben und unten liest die gewählte Persona Zeile für Zeile, links und rechts Punkt für Punkt. Die Seite einer Persona endet mit ihrem Aussehen.

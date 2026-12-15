@@ -1,0 +1,23 @@
+# E511_596 - the rooftop of Maruki's Palace: Maruki evolves his Persona - the skull-faced giant becomes a giant in gold; his will
+# is that strong; "Don't resist... Accept it"; with his Persona, their reality is nigh (in-engine with pre-rendered shots, ~78 s
+# of its own time; 9 lines, voiced, no Enter; the same shots as MOV251, the theater's copy, retimed to this scene's clock; a boss
+# battle follows). Recorded 2026-10-24 (frida\scene_capture.py). The Persona stays unnamed in the cues. Cue times: the scene's own
+# clock.
+0:00.7 On a rooftop before walls of glowing windows, Maruki, in a white cloak and gold mask, holds a flaming golden scepter.
+0:03.0 Close on his stern face behind the mask.
+0:05.8 He raises the scepter; beams of golden light pour down.
+0:07.3 A burning golden figure rises out of the light behind him.
+0:10.5 Ann braces herself on the glowing floor.
+0:11.5 The golden shape folds into a blade of light and shoots upward.
+0:15.2 A flash; a huge hand of blue circuitry reaches out of the light.
+0:19.9 A dome of tangled blue wiring, a single eye ringed in light at its center.
+0:23.4 Joker steadies himself, tugging at his glove.
+0:25.6 From behind Joker: a colossal skull-faced giant looms over him, veins of blue light across its body.
+0:30.4 Close on the giant's face: hollow eyes and teeth of glowing blue.
+0:35.7 Golden light pours down onto twisted steel; the thieves stand scattered across the floor below.
+0:46.6 A smooth golden helmet closes over the skull face.
+0:50.9 In blinding light, a giant in gleaming gold armor stands before the thieves, Morgana small among them.
+0:56.2 Yusuke stares up, the giant reflected over him.
+0:58.2 Maruki, his white cloak swirling, now holds a scepter crowned with a silver star.
+1:14.4 Close on Maruki under his tall gold helmet.
+1:16.6 Behind him the golden giant spreads its arms in a burst of light.

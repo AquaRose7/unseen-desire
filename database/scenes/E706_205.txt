@@ -1,0 +1,5 @@
+# E706_205 - the third semester, a winter morning in the school's entrance hall: Ann asks him to meet her after school at the
+# usual spot (in-engine, ~6 s of its own time; 8 lines; CORP006, before E706_200). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Morning, => The school's entrance hall, notice boards and display cases along the wall: [{player}|the boy] and Mishima, in winter coats, walk in; Ann, a brown coat over her uniform, runs up to them.
+@I'm gonna get going => Ann hurries off past them.

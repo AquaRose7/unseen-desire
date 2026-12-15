@@ -1,0 +1,7 @@
+# E722_022 - a wooded park by a pond: stretching with Kasumi, then on a bench she tells him about her slump, and asks him to
+# keep going out with her so she can find her confidence again (in-engine, ~24 s of its own time; 51 lines and choices; CORP022,
+# Faith rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^You're pretty flexible => A wooded path in a park, a log fence along the pond: Kasumi, her red hair tied with a big red bow, and [{player}|the boy] stand stretching in matching red tracksuits.
+^I think that's enough stretching => The two sit side by side on a wooden bench by the fence, the pond below.
+@Oh, excuse me. => Kasumi takes out her phone.
+@but I'll make sure you don't regret this => Kasumi runs off down the path.

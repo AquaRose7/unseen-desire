@@ -1,0 +1,9 @@
+# E309_001 - the attic: what they learned in Futaba's Palace, cognitive psience, the other user (in-engine, ~35 s of its own time;
+# ~60 lines with choices; August). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^To think the cognitive version of a person => In the attic, the team sits in a ring: Makoto on the sofa, [{player}|the boy] and Yusuke on chairs, Futaba on the bed, Ryuji on a chair, Ann in front, Morgana on the floor.
+@Is there anything else you can remember => Futaba gets up from the bed without a word and walks off to the shelves at the back.
+^That smell => Futaba is back on the bed with a steaming cup of instant noodles, eating.
+@Hey, can I snag a bite => Ryuji leans across to her cup; she keeps eating.
+^I've been thinking => Now the team sits around the table, empty plates on it: Ryuji on a chair at the left, Ann and Makoto on the sofa behind him, Morgana on the table, [{player}|the boy] and Yusuke on the right. Futaba sits on the floor in front, hugging her knees.
+^Why me => Futaba has walked over to the table and stands beside Morgana.
+0:40.6 After a fade, only three are left in the attic: [{player}|the boy] stands by the table, Futaba behind him by the shelves, Morgana on the table.

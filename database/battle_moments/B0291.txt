@@ -1,0 +1,6 @@
+# B0291 - the Security Shadow in Madarame's museum (encounter 657): event script 0x291. Its cutscene numbers are set at run time: played
+# from its cutscene folder (folder_list.py) in the real battle (battle_live\0291_<n>) and matched to their lines through the script
+# (scene_map.py: 100 at the start). Named as the battle's own lines name it.
+
+== BTL_0291_BTLSTART
+^They got past the security system => In a gilded gallery hung with paintings, a hulking beast crouches: tiger-striped yellow and black, with a shaggy white mane around a black, grinning face with red eyes.

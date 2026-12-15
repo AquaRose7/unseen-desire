@@ -1,0 +1,4 @@
+# E399_002 - the attic: Morgana - no school for him for a while, but this will be a breeze compared to what they've faced; Shido
+# is his enemy, so Morgana's too; he'll stay with him until the very end (in-engine, ~6 s of its own time; 6 lines). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Guess you won't be going to school for a while => The attic: [{player}|the boy] sits on the old sofa, Morgana on the table before him.

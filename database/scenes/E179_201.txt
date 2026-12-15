@@ -1,0 +1,5 @@
+# E179_201 - Leblanc: Sae stops in for coffee (in-engine, 31 s of its own time; 30 lines). Written 2026-10-19 from the scene's own
+# frames (frida\scene_capture.py). Her label is "Sae" (named since the prologue); the choices are the game's.
+^Make sure to do the dishes => In Leblanc, Sojiro stands behind the counter in a pink shirt and a dark pinstriped apron as [{player}|the boy] comes in with his bag.
+^Welcome => The door opens: Sae, in her black suit, steps in.
+@Is my drink ready yet => Sae sits at the counter; [{player}|the boy] heads for the stairs.

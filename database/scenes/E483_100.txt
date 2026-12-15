@@ -1,0 +1,4 @@
+# E483_100 - the attic at night: Ryuji calls about tomorrow (in-engine, ~9 s of its own time; 11 lines; August 29). Recorded
+# 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line.
+@I'll be countin' on you to get me through this tomorrow => He lowers the phone and sits with his head hanging.
+0:00.6 In the attic, [{player}|the boy] sits on the edge of his bed in a T-shirt, Morgana beside him; his phone buzzes, and he answers it.

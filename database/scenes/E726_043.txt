@@ -1,0 +1,7 @@
+# E726_043 - the Kichijoji jazz club with Akechi: drinks, a singer, his go-to place; Justice rank 4 (in-engine, ~28 s of its own
+# time; 33 lines and choices; CORP008). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card is read by the
+# mod's own reader. "^fragment => text" = said BEFORE that line.
+^why don't we get some drinks => The dim jazz club, a grand piano on the little stage: Akechi, his white briefcase on the next chair, sits at a round table with [{player}|the boy].
+^Thanks for waiting. Here's your order => The manager, a big man in a white shirt and cap, sets down their drinks; a singer in a black dress walks to the stage.
+^Looks like it's starting => The singer stands at the microphone by the piano.
+@Looks like it's starting => The lights go down.

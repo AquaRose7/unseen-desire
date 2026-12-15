@@ -1,0 +1,6 @@
+# E703_020 - the school rooftop garden: tending the soil, Haru speaks of growing coffee beans at home, then of Okumura Foods —
+# employees trying to use her, and the new president Takakura urging her to sell her shares (in-engine, ~30 s of its own time;
+# 42 lines and choices; CORP003, Empress rank 2). Recorded 2026-10-23 night (frida\scene_capture.py). Her first line holds the
+# player's name, so the opening cue is timed (the scene's own clock); "^fragment => text" = said BEFORE that line.
+0:00.5 The school rooftop, its planters and bags of soil: Haru and [{player}|the boy] crouch side by side working the soil.
+0:08.5 Haru and [{player}|the boy] stand up from the planters.

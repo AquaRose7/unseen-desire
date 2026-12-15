@@ -1,0 +1,5 @@
+# E717_100 - Hifumi, Star at MAX rank, the friendship version, in the Kanda church: she has quit the ladies' association to start
+# over as an amateur, thanks him for believing in her, and has guessed he is a Phantom Thief (in-engine, ~20 s of its own time;
+# 39 lines and choices; CORP017, the last rank; E717_101 is the other version). Recorded 2026-10-23 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^I quit the Ladies Professional Shogi => The Kanda church: Hifumi and [{player}|the boy] sit at either end of a pew by the stained glass, a shogi board between them.

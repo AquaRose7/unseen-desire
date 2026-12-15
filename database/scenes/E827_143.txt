@@ -1,0 +1,5 @@
+# E827_143 - the Shibuya Wilton Hotel's buffet with Kawakami: "the battle begins" against a masterful chef - pasta, cake, omurice;
+# she tells him to eat well too, he's been so busy, and feels bad for worrying him (in-engine, ~6 s of its own time; 10 lines and
+# a choice; a Confidant hangout spot, CORP014). Recorded 2026-10-24 (frida\scene_capture.py). Clothes change with the season, so
+# they are not described. "^fragment => text" = said BEFORE that line.
+^the battle begins => The Shibuya Wilton Hotel's buffet: long tables of dishes, glasses of juice and a tiered chocolate fountain under warm lamps, diners browsing; Kawakami and [{player}|the boy] stand at the buffet.

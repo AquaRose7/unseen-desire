@@ -1,0 +1,5 @@
+# E470_401 - while he is held: Mishima collects signatures for him in Shibuya (in-engine, ~5 s of its own time; 5 lines; January 14).
+# Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line,
+# "@" after it.
+0:01.4 Shibuya's station square, by the old green train car: Mishima stands holding a clipboard out to passers-by.
+@He's... He's my best friend => Mishima bows low as people walk past him.

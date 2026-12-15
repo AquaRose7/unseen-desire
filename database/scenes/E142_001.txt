@@ -1,0 +1,8 @@
+# E142_001 - no witnesses; a black cat finds them (in-engine, 27 s of its own time; 50 lines). Written 2026-10-19 from the
+# scene's own frames (frida\scene_capture.py). The cat is "Black Cat" until Ryuji names him in his own line ("Is that you,
+# Morgana!?"). The choices are the game's ("What do we do?" is asked again until "Let's punish the king.").
+^Dammit. What the hell => By the courtyard's vending machines after school, Ryuji leans on a machine, scowling; [{player}|the boy] walks up.
+@I finally found you => Question marks pop up over Ryuji and [{player}|the boy].
+^paying me back => A black cat walks along the bench toward them: white paws and muzzle, big blue eyes, a yellow collar around its neck.
+@How should I know => They have moved to a quiet corner by the vending machines; the cat sits on a round table between them.
+^Here, stick it in your bag => Ryuji grabs the cat and stuffs it into [{player}|the boy]'s bag.

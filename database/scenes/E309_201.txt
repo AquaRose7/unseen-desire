@@ -1,0 +1,5 @@
+# E309_201 - Leblanc: Futaba minds the empty café; Ann and Ryuji arrive with snacks (in-engine, ~25 s of its own time; ~35 lines;
+# August). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Huh, you seem surprisingly calm => In the dim café, Futaba stands at the end of the counter in her headphones; [{player}|the boy] stands nearby, Morgana on a stool.
+^Eep!? => By the door, Ann and Ryuji have come in, bags of snacks at their feet.
+@another noisy day => In the attic: the friends sit round the table, snacks spread on it.

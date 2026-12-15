@@ -1,0 +1,30 @@
+# E389_010 - the interrogation room, the night of the arrest, as November plays it (in-engine, ~158 s of its own time; subtitled lines
+# and one choice; November 19). The prologue's E101_001 again, played straight through (no difficulty, no name entry): accepting the
+# confession JUMPS the clock 1:54 -> 2:09. Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock;
+# "^fragment => text" = said BEFORE that line, "@" after it. The detectives stay unnamed.
+0:01.1 A used syringe lies on a cold tiled floor; nearby {player} in his school uniform lies sprawled, a man's shadow over him.
+0:10.5 He slumps in a chair, head hanging, his hands cuffed behind his back.
+0:14.6 A splash of cold water hits him in the face; water drips from his bruised face as he stirs.
+0:20.1 A dim gray room: a camera with a blinking red light high on the wall; two detectives in dark suits stand by the door.
+^Give it up => The detective swings at him, and he topples from the chair to the floor.
+0:38.1 He lies on the tiles, his bruised cheek against the floor, eyes half open.
+0:44.8 The detective glances up at the camera's red light.
+^video evidence => The detective leans over him and presses his fist down on the boy's head.
+@take as much time as we NEED => He shoves him away; {player} curls up on the floor, coughing.
+^Obstruction of justice => The first detective reads the charges from a black folder.
+^a punk like this => He slaps it shut.
+1:02.5 A second detective in glasses stands by the door, a clipboard in hand.
+1:15.7 Close on the detective, waving a black folder.
+^confession under your name => A hand holds a clipboard before his face: the confession, a pen clipped to it.
+1:31.0 By the door, the detective looks down at him, the folder hanging from his hand.
+^I need your hand to sign this => The detective crouches down over him.
+^Nnngh... => He stamps down hard on the boy's leg.
+^Don't expect to walk out => He leans in close to the boy's face, glaring.
+1:36.3 The detective stands over him; then he kneels, grabs the boy's cuffed wrist and hauls him up to sit on the floor.
+1:46.3 [{player}|The boy] sits up on the cold floor, bruised, one hand on the floor.
+2:03.7 Doubled over on the floor, the boy grits his teeth in pain.
+2:07 He takes the clipboard again.
+2:09.2 The detective pulls a pen from his jacket and holds it out.
+2:22.6 {player} takes the pen, his bruised face turned up toward the detective.
+2:30.2 He takes the clipboard and bends over the confession, and signs.
+2:37.2 The picture fades to black.

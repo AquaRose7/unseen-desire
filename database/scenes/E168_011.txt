@@ -1,0 +1,11 @@
+# E168_011 - the calling card on the notice board, the variant on a gym day (in-engine; recorded to 26 s of its own time, 28
+# lines). Written 2026-10-19 from the scene's own frames (frida\scene_capture.py). The same lines as E168_001; the crowd wears
+# red gym tracksuits. Played out of order it stood still after the Shadow's line (RE_FINDINGS §80): its last anchor is
+# E168_001's, unheard here.
+^A calling card => In the school's entrance hall, students in red gym tracksuits crowd around the notice board, murmuring; it is plastered with red calling cards.
+^Sir Suguru Kamoshida => A red card of cut-out letters, a black top-hat logo in the corner.
+@...Wow => Ann slips out of the crowd and walks over to Ryuji and [{player}|the boy] by the hallway.
+^Who's responsible for this => Kamoshida storms in, in his T-shirt, and the students scatter from the board.
+@You'll be expelled soon enough => The hall fades pink, then black: Ann, Ryuji and [{player}|the boy] stand in the dark beside the king in his red robe.
+@Come... Steal it => A white flash, and they are back in the hall; Kamoshida stalks away.
+@One day's more than enough => Ryuji and Ann set off down the hall; [{player}|the boy] follows.

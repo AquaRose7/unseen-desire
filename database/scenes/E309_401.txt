@@ -1,0 +1,7 @@
+# E309_401 - the attic, day four of Futaba's practice: Morgana pinches her cheeks; the girls arrive (in-engine, ~30 s of its own
+# time; ~45 lines; August). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Today's the fourth day already => In the attic, Ryuji, Yusuke, Futaba and [{player}|the boy] stand around the table; Morgana walks across it toward Futaba.
+@Well, let's just say you've made some progress => Futaba bends down to Morgana on the table and pinches his cheeks.
+^Please excuse us => Makoto and Ann have come up the stairs.
+@You know what'll happen if you try and look => After a fade, the boys wait downstairs in the café.
+^What's with all the ruckus upstairs => Sojiro has come in behind the counter.

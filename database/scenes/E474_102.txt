@@ -1,0 +1,4 @@
+# E474_102 - Leblanc, the day before he leaves: Sojiro sends him off to see his friends (in-engine, ~8 s of its own time; 6 lines and
+# one choice; March 19). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+0:01.2 Leblanc: [{player}|the boy] comes down the stairs, his bag on his shoulder; Sojiro stands behind the counter, Futaba sits in the booth with her laptop.

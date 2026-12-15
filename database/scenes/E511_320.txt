@@ -1,0 +1,11 @@
+# E511_320 - the attic, the night before they face Maruki: Akechi calls with what he found - Maruki's research into treating
+# patients by changing their cognition, stalled; the dead are truly alive here; only Shido was arrested, so the thieves are not
+# criminals here; Akechi refuses to live under Maruki's thumb and asks where the boy stands; Morgana asks where he is going
+# tomorrow - with Akechi, to the stadium (in-engine, ~22 s of its own time; 30 lines and 2 choices). Out of order it hung at
+# Akechi's January portrait (RE_FINDINGS section 80); recorded 2026-12-04 in a game jumped to January 24 (F9 "confidant 35 10|
+# bit 3186|bit 164|date 1 24 3"). Cue times: the scene's own clock.
+0:00.5 The attic: [{player}|the boy] sits on the edge of his bed, seen from behind; Morgana, now a young man, lies asleep on the sofa.
+0:02.5 His phone buzzes.
+0:04.0 He takes the call, the phone at his ear.
+0:07.3 A question mark pops over his head.
+0:09.5 An exclamation mark flashes over him.

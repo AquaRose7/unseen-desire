@@ -1,0 +1,6 @@
+# E186_001 - Shibuya at dusk: what Morgana wants from Mementos (in-engine, 22 s of its own time; 35 lines). Written 2026-10-19 from
+# the scene's own frames (frida\scene_capture.py). The boy at the end is seen only from behind and stays unnamed; the choice and
+# the system notices are read by the game's / the mod's readers.
+^what was that wall thing => In Shibuya's station square by an old green train car under cherry trees, Ann, Ryuji and [{player}|the boy] stand together; Morgana sits on a ledge.
+^I gotta study => Ryuji hangs his head.
+0:16.8 Across the square, a tall boy with dark hair in a white shirt stands with his back to us, watching them.

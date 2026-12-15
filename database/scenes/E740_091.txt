@@ -1,0 +1,5 @@
+# E740_091 - a day off at karaoke with Ann, Ryuji and Morgana: to cheer Ann up while her friend is in the hospital; nobody wants
+# to sing first; Ann scores ninety-two, and Ryuji drags the boy into a duet (in-engine, ~13 s of its own time; 31 lines and
+# choices; a friends' outing). Recorded 2026-10-24 (frida\scene_capture.py). Clothes are not described. "^fragment => text" =
+# said BEFORE that line.
+^So this is karaoke => A dim karaoke room, a long table and sofas: Ann, Ryuji and [{player}|the boy] sit around it, Morgana on the seat.

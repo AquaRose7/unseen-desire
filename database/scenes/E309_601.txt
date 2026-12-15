@@ -1,0 +1,8 @@
+# E309_601 - Leblanc's counter: Sojiro, Futaba and the fireworks they missed (in-engine, ~30 s of its own time; ~40 lines with
+# choices; August). Recorded 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^You want anything, Futaba => Futaba sits at Leblanc's counter in her headphones; behind it stand [{player}|the boy] in a green apron and Sojiro in his pink shirt.
+^Hello. => The door has opened: Akechi stands inside it in a blue argyle sweater vest over a white shirt, a white briefcase at his side.
+^Oh! You're => Futaba has ducked down behind the counter.
+@Coming right up => After a fade, Akechi sits at the counter with his coffee; Futaba now stands behind it beside [{player}|the boy].
+@But, I do quite well by myself these days => A close-up of Futaba's eyes behind her glasses, looking toward Akechi.
+@Although I'd rather not be compared to people like the Phantom Thieves => Akechi sips his coffee in silence.

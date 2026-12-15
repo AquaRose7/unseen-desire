@@ -1,0 +1,8 @@
+# E717_001 - the Kanda church: Ryuji presses the priest about a book from the internet and is sent off; on the way out they
+# notice a girl playing shogi alone in a pew (in-engine, ~14 s of its own time; 11 lines; CORP017, before Hifumi's E717_011).
+# Recorded 2026-10-23 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that
+# line.
+0:00.5 The Kanda church, pews before a candlelit altar and tall blue stained-glass windows: Ryuji, a bag on his shoulder, and [{player}|the boy] walk up the aisle.
+0:04.1 At the altar Ryuji leans across to the priest in black; [{player}|the boy] stands behind him.
+^Shut up! => Back by the pews near the organ, Ryuji and [{player}|the boy] stand together.
+^Huh? Why's she playin' shogi => In a pew by the stained-glass window sits a girl with long dark hair, a shogi board before her.

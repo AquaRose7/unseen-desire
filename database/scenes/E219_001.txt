@@ -1,0 +1,8 @@
+# E219_001 - Shibuya at dusk: Madarame's tearful confession on the big screens (in-engine, 14 s of its own time; 27 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py). The young man is labelled "Pleasant Boy" and stays UNNAMED: his look
+# is here, no name.
+0:00.5 Under a sunset sky over Shibuya's crossing, a giant screen on a building shows Madarame's face.
+^What's up with that old geezer => Passersby crane their necks up at the screen.
+^plagiarized work => On the screen, Madarame sits weeping behind a table bristling with microphones.
+^Phantom Thieves, huh => In the crowd at the crossing stands a slim young man with light brown hair. He wears a gray school blazer over a white shirt and a dark tie, and looks calmly interested.
+^Phantom Thieves again => Nearby, Makoto in her school uniform, a bag on her shoulder, glances up, then walks on.

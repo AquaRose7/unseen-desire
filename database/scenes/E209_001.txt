@@ -1,0 +1,7 @@
+# E209_001 - after the battle: Madarame gets away, Yusuke's story (in-engine, 32 s of its own time; 46 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choice is the game's.
+^Get... back here => Madarame is gone; Yusuke crawls forward on hands and knees, the others gathered around him.
+@C'mon, just listen to her => A cut: Yusuke sits on a green sofa, the others standing round him.
+^Oh, crap => Guards close in from the hall.
+@Save it for after => The five run past a green sofa as the guards give chase.
+0:01.0 The battle's swirl of red fades; Yusuke, in his fox mask, kneels before Madarame's gold-robed Shadow.

@@ -1,0 +1,9 @@
+# E715_010 - Crossroads: Ohya, the reporter, makes a deal to get stories on the Phantom Thieves from him; the Devil Confidant
+# begins, then the interrogation (in-engine, ~41 s of its own time; 61 lines and choices; CORP015). Recorded 2026-10-22 night
+# (frida\scene_capture.py). The Confidant card is read by the mod's own reader. "^fragment => text" = said BEFORE that line, "@"
+# after it. Cue times: the scene's own clock.
+^Are you sure this isn't just water => The pink-lit bar Crossroads. Ohya, a woman with a black bob and orange goggles on her head, sits at the counter with a glass; Lala Escargot stands behind it, and [{player}|the boy] sits beside Ohya.
+0:19.6 The interrogation room: [{player}|the boy] sits slumped at the table, his head in his hand.
+^Your reputation skyrocketed => Sae, in a black suit, sits across the table from him.
+^don't tell anyone about this, okay => Back at the bar, Ohya leans toward him over her glass.
+^She's gonna be in there for a while => Ohya's stool stands empty beside him.

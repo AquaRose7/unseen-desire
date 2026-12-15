@@ -1,0 +1,7 @@
+# E719_030 - Shibuya, by the old green train car: during Yoshida's speech Dietman Matsushita, a fellow Kuramoto Child and former
+# pro wrestler, stops by to needle him about winning votes, and hints at the missing party funds (in-engine, ~20 s of its own
+# time; 50 lines and choices; CORP019, Sun rank 3). Recorded 2026-10-23 night (frida\scene_capture.py). "^fragment => text" =
+# said BEFORE that line, "@" after it.
+^That you possess free will does not mean => Shibuya Station Square, by the old green train car: Yoshida, in his green sash, speaks from his crate; [{player}|the boy] holds his sign beside him as passers-by walk on.
+^Councilman Matsushita => A big blond man in a dark suit has stopped before the crate.
+^It's been so long since we last spoke => Yoshida has stepped down; he and [{player}|the boy] stand facing Matsushita by the train car.

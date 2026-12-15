@@ -1,0 +1,6 @@
+# E327_001 - outside the Okumura Foods tower: the keyword "outer space", Makoto starts the Navigator; someone is watching (in-engine,
+# ~28 s of its own time; 21 lines with a choice; September 15). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 From below, a giant glass office tower soars into the sky; the friends, in uniform, stand at its foot, looking up.
+^It is the headquarters => On the red-brick plaza in front of the tower, the six stand in a loose circle beside a big red pillar.
+0:21.5 From behind the red pillar steps Akechi, in his school uniform; he watches them, then starts in surprise as the world turns red around him.

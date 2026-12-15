@@ -1,0 +1,3 @@
+# E828_222 - the attic, Sumire as his girlfriend: a later visit (in-engine, ~6 s of its own time; 4 lines; CORP022, after E828_221).
+# Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:00.6 In the attic, Sumire sits beside [{player}|the boy] on the old sofa, glancing at him shyly.

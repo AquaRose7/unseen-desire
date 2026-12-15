@@ -1,0 +1,22 @@
+# MOV063 - New Year's Day: meeting Kasumi at the shrine (77 s; January 1, Royal's third semester). Written 2026-10-21 night
+# from the movie's own frames (tools\movie_sheets.py --shots; the USM decrypted offline, RE_FINDINGS section 77). No subtitle
+# stream: short lines at the shot changes; the chat messages are in Japanese and are given in English. [named|unnamed] = once
+# the player has named the protagonist | before. Cue times: the movie's frame clock (frame / 29.97).
+# Rechecked 2026-12-05 with Haru, every 0.5 s (his answer at 0:28 at full size: no nod, no smile; the kimono yellow above, coral red at the hem). The phone chat stays read out: no voice says it (Haru).
+0:02 On a bright winter day, [{player}|the boy], in a dark coat, walks along a stone wall reading his phone.
+0:04 On the phone's red chat screen he types "I'm here"; Kasumi answers: "I'm by the torii."
+0:07.5 A great wooden shrine gate against the blue sky.
+0:09.5 Under it waits Kasumi, her long red hair in a high ponytail tied with a red bow dotted with white blossoms, a gold tassel hanging from it. She wears a kimono, pale yellow above and coral red toward the hem, patterned with coral flowers and orange butterflies. Around it is a gold sash with a pink band and a pale blue cord tied in a bow. Her phone is in her hand.
+0:14 She holds her phone and a little pink drawstring bag patterned with cherry blossoms.
+0:19 In the wooded shrine grounds, she turns as he comes up.
+0:21 Kasumi, blushing, tucks her hair behind her ear and smiles shyly.
+0:28 [{player}|The boy] looks at her, closes his eyes for a moment, his head dipping slightly, then looks at her again, calm.
+0:30.5 Among the trees, the two face each other; Kasumi closes her eyes and smiles.
+0:36.2 Close on Kasumi, smiling up at him.
+0:37.7 They walk on side by side, her white socks and sandals under the red hem of her kimono, beside his shoes.
+0:41.7 Wooden prayer plaques hang by the shrine's steps; before them, the offering box.
+0:44.5 Side by side they put their hands together and bow their heads in prayer.
+0:50.6 Kasumi opens her eyes and looks at him, then turns to look around the quiet grounds; she smiles, eyes closed.
+1:00.6 Behind them, the friends turn up in winter clothes: Ryuji in a puffy blue jacket, and Makoto, Futaba and Haru in kimonos.
+1:06.6 Ann, in a red kimono, and Yusuke join them; Ann beams.
+1:13 By a fence, the group gathers in front of [{player}|the boy] and Kasumi.

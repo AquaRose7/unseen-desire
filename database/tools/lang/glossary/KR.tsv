@@ -1,0 +1,1774 @@
+# The game's own names in KR: the English speaker name, the KR game's, the messages that agree (desc_glossary.py)
+Morgana	모르가나	23257
+Ryuji	사카모토 류지	12873
+Ann	타카마키 안	9024
+Makoto	니지마 마코토	8551
+Futaba	사쿠라 후타바	7114
+Yusuke	키타가와 유스케	6938
+Haru	오쿠무라 하루	5524
+Akechi	아케치 고로	5421
+Sojiro	사쿠라 소지로	2980
+Sumire	요시자와 스미레	1822
+Kawakami	카와카미 사다요	1632
+Maruki	마루키 타쿠토	1563
+Kasumi	요시자와 카스미	1495
+Takemi	타케미 타에	1481
+Jose	조제	1337
+Chihaya	미후네 치하야	1326
+Ohya	오야 이치코	1263
+Mishima	미시마 유키	1208
+Hifumi	토고 히후미	1172
+Caroline	카롤린	1102
+Justine	쥐스틴	954
+Woman with Camera	카메라를 멘 여성	928
+Iwai	이와이 무네히사	885
+Sae	니지마 사에	776
+Man with Clear Eyes	눈이 맑은 남성	776
+Shinya	오다 신야	763
+Shiho	스즈이 시호	580
+Newscaster	뉴스 캐스터	577
+Lavenza	라벤차	573
+Yoshida	요시다 토라노스케	546
+モルガナ	모르가나	539
+Old Man	라디오를 듣는 노인	536
+坂本 竜司	사카모토 류지	480
+Newspaper Club Member	신문부의 여학생	414
+Dream-Chasing Girl	꿈을 좇는 소녀	407
+Igor	이고르	384
+Lazy Male Student	넉살 좋은 남학생	373
+Flashy Student	요란한 복장의 여학생	353
+ダミー	亦務－	329
+Ruthless Student	고압적인 여학생	309
+Sharp Student	깐깐해 보이는 여학생	301
+Metaverse Navigator	이세계 내비	293
+Energetic First-Year	기운찬 1학년	293
+Star Lilina	묘죠 리리나	282
+Mr. Inui	역사 교사 이누이	230
+Gossipy Female Student	소문을 좋아하는 여학생	214
+Alibaba	알리바바	188
+Dummy	더미	188
+高巻 ¸	※ ※	179
+Shadow Shido	섀도 시도	176
+Lala Escargot	에스카르고 라라	176
+Ms. Kawakami	국어 교사 카와카미	175
+People in Hospital Gowns	환자복을 입은 사람들	172
+Diligent-Looking Student	성실해 보이는 여학생	169
+喜多川 祐介	키타가와 유스케	167
+Ms. Chouno	영어 교사 쵸노	158
+Sakamoto	사카모토라 불린 소년	156
+Shadow Kamoshida	섀도 카모시다	153
+Small-Time Indie Idol	이름 없는 아이돌	148
+Homeless Man	노숙자	147
+Mr. Ushimaru	사회 교사 우시마루	146
+Ms. Usami	수학 교사 우사미	140
+Shadow Kaneshiro	섀도 카네시로	138
+佐倉 惣治郎	※※ ※	135
+Shadow Sae	섀도 사에	124
+新島 真	※※	123
+Mr. Hiruta	생물 교사 히루타	123
+レイジ	明勃槙	120
+Pompous Customer	잘난 체하는 남자 손님	111
+芳♀ かすみ	요시자와 카스미	104
+明智 吾郎	아케치 고로	103
+Shadow Okumura	섀도 오쿠무라	102
+Kamoshida	카모시다 스구루	100
+Shadow Madarame	섀도 마다라메	99
+Trader Sakai	물물교환 아저씨 사카이	96
+Male Passenger	남자 승객	96
+Female Passenger	여자 승객	96
+アン	穆滅	93
+Young Rocker	기타 치며 노래하는 청년	91
+[XLOC_NOTUSED]	하타케야마 카오루	90
+Post-Festival MC	후야제 실행위원	85
+Shido	시도 마사요시	84
+Cognitive Wakaba Isshiki	인지 존재 『잇시키 와카바』	83
+鴨志田 勝	※※※ ※	83
+Mysterious Voice	수수께끼의 목소리	82
+Becky	베키	80
+Clara	클라라	79
+Aggressive Reporter	강경한 리포터	79
+Insatiable Child	떼 쓰는 아이	78
+Customer	손님	77
+King Yama	염라대왕	75
+Personal Trainer	트레이너	75
+Drunken Souse	고주망태가 된 남성	73
+SIU Director	특수부장	72
+Shadow Futaba	섀도 후타바	72
+郡司 朱実	※※ ※	72
+Starry-Eyed Student	눈이 반짝거리는 남학생	72
+Principal	교장	69
+Vulgar Boy	불량해 보이는 소년	68
+Doting Father	과보호인 아버지	66
+Mechanical Voice	기계 음성	65
+Dietman Matsushita	마츠시타 의원	64
+Shadow Dealer	섀도 딜러	64
+Nanami	시부야 나나미	62
+Student Called Yoshizawa	요시자와라 불린 학생	61
+スーツの男A	幕－末豊※A	61
+Callous Detective	냉혹한 형사	59
+Fishy Hawker	수상한 호객꾼	59
+Dealer	딜러	58
+Madarame	마다라메 이치류사이	57
+Weather Forecaster	기상 캐스터	54
+Orpheus Picaro	오르페우스 피카로 하무코	53
+Captain Kidd	캡틴 키드	52
+Security Guard	경비원	52
+Female Employee	여자 점원	52
+Coach Hiraguchi	히라구치 코치	51
+Skinny Man	호리호리한 남성	51
+Menacing Man	눈매 사나운 남자	49
+Young-Looking Woman	젊어 보이는 여성	49
+Easygoing Basketball Player	촐랑대는 농구 부원	49
+RESERVE	보류	48
+Kawanabe	카와나베 아키오	48
+Kaoru	이와이 카오루	48
+坂本?	※※?	48
+Motivated First-Year	긴장한 1학년	48
+Foreign Barker	외국인 호객꾼	48
+Veteran Station Attendant	베테랑 역무원	48
+Yaldabaoth	얄다바오트	47
+Girl's Voice	소녀의 목소리	47
+主人公	※$※	47
+鴨志田?	※※※?	47
+Thin-Browed Woman in a Swimsuit	눈썹이 얇은 수영복녀	47
+Eiko	타카오 에이코	47
+眉の細い水着女性	눈썹이 가는 여성	47
+(SE)秀尽学園生徒	(SE)슈진 고교 학생들	46
+Energetic Student	시원시원한 여학생	46
+Novice Pick-Up Artist	초보 헌팅꾼	46
+Rookie Station Attendant	신참 같은 역무원	46
+Dog-Loving Girl	개를 좋아하는 여자아이	46
+Done-Up Woman in a Swimsuit	화장이 짙은 수영복녀	45
+Okumura	오쿠무라 쿠니카즈	45
+Gentle-Looking Mother	온화해 보이는 모친	45
+Rebellious Grade Schooler	비뚤어진 초등학생	45
+佐倉 双葉	사쿠라 후타바	44
+Protesting Man	시위 중인 남성	44
+三島	※※	43
+Male Host	남성 아나운서	43
+Tired Office Worker	기운 없는 회사원	43
+Shibusawa	시부사와	42
+Stylish Male Student	멋들어진 남학생	42
+Innocent Grade Schooler	순진해 보이는 초등학생	42
+Hanasaki	하나사키 메구미	41
+Kind Faculty Member	온화한 학교 사무직원	41
+Plump Man	포동포동한 남성	41
+Middle-Aged Lady	중년 여성	40
+武見 妙	※※ ※	40
+Sullen Office Worker	트릿한 회사원	40
+Angel	안젤라	39
+Earnest Office Worker	성실한 직장인	39
+Fishing Pond Attendant	유료 낚시터 점원	39
+Arrogant Housewife	거들먹거리는 주부	39
+Adorable Woman	사랑스러운 여성	39
+Intense Soccer Player	열혈 축구 부원	39
+Man in a Suit	슈트 차림의 남자	38
+Kamoshida...?	카모시다…?	38
+Glamorous Girl in a Swimsuit	글래머러스한 수영복녀	38
+Julian	줄리아나	38
+Mika	미카	38
+新島 冴	※※	38
+グラマラスな水着女性	글래머러스한 여성	38
+Elderly Office Worker	초로의 직장인	38
+Partying College Student	경박해 보이는 대학생	38
+Patient	치료 중인 사람	38
+Holy Grail	성배	37
+内気そうな水着女性	얌전한 여성	37
+Calm Student	온화한 여학생	36
+Beautiful Maid	미소녀 메이드	36
+Sad Old Man	쓸쓸한 표정의 할아버지	36
+斑目 市太郎	마다라메 이치류사이	35
+Imp	작은 귀신	35
+化粧が濃い水着女性	화장이 짙은 여성	35
+Refined Male Student	기품 있는 남학생	35
+Deep-Voiced Woman	굵은 목소리의 여성	35
+Guidance Voice	가이드 음성	35
+Timid Woman in a Swimsuit	소심해 보이는 수영복녀	34
+Osagiri	오사기리	34
+Tired-Looking Student	지쳐 보이는 얼굴의 학생	34
+Easygoing Shujin Girl	느긋한 슈진 여학생	34
+Aproned Man	앞치마 차림 아저씨	34
+ディーラー	딜러	34
+Foreign Girl in a Swimsuit	수영복 입은 외국 여자	33
+水着の外国人ギャル	화려한 외국인	33
+Suspicious Man	거동이 수상한 남성	33
+Serious-Looking Lawyer	성실해 보이는 변호사	33
+校長	※※	32
+Takakura	타카쿠라 사장	32
+Demon	도깨비	32
+Rural Young Man	상경한 청년	32
+Kichijoji-Native Boy	키치죠지가 고향인 남자 고등학생	32
+Sharp Lawyer	유능한 변호사	32
+DJ	라디오 DJ	32
+Iida	이이다 키요아키	31
+Sexy Woman in a Swimsuit	색기 있는 수영복녀	31
+Stocky Man	뚱뚱한 중년 남성	31
+色気ある水着女性	섹시한 여성	31
+Kichijoji-Native Girl	키치죠지가 고향인 여자 고등학생	31
+Pretty Man	말쑥한 청년	31
+Woman in Wheelchair	휠체어를 탄 노부인	31
+Bartender	바텐더	31
+Akiyama	아키야마	30
+Announcement	관내 안내	30
+Middle-Aged Receptionist	관리인 아저씨	30
+Veteran Pick-Up Artist	베테랑 헌팅꾼	30
+Gentle Male Student	차분한 남학생	30
+Thin-Voiced Woman	얇은 목소리의 여성	30
+Voice	모니터 음성	30
+Cheerful Host	쾌활한 MC	29
+Takeishi	타케이시	29
+Inquisitive Girl	궁금증 많은 여학생	29
+通信の声	※※豊	29
+Siegfried	지크프리트	28
+Kaneshiro	카네시로 쥰야	28
+(SE)佐倉 双葉	(SE)사쿠라 후타바	28
+Lottery Attendant	복권 가게 점원	28
+Young Cameraman	젊은 카메라맨	28
+Reserved College Student	수수한 대학생	28
+Sake Reporter	주류 레포트 편집자	28
+Innocent-Looking Woman	청순해 보이는 여자	28
+Tanaka	다크 넷 타나카	28
+Shadow Mariko	섀도 타마코	27
+鴨志田 卓	카모시다 스구루	27
+(SE)喜多川 祐介	(SE)키타가와 유스케	27
+Tall Man	키가 큰 남성	27
+Female Student	여학생	27
+Mishima's Voice	미시마의 목소리	27
+Stylish Part-Timer	멋쟁이 아르바이트 여자	27
+(SE)高巻 ¸	(SE)타카마키 안	26
+カロリーヌ	翻盟名－満	26
+Black-Haired Student	검은 머리 여학생	26
+Surly Manager	무뚝뚝한 점장	26
+Student Librarian	도서위원 여학생	26
+シャドウディーラー	섀도 딜러	26
+Shadow Saeki	섀도 사에키	25
+Atavaka	아타바크	25
+(SE)坂本 竜司	(SE)사카모토 류지	25
+Female Volleyball Player	배구부의 여학생	25
+Female Student in a Jersey	체육복 차림의 여학생	25
+Bothered Student	귀찮아 보이는 학생	25
+Loud Housewife	소란스러운 주부	25
+Shadow Fuwa	섀도 후와	24
+Shadow Chiyo	섀도 치요	24
+(SE)モルガナ	(SE)모르가나	24
+川上先生	※※※※	24
+Agent	검은 옷	24
+Vulgar Detective	험상궂은 형사	24
+Girl's Father	소녀의 아버지	24
+Commentator	실황 중계	24
+Young Businessman	젊은 직장인	24
+Charismatic Manager	전통 의상의 카리스마 점장	24
+Burly Officer	건장한 경찰관	24
+Wakaba	잇시키 와카바	23
+Shadow Former Noble	구 귀족 가문 명사	23
+Female Host	여성 아나운서	23
+奥村 邦和	오쿠무라 쿠니카즈	23
+Rumi	루미	23
+Chief	부장	23
+Benzo	쿠라모토 벤조	23
+Cheerful Female Employee	명랑한 여자 점원	23
+Modest Housewife	저자세를 취한 주부	23
+Trendsetting Mom	옅은 화장의 어머니	23
+Arsène	아르센	22
+Shadow Aino	섀도 아이노	22
+Shadow Saburi	섀도 사부리	22
+奥村 春	※ ※	22
+Pazuzu	파즈스	22
+Kind Old Woman	상냥해 보이는 할머니	22
+Train Monitor	열차 모니터	22
+Shadow IT President	IT 회사 사장	22
+Male Student	남학생	22
+Tsukasa	츠카사	22
+Game Show Host	진행자	22
+Assertive Volleyball Player	거친 배구부원	22
+Scared Volleyball Player	겁먹은 배구부원	22
+Timid-Looking Female Student	심약해 보이는 여학생	22
+Busy-Looking Young Man	바빠 보이는 청년	22
+Elderly Male Customer	초로의 남성 손님	21
+(SE)新島 真	(SE)니지마 마코토	21
+TV Reporter	TV 캐스터	21
+First-Year Volleyball Player	신입생 배구부원	21
+Shinichi Yoshizawa	요시자와 신이치	21
+Nakaoka	나카오카	21
+Bespectacled Office Worker	안경 쓴 직장인	21
+Ikeda-senpai	이케다 선배	21
+Masa	하시바 조직의 마사	21
+丸喜 拓人	마루키 타쿠토	21
+Haru's Fiancé	하루의 약혼자	20
+Manager	구역 매니저	20
+Brown-Haired Student	염색 머리 여학생	20
+イゴール	勃昧－命	20
+Drunk Man	술에 취한 남자	20
+Pundit	패널	20
+Cheerful Elderly Man	쾌활한 초로의 남성	20
+The King	킹이라 불리는 소년	20
+ガラの—い少年	凡冥豊捕※※	20
+for debug	디버그	20
+酔っ払った男	술에 취한 남자	20
+Injured Female Student	다친 여학생	20
+Covetous Man	탐욕스러워 보이는 남자	20
+Shadow Attendant	섀도 보이	20
+Elderly Female Customer	초로의 여성 손님	19
+ジュスティーヌ	槙鵡幕迄釦－満	19
+Middle-Aged Office Worker	중년 직장인	19
+Shinya's Mother	신야의 엄마	19
+Debug	디버그	19
+Street Orator	연설하는 남자	19
+Taxi Driver	택시 기사	19
+Mild-Mannered Dad	온화해 보이는 아버지	19
+Show-Biz Veteran	품격 있는 업계인	19
+Shadow Amai	섀도 아마이	18
+Man's Voice	남자 목소리	18
+Vice Principal	교감	18
+Shadow TV President	TV 방송국 사장	18
+Shrimp Stand Owner	새우 노점상 주인	18
+Woman Pushing Promotion	행사 진행 중인 여성	18
+Fast-Talking Man	엄청나게 말이 빠른 남성	18
+Masked Guest	가면을 쓴 남자 승객	18
+Armored Soldier	갑옷 병사	17
+Young Woman	젊은 여성	17
+Tsuda	하시바 조직의 츠다	17
+Languid Doctor	나른해 보이는 의사	17
+川上 貞代	※※ ※※	17
+ラヴェンツァ	冥免堀滅末睦	17
+Reporter	리포터	17
+Diligent Office Worker	빈틈없는 회사원	17
+Bobbed-Hair Girl	단발머리 여자아이	17
+Gentle Old Man	맘씨 좋아 보이는 노인	17
+Casual Young Man	차림새가 헐렁한 청년	17
+Play-by-play Announce	실황 아나운서	17
+Lavenza's Voice	라벤차의 목소리	16
+Police Detective	공안과 형사	16
+Shadow Nakanohara	섀도 나카노하라	16
+Shadow Politician	유력 정치가	16
+Shadow Cleaner	트러블 처리 담당	16
+Cognitive Akechi	인지 아케치	16
+Student with Ribbon in Hair	리본 맨 여학생	16
+Boy in White	흰 옷의 소년	16
+Takekuma	타케쿠마	16
+Shadow	섀도	16
+Unfriendly Officer	무뚝뚝한 경찰관	16
+Duck-Faced Student	입이 튀어나온 여학생	16
+Foodie Girl	한정판을 좋아하는 여학생	16
+Young Male Customer	젊은 남자 손님	16
+Young Man in Suit	슈트 차림의 젊은이	16
+Tired Housewife	피로한 주부	16
+Gentle-Faced Monk	온화한 얼굴의 주지	16
+Male Reporter	남성 캐스터	16
+Shadow Fukurai	섀도 후쿠라이	15
+カメラをさげた女性	翻無冥朴呆倣放※※	15
+♀麗な女性(女検事)	※※蓬※※(※※)	15
+Interviewer	인터뷰어	15
+Beauty Thief	미소녀 괴도	15
+(SE)奥村 春	(SE)오쿠무라 하루	15
+Cameraman	카메라맨	15
+Yokoda	요코타	15
+Chairman Fukurai	후쿠라이 회장	15
+ATM Human	인간 ATM	15
+Daisuke Takanashi	타카나시 다이스케	15
+Lazy Dog	느긋한 노견	15
+Sharp Detective	예리해 보이는 형사	15
+Guard Captain	파수병 대장	14
+Shadow Oi	섀도 오오이	14
+(SE)シャドウ獅童	(SE)섀도 시도	14
+Cendrillon	상드리용	14
+Beguiling Girl	미혹으로 이끄는 소녀	14
+謎の声	※豊	14
+Strange Creature	수수께끼의 생물	14
+Male Pedestrian	지나가는 남자	14
+Makoto's Voice	마코토의 목소리	14
+(SE)明智 吾郎	(SE)아케치 고로	14
+Nice Detective	부드러운 느낌의 형사	14
+Listless-Looking Student	나른한 남학생	14
+高蔵副社長	타카쿠라 부사장	14
+Young Man	젊은 남성	14
+渋沢	시부사와	14
+Announcer	아나운서	14
+Casually Dressed Man	편안한 복장의 점장	14
+Information Desk Lady	안내소 누나	14
+Flustered Gamer	허둥대는 게이머	14
+Thin-Browed Student	체구가 작은 여학생	14
+Glaring Third-Year	눈빛이 사나운 3학년	14
+Transient Man	쓰레기통을 들여다보고 있는 남자	14
+Young Female Customer	젊은 여자 손님	14
+Composed Man	차분한 말투의 남자	14
+Panelist	여성 패널	14
+Extremely Vulgar Man	매우 인상이 나쁜 남자	14
+Waiter	웨이터	14
+How to Play Darts	다트로 놀기	14
+Shadow Nejima	섀도 네지마	13
+Nakanohara	나카노하라 나츠히코	13
+Old Gentleman	노신사	13
+Defiant Boy	시비조의 소년	13
+Matoba	마토바 큐타로	13
+謎の生き物	※豊※戊※	13
+デバッグ	디버그	13
+Angry Gamer	다혈질 게이머	13
+Ring Announcer	링 아나운서	13
+Reserved Man	내성적인 청년	13
+Fanatical Man	팬 같은 남성	13
+Hitoe Takeishi	타케이시 히토에	13
+Keisuke	케이스케	13
+Handsome Student	단정한 얼굴의 남학생	13
+Gossip-Loving Woman	소문을 좋아하는 여성	13
+Play-by-play Announcer	캐스터	13
+Rental Shop Worker	대여점 점원	13
+Security Shadow	경비원 섀도	12
+Shadow Ono	섀도 오노	12
+Shadow Minamoto	섀도 미나모토	12
+Mysterious Girl	수수께끼의 소녀	12
+芳♀ すみれ	요시자와 스미레	12
+Well-Behaved Student	수수한 남학생	12
+Cute Announcer	귀여운 아나운서	12
+Patrolling Officer	순찰 중인 경찰관	12
+(SE)佐倉 惣治郎	(SE)사쿠라 소지로	12
+(SE)女の声2	(SE)여자 목소리 2	12
+Host	남성 진행자	12
+三島 由輝	미시마 유키	12
+企業のマネージャー	회사 매니저	12
+Troubled Woman	폭력으로 고통받는 여성	12
+History	역사 문제	12
+Taihei	사회 담당 타이헤이	12
+Alya	아리아	12
+Shadow in a Lab Coat	흰 옷을 입은 섀도	12
+Secondhand Clothes Employee	빈티지 숍 점원	12
+Male Student in a Jersey	체육복 차림의 남학생	12
+Not-So-Modest Housewife	저자세를 취하던 주부	12
+Agent Suit	검은 옷차림의 남성	12
+Drab Man	생기 없는 얼굴의 남자	12
+Radio Announcer	라디오 아나운서	12
+Military Buff	밀리터리 덕후 남자	12
+Narrator	내레이션	12
+Lawyer	해설하는 변호사	12
+Shadow Makigami	섀도 마키가미	11
+Shadow Mr. Takase	섀도 타카세	11
+Shadow Kagami	섀도 카가미	11
+Corporobo	노예 로봇	11
+Mission Occurrence!	미션 발생!	11
+(SE)新島 冴	(SE)니지마 사에	11
+(SE)獅童 正義	(SE)시도 마사요시	11
+Interrogation Room Guard	간수	11
+Psychiatrist	정신과의	11
+(SE)Ü同	(SE) 일동	11
+調子のいいMC	흥이 넘치는 MC	11
+Professor	교수	11
+Studly Guy	꽃미남	11
+Oyamada	오야마다	11
+Takase's Male Relative	타카세의 친척 남성	11
+Math	수학 문제	11
+Talkative MC	흥이 넘치는 MC	11
+Waitress	패밀리 레스토랑 점원	11
+Nishiyama	니시야마 타이치	11
+Anji Fuwa	후와 안지	11
+Talkative Old Man	수다스런 노인	11
+Sporty Man	운동복을 입은 남성	11
+Adam Kadmon	아담 카드몬	10
+Older Detective	연배 있는 형사	10
+鴨志田	※※※	10
+Exhibit Staff	개인전 관계자	10
+Female Pedestrian	지나가는 여자	10
+Pierced Man	코 피어싱을 한 남자	10
+Shadow Sae's Voice	섀도 사에의 목소리	10
+Proxy SIU Director	특수부장 대리	10
+Energetic Guy	잔뜩 흥분한 남자	10
+Calm Priest	온화한 표정의 신부님	10
+Thuggish Man	양아치 같은 남자	10
+Sick Girl	병약한 소녀	10
+Arcade Spectator	구경꾼의 목소리	10
+Shadow Mishima	섀도 미시마	10
+Yoshida Detractor	요시다를 싫어하는 남성	10
+Social Studies	사회 문제	10
+国語の川上	※豊※※	10
+Woman Wearing a Suit	슈트 차림의 여자	10
+Students	학생들	10
+Dispassionate Student	나른한 대학생	10
+嫌がっている女性	거부하는 여성	10
+Carefree Female Student	경박해 보이는 여학생	10
+Cat	고양이	10
+Showai Shigeta	시게타 쇼아이	10
+Brown-Haired Male Student	갈색 머리 남학생	10
+Refreshing Man	산뜻한 남자	10
+Yasuo Jochi	죠치 야스오	10
+Pro Shogi Player	해설위원인 프로 기사	10
+Color Commentator	해설자	10
+Shadow Shimizu	섀도 시미즈	10
+Shadow Asakura	섀도 아사쿠라	10
+Shadow Odo	섀도 오도	10
+Shadow Kishi	섀도 키시	10
+Guard Shadow	경비병	9
+Chief Clerk Robot	계장 로봇	9
+Shadow Arihara	섀도 아리하라	9
+Summary	총결산	9
+(SE)主人公	(SE) 주인공	9
+Innocent Girl	순진무구한 여자아이	9
+おどおどした秀尽生徒	募萌募萌奉放※※※	9
+Kaneshiro's Voice	카네시로의 목소리	9
+(SE)女の声1	(SE)여자 목소리 1	9
+Well-Behaved Girl	얌전한 소녀	9
+God of Control	통제의 신	9
+Middle-Aged Teacher	초로의 남교사	9
+川鍋	카와나베	9
+女	여성	9
+Man Wearing Hat	모자 쓴 남성	9
+Futaba's Uncle	후타바의 외삼촌	9
+Fellow Teacher	동료 교사	9
+Yamauchi	지도교사 야마우치	9
+Office Lady	직장인 같은 여성	9
+Arrogant Officer	거만한 경찰관	9
+Old Lady	할머니	9
+Server	점원	9
+統制の神	※※豊※	9
+男子生徒	※※※※	9
+謎の声(アルセーヌ)	※豊(穆命枕－満)	9
+カモシダシャドウ	翻牟哩亦哩矛麿殆	9
+太陽 総理	태양 총리	9
+Man Wearing a Suit	슈트 차림의 남자	9
+Octavius	팔팔이	9
+Phoneternum	전화무한	9
+Game Shop Employee	게임 숍 점원	9
+Timid Shujin Student	무서워하는 슈진 학생	9
+Bespectacled Taxi Driver	안경 쓴 기사	9
+Tomoko Kamata	카마토 토모코	9
+Shadow Takanashi	섀도 타카나시	9
+Shadow Mogami	섀도 모가미	9
+Shadow Sakoda	섀도 소다	9
+Shadow Kiritani	섀도 키리타니	9
+Shadow Akitsu	섀도 아키츠	9
+Shadow Wakasa	섀도 와카사	9
+The First Heist: Kamoshida	첫 번째 범행, 카모시다 스구루	9
+The Final Heist	마지막 범행	9
+Return from Ruin, Part 2	파멸로부터의 역전 2	9
+Taking Back Reality	『현실』을 다시 훔쳐내라	9
+Shadow Mr. Magario	섀도 마가리오	8
+Shadow Mrs. Magario	섀도 마가리오 부인	8
+Shadow Iwai	섀도 이와이	8
+Struggling Woman	싫어하는 여성	8
+(SE)男の声2	(SE)남자 목소리 2	8
+Sae's Voice	니지마 사에의 목소리	8
+Milady	밀라디	8
+Student Maid	메이드복 여고생	8
+(SE)生徒たちの声	(SE)학생들의 목소리	8
+Chief Detective	형사부장	8
+Young Woman's Voice	(통신)소녀의 목소리(사쿠라 후타바)	8
+Slimy Middle-Aged Man	들이대는 중년 남성	8
+Middle-Aged Man	중년 남성	8
+Timid Man	내성적인 남성	8
+Takase's Female Relative	타카세의 친척 여성	8
+Kawakami's Voice	카와카미의 목소리	8
+Loud Spectator	다른 구경꾼의 목소리	8
+Quiet Boy	얌전한 소년	8
+English	영어 문제	8
+Drunk Regular	취한 단골 손님	8
+運命 テラー	운명 테라	8
+Narration	내레이션	8
+Scrapeternum	스크랩무한	8
+Red Eagle	레드 이글	8
+Miserable Businessman	풀 죽은 샐러리맨	8
+Florist	꽃집 점원	8
+Female Guest	여자 승객	8
+Male Guest	남자 승객	8
+Parcel Deliveryman	택배 기사	8
+Shadow Receptionist	백의를 입은 접수원	8
+TV	TV 소리	8
+Bookstore Owner	고서점 주인	8
+Hard-Faced Man	강압적인 인상의 남성	8
+Sakoda	소다라는 남학생	8
+Kuroko Hara	하라 쿠로코	8
+Apathetic Student	의욕 없는 학생	8
+Student Athlete in a Jersey	체육복 차림의 운동부원	8
+Exhausted Boyfriend	지친 애인	8
+Enthralled Woman	이야기를 잘 듣는 여성	8
+Yusei Arita	아리타 유세이	8
+Fearful Old Man	겁먹은 노인	8
+Security Guard Shadow	경비원 섀도	8
+Shadow Naguri	섀도 나구리	8
+Shadow Honjo	섀도 혼죠	8
+Assist Commands	어시스트 커맨드에 대하여	8
+The Second Heist: Madarame	두 번째 범행, 마다라메 이치류사이	8
+The Fourth Heist: Futaba	네 번째 범행, 사쿠라 후타바	8
+The Fifth Heist: Okumura	다섯 번째 범행, 오쿠무라 쿠니카즈	8
+A World in Peril	종말로 치닫는 세계	8
+The End of the Phantom Thieves...?	괴도단, 최후의 날…?	8
+Cognitive Haru Okumura	인지 존재 오쿠무라 하루	7
+いかつい警察官	捕墓烹捕※※※	7
+ヒゲの濃い女性?	巳埋豊※捕※※?	7
+Counselor	지도 교사	7
+Rumor-Loving Student	소문 좋아하는 남학생	7
+Ryuji's Voice	류지의 목소리	7
+(SE)男の声1	(SE)남자 목소리 1	7
+Employee	점원	7
+Well-Dressed Man	멋진 차림의 남자	7
+Agent Leader	검정 슈트 리더	7
+Investigator	취조관	7
+Knowledgeable Employee	잡지식 풍부한 여종업원	7
+Serious-Looking Student	성실해 보이는 여학생	7
+Patrolman in Lab Coat	흰 옷을 입은 경비원	7
+Girl with Hair in Bun	머리를 묶은 소녀	7
+??? Yoshizawa	요시자와 ???	7
+Rumor-Loving Girl	소문 좋아하는 여학생	7
+Policeman	경찰관	7
+Yuuta	유우타	7
+ペルソナ進化(仮)	脈命柾万※※()	7
+Protagonist	주인공	7
+桜庭 志乃	※ ※※	7
+Supermarket Employee	슈퍼 점원	7
+Secondhand Shop Owner	리사이클 숍 주인	7
+Trailing Guard Shadow	안쪽 경비 섀도	7
+Leading Guard Shadow	앞쪽 경비 섀도	7
+Cautious Shadow	신중한 수위 섀도	7
+Sadao Hashisato	하시사토 사다오	7
+Young Homeless Man	젊은 노숙자	7
+Muneo Horiguchi	호리구치 무네오	7
+Troubled Housewife	곤란한 얼굴의 주부	7
+Megumi Hoshii	호시이 메구미	7
+Vulgar Young Man	불량한 청년	7
+Chubby Male Student	뚱뚱한 남학생	7
+Younger Female Teacher	젊은 여교사	7
+Ryota Tennou	아마오우 류타	7
+Passionate Gamer	열성적인 게이머	7
+Tidy Old Man	아담한 노인	7
+Commercial	라디오 CM	7
+Tabby Cat	얼룩 고양이	7
+Dedicated Woman	드센 여자	7
+Factory Announcement	※※穆万殆滅幕	7
+カジノ客(女)	翻槙蔓※(※)	7
+Shadow Tsuboi	섀도 츠보이	7
+Baton Pass	배턴 터치	7
+The Third Heist: Kaneshiro	세 번째 범행, 카네시로 쥰야	7
+ナビ(通信)	내비(통신)	6
+Shadow Amasaki	섀도 아마사키	6
+Shadow Mrs. Takase	섀도 타카세 부인	6
+PE Teacher	운동복 차림의 교사	6
+Familiar Voice	익숙한 목소리	6
+(SE)女子生徒C	(SE)여학생 C	6
+小西 沙紀	코니시 사키	6
+Unknown Voice	누군가의 목소리	6
+Excited Male Student	흥분한 남학생	6
+Unforeseen Boy	갑자기 나타난 소년	6
+調子に乗った秀尽生徒	※※蜂泡放※※※	6
+Suspiciously Sleazy Guy	건들거리는 남자	6
+Woman's Voice	여자 목소리	6
+Akechi's Voice	아케치 고로의 목소리	6
+Police Director	경찰청장	6
+TV Interviewer	TV 취재진	6
+Young Shido Lackey	시도 측 젊은 의원	6
+Researcher	연구자	6
+Shido-Leaning Legislator	시도 지지파 의원	6
+Rumor-Loving Employee	소문 좋아하는 남종업원	6
+元気な局アナ	활기찬 아나운서	6
+師匠を名乗る男	스승이라고 말한 남자	6
+Glasses-Wearing Worker	안경 낀 회사원	6
+Fad-Following Girl	유행 좇는 여학생	6
+Mild-Mannered Investigator	사근사근한 조사관	6
+Agency Employee	소속사 직원	6
+(Phone) Kawakami	(전화)카와카미 사다요	6
+Reserved Boy	소극적인 소년	6
+Man Called Shibusawa	시부사와라 불린 남자	6
+Priest	주지	6
+Man in Relationship	커플 남성	6
+Japanese	국어 문제	6
+Intimidating Male Voice	낮은 남자 목소리	6
+御船 千早	※※ ※※	6
+大宅 Ü子	※※ ※※	6
+Bright Announcer	활기찬 아나운서	6
+石田 ルウ	이시다 루우	6
+合体ボーナス	합체 보너스	6
+新藤 Ü二三	토고 히후미	6
+Man in a White Coat	흰 옷을 입은 남자	6
+Alligater	문스터	6
+Artie Lury	포데인	6
+Aberrant	괴인	6
+Energetic Businessman	경쾌한 샐러리맨	6
+Lady at School Store	매점 아주머니	6
+Fried Food Shop Staff	튀김 전문점 점원	6
+Madarame's Voice	마다라메의 목소리	6
+Transmission Voice	통신 목소리	6
+Polite Announcement	정중한 안내 방송	6
+Friendly Voice	어린 기계 음성	6
+Electronic Interface	정중한 기계 음성	6
+Punk-Rock Woman	펑크 룩을 입은 여성	6
+Station Attendant	역무원	6
+Late Middle-Aged Man	초로의 남성	6
+Kindly Officer	친절한 경찰관	6
+Cocky Shujin Student	신이 난 슈진 학생	6
+日に焼けた男性	햇볕에 탄 남성	6
+Friendly Promoter	사근사근한 호객꾼	6
+Irritated Promoter	언짢아보이는 호객꾼	6
+Out-of-Breath Boy	헐떡거리는 소년	6
+Nene Otsubo	오츠보 네네	6
+Sachiko Kuwai	쿠와이 쇼코	6
+Daichi Nakamura	나카무라 타이이치	6
+Female Office Worker	예쁜 OL	6
+Charismatic Pick-up Artist	카리스마 헌팅꾼	6
+Street Vendor	수상한 남자	6
+Scared Woman	겁먹은 여성	6
+Keiko Shiratori	시라토리 케이코	6
+Shinsuke Kishi	키시 신스케	6
+Yoshimori Sakoda	소다 요시모리	6
+Creepy Female Student	거동이 수상한 여학생	6
+Blond-Haired Male Student	금발 남학생	6
+Listless Office Worker	나른해 보이는 직장인	6
+Man in Sunglasses	선글라스를 쓴 남자	6
+Brave Child	다부진 아이	6
+Strong-Willed Man	외향적인 청년	6
+Note from Sojiro	소지로의 메모	6
+Shadow Jochi	섀도 죠치	6
+Shadow Tsuda	섀도 츠다	6
+Shadow Oyamada	섀도 오야마다	6
+Phone	전화 상대	6
+Ailments	상태 이상의 종류	6
+Special Orders	특수한 작전 지시	6
+Return from Ruin, Part 1	파멸로부터의 역전 1	6
+The Seventh Heist: Shido	일곱 번째 범행, 시도 마사요시	6
+Back to Normal...?	돌아올 줄 알았던 일상	6
+Boyish Voice	소년 같은 목소리	5
+詩	시	5
+(通信)ナビ	(※※)万箕	5
+宅配業者	※※※※	5
+(SE)川上 貞代	(SE)카와카미 사다요	5
+Haughty Regular	거만한 단골	5
+(SE)ロングの女子生徒	(SE)긴 머리 여학생	5
+(SE)チャラい男子生徒	(SE)날라리 남학생	5
+(SE)痩せた女子生徒	(SE)마른 여학생	5
+Tall Student	키 큰 여학생	5
+Distinguished Man	풍채 있는 남자	5
+Dignified Student	씩씩한 여학생	5
+Male Council Member	학생회 남학생	5
+PR Woman	홍보 담당자	5
+Bossy AD	거들먹대는 AD	5
+Veteran AD	베테랑 AD	5
+Thin Policeman	깡마른 경찰관	5
+巡回中の警察官	※※※豊※※※	5
+Frightened Student	무서워하는 학생	5
+Young Man's Voice	소년의 목소리	5
+Caroline & Justine	카롤린&쥐스틴	5
+Secretary	시도의 비서	5
+Timid Female Student	겁먹은 여학생	5
+Male Teacher with Glasses	안경 쓴 남자 교사	5
+(SE)丸喜 拓人	(SE)마루키 타쿠토	5
+(SE)芳♀ かすみ	요시자와 카스미	5
+School PA	교내방송	5
+Voice from Intercom	스피커 목소리	5
+(SE)女性たち	(SE) 여성들	5
+Excited Girl	약간 흥분한 여학생	5
+Uneasy Girl	불안해 보이는 여학생	5
+Gaudy Customer	화려한 여성 손님	5
+Doctor's Voice	의사의 목소리	5
+Persistent Male Fan	집요한 남성 팬	5
+Thin-Browed High Schooler	눈썹이 얇은 고등학생	5
+(SE)話を聞く生徒たち	(SE)※朴※母※※放朋	5
+Fad-Following Woman	유행에 민감한 여자	5
+Woman in Relationship	커플 여성	5
+Science	생물 문제	5
+Friendly Shopkeeper	남자 점원의 목소리	5
+謎の声(ラヴェンツァ)	※豊(冥免堀滅末睦)	5
+Phantom Thief Alibaba	※穆名未未	5
+ミーハーな女子	務－味－蓬※※	5
+スーツ姿の男性	幕－末※豊※※	5
+Hard-Boiled Officer	강압적인 경찰관	5
+Female Shop Worker	여자 점원	5
+Nurse	간호사	5
+Aggressive Shadow	강경한 수위 섀도	5
+ERROR	ERROR	5
+Muhen	무헨	5
+Fortune Teller	점술가	5
+Late Middle-Aged Teacher	초로의 남교사	5
+Irritated Female Student	짜증 내는 여학생	5
+Apathetic Man	내키지 않는 듯한 남성	5
+Light-Hearted Promoter	가벼운 호객꾼	5
+Timid New-Hire	마음 약해 보이는 신입 사원	5
+Irritated Mother	안달복달하는 모친	5
+Seiji Kanemoto	카네모토 타이지	5
+Elderly Ex-Station Attendant	늙은 전직 역무원	5
+Lively Shop Worker	기운찬 점원	5
+Reserved Husband	소극적인 남편	5
+Distressed Female Student	한탄하는 여학생	5
+Arrogant Volleyball Player	거만한 배구부원	5
+Glib Male Student	넉살 좋은 남자	5
+Friendly Female Student	싹싹한 여학생	5
+Soft-Spoken Male Student	목소리가 작은 남학생	5
+Energetic Housewife	활기찬 주부	5
+Shiro Asakura	아사쿠라 시로	5
+Passing Office Worker	지나가던 회사원	5
+Yoshihito Wakasa	와카사 요시히토	5
+Kazuo Tsuboi	츠보이 카즈오	5
+Bright Woman	쾌활한 여성	5
+Happy-Looking Woman	행복해 보이는 여자	5
+Play-By-Play Announcer	중계 아나운서	5
+Saving	지금까지의 내용을 저장한다	5
+シャドウバニー	섀도 버니	5
+Shadow Togo	섀도 토고	5
+Shadow Isshiki	섀도 잇시키	5
+Shadow Yatagai	섀도 하치야	5
+Hisashi Ushiwata	우시와타 히사시	5
+Shadow Tamako	섀도 타마코	5
+Drink Vendor	음료 스탠드 점원	5
+Disaster Shadows	흉마	5
+Baton Pass Rank	배턴 터치 랭크	5
+Challenge Battle	챌린지 배틀	5
+Cocktails at the Jazz Club	재즈 클럽의 『칵테일』	5
+Safe Rooms	세이프 룸	5
+Waiting Rooms	대합실	5
+Cognition Changes in Mementos	메멘토스의 인지 변화	5
+Dark Clouds Gather	조용히 다가오는 암운	5
+Cognitive Yuuki Mishima	인지 존재 『미시마 유키』	4
+Cognitive Shiho Suzui	인지 존재 『스즈이 시호』	4
+Beast That Rules the Palace	팰리스를 지배하는 괴물	4
+(SE)仲間たちの悲鳴	(SE)동료들의 비명	4
+Request Received!	미션 발생!	4
+Businesswoman	幕－末豊※※	4
+Peculiar Old Man	기괴한 얼굴의 노인	4
+Navigation Voice	내비 음성	4
+Aggressive Officer	터프한 경찰관	4
+初老の男性教師	※※豊※※※	4
+(SE)男子生徒B	(SE)남학생 B	4
+Teacher in a Suit	슈트 차림의 교사	4
+Long-Haired Student	세미롱 여학생	4
+Pleasant Boy	산뜻한 소년	4
+Ann's Voice	안의 목소리	4
+Girl	소녀	4
+Deli Worker	반찬가게 점원	4
+Sojiro's Voice	소지로의 목소리	4
+Cognitive Wakaba	인지 존재 『잇시키 와카바』	4
+Wealthy-Looking Man	부자인 듯한 남자	4
+Businessman	직장인 남자	4
+Shadow's Voice	섀도의 목소리	4
+Calm Journalist	냉정한 신문기자	4
+Tired Investigator	지친 수사원	4
+Excited Student	약간 흥분한 남학생	4
+Overbearing Detective	위압적인 형사	4
+(SE)講演会に来た人々	(SE)강연회에 온 사람들	4
+Young Officer	젊은 경찰관	4
+Bodyguard	보디가드	4
+Election Strategist	선거 대책 위원장	4
+(SE)聖杯	(SE)성배	4
+Igor?	이고르?	4
+Bizarre Old Man	기괴한 얼굴의 노인	4
+Apocalyptic Guide	종말의 인도자	4
+Brown-Haired Young Man	염색한 청년	4
+Sleepy Student	한가한 슈진 학생	4
+Stern Detective	우락부락한 형사	4
+男	남자	4
+Woman with Glasses	안경 쓴 여성	4
+Boy's Voice	소년의 목소리	4
+Laid-Back College Student	심심한 대학생	4
+Pale Young Man	안색 나쁜 젊은이	4
+Young Office Worker	젊은 회사원	4
+News	뉴스	4
+Dull Student	흐리멍텅한 남자	4
+Athletic Student	스포츠계 남자	4
+Optimistic Third-Year	낙관적인 3학년	4
+Hungry Student	배가 고픈 여자	4
+Anxious Student	불안해 보이는 여학생	4
+Sleepy-Looking Guy	한가해 보이는 남학생	4
+Bored-Looking Student	따분해 보이는 학생	4
+Phanboy	괴도 팬인 남학생	4
+Procrastinating Girl	벼락치기를 한 여학생	4
+Uptight Investigator	여성 조사관	4
+Photoshoot Assistant	촬영 스태프	4
+Grim-Faced Man	중후한 중년 남성	4
+Victoria Employee	빅토리아의 점원	4
+Black-Haired Female Student	검은 머리 여학생	4
+Excited Woman	흥분한 여성	4
+Hifumi's Mother	히후미의 엄마	4
+Short-Haired High Schooler	머리가 짧은 고등학생	4
+Vicious-Looking Young Man	흉악해 보이는 소년	4
+Tohru	토오루	4
+Director	디렉터로 보이는 남자	4
+Cheerful Female Staff	명랑한 여자 점원	4
+Elite Office Worker	젊은 엘리트 사원	4
+Aging Businesswoman	나이 많은 커리어우먼	4
+Soft-Spoken Student	얌전해 보이는 여고생	4
+Exhausted Professor	피곤해 보이는 대학교수	4
+Female Doctor's Voice	여의사의 목소리	4
+Know-It-All Young Man	뭔가를 아는 듯한 젊은이	4
+イゴール?	勃昧－命?	4
+真面目な男子	※※蓬※※	4
+楽観的な3年生	※蓬3※※	4
+退屈そうな学生	※※抱甫蓬※	4
+けだるげな学生	菩方吠倣蓬※	4
+女子生徒	※※※※	4
+強気な巡査	蓬※※	4
+Biology	생물 문제	4
+Sexy Woman	섹시한 여자	4
+Doctor Mouse	쥐 의사	4
+Overbearing Editor	강경한 편집자	4
+Mosquiternum	모스키토무한	4
+Convenience Store Manager	편의점 남자 직원	4
+Velvet Resident	벨벳의 주인	4
+Listless Employee	눈이 풀린 사원	4
+Speakers	스피커	4
+Shadow Bunny	섀도 바니	4
+アニメ(仮)	애니메이션(임시)	4
+Sincere-Looking Man	성실해 보이는 남성	4
+How to Save	저장 방법	4
+Convenience Store Clerk	편의점 점원	4
+TV Station President	방송국장	4
+IT Company President	IT 회사 사장	4
+Bar Promoter	술집 호객꾼	4
+Male Volleyball Player	남자 배구부원	4
+Scared Male Student	겁먹은 남학생	4
+Loud Female Student	시끄러운 여학생	4
+Boorish Student	불량한 슈진 학생	4
+Worried Kosei Student	고민하는 코세이 학생	4
+Shopper	장 보러 온 손님	4
+サングラスの女性	선글라스 쓴 여성	4
+Fumio Akitsu	아키츠 후미오	4
+Mission Update!	미션 갱신!	4
+Serious Station Attendant	성실한 역무원	4
+Fed-Up Shop Manager	어이없어 하는 점장	4
+Shocked Student	파랗게 질린 남학생	4
+Yumeko Mogami	모가미 유메코	4
+Bespectacled Council Member	학생회의 안경 쓴 남학생	4
+Perplexed Volleyball Player	당황한 배구부원	4
+Takuro	우시와카 타쿠로	4
+Book-Loving Male Student	책을 좋아하는 남학생	4
+Combative Volleyball Player	공격적인 배구부원	4
+Plump Student	통통한 남학생	4
+Patrolling Police Officer	순찰 중인 경찰관	4
+Worried Office Worker	걱정스러워 보이는 젊은 사원	4
+Miki-chan	미키	4
+Rumor-Loving Child	소문을 좋아하는 아이	4
+Happy-Looking Girl	활기찬 소녀	4
+Sweet Potato Vendor	군고구마 상인	4
+Confident-Looking Woman	도도한 여자	4
+Soldier's Voice	병사의 목소리	4
+敵兵士	적 병사	4
+Shadow Futaba's Voice	섀도 후타바의 목소리	4
+警備ç	경비원	4
+Warden	간수	4
+Shadow Oda	섀도 오다	4
+Burger Shop Employee	버거 가게 점원	4
+Changing Personas	페르소나 체인지	4
+Party Tactics	동료에게 작전 지시	4
+Shadow Personalities	회화 협상의 요령	4
+Technical Attacks	TECHNICAL	4
+Types of Equipment	장비의 종류	4
+Attribute Affinities	속성의 상성 관계	4
+Fusion Alarm	합체 경보	4
+Confidant Invitations	채팅으로 연락이 오면	4
+Sending Out the Calling Card	예고장 보내기	4
+Fishing Controls Part 1	낚시 조작 방법 1	4
+Duplication	스킬 스케치를 부탁한다	4
+Fishing Controls Part 2	낚시 조작 방법 2	4
+Playing Darts	다트 즐기기	4
+The Rules of Darts	다트 규칙	4
+Rules of Darts	다트 규칙	4
+Hiding Behind Cover	커버로 숨기	4
+Hiding	커버 이후의 행동	4
+Thieves Den	마이 팰리스	4
+The Beginning of It All	모든 것의 시작	4
+Henchman Shadow	아첨꾼 섀도	3
+(SE)群衆の声C	(SE)군중의 목소리 C	3
+(SE)囚人シャドウの男声A	(SE)죄수 섀도 남자 목소리 A	3
+(SE)囚人シャドウの女声A	(SE)죄수 섀도 여자 목소리 A	3
+Warped Abyss	뒤틀린 심연	3
+Sraosha	스라오샤	3
+Throne	트론	3
+Athena Picaro	아테나 피카로	3
+公®の尋問官	공안 심문관	3
+Skull	스컬	3
+(通信)スカル	(※※)幕翻命	3
+Mean-Looking Girl	심술 궂어 보이는 소녀	3
+Guard's Voice	파수병의 목소리	3
+番兵長	※※※	3
+Timid Officer	터프한 경찰관	3
+(SE)女子生徒A	(SE)여학생 A	3
+(SE)女子生徒B	(SE)여학생 B	3
+Bored Male Student	한가해 보이는 남학생	3
+Panicking Teacher	허둥대는 교사	3
+女子生徒A	※※※※A	3
+Mysterious Man	의문의 남자	3
+(SE)清楚な女子生徒	(SE)청초한 여학생	3
+(SE)地味な男子生徒	(SE)평범한 남학생	3
+(SE)背の低い女子生徒	(SE)키 작은 여학생	3
+Concerned Student	뚱뚱한 남학생	3
+Casually-Dressed Student	터프한 남학생	3
+Female Student's Voice	여학생 목소리	3
+Short-Haired Student	숏커트 여학생	3
+Urine-Filled Student	위험할 뻔했던 학생	3
+Ever-Late Student	아침잠 많은 학생	3
+(SE)シャドウ斑目	(SE)섀도 마다라메	3
+(SE)特捜部長	(SE)특수부장	3
+Officer with Sunglasses	선글라스 낀 지도원	3
+Female Council Member	학생회의 여학생	3
+Burly Policeman	체격 좋은 경찰관	3
+謎の声(ネクロノミコン)	※豊(漫磨盟蔓務妹滅)	3
+Woman in a Swimsuit	수영복을 입은 여자	3
+Deep Voice	굵은 목소리	3
+Pretentious Man	아니꼽게 생긴 남자	3
+Prime Minister	총리	3
+Shrewd Girl	얌체 같은 여학생	3
+Robotic Voice	합성 음성	3
+(SE)自動音声(♀)	(SE)자동 음성()	3
+(SE)イゴール	(SE)이고르	3
+Journalist B	신문기자 B	3
+Gossiping Female Student	소문 좋아하는 여학생	3
+Bandwagoning Student	말 많은 학생	3
+Irritated Student	초조해하는 학생	3
+Pompous Male Customer	단골손님	3
+Flippant Student	들뜬 학생	3
+Wise Guy Student	아는 척하는 학생	3
+Younger Employee	후배 샐러리맨	3
+Older Employee	선배 샐러리맨	3
+Alibaba's Voice	괴도 알리바바	3
+(SE)群衆	(SE)군중	3
+Politician Ooe	유력 정치가	3
+Former Noble's Voice	구 귀족 가문 명사	3
+(SE)TV局社長	(SE)TV 방송국 사장	3
+Gaudy Young Man	불량해 보이는 젊은이	3
+(SE)野次馬の声	(SE)군중의 목소리	3
+Senior Shido Lackey	시도 측 중견 의원	3
+Private Doctor	주치의	3
+(SE)街頭ビジョン見物人	(SE)가두 전광판을 보는 시민	3
+Old Shadow Prisoner	늙은 섀도 죄수	3
+Godlike Voice	신성한 목소리	3
+Flashy Woman	화려한 여성	3
+(SE)大衆	(SE)대중	3
+(SE)大衆の声	(SE)대중의 목소리	3
+Middle-Aged Businessman	중년 직장인	3
+Declarer of Anguish	시련의 고지자	3
+Jacket-Wearing Young Man	검은 재킷의 청년	3
+Old Woman	할머니	3
+Third-Year Group Leader	조장인 3학년 남학생	3
+Mature Third-Year	얌전해 보이는 3학년 여학생	3
+Pampered Woman	철없는 여자	3
+Girl in Leotard	레오타드 복장의 소녀	3
+シャドウ鴨志田	섀도 카모시다	3
+シャドウ斑目	섀도 마다라메	3
+(SE)芳♀ 伸Ü	(SE)요시자와 신이치	3
+Stadium Emcee	스타디움 DJ	3
+Maruki's Voice	마루키의 목소리	3
+Shallow College Student	경박한 대학생	3
+Slouching Office Worker	새우등 회사원	3
+背広の壮年男性	양복 입은 장년 남성	3
+Languid Girl	나른해 보이는 여학생	3
+Third-Year Girl	3학년 여학생	3
+Third-Year Guy	3학년 남학생	3
+Worried-Looking Guy	불안해하는 남학생	3
+Calm Girl	침착한 여학생	3
+Noncommittal Guy	별생각 없는 남학생	3
+Yamauchi's Voice	지도교사 야마우치의 목소리	3
+Brooding Woman	감정이 격해진 여성	3
+Thuggish Masa	양아치 같은 마사	3
+Rude Man	거친 남자	3
+Kind Mother	다정해 보이는 엄마	3
+Shogi Magazine Journalist	장기 잡지 기자	3
+Man in a Flashy Outfit	화려한 복장의 남성	3
+Forgetful Woman	기억력 나쁜 여자	3
+Kind Woman	다정한 분위기의 여자	3
+Slim Lady	슬림한 여성	3
+東郷 Ü二三	※ ※※※	3
+Thrill Ride Passengers	놀이 기구의 승객들	3
+奇怪な顔の老人	※※蓬※豊※$	3
+公民の牛丸	※※豊※※	3
+噂好きの女子	※戊豊※※	3
+おっとりした女子	募泡芳防奉放※※	3
+茶髪の男子	※豊※※	3
+黒髪の男子	豊※※	3
+不®そうな男子	※※抱甫蓬※※	3
+弱気な巡査	※蓬※※	3
+補導çA	※※※A	3
+補導çB	※※※B	3
+占い屋	점술가	3
+寅之助の耐性術	토라노스케의 내성술	3
+Man In Gaudy Outfit	화려한 차림의 남자	3
+Woman in Plain Outfit	소박한 차림의 여자	3
+Casually-Dressed Man	터프한 차림의 남자	3
+Calm Teacher	온화한 교사	3
+カモシダ薬漬け作戦成功!	翻牟哩亦※菩※※※!	3
+朱実コーポレイト	※妹－民明勃繭	3
+Kiosk Attendant	매점 직원	3
+Bookstore Employee	서점 점원	3
+Drugstore Clerk	드러그 스토어 점원	3
+Sports Store Employee	스포츠 용품점 점원	3
+Jewelry Store Employee	보석가게의 점원	3
+Accessory Shop Employee	액세서리 가게의 점원	3
+Sundries Shop Employee	잡화가게의 점원	3
+Cosmetics Shop Clerk	화장품 가게 점원	3
+Bakery Employee	빵집 점원	3
+Server Lady	배식 담당 아주머니	3
+Crystal Healing Employee	파워 스톤 가게 점원	3
+Incense Shop Staff	향수 가게 점원	3
+Grocery Clerk	수입 식품 가게 점원	3
+Stationery Store Employee	문구점 점원	3
+Chinese Bun Shop Employee	중화 만두 가게 점원	3
+General Store Employee	잡화점 점원	3
+Electronics Store Clerk	가전 매장 점원	3
+Otaku Shop Employee	굿즈매장 점원	3
+Machine Parts Store Clerk	공구점 점원	3
+PA System	관내 방송	3
+Smirking Woman	쓴웃음 짓는 젊은 여자	3
+Greeter	마중 나온 직원	3
+茶髪の男子生徒	갈색 머리 남학생	3
+Before Infiltrating a Palace	팰리스에 잠입하기 전에	3
+Arrogant Wealthy Woman	거만한 부유층 부인	3
+Haughty Wealthy Woman	도도한 부유층 부인	3
+Fancy Girl	청순한 소녀	3
+Haughty Subordinate	으스대는 부하	3
+Suspicious Salesman	수상한 호객꾼	3
+Man Heading to Work	출근 중인 샐러리맨	3
+Insensitive Student	무신경한 남학생	3
+Hushed Student	작게 말하는 남학생	3
+Excited Female Student	신이 난 여학생	3
+Enthusiastic Female Student	즐거워 보이는 여학생	3
+Apathetic Male Student	의욕 없는 남학생	3
+Agitated Volleyball Player	동요한 배구부원	3
+Scared Female Student	무서워하는 여학생	3
+Shujin Student Heading Home	귀가 중인 슈진 학생	3
+Carefree Shujin Student	느긋한 슈진 학생	3
+Worried Female Student	당황한 여학생	3
+Talkative Female Student	수다스러운 여학생	3
+Accosting Office Worker	덤벼드는 샐러리맨	3
+Bewildered Station Attendant	당황한 역무원	3
+Tired-Looking Office Worker	지친 얼굴의 회사원	3
+Office Worker Heading Home	집에 돌아가는 회사원	3
+Patrolling Policeman	순찰 중인 경찰관	3
+Gossiping Kosei Student	소문 좋아하는 코세이 학생	3
+Carefree Kosei Student	느긋한 코세이 학생	3
+Questioning Officer	검문 중인 경찰관	3
+Stylish Kosei Girl	세련된 코세이 여학생	3
+Female Kosei Student	코세이 여학생	3
+Unfriendly Promoter	무뚝뚝한 호객꾼	3
+Girl from Theater Group	극단원 여자	3
+Tsubakiyama	영어 담당 츠바키야마	3
+Female Student Who Likes Sweets	디저트를 좋아하는 여학생	3
+The Reaper	거둬들이는 자	3
+An item was added to the contents below.	이하의 콘텐츠에 아이템이 추가되었습니다.	3
+Shogi-Playing Student	장기를 두는 여고생	3
+Fed-Up Housewife	어이없어 하는 표정의 주부	3
+Frowning Housewife	얼굴을 찌푸린 주부	3
+Sad Daughter	슬픈 듯한 딸	3
+Timid Daughter	겁먹은 딸	3
+Mitsumi Kure	쿠레 미츠미	3
+Man about to Cry and Sue	울상으로 호소하는 남성	3
+Muneo's Grandson	무네오의 손자	3
+ターゲット44	타깃44	3
+ターゲット46	타깃46	3
+Modestly Dressed Woman	얌전하게 차려입은 여자	3
+Shigeru Ooe	오에 시게루	3
+Gyaru Part-Timer	화려한 아르바이트 점원	3
+Bored Young Man	한가해 보이는 젊은이	3
+Angry Young Man	분통을 터뜨리는 청년	3
+ターゲット37	타깃37	3
+Serious-Faced Woman	정색한 여성	3
+Depressed Office Worker	기운 빠진 직장인	3
+ターゲット30	타깃30	3
+Perky Office Worker	야무진 직장인	3
+ターゲット43	타깃43	3
+Uneasy Female Student	불안해 보이는 여학생	3
+ターゲット20	타깃20	3
+Blond Student Athlete	밝은 머리 운동부원	3
+ターゲット34	타깃34	3
+Older Female Teacher	나이든 여교사	3
+Sayuri Yoshioka	요시오카 사유리	3
+Nervous Student	안절부절 못하는 여학생	3
+Thin Student	마른 남학생	3
+Frustrated Office Worker	어이없는 표정의 여성 사원	3
+ターゲット45	타깃45	3
+Gorgeous Young Man	부유한 청년	3
+ターゲット41	타깃41	3
+Dumb-Looking Punk	머리 나빠 보이는 불량배	3
+Radio Host	라디오 MC	3
+Cautious College Student	거리를 둔 대학생	3
+ミッション発生!	미션 발생!	3
+Treasure Demons	보마	3
+ユウスケ	유스케	3
+カジノ客(男)	翻槙蔓※(※)	3
+Shadow Uchimura	섀도 우치무라	3
+Weaknesses and 1 More	약점과 1 MORE	3
+Shadow Negotiation	협상으로 페르소나를 획득하기	3
+Guarding	가드	3
+Using Skills	스킬 사용	3
+Mid-Battle Party Change	전투 중의 멤버 교체	3
+The Thieves Guild	괴도 동맹의 지원 받기	3
+Timing of Showtime and Combinations	SHOW TIME의 발생과 편성	3
+Traits	특성	3
+How to Use Showtime	SHOW TIME 발동	3
+Shadow Factorization	섀도 인수분해	3
+How to Fight in Challenge Battles	챌린지 배틀의 구조	3
+Battling Savage Enemies	강적 심볼과의 전투	3
+テクニカルランク	테크니컬 랭크	3
+Challenge Battle Rewards and Bonuses	챌린지 배틀의 보상과 보너스	3
+Challenge Battle Screen	챌린지 배틀 화면	3
+Additional Technical Types	TECHNICAL 종류 추가	3
+Quick Travel	단축 이동	3
+Making Use of Hangout Spots	스폿을 이용한다	3
+Information from Mishima	미시마에게서 정보가 들어오면	3
+Confirming Mementos Requests	메멘토스의 의뢰를 확인한다	3
+Making Infiltration Tools	잠입 도구 만들기	3
+Using the Batting Cages	배팅 센터를 이용한다	3
+Batting Cage Controls	배팅 조작 방법	3
+Using the Fishing Pond	낚시터를 이용한다	3
+The Big Bang Challenge	빅뱅 챌린지에 도전한다	3
+What to Do Between Targets	준비 기간에 할 수 있는 일들	3
+Activity Log	행동 기록에 대해	3
+Selecting a Hangout Spot	스폿 선택에 대해	3
+Forming a Contract with Confidants	코옵 상대와 계약한다	3
+Confidants	코옵(협력자와의 신뢰 관계)이란	3
+Confidant Abilities	코옵 어빌리티란	3
+What to Do Next	뭘 해야 할지 모르겠다면	3
+Technical Ranks	테크니컬 랭크	3
+Rotating the Camera	주변 돌아보기	3
+Spending Time at Leblanc	르블랑에서 시간 보내기	3
+Bad Weather	악천후일 때의 메멘토스	3
+Thief Assist	잠입 어시스트	3
+Using the Grappling Hook	와이어 액션	3
+Dungeon Battle Commands	던전 다이렉트 커맨드	3
+Deviations in Mementos	메멘토스 해프닝	3
+Will Seeds	응어리	3
+Safe Room Healing Items	세이프 룸 전용 회복 아이템	3
+Chaînés Hook	셰네 와이어	3
+Palace Maker	팰리스 메이커	3
+Tycoon	대부호	3
+The Sixth Heist: Sae	여섯 번째 범행, 니지마 사에	3
+リザーブ	RESERVE	3
+Bonus Content	구매 특전에 관하여	3
+ノルン	노른	2
+Shadow Ushiwata	섀도 우시와타	2
+社畜秘書ロボ	노예 비서 로봇	2
+(SE)群衆の声B	(SE)군중의 목소리 B	2
+Pixie	픽시	2
+(SE)ラヴェンツァ	(SE)라벤차	2
+詩(ラヴェンツァ)	시(라벤차)	2
+Orpheus	오르페우스	2
+Futsunushi	후츠누시	2
+Ishtar	이슈타르	2
+Surt	수르트	2
+Horus	호루스	2
+Sati	사티	2
+Cait Sith	카트시	2
+Loa	로아	2
+Chimera	키마이라	2
+Izanagi-no-Okami	이자나기오오카미	2
+Raoul	라울	2
+Izanagi-no-Okami Pic.	이자나기오오카미 피카로	2
+Fox	폭스	2
+Oracle	내비	2
+Queen	퀸	2
+警備çリーダー	※※※名－亦－	2
+(通信)パンサー	(※※)魅滅枚－	2
+(通信)ノワール	(※※)蔓銘－命	2
+(通信)クイーン	(※※)磨勃－滅	2
+(通信)クロウ	(※※)磨盟殆	2
+(通信)モナ	(※※)牟万	2
+モナ(通信)	牟万(※※)	2
+SIU Director's Voice	지검 특수부장	2
+Quiet Girl	차분한 소녀	2
+(SE)奴隷B	(SE)노예 B	2
+おどおどした女子生徒	募萌募萌奉放※※※※	2
+後輩女子バレー部ç	※※※※未明－※※	2
+先輩男子バレー部ç	※※※※未明－※※	2
+メガネの男性教師	無凡漫豊※※※	2
+怖がりな男子生徒	※慕防蓬※※※※	2
+Prim Female Student	청초한 여학생	2
+学生風の女	※※豊※	2
+(SE)女子生徒D	(SE)여학생 D	2
+Disciplinary Committee Teacher	선도부 교사	2
+(SE)男子生徒C	(SE)남학생 C	2
+(SE)男子生徒D	(SE)남학생 D	2
+Paramedic	구급대원	2
+女子生徒B	※※※※B	2
+男子生徒A	※※※※A	2
+(SE)シャドウ鴨志田	(SE)섀도 카모시다	2
+Princess Ann	안 공주	2
+(SE)アルセーヌ	(SE)아르센	2
+Castle Soldier	병사	2
+Shy Female Student	소심해 보이는 여학생	2
+Rumor-Loving Female Student	소문 좋아하는 여학생	2
+Elegant Woman	기품 있는 여성	2
+上品そうな女性	※※抱甫蓬※※	2
+裕福そうな男性	※※抱甫蓬※※	2
+Stern Officer	팔짱 낀 경찰관	2
+Ruling Party Member	여당 남자 의원	2
+Suave Male Student	거들먹거리는 남학생	2
+Hesitant Female Student	당황한 여학생	2
+Surprised Female Student	놀란 여학생	2
+Loud Student	요란 떠는 여학생	2
+警備中の警察官	※※※豊※※※	2
+ギャル風の女性	摩矛命※豊※※	2
+♀星の男子生徒	※※豊※※※※	2
+厚化粧の中年女性	※※※豊※※※※	2
+神経質そうな中年女性	※※抱甫蓬※※※※	2
+待ち合わせの会社ç	※朋※卜崩豊※※	2
+帰りがけの会社ç	防慕菩豊※※	2
+目の笑ってない男	※豊※泡縫蓬捕※	2
+職質中の警察官	※※※豊※※※	2
+Black-Haired Kosei Student	검은 머리 코세이 여학생	2
+Male Player	잘 놀게 생긴 남자	2
+Alert Officer	경비 중인 경찰관	2
+Lighthearted Scout	가벼운 느낌의 스카우트	2
+(SE)隣の部屋の声	(SE)옆 방 노래소리	2
+Crossdressing Man B	여장 남자 B	2
+Crossdressing Man A	여장 남자 A	2
+Gaudy Woman	경박해 보이는 여자	2
+(SE)少女	(SE)소녀	2
+Lady in a Pink Yukata	분홍 유카타 입은 여자	2
+Lady in a Black Yukata	검정 유카타 입은 여자	2
+Housewife	주부	2
+Haughty Man	잘난 듯한 남성	2
+(壁画の声)大人の男	(벽화 목소리)성인 남자	2
+(壁画の声)若い女性	(벽화 목소리)젊은 여성	2
+(壁画の声)少女	(벽화 목소리)소녀	2
+Adult Man	성인 남자	2
+スフィンクス	幕密釦滅磨幕	2
+Man in a Swimsuit	수영복을 입은 남자	2
+Brawny Voice	씩씩한 목소리	2
+(SE)黒い物体	(SE)검은 물체	2
+Businessman's Boss	상사로 보이는 남자	2
+Bespectacled Student	안경 쓴 남학생	2
+Female Assistant	여성 보조 MC	2
+Other Shadow's Voice	다른 섀도의 목소리	2
+Mysterious Masked Girl	수수께끼의 가면 소녀	2
+Fiancé	약혼자	2
+フィアンセ(ロボ)	密釦穆滅枕(盟粍)	2
+(SE)シャドウ奥村	(SE)섀도 오쿠무라	2
+Large Male Student	뚱뚱한 남학생	2
+Thieves-Loving Student	괴도 좋아하는 학생	2
+Obsessive Female Student	망상 좋아하는 여학생	2
+Chatty Female Student	떠들기 좋아하는 여학생	2
+Shadow in Black	검은 복장 섀도	2
+Officer with Good Posture	기세 좋은 경찰관	2
+Child	어린이	2
+Older Man in a Suit	양복 입은 장년 남성	2
+Middle-Aged Man in a Suit	양복 입은 중년 남성	2
+Chief Secretary	간사장	2
+Middle-Aged Legislator	중년 국회의원	2
+Detective	형사	2
+Chairman-esque Voice	국회의장(?)의 목소리	2
+Junior Detective	형사의 부하	2
+Newspaper Journalist	신문기자	2
+Plump Housewife	뚱뚱한 주부	2
+Excited Schoolgirl	흥분한 여학생	2
+Schoolgirl's Friend	여학생의 친구	2
+Fussy Man	신경질적인 남자	2
+Airheaded Girlfriend	별 관심 없는 연인	2
+(SE)認知明智	(SE)인지 아케치	2
+(SE)選挙関係者	(SE)선거 관계자	2
+Male Shadow Prisoner	남자 섀도 죄수	2
+Guard	감시병	2
+Easygoing Man	잘 놀게 생긴 남성	2
+(SE)カロリーヌ	(SE)카롤린	2
+(SE)ジュスティーヌ	(SE)쥐스틴	2
+Brown-Haired Man	염색 머리 남성	2
+Coat-Wearing Woman	코트 입은 여성	2
+Herald of Death	사형의 선고자	2
+(SE)大衆の声B	(SE)대중의 목소리 B	2
+(SE)大衆の声C	(SE)대중의 목소리 C	2
+Poor-Looking Young Man	궁상맞은 젊은이	2
+Young Man in a Suit	슈트 차림의 청년	2
+Veteran Officer	베테랑 순경	2
+Shocked Man	아연실색한 남성	2
+(SE)全ç	(SE)전원	2
+Miwa-chan's Physician	미와의 담당의	2
+謎の声(丸木戸)	수수께끼의 목소리(마루키도)	2
+Ponytail Student	머리 묶은 여학생	2
+Girl Wearing Shujin Uniform	슈진 고교 교복을 입은 소녀	2
+Stern Man	우락부락한 남자	2
+(SE)女子生徒の声	(SE)여학생의 목소리	2
+Fawning Female Student	애교쟁이 여학생	2
+Thin Female Student	호리호리한 여학생	2
+Second-Year Group Member	같은 조 2학년 여학생	2
+First-Year Group Member	같은 조 1학년 여학생	2
+Testy First-Year	갈색 머리 1학년 남학생	2
+Uncouth Third-Year	촌스러운 3학년 남학생	2
+Intrigued Female First-year	호기심 많아 보이는 1학년 여학생	2
+Languid Female Student	나른해 보이는 여학생	2
+Laid-Back Man	천하태평한 남자	2
+Monstrous Entity	이형의 인간	2
+(SE)女の声その2	(SE)여자 목소리2	2
+Dance Club Member	댄스 동호회 회원	2
+School Announcement	교내 방송	2
+シャドウ奥村	섀도 오쿠무라	2
+(SE)中高年の男性の声	(SE)중고령 남자 목소리	2
+(SE)スタジアムの歓声	(SE)스타디움 환성	2
+Lighthearted Student	가벼워 보이는 학생	2
+Mellow Student	기운 없는 학생	2
+Broke-Ass College Student	가난한 대학생	2
+Energetic College Student	활기찬 대학생	2
+Lazy Woman	게으른 여성	2
+Shopping Enthusiast	쇼핑 좋아하는 여성	2
+Dolled-Up Office Worker	화장이 짙은 회사원	2
+Caring Young Friend	친구 걱정하는 젊은이	2
+Excited Young Person	다소 흥분한 젊은이	2
+Cynical Young Person	삐딱하게 선 젊은이	2
+Heavily Made-Up Woman	화장이 짙은 부인	2
+Fortune Telling Aficionado	점술에 빠진 회사원	2
+Talkative Woman	수다스러운 여성	2
+Skeptical Woman	의심 많은 여성	2
+Impressionable Kid	유행에 민감한 젊은이	2
+Laid-Back Woman	잘 모르는 여성	2
+Serious Man	진지한 남성	2
+Observant Woman	눈치 빠른 여성	2
+Surprised Office Worker	놀라는 회사원	2
+Angry Businessman	분노하는 샐러리맨	2
+Disaffected Youth	불만스러운 젊은이	2
+Brown-Haired Youth	염색한 젊은이	2
+Hungry Young Man	홀쭉한 청년	2
+Gossipy Shujin Student	가십 마니아 슈진 학생	2
+Timid Student	벌벌 떠는 학생	2
+Meat-Loving Male Student	육식계 남학생	2
+Gaudy Office Worker	날라리 같은 회사원	2
+Excited College Student	흥분한 대학생	2
+背広の中年男性	양복 입은 중년 남성	2
+Concerned Girl	몸을 걱정해 주는 여자	2
+Hipster Student	서브컬처계 남자	2
+Serious Student	착실한 남자	2
+Food-Loving Student	먹성 좋은 남자	2
+Rowdy Student	소란스러운 남자	2
+Bag-Eyed Student	피곤한 얼굴의 남자	2
+Skeptical Girl	질린 듯한 여학생	2
+Discerning Student	맛을 아는 여자	2
+Crude Girl	거친 여학생	2
+Curious Girl	호기심 왕성한 여학생	2
+オシャレに目覚めた男子	本哩矛明蜂※棒放※※	2
+Brutish Boy	※褒菩蓬捕※※	2
+Dissatisfied First-Year	불만스러운 1학년	2
+Fashion-Loving Girl	꾸미기 좋아하는 여학생	2
+Mature-Looking Girl	어른스러운 여학생	2
+Serious Guy	착실한 남학생	2
+Anxious Volleyball Player	걱정하는 배구부원	2
+Gaudy Girl	요란한 복장의 여학생	2
+Trendy Guy	유행을 따르는 남학생	2
+Lv2 Fashionable Student	스타일리쉬 Lv2	2
+Energetic-Looking Guy	건강해 보이는 남학생	2
+Gentle Girl	서글서글한 여학생	2
+Sweaty Guy	땀 흘리는 남학생	2
+Worry-Prone Girl	걱정 많은 여학생	2
+Sleepy-Looking Student	한가해 보이는 남학생	2
+Black-Haired Guy	검은 머리 남학생	2
+Phantom Thieves Supporter	괴도를 믿는 남학생	2
+Athletic Guy	운동부 남학생	2
+Slightly-Appalled Guy	어이없어 하는 남학생	2
+Disheartened Dude	의기소침한 남학생	2
+Short-Haired Girl	단발머리 여학생	2
+Very Excited Guy	크게 흥분한 남학생	2
+Curious Guy	궁금해 하는 남학생	2
+Skeptical Guy	의심 많은 남학생	2
+Loud Girl	떠드는 여학생	2
+Game-Loving Student	게임 좋아하는 학생	2
+Imaginative Girl	망상을 좋아하는 여학생	2
+Talkative First-Year	말이 많은 1학년	2
+Spirited Girl	악바리 여학생	2
+Laid-Back Girl	쾌활한 여학생	2
+Sports Boy	스포츠를 좋아하는 남학생	2
+Apathetic First-Year	의욕 없는 1학년 여학생	2
+Melancholy Student	우울해 보이는 남학생	2
+Man Called Takakura	타카쿠라라고 불린 남자	2
+Pretty Girl	예쁜 여성	2
+Magazine Staff	잡지 스태프	2
+College Girl	대학생 같은 여성	2
+Long-Haired Woman	머리 긴 여성	2
+Brown-Haired Track Member	갈색 머리 옛 육상부원	2
+Cheerful Fortune Teller	명랑한 점술가	2
+Intimidating Voice	걸걸한 목소리	2
+Woman in Maid Outfit	메이드 복장의 여성	2
+Calm Employee	공손한 점원	2
+Crying Grade Schooler	울고 있는 초등학생	2
+Familiar Young Man	본 적 있는 청년	2
+Almond-Eyed Girl	매서운 눈매의 여성	2
+Shogi Magazine Editor	장기 잡지 기자	2
+Weary-Looking Woman	피곤해 보이는 여성	2
+Bored-Looking Man	지루해 보이는 남성	2
+Apparel Shop Staff	옷 가게 점원	2
+Sad Female Student	슬퍼 보이는 여학생	2
+Black-Haired Male Student	검은 머리의 남학생	2
+Jazz Club Manager	재즈 클럽 점장	2
+Gym Trainer	체육관 트레이너	2
+Jewelry Shopkeeper	보석 가게 점원	2
+Young Teacher	젊은 남자교사	2
+Fryer Shop Employee	튀김 가게 점원	2
+Voluptuous Lady	글래머한 여성	2
+Talkative Employee	연상의 부하	2
+Uninformed Girlfriend	뉴스를 안 보는 여자친구	2
+Stylish College Student	멋쟁이 여대생	2
+New Recruit	후배 신입사원	2
+Naïve Office Worker	세상물정 모르는 신입 여직원	2
+Bright Student	밝은 여고생	2
+Handsome Professor	말쑥한 대학교수	2
+具合を心配する女子	※※朴※※峰吠※※	2
+冴えない男子	輔蓬捕※※	2
+スポーツ系男子	幕民－末※※※	2
+不満げな1年生	※倣蓬1※※	2
+オシャレ好き女子	本哩矛明※戊※※	2
+大人っぽい女子	※$泡房捕※※	2
+眠そうな男子	※抱甫蓬※※	2
+1年生バレー部ç	1※※未明－※※	2
+興奮気味の女子	※※※豊※※	2
+派手な女子	※※蓬※※	2
+知りたがり女子	※防放慕防※※	2
+オシャレLv2	本哩矛明Lv2	2
+元気そうな男子	※抱甫蓬※※	2
+汗だくの男子	※方母豊※※	2
+心配性な女子	※※※蓬※※	2
+眠そうな学生	※抱甫蓬※	2
+3年生の女子	3※※豊※※	2
+怪盗を信じる男子	※朴※宝吠※※	2
+体Ù会系の男子	※※豊※※	2
+怪盗ファンの男子	※密睦滅豊※※	2
+興奮気味の男子	※※※豊※※	2
+短髪の女子	※豊※※	2
+大興奮の男子	※※※豊※※	2
+気になる男子	蜂蓬吠※※	2
+ニュースキャスター	慢鵡－幕盆矛幕桝－	2
+奴隷A	※※A	2
+愚者 世直し怪盗団	※※ ※※奉※	2
+本日の占い	오늘의 운세	2
+占い強化	점술 강화	2
+Guatemalan SHB	과테말라산 SHB	2
+Colombian Nariño	콜롬비아산 에메랄드 마운틴	2
+Mocha Matari	예멘산 모카 마타리	2
+Mexican Altura	멕시코산 알투라	2
+Costa Rican SHB	코스타리카산 SHB	2
+Kenya AA	케냐산 케냐 AA	2
+Colombian 100% Typica	콜롬비아산 티피카 100%	2
+Honduran SHG	온두라스산 SHG	2
+Salvadoran Pacamara	엘살바도르산 파카마라	2
+Panama Esmeralda Geisha	파나마산 에스메랄다 게이샤	2
+Indonesian Kopi Luwak	인도네시아산 코피 루왁	2
+Chubby Woman	통통한 여자	2
+Man in Prison Uniform	죄수복을 입은 남자	2
+Tattooed Man	문신이 있는 남자	2
+Injured Man	상처를 입은 남자	2
+Director Mouse	쥐 원장	2
+Starving Writer	궁상맞은 작가	2
+Rebellious Student	반항하는 학생	2
+Shady Commodities Tanaka	다크 넷 타나카	2
+Osagiri?	오사기리?	2
+師範ニンジャ	사범 닌자	2
+デビッド少佐	데이빗 소령	2
+トラ軍曹	토라 중사	2
+Counter debug	카운터 디버그	2
+Red-Faced Businessman	얼굴이 붉은 샐러리맨	2
+Woman in Evening Dress	나이트 드레스의 여성	2
+Downcast Woman	고개 숙인 여성	2
+Short-Haired Office Worker	짧은 머리의 여회사원	2
+Scary-Looking Man	무서워 보이는 아저씨	2
+Foodie Customer	맛을 아는 손님	2
+Mellow Customer	기운 없는 손님	2
+アケミ	穆麻務	2
+薬漬け作戦 効果UP!	※菩※ ※UP!	2
+Female Guest with Hat	모자를 쓴 여자 손님	2
+Goemon	고에몬	2
+Necronomicon	네크로노미콘	2
+Robin Hood	로빈 후드	2
+Loki	로키	2
+Reception	접수	2
+Exhausted Young Man	완전히 지친 청년	2
+Listless Youth	무기력한 청년	2
+Researcher Shadow	연구원 섀도	2
+Helpful Electronic Interface	정중한 기계 음성	2
+Sentry	경비병	2
+カミオカ先生	翻務本翻※※	2
+教頭	※	2
+Insolent Subordinate	건방진 부하	2
+Reliable Woman	똑똑한 여성	2
+酔っ払った男性	술에 취한 남성	2
+怒り声の男性	고함 치는 남성	2
+Exhausted Station Attendant	지친 역무원	2
+Unreliable Station Attendant	조심스러운 역무원	2
+Troubled Student	침울한 얼굴의 여학생	2
+Bespectacled Male Teacher	안경 쓴 남교사	2
+Skittish Male Student	겁 많은 남학생	2
+Proper First-Year	똑 부러진 1학년	2
+Talkative Male Student	수다스러운 남학생	2
+Gentle Teacher	차분한 교사	2
+Foulmouthed Male Student	입이 험한 남학생	2
+Melancholic Female Student	우울한 여학생	2
+Upstanding Male Student	똑똑한 남학생	2
+Trembling First-Year	떨고 있는 신입생	2
+Bored Female Student	한가한 여학생	2
+Resting Female Student	쉬고 있는 여학생	2
+Sluggish Female Student	나른한 여학생	2
+School Broadcast	교내 방송	2
+Cheerful Female Student	신이 난 여학생	2
+Upset Volleyball Player	울 것 같은 배구부원	2
+痩せたバレー部ç	깡마른 배구부원	2
+Superficial Female Student	가벼워 보이는 여학생	2
+Harsh Female Student	다부져 보이는 여학생	2
+Female Student Heading Home	귀가 중인 여학생	2
+Rude Female Student	태도 불량한 여학생	2
+Flashy Guy	화려한 남자	2
+Brown-Haired Woman	갈색 머리 여자	2
+Cool-Headed Woman	차가운 여자	2
+Gawking Male Student	구경꾼 남학생	2
+Male Student Feigning Morality	고지식한 척하는 남학생	2
+Impatient Teacher	당황한 교사	2
+Tough Man	험악한 남성	2
+Intrepid Reporter	강경한 리포터	2
+Heavily Perfumed Woman	향수가 짙은 중년 여성	2
+Hesitant Woman	불안해 보이는 여성	2
+Messy-Haired Man	지저분한 남성	2
+Noncommittal Man	가벼운 남자	2
+Student in a Sailor Uniform	교복 차림의 여학생	2
+Woman on the Phone	통화 중인 여성	2
+Older Officer	나이 든 경찰관	2
+Curious Child	신기해하는 어린 아이	2
+Strict Teacher	엄격해 보이는 교사	2
+Plump Male Student	통통한 남학생	2
+Lighthearted Female Student	촐랑대는 여학생	2
+Cowardly Student	겁 많은 학생	2
+Kind-Looking Young Man	착해 보이는 청년	2
+Indecisive Woman	고민하는 여성	2
+Sleepy-Looking Male Student	졸린 듯한 남학생	2
+Talent Scout	스카우트 중인 업계인	2
+Young Thug	젊은 양아치	2
+Hysterical Mother	히스테릭한 모친	2
+Crestfallen Mother	고개를 숙인 모친	2
+Happy Daughter	즐거워 보이는 딸	2
+Cold-Gazed Man	냉랭한 눈빛의 남성	2
+Daichi's Mother	타이이치의 모친	2
+Impressed Shop Manager	감탄한 점장	2
+Sober Regular	취한 단골 손님	2
+Part-Timer's Friend	아르바이트생의 친구	2
+Laid-Off Office Worker	해고당한 회사원	2
+Independent Elderly Lady	자치를 좋아하는 아주머니	2
+Veteran Pick-up Artist?	베테랑 헌팅꾼?	2
+Intermediate Pick-up Artist	숙련된 헌팅꾼	2
+Informed Young Man	소식통 젊은이	2
+Female Shujin Student	슈진 여학생	2
+Teary-Eyed Woman	울어서 눈이 부은 주부	2
+ターゲット38	타깃38	2
+Ex-Rookie Station Attendant	신참이었던 역무원	2
+Smiling Woman	웃고 있는 여성	2
+Encouraging Office Worker	격려하는 직장인	2
+Cheerful Office Worker	쾌활한 직장인	2
+Happy Office Worker	기쁜 듯한 직장인	2
+Pallid Man	안색이 창백한 남성	2
+Stylish Boyfriend	미끈하게 생긴 남친	2
+Flippant Female Student	실실거리는 여학생	2
+Surprised Volleyball Player	놀란 여자 배구부	2
+Third-Year Volleyball Player	3학년 배구부원	2
+Senior Volleyball Player	선배 배구부원	2
+Dispirited Teacher	기운 없는 교사	2
+Middle-Aged Officer	중년 경찰관	2
+Sluggish Teacher	지루해 보이는 교사	2
+Female Student with Glasses	안경 쓴 여학생	2
+Timid Cultural Club Member	차분해 보이는 문화부원	2
+Loud-Voiced Female Student	목소리가 큰 여학생	2
+Gossipy Volleyball Player	소문 좋아하는 여자 배구부	2
+Female Volleyball Senpai	선배 여자 배구부원	2
+Rude Volleyball Player	독설가 여자 배구부원	2
+Bright-Looking Student	똑똑해 보이는 남학생	2
+Homely Woman	촌스러운 여성	2
+Shabby Middle-Aged Man	녹초가 된 아저씨	2
+Frowning Officer	난처한 표정의 경찰관	2
+Foreign Tourist	외국인 관광객	2
+Agitated Mother	이성을 잃은 모친	2
+Man Called Fuwa	후와라 불린 남자	2
+Haughty Otaku	거만한 오타쿠	2
+Knowledgeable Otaku	정보통 오타쿠	2
+Friendly Woman	붙임성 있는 여자	2
+Sullen-Faced Office Worker	어두운 얼굴의 회사원	2
+カモシダ	翻牟哩亦	2
+ミッション受注不可	미션 수주 불가	2
+Boy	소년 출연자	2
+Suspect	용의자 남성	2
+Lighthearted Host	진행이 능숙한 사회자	2
+MC	프로그램 사회자	2
+Haughty Woman	잘난 듯한 여성	2
+Speaker	화자 이름	2
+Mysterious Transmission	수상한 통신	2
+Terminal	단말기 화면	2
+リュウジ	류지	2
+Adult Man's Voice	어른 남자의 목소리	2
+System Voice	시스템 음성	2
+Shadow Security Guard	섀도 경비원	2
+Casino Customer	카지노 손님	2
+Match Recorder	기록자	2
+Tsumano	츠마노 치요	2
+Takeo Saburi	사부리 타케오	2
+Tamako	타쿠노 타마코	2
+NONE	NONE	2
+Gun Attacks	총기 공격	2
+Gun Properties and Ammo Restoration	총의 특징과 탄환 보급	2
+Hold Up	홀드업	2
+Rush	러시	2
+Skill Selection Assistance	스킬 선택 어시스트	2
+All-Out Attacks	총공격	2
+Surrounded by Enemies	핀치 인카운트	2
+Cracks in the Enemy's Defense	총격으로 생기는 흠집	2
+Melee Attacks	근접 공격 가하기	2
+Skill Cards	스킬 카드	2
+Variations of Technicals	TECHNICAL의 종류	2
+Begging for Life	적의 목숨 구걸	2
+Preventing Enemy Escape	도주 방해를 요청하기	2
+Rescuing Hostages	인질 구출을 요청하기	2
+Heat Wave	『열섬 현상』의 영향	2
+Flu Season	『독감』의 영향	2
+Accessories with Skills	스킬을 쓸 수 있는 액세서리	2
+Strengthening a Trait	특성 강화	2
+Sleuthing Instinct	탐정의 안목	2
+Shadow Calculus	섀도 미적분	2
+Challenge Battle High Scores	챌린지 배틀 하이스코어 획득 방법	2
+Persona Fusion	페르소나 합체	2
+Confidants and Fusion	코옵과 합체의 관계	2
+Skill Inheritance	스킬 계승	2
+Occurrences of a Fusion Alarm	합체 경보 발생	2
+Christmas Presents	크리스마스 선물의 효과	2
+Spending Time with Confidants	코옵 상대와 시간을 보낸다	2
+Advancing Mishima's Confidant	미시마 코옵을 진행하는 방법	2
+Customizing Weapons	무기를 커스텀한다	2
+Assist Touch	어시스트 터치	2
+How to Advance Time	시간과 날짜 진행 방식	2
+Praying at the Shrine	인연 기원을 한다	2
+Part-Time Jobs	아르바이트를 한다	2
+Using the Bathhouse	목욕탕을 이용한다	2
+Visiting the Diner	패밀리 레스토랑을 이용한다	2
+Going to the Movie Theater	영화관을 이용한다	2
+Going to the Gym	헬스장을 이용한다	2
+Training in Your Room	방에서 트레이닝을 한다	2
+Using the Library	도서관을 이용한다	2
+Studying	공부한다	2
+Reading	책을 읽는다	2
+Watching DVDs	DVD를 감상한다	2
+Playing Video Games	게임을 하며 논다	2
+Using Shady Commodities	다크 넷을 이용한다	2
+Using the Home Shopping Program	홈쇼핑을 이용한다	2
+Teammates' Finishing Throw	동료의 피니시에 대하여	2
+Using the Laundromat	코인 세탁소를 이용한다	2
+Working at the Beef Bowl Shop	규동 가게에서 아르바이트한다	2
+Working at the Flower Shop	꽃집에서 아르바이트한다	2
+Working at the Bar	바 아르바이트에 대해	2
+Kawakami's Special Massage	특별 마사지를 부탁한다	2
+Slacking Off in Kawakami's Class	땡땡이에 대해	2
+Free Time in Other Classes	풀 땡땡이에 대해	2
+Visiting the Maid Café	메이드 카페를 이용한다	2
+Building Trust with Your Confidants	코옵 상대의 신용을 얻으려면	2
+Making Plans for Tomorrow	다음날 약속을 잡는다	2
+Palace Infiltration Deadline	팰리스 공략과 기한	2
+Room Decoration	인테리어를 꾸민다	2
+The ABCs of Brewing Coffee	커피의 기초에 대해	2
+Basics of Leblanc Curry	르블랑 카레 입문에 대해	2
+Growing Vegetables with Haru	채소 재배에 대해	2
+Using the Train	전철을 이용한다	2
+Confidant Locations	코옵 상대의 위치	2
+Special Obstacles in Palaces	팰리스에서 마주치는 특별한 장애물	2
+Confidant Relationships	팰리스 공략과 코옵의 관계	2
+Infiltrating Mementos	팰리스 공략과 메멘토스	2
+Raising Social Stats	인간 파라미터를 올린다	2
+Studying in the Library	도서관에서 공부한다	2
+Kawakami at Leblanc	카와카미를 르블랑으로 부른다	2
+Going to the Jazz Club	재즈 클럽 이용	2
+Playing Billiards	당구	2
+Using the Temple	사찰 이용	2
+Going to the Secondhand Shop	빈티지 숍 이용	2
+Trading Items	물물교환 의뢰 기간	2
+Outings with the Twins	쌍둥이와 외출하기	2
+Special Bond Reading	오의·상성점	2
+Attacking Enemies	적을 공격한다	2
+Third Eye	서드 아이란	2
+Enemy Strength	적 레벨 확인 방법	2
+Security Level	경계도	2
+Infrared Lasers	적외선 센서	2
+Stamps in Mementos	메멘토스의 스탬프	2
+Dashing	대시 이동	2
+Mementos Navigation	메멘토스 전체 맵	2
+Consult with Your Team	세이프 룸에서 상담하기	2
+Tumbling	텀블링	2
+Transformation Tile	변신 매트	2
+Rules of Tycoon	대부호의 규칙	2
+Pass	패스	2
+Checking Messages	채팅을 확인한다	2
+Popularity Meter	좋아요 게이지	2
+α3用説明 ペントハウスに行く	貰3용 설명 펜트 하우스로 간다	2

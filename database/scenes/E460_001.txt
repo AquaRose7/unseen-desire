@@ -1,0 +1,9 @@
+# E460_001 - the god falls: a god born from the masses' wish surpasses his own - the true Trickster; he bursts apart; a Treasure
+# floats down; Morgana thanks the thieves - humans have the power to change the world; he did his duty; this place will vanish -
+# time to go home (in-engine, ~54 s of its own time; 19 lines and a choice; December 24). Recorded 2026-10-24
+# (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it.
+0:00.6 Under the burning sky, the thieves stand before the beaten Yaldabaoth.
+@Damn that Igor => Yaldabaoth's hand reaches out, trembling; its body glows, and it bursts apart into a shower of golden sparks across the sky.
+@Look! => A glowing light drifts down out of the sky toward them.
+^Thanks for everything, gang => The thieves stand in a row on a wide, bare plain; a small golden chalice, sparkling, floats beside Morgana.
+@Time to go home => Light bursts from the chalice and fills everything with white.

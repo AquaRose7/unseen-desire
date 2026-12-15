@@ -1,0 +1,10 @@
+# E750_011 - Valentine's punishment: every girl he has been seeing shows up at Leblanc at once (in-engine, ~47 s of its own time;
+# 61 lines and a choice; February 15, a calendar "if": more than one romance and no date on the 14th). Recorded 2026-10-22 night
+# (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the scene's own clock.
+^Outside the store, is that => Sojiro, in a white shirt, stands by the door, staring out.
+@Excuse me... => Startle marks flash over [{player}|the boy] and Sojiro; then women and girls file into Leblanc, each holding a box of chocolate, all glaring at [{player}|the boy]; Sojiro edges toward the door behind them.
+@I'll see you later... if you survive => They close in on him from all sides.
+0:00.6 In Leblanc, [{player}|the boy] sits on a stool at the counter, Morgana on the next stool.
+0:26.6 [{player}|The boy] lies face down on Leblanc's floor, his phone beside his hand.
+0:37.4 Sojiro walks in and stands over him.
+0:42.2 Sojiro leans over and sets something on the table.

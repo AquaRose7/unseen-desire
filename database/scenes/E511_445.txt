@@ -1,0 +1,6 @@
+# E511_445 - Leblanc that night: Futaba - they found the Palace in Odaiba; she's sorry - being with her mom was so much fun she
+# stopped asking questions; she says she's fine, and nods off; Morgana: get some sleep (in-engine, ~14 s of its own time; 9 lines
+# and a choice). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^Once we got to Odaiba => In a booth at Leblanc, Futaba sits across from [{player}|the boy].
+@Yep, no worries => Futaba slumps onto the table, falling asleep.
+@You might end up oversleeping => The booth across from [{player}|the boy] is empty now; he sits alone.

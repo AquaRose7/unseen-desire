@@ -1,0 +1,10 @@
+# E749_009 - Christmas Eve on the old path (no third semester), alone: an empty Leblanc, Sojiro short of money since Shido's men
+# wrecked his business; Futaba wants a turkey and he sends her out for candy; alone with him, Sojiro asks what Niijima said - he
+# remembers Sae's warning and knows he must turn himself in, but says nothing; Sojiro is on his side and will keep him safe till
+# March; Futaba comes back with no turkey, so it's pizza for the "loners" (in-engine, ~28 s of its own time; 66 lines and five
+# choices; December 24 night with no girlfriend; RE_FINDINGS §94c). Recorded 2026-10-24 (frida\scene_capture.py). "^fragment =>
+# text" = said BEFORE that line, "@" after it.
+@I'm gettin' me some turkey => Futaba jumps down from her stool and dashes out the door.
+@Did Niijima say anything to you => A gray flash of memory: Sae beside him in the Shibuya crowd earlier tonight.
+^I'm baaack => Futaba comes back in through the door.
+0:00.6 Christmas Eve at Leblanc, not a customer in sight: Futaba sits at the counter; behind it Sojiro works beside [{player}|the boy], both in aprons, the TV glowing.

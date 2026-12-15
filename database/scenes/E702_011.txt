@@ -1,0 +1,8 @@
+# E702_011 - Makoto at the arcade, then the interrogation: the Priestess Confidant begins (in-engine, ~46 s of its own time; 45
+# lines and choices; CORP002, her rank 1, after E702_010). Recorded 2026-10-22 night (frida\scene_capture.py). The Confidant card
+# is read by the mod's own reader. "^fragment => text" = said BEFORE that line, "@" after it. Cue times: the scene's own clock.
+0:00.6 In the Shibuya arcade, among glowing game cabinets and a big cartoon cutout, Makoto stands beside [{player}|the boy].
+^There must've been people who obstructed => Sae, in a black suit, sits across the table from him.
+@Well, it's getting late. Let's go home. => A gray picture of people walking.
+0:25.7 A white flash: the interrogation room, [{player}|the boy] sits slumped at the table, his head in his hand.
+0:40.0 Back in the arcade, Makoto stands with [{player}|the boy].

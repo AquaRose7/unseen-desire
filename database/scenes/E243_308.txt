@@ -1,0 +1,4 @@
+# E243_308 - the station walkway: splitting up to search Shibuya (in-engine, ~6 s of its own time; ~8 lines; June 16). Recorded
+# 2026-10-20 night (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Mkay, we're all here => On the sunny walkway by the station, Ryuji, [{player}|the boy], Ann and Yusuke meet at the railing.
+@Sweet, let's get goin'! Lemme know if you fin => A gray picture of people walking.

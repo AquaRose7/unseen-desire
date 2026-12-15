@@ -1,0 +1,4 @@
+# E127_001 - the Velvet Room again: Igor on the Metaverse Navigator (in-engine, 19 s of its own time; 23 lines). Written
+# 2026-10-19 from the scene's own frames (frida\scene_capture.py).
+0:01.3 In the cell, [{player}|the boy] in striped prison clothes slowly opens his eyes.
+^About time you've come to => Beyond the bars, Igor sits at his desk on a round blue carpet; the twin wardens stand by the cell door.

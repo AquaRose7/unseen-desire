@@ -1,0 +1,4 @@
+# E161_601 - outside the castle: code names, Joker, Skull and Mona (in-engine, 20 s of its own time; 24 lines). Written 2026-10-19
+# from the scene's own frames (frida\scene_capture.py). The choices are the game's.
+^The Shadows have noticed us => Outside the castle's purple walls, [{player}|the boy] in his long coat and Ryuji in his skull mask stand with Morgana between them.
+^it's gotta be this mask => Ryuji taps the skull mask on his face.

@@ -1,0 +1,9 @@
+# E751_043 - Christmas Eve on the third-semester path with Chihaya, part 2 of 3: big cities are scary - everything sold out; her
+# "premonition" says the cakes are gone too, until a clerk offers the one whose order was canceled: they changed their destiny
+# again, and she lets slip that he changed her life (in-engine, ~15 s of its own time; 18 lines and two choices; after E751_040).
+# Recorded 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line, "@" after it.
+^big cities are so scary => A busy shopping street at night: Chihaya and [{player}|the boy] stand by a shop entrance, shoppers streaming past.
+@Okay, let's go => They head off together through the crowd.
+^A premonition! I sense they're all sold out => A Christmas-cake stand in a store: every box on its table marked sold out, a clerk in a Santa hat behind it, Chihaya and [{player}|the boy] before it.
+@Of course! Just wait one moment => The clerk walks off.
+@Oh, um—never mind! You heard nothing. It's ab => A gray picture of a crowded train car.

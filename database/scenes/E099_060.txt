@@ -1,0 +1,3 @@
+# E099_060 - a station concourse: Makoto's finisher idea with Haru (in-engine, ~9 s of its own time; 30 lines; FSCR4300
+# SUB_DaytimeInfo_CallField, a Showtime). Recorded 2026-10-22 night (frida\scene_capture.py). Cue times: the scene's own clock.
+0:01.0 A busy station concourse by an escalator and a rack of magazines. Makoto, her school bag over her shoulder, meets Haru; commuters pass around them.

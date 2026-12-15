@@ -1,0 +1,7 @@
+# E751_015 - Christmas Eve on the third-semester path with Haru, part 3 of 3: cake in the attic; her present, a Hat for their
+# outings and café crawls; cream on his nose; her Christmases were lonely or stuffy galas, this one is a dream; snow falls, and
+# she has told home she'll be very late (in-engine, ~18 s of its own time; 29 lines and four choices; after E751_013). Recorded
+# 2026-10-24 (frida\scene_capture.py). "^fragment => text" = said BEFORE that line.
+^Oh, it's exquisite => In the attic, Haru and [{player}|the boy] sit on the old sofa, the cake box and slices of cake with coffee on the table before them.
+^You had some cream on your nose => She leans over and wipes his nose with her finger.
+^It's snowing so much harder now => Kneeling on his bed, they look out the attic window at snow falling in the night.

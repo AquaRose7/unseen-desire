@@ -1,0 +1,7 @@
+# E382_001 - a real courtroom: the team sits in the gallery so Sae will see them (in-engine, ~28 s of its own time; 28 lines with a
+# choice; early November). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the scene's own clock; "^fragment => text" =
+# said BEFORE that line, "@" after it.
+0:01.2 A plain courtroom of wood paneling and rows of pale seats, people settling into the gallery.
+0:05.0 Through a side door come Akechi, Ryuji and [{player}|the boy]; they file into the gallery and sit with the others.
+0:20.8 At the prosecutor's desk, piled with files, Sae sits reading; she looks up, startled.
+@It's almost time to begin => In the gallery, Morgana pokes his head out of [{player}|the boy]'s bag.

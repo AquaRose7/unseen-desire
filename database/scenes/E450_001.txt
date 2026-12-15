@@ -1,0 +1,8 @@
+# E450_001 - Shibuya under a red sky, Mementos fused with the city: the crowd chats as if nothing were wrong; the friends collapse one
+# by one (in-engine, ~22 s of its own time; 15 lines; December 24). Recorded 2026-10-21 night (frida\scene_capture.py). Cue times: the
+# scene's own clock; "^fragment => text" = said BEFORE that line, "@" after it. The passers-by keep the game's labels.
+0:01.1 Shibuya's station square, all tinted red, huge dark roots twisting up among the buildings: crowds chatter; the friends in their winter clothes stand among them.
+^What's wrong => Futaba sinks to her knees, holding her head; Ryuji crouches by her.
+^Futaba, grab on => Ann reaches for Futaba, then crumples beside her.
+^Ann-chan => Haru sways, a hand to her head.
+@Ann-chan => Haru falls; Yusuke and Makoto stagger and sink to their knees; [{player}|the boy] crouches, clutching his head.

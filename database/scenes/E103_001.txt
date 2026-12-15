@@ -1,0 +1,2 @@
+# E103_001 - the contract's lines on a black screen, after the interrogation (prologue). Nothing to show: no description
+# (RE_FINDINGS section 80). This file only marks it as checked, so the log says "0 timed" instead of "no description".
