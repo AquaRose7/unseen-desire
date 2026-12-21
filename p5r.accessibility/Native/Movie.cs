@@ -105,10 +105,17 @@ internal static class Movie
         try { text = Utf8.GetString(_text, 0, len); }
         catch (DecoderFallbackException) { return null; }
         text = text.Replace("<BR>", " ");   // lang: id (the subtitle table's line-break tag)
-        // the Western subtitles write their dash as 悪 (the slot's glyph in the EFIGS font is a dash); in Japanese 悪 is a real kanji ("evil"):
-        // left alone there (all the game's languages, 2026-12-10)
-        if (GameLanguage.FontTable == "P5R_EFIGS") text = text.Replace('悪', '—');   // lang: id
+        // the Western subtitles write EVERY glyph of the EFIGS font's own block as the Japanese font's character in the same slot: the long
+        // dash as 悪, "é" as 姻, "à" as 稲, "ç" as 員 (French MOV001, 2026-12-21: "H姻... L稲-haut !"); in Japanese they are real kanji: left
+        // alone there (all the game's languages, 2026-12-10)
+        if (GameLanguage.FontTable == "P5R_EFIGS") text = GameText.Remap(text, _efigsOfJapanese ??= EfigsOfJapanese());   // lang: id
         text = text.Trim();
         return text.Length > 0 ? text : null;
     }
+
+    private static Dictionary<char, string>? _efigsOfJapanese;   // read on one thread only (AnimeSubtitles)
+
+    private static Dictionary<char, string> EfigsOfJapanese()
+        => GameText.SlotMap(GameText.LoadTable(DataPath("P5R_Japanese.tsv", "charsets")),
+                            GameText.LoadTable(DataPath("P5R_EFIGS.tsv", "charsets")));
 }

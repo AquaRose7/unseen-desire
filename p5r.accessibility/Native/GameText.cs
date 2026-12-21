@@ -83,6 +83,28 @@ internal static class GameText
     internal static bool SpaceAtLineBreak(char before, string code)
         => !(code is "JP" or "SC" or "TC") || before <= '\u007F';
 
+    /// <summary>Each character of <paramref name="from"/> that stands, slot for slot, where <paramref name="to"/> has another glyph: the
+    /// Japanese table read as EFIGS is 112 of them (悪 → —, 姻 → é, 稲 → à), no character twice. ASCII and empty slots are left out.</summary>
+    internal static Dictionary<char, string> SlotMap(string[] from, string[] to)
+    {
+        var map = new Dictionary<char, string>();
+        for (int i = 0x21; i < Math.Min(from.Length, to.Length); i++)
+            if (from[i].Length == 1 && from[i][0] > '\u007F' && to[i] != from[i]) map.TryAdd(from[i][0], to[i]);
+        return map;
+    }
+
+    /// <summary>The text with every character the map holds replaced by its glyph; the same string when none is there.</summary>
+    internal static string Remap(string text, IReadOnlyDictionary<char, string> map)
+    {
+        StringBuilder? sb = null;
+        for (int i = 0; i < text.Length; i++)
+        {
+            if (map.TryGetValue(text[i], out var glyph)) (sb ??= new StringBuilder(text, 0, i, text.Length)).Append(glyph);
+            else sb?.Append(text[i]);
+        }
+        return sb?.ToString() ?? text;
+    }
+
     internal static string Decode(ReadOnlySpan<byte> bytes) => Decode(bytes, Glyphs());
 
     internal static string Decode(ReadOnlySpan<byte> bytes, string[] glyphs)
