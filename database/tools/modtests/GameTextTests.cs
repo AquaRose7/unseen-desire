@@ -76,4 +76,33 @@ public class GameTextTests
     [InlineData("P5R_CHT")]
     [InlineData("P5R_Korean")]
     public void EveryTable_Loads(string stem) => Assert.True(Table(stem).Length > 3000);
+
+    // THE ANIME SUBTITLES (Native\Movie.cs) are UTF-8 written with the Japanese font's character in each EFIGS glyph's slot: the French
+    // MOV001 said "H姻... L稲-haut !" for "Hé... Là-haut !" (2026-12-21). Read back slot for slot, every accented letter is the right one.
+    private static Dictionary<char, string> EfigsOfJapanese() => GameText.SlotMap(Table("P5R_Japanese"), Table("P5R_EFIGS"));
+
+    [Theory]
+    [InlineData("H姻... L稲-haut !", "Hé... Là-haut !")]
+    [InlineData("La sortie devrait 引tre droit devant.", "La sortie devrait être droit devant.")]
+    [InlineData("Tu es fou 稲 lier. Tu le sais, 員a ?", "Tu es fou à lier. Tu le sais, ça ?")]
+    [InlineData("委 plus ! Je vais te coller un proc因s !", "À plus ! Je vais te coller un procès !")]
+    [InlineData("Attends悪", "Attends—")]
+    public void Remap_AnimeSubtitle_TheAccentedLetters(string shown, string read)
+        => Assert.Equal(read, GameText.Remap(shown, EfigsOfJapanese()));
+
+    [Fact]
+    public void SlotMap_JapaneseToEfigs_OneGlyphEach()
+    {
+        var map = EfigsOfJapanese();
+        Assert.Equal(112, map.Count);
+        Assert.Equal("—", map['悪']);
+        Assert.DoesNotContain('a', map.Keys);
+    }
+
+    [Fact]
+    public void Remap_NothingToChange_SameString()
+    {
+        const string text = "Café Leblanc";
+        Assert.Same(text, GameText.Remap(text, EfigsOfJapanese()));
+    }
 }
